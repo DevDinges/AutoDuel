@@ -102,6 +102,7 @@ function applyStaticTranslations() {
   const navCatalogCount = document.getElementById('nav-catalog-count');
   const navShowroomLabel = document.getElementById('nav-showroom-label');
   const navCompareLabel = document.getElementById('nav-compare-label');
+  const navRankingLabel = document.getElementById('nav-ranking-label');
   if (navCatalogLabel) navCatalogLabel.textContent = ui.navShowroom;
   if (navCatalogCount) navCatalogCount.textContent = String(Array.isArray(CAR_ROSTER) ? CAR_ROSTER.length : 0);
   if (navShowroomLabel) {
@@ -112,6 +113,7 @@ function applyStaticTranslations() {
       : ui.navVehicle;
   }
   if (navCompareLabel) navCompareLabel.textContent = ui.navCompare;
+  if (navRankingLabel) navRankingLabel.textContent = ui.navRanking;
 
   const themeToggleBtn = document.getElementById('theme-toggle-btn');
   if (themeToggleBtn) {
@@ -221,14 +223,17 @@ function getCurrentHistorySnapshot(modal = null) {
   const bothSelected = Boolean(selectedLeftId && selectedRightId);
   const view = isHomeView
     ? 'home'
-    : isVehicleView
-      ? 'vehicle'
-      : bothSelected && !smashPickerForceOpen
-        ? 'compare'
-        : 'showroom';
+    : isRankingView
+      ? 'ranking'
+      : isVehicleView
+        ? 'vehicle'
+        : bothSelected && !smashPickerForceOpen
+          ? 'compare'
+          : 'showroom';
   return {
     autoDuelHistory: true,
     view,
+    rankingBoard,
     modal: modal || null,
     vehicleViewCarId,
     vehicleViewEngineId,
@@ -246,7 +251,9 @@ function getCurrentHistorySnapshot(modal = null) {
 function getHistoryStateKey(snap) {
   if (!snap) return '';
   let base = snap.view || 'showroom';
-  if (snap.view === 'vehicle') {
+  if (snap.view === 'ranking') {
+    base = 'ranking';
+  } else if (snap.view === 'vehicle') {
     base = `vehicle:${snap.vehicleViewCarId || ''}`;
   } else if (snap.view === 'compare') {
     base = `compare:${snap.selectedLeftId || ''}+${snap.selectedRightId || ''}`;
@@ -257,6 +264,7 @@ function getHistoryStateKey(snap) {
 function buildHistoryHash(snap) {
   if (!snap) return '#home';
   if (snap.view === 'home') return '#home';
+  if (snap.view === 'ranking') return '#top10';
   if (snap.view === 'vehicle') return `#vehicle/${snap.vehicleViewCarId || ''}`;
   if (snap.view === 'compare') return `#compare/${snap.selectedLeftId || ''}+${snap.selectedRightId || ''}`;
   return '#showroom';
@@ -330,18 +338,28 @@ function restoreHistoryState(event) {
 
     if (st.view === 'home') {
       isHomeView = true;
+      isRankingView = false;
       isVehicleView = false;
       smashPickerForceOpen = false;
+    } else if (st.view === 'ranking') {
+      isHomeView = false;
+      isRankingView = true;
+      isVehicleView = false;
+      smashPickerForceOpen = false;
+      if (st.rankingBoard) rankingBoard = st.rankingBoard;
     } else if (st.view === 'vehicle') {
       isHomeView = false;
+      isRankingView = false;
       isVehicleView = true;
       smashPickerForceOpen = false;
     } else if (st.view === 'compare' && selectedLeftId && selectedRightId) {
       isHomeView = false;
+      isRankingView = false;
       isVehicleView = false;
       smashPickerForceOpen = false;
     } else {
       isHomeView = false;
+      isRankingView = false;
       isVehicleView = false;
       smashPickerForceOpen = Boolean(selectedLeftId && selectedRightId);
     }
@@ -357,18 +375,29 @@ function getNavVehicleTargetId() {
   return vehicleViewCarId || selectedLeftId || selectedRightId || null;
 }
 
+function openRankingView() {
+  cancelDuelTransition();
+  closeAllMenusAndModals(true);
+  isHomeView = false;
+  isVehicleView = false;
+  isRankingView = true;
+  updateArena();
+}
+
 function syncTopNavState() {
   const bothSelected = Boolean(selectedLeftId && selectedRightId);
   const showHome = Boolean(isHomeView);
-  const showVehicle = !showHome && Boolean(isVehicleView);
-  const showSmashGrid = !showHome && !showVehicle && (!bothSelected || smashPickerForceOpen);
-  const showDuel = !showHome && !showVehicle && bothSelected && !smashPickerForceOpen;
+  const showRanking = !showHome && Boolean(isRankingView);
+  const showVehicle = !showHome && !showRanking && Boolean(isVehicleView);
+  const showSmashGrid = !showHome && !showRanking && !showVehicle && (!bothSelected || smashPickerForceOpen);
+  const showDuel = !showHome && !showRanking && !showVehicle && bothSelected && !smashPickerForceOpen;
 
   const navCatalog = document.getElementById('nav-catalog-btn');
   const navShowroom = document.getElementById('nav-showroom-btn');
   const navShowroomLabel = document.getElementById('nav-showroom-label');
   const navCompare = document.getElementById('nav-compare-btn');
   const navCompareDot = document.getElementById('nav-compare-dot');
+  const navRanking = document.getElementById('nav-ranking-btn');
 
   const activeVehicleId = getNavVehicleTargetId();
   const activeVehicleBase = activeVehicleId ? getBaseCarById(activeVehicleId) : null;
@@ -391,6 +420,9 @@ function syncTopNavState() {
   if (navCompareDot) {
     navCompareDot.hidden = !bothSelected;
   }
+  if (navRanking) {
+    navRanking.classList.toggle('active', showRanking);
+  }
   if (bothSelected) {
     hideCompareHint();
   }
@@ -399,11 +431,13 @@ function syncTopNavState() {
 function updateArena() {
   const bothSelected = Boolean(selectedLeftId && selectedRightId);
   const showHome = Boolean(isHomeView);
-  const showVehicle = !showHome && Boolean(isVehicleView);
-  const showSmashGrid = !showHome && !showVehicle && (!bothSelected || smashPickerForceOpen);
+  const showRanking = !showHome && Boolean(isRankingView);
+  const showVehicle = !showHome && !showRanking && Boolean(isVehicleView);
+  const showSmashGrid = !showHome && !showRanking && !showVehicle && (!bothSelected || smashPickerForceOpen);
   const pendingVehicleLoad = showVehicle && needsVehicleHydration(vehicleViewCarId);
   const pendingCompareLoad =
     !showHome &&
+    !showRanking &&
     !showVehicle &&
     !showSmashGrid &&
     bothSelected &&
@@ -413,15 +447,16 @@ function updateArena() {
   const versusArena = document.getElementById('versus-arena');
   const homeStage = document.getElementById('home-landing-stage');
   const smashStage = document.getElementById('smash-picker-stage');
+  const rankingStage = document.getElementById('ranking-stage');
   const vehicleStage = document.getElementById('vehicle-stage');
 
   document.body.classList.toggle('is-home-view', showHome);
   if (duelStage) {
-    duelStage.classList.toggle('no-left-car', showHome || showVehicle || showSmashGrid || pendingCompareLoad || !selectedLeftId);
-    duelStage.classList.toggle('no-right-car', showHome || showVehicle || showSmashGrid || pendingCompareLoad || !selectedRightId);
+    duelStage.classList.toggle('no-left-car', showHome || showRanking || showVehicle || showSmashGrid || pendingCompareLoad || !selectedLeftId);
+    duelStage.classList.toggle('no-right-car', showHome || showRanking || showVehicle || showSmashGrid || pendingCompareLoad || !selectedRightId);
   }
   if (versusArena) {
-    versusArena.classList.toggle('awaiting-selection', showHome || showVehicle || showSmashGrid || pendingCompareLoad);
+    versusArena.classList.toggle('awaiting-selection', showHome || showRanking || showVehicle || showSmashGrid || pendingCompareLoad);
     versusArena.classList.toggle('has-left-car', !showHome && !showVehicle && Boolean(selectedLeftId));
     versusArena.classList.toggle('has-right-car', !showHome && !showVehicle && Boolean(selectedRightId));
   }
@@ -433,6 +468,10 @@ function updateArena() {
     smashStage.classList.toggle('is-hidden', !showSmashGrid);
     smashStage.setAttribute('aria-hidden', String(!showSmashGrid));
   }
+  if (rankingStage) {
+    rankingStage.classList.toggle('is-hidden', !showRanking);
+    rankingStage.setAttribute('aria-hidden', String(!showRanking));
+  }
   if (vehicleStage) {
     vehicleStage.classList.toggle('is-hidden', !showVehicle);
     vehicleStage.setAttribute('aria-hidden', String(!showVehicle));
@@ -442,6 +481,22 @@ function updateArena() {
   syncTopNavState();
   syncBrowserHistory();
   renderSmashPicker();
+
+  if (showRanking) {
+    const statsCenter = document.getElementById('stats-center');
+    if (statsCenter) statsCenter.innerHTML = '';
+    bindTop10RankingEvents();
+    const pendingAll = (typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : []).some((c) => !isVehicleHydrated(c.id));
+    if (pendingAll) {
+      renderTop10RankingLoading();
+      ensureAllVehiclesLoaded().then(() => {
+        if (isRankingView && !isHomeView) renderTop10Ranking();
+      });
+    } else {
+      renderTop10Ranking();
+    }
+    return;
+  }
 
   if (showVehicle) {
     const statsCenter = document.getElementById('stats-center');
@@ -582,6 +637,7 @@ function initEngineSelectorMenus() {
     closeAllMenusAndModals(true);
     activeRosterTarget = targetSlot;
     isHomeView = false;
+    isRankingView = false;
     isVehicleView = false;
     smashPickerForceOpen = true;
     updateArena();
@@ -592,11 +648,12 @@ function initEngineSelectorMenus() {
   if (swapRightBtn) swapRightBtn.addEventListener('click', () => openSingleCarSwap('p2'));
 }
 
-// Initialize Top Navigation Bar (Showroom | Vehicle | Compare)
+// Initialize Top Navigation Bar (Showroom | Vehicle | Compare | Top 10)
 function initTopNav() {
   const navCatalog = document.getElementById('nav-catalog-btn');
   const navShowroom = document.getElementById('nav-showroom-btn');
   const navCompare = document.getElementById('nav-compare-btn');
+  const navRanking = document.getElementById('nav-ranking-btn');
   const compareWrap = document.getElementById('nav-compare-wrap');
   const vehicleBackBtn = document.getElementById('vehicle-back-btn');
 
@@ -605,6 +662,7 @@ function initTopNav() {
       cancelDuelTransition();
       closeAllMenusAndModals(true);
       isHomeView = false;
+      isRankingView = false;
       isVehicleView = false;
       smashPickerForceOpen = true;
       updateArena();
@@ -624,6 +682,7 @@ function initTopNav() {
       cancelDuelTransition();
       closeAllMenusAndModals(true);
       isHomeView = false;
+      isRankingView = false;
       isVehicleView = false;
       smashPickerForceOpen = true;
       updateArena();
@@ -641,9 +700,16 @@ function initTopNav() {
       cancelDuelTransition();
       closeAllMenusAndModals(true);
       isHomeView = false;
+      isRankingView = false;
       isVehicleView = false;
       smashPickerForceOpen = false;
       updateArena();
+    });
+  }
+
+  if (navRanking) {
+    navRanking.addEventListener('click', () => {
+      openRankingView();
     });
   }
 
@@ -1083,9 +1149,17 @@ function initAutoDuel() {
   if (homeStartBtn) {
     homeStartBtn.addEventListener('click', () => {
       isHomeView = false;
+      isRankingView = false;
       isVehicleView = false;
       smashPickerForceOpen = false;
       updateArena();
+    });
+  }
+
+  const homeOpenRankingBtn = document.getElementById('home-open-ranking-btn');
+  if (homeOpenRankingBtn) {
+    homeOpenRankingBtn.addEventListener('click', () => {
+      openRankingView();
     });
   }
 
@@ -1096,6 +1170,7 @@ function initAutoDuel() {
       if (isHomeView) return;
       cancelDuelTransition();
       isHomeView = true;
+      isRankingView = false;
       isVehicleView = false;
       selectedLeftId = null;
       selectedRightId = null;

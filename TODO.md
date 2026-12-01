@@ -56,12 +56,13 @@ Use the `GEMINI.md` Pre-Execution Gate (assumptions / questions / plan) before s
 
 ---
 
-## Upcoming Homepage Modes (Under Development)
+## Upcoming Roadmap & Homepage Modes
+- [ ] **Version 1.2 (Current): Top 10 Ranking** — Interactive leaderboard with 7 boards (`Overall` with live Priority Weights, `Best Engines`, `Lowest Fuel`, `Fastest 0–100`, `Biggest Boot`, `Best Towing`, `Best Under €10k`), Podium Top 3 + `#4–#10` rows, body/fuel/`Best per Model` filters, In-Depth click, and `+ Duel` quick-assign.
+- [ ] **Version 1.3: Car Suggestion** — Interactive personality / psychology test with 1–5 priority sliders (e.g., *"How important is reliability for you?"*) and cascading branching questions (e.g., *"Will you be towing stuff?"* → *"Yes, a lot"* / *"Maybe"* / *"No"* → *"How much and how heavy of stuff will you tow?"*) to match users to their ideal car within minutes.
+- [ ] **Version 2.0 (Major Update): Smartphone / Mobile Optimization** — Full mobile-first layout, responsive navigation, and touch ergonomics pass across Homepage, Showroom, Vehicle In-Depth, Compare Arena, and Top 10 Ranking.
 - [ ] **Homepage Split Vehicle Stages:** Rework the Homepage box to split into separate vehicle stages — one for used cars, one for new cars, and one for enthusiasts (per new box).
 - [ ] **Used vs. New Car 5-Category Lists:** List the 5 categories on the used-car stage selection (right) and design a modified set of 5 categories for the new-car stage (left).
 - [ ] **Enthusiast-Car Showdown:** Dedicated enthusiast/performance car duel mode (left racing-red homepage box).
-- [ ] **Top 10 Ranking:** Ranked Top 10 vehicle leaderboard across categories and custom priority weights (center gold homepage box).
-- [ ] **Car Suggestion:** Guided car recommendation / finder flow based on user priorities and budget (right dark-grey homepage box).
 
 ---
 

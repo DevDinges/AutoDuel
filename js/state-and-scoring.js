@@ -57,6 +57,14 @@ const MAX_TRAITS_PER_GROUP = 7;
 // Application State (Default: Homepage landing view, then Smash-style contender selection)
 let isHomeView = true;
 let isVehicleView = false;
+let isRankingView = false;
+let rankingBoard = 'overall';
+let rankingBodyFilters = new Set();
+let rankingFuelFilters = new Set();
+let rankingGearboxFilter = 'all';
+let rankingMaxPrice = 0;
+let rankingPerModel = true;
+let rankingLimit = 10;
 let vehicleViewCarId = null;
 let vehicleViewEngineId = null;
 let vehicleViewGearboxId = null;
@@ -359,6 +367,10 @@ function ensureVehicleLoaded(id) {
   return p;
 }
 
+function ensureAllVehiclesLoaded() {
+  return Promise.all((typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : []).map((car) => ensureVehicleLoaded(car.id)));
+}
+
 function ensureVehiclesLoaded(ids) {
   const unique = Array.from(new Set((ids || []).filter(Boolean).map((id) => normalizeCarId(id))));
   if (!unique.length) return Promise.resolve();
@@ -586,34 +598,47 @@ function hasCustomPillarWeights() {
 
 /** Map a 0.0–10.0 numeric score to its Forza Index tier metadata. */
 function getIndexTierForScore(piNum) {
+  const r = Math.round(Number(piNum || 0) * 10) / 10;
   let piClass = 'F';
   let piBadgeText = 'F';
   let piClassCss = 'class-f';
 
-  if (piNum >= 9.6) {
+  if (r >= 9.6) {
+    piClass = 'LR';
+    piBadgeText = '✦ LR';
+    piClassCss = 'class-lr';
+  } else if (r >= 9.1) {
+    piClass = 'UR';
+    piBadgeText = '✦ UR';
+    piClassCss = 'class-ur';
+  } else if (r >= 8.6) {
     piClass = 'S+';
-    piBadgeText = '✦ S+';
+    piBadgeText = 'S+';
     piClassCss = 'class-s-plus';
-  } else if (piNum >= 9.0) {
+  } else if (r >= 8.1) {
     piClass = 'S';
-    piBadgeText = '✦ S';
+    piBadgeText = 'S';
     piClassCss = 'class-s';
-  } else if (piNum >= 8.0) {
+  } else if (r >= 7.6) {
     piClass = 'A';
     piBadgeText = 'A';
     piClassCss = 'class-a';
-  } else if (piNum >= 7.0) {
+  } else if (r >= 7.1) {
     piClass = 'B';
     piBadgeText = 'B';
     piClassCss = 'class-b';
-  } else if (piNum >= 6.0) {
+  } else if (r >= 6.6) {
     piClass = 'C';
     piBadgeText = 'C';
     piClassCss = 'class-c';
-  } else if (piNum >= 5.0) {
+  } else if (r >= 6.0) {
     piClass = 'D';
     piBadgeText = 'D';
     piClassCss = 'class-d';
+  } else if (r >= 5.0) {
+    piClass = 'E';
+    piBadgeText = 'E';
+    piClassCss = 'class-e';
   }
 
   return { piClass, piBadgeText, piClassCss };
@@ -696,13 +721,16 @@ function getComparisonState(val, oppVal) {
     barColorClass = 'fill-loss';
   }
 
-  const isSPlus = val >= 9.6;
-  const isS = val >= 9.0 && val < 9.6;
-  if (isSPlus) {
-    barColorClass = 'fill-s-plus';
+  const rVal = Math.round(Number(val || 0) * 10) / 10;
+  const isLR = rVal >= 9.6;
+  const isUR = rVal >= 9.1 && rVal < 9.6;
+  if (isLR) {
+    barColorClass = 'fill-lr';
+  } else if (isUR) {
+    barColorClass = 'fill-ur';
   }
 
-  return { indicatorSymbol, squareClass, valueColorClass, barColorClass, isSPlus, isS };
+  return { indicatorSymbol, squareClass, valueColorClass, barColorClass, isLR, isUR };
 }
 
 // Build a Forza-style Stat Column HTML with Two-Level 4-Pillar Accordion

@@ -740,7 +740,8 @@ try {
     './css/home-catalog.css',
     './css/duel-arena.css',
     './css/modals-popovers.css',
-    './css/vehicle-indepth.css'
+    './css/vehicle-indepth.css',
+    './css/top10-ranking.css'
   )
   $appJsModules = @(
     './js/i18n-schema.js',
@@ -748,6 +749,7 @@ try {
     './js/home-catalog.js',
     './js/duel-arena.js',
     './js/vehicle-indepth.js',
+    './js/top10-ranking.js',
     './js/app.js'
   )
   $templateFile = './data/cars/_template.js'
@@ -1287,11 +1289,17 @@ try {
   if ($dupEngineCodes.Count -gt 0) { Add-Fail "Same engine code used by 2+ cars without a shared data/engines file: $($dupEngineCodes -join '; ')" }
   else { Add-Pass "Zero duplicated engine codes across cars outside the shared engine library" }
 
-  $calOut = & powershell -ExecutionPolicy Bypass -File './scripts/calibrate-scores.ps1' -Check 2>&1
+  $psBin = if ($PSVersionTable.PSEdition -eq 'Core') { 'pwsh' } else { 'powershell' }
+  $calArgs = if ($PSVersionTable.PSEdition -eq 'Core') {
+    @('-NoProfile', '-File', './scripts/calibrate-scores.ps1', '-Check')
+  } else {
+    @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', './scripts/calibrate-scores.ps1', '-Check')
+  }
+  $calOut = & $psBin @calArgs 2>&1
   if ($LASTEXITCODE -ne 0) {
     Add-Fail "Objective metric calibration check failed:`n$($calOut -join "`n")"
   } else {
-    Add-Pass "All engines pass objective metric calibration (tolerance <= 0.2)"
+    Add-Pass "All engines pass objective metric calibration (tolerance <= 0.2; maintenance <= 0.5)"
   }
   if ($sportLeak.Count -gt 0) { Add-Fail "English Sportfahrwerk leak in: $($sportLeak -join ', ')" }
   else { Add-Pass "Zero English Sportfahrwerk leaks" }

@@ -160,6 +160,8 @@ function renderHomeLanding() {
   const upcomingEnthusiastSubEl = document.getElementById('home-upcoming-enthusiast-sub');
   const upcomingRankingEl = document.getElementById('home-upcoming-ranking');
   const upcomingRankingSubEl = document.getElementById('home-upcoming-ranking-sub');
+  const upcomingMysteryEl = document.getElementById('home-upcoming-mystery');
+  const upcomingMysterySubEl = document.getElementById('home-upcoming-mystery-sub');
   const upcomingSuggestionEl = document.getElementById('home-upcoming-suggestion');
   const upcomingSuggestionSubEl = document.getElementById('home-upcoming-suggestion-sub');
   const pillarsStrip = document.getElementById('home-pillars-strip');
@@ -190,6 +192,8 @@ function renderHomeLanding() {
   if (upcomingEnthusiastSubEl) upcomingEnthusiastSubEl.textContent = ui.homeUpcomingEnthusiastSub;
   if (upcomingRankingEl) upcomingRankingEl.textContent = ui.homeUpcomingRanking;
   if (upcomingRankingSubEl) upcomingRankingSubEl.textContent = ui.homeUpcomingRankingSub;
+  if (upcomingMysteryEl) upcomingMysteryEl.textContent = ui.homeUpcomingMystery;
+  if (upcomingMysterySubEl) upcomingMysterySubEl.textContent = ui.homeUpcomingMysterySub;
   if (upcomingSuggestionEl) upcomingSuggestionEl.textContent = ui.homeUpcomingSuggestion;
   if (upcomingSuggestionSubEl) upcomingSuggestionSubEl.textContent = ui.homeUpcomingSuggestionSub;
   if (brandHomeBtn) brandHomeBtn.title = ui.homeBrandTooltip;

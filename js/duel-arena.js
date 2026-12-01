@@ -360,6 +360,7 @@ function cancelDuelTransition() {
     duelSettleTimer = null;
   }
   const smashStage = document.getElementById('smash-picker-stage');
+  const rankingStage = document.getElementById('ranking-stage');
   const versusArena = document.getElementById('versus-arena');
   const duelStage = document.querySelector('.duel-stage');
   const overlay = document.getElementById('duel-clash-overlay');
@@ -373,6 +374,7 @@ function cancelDuelTransition() {
     }
   });
   if (smashStage) smashStage.classList.remove('is-locking-in');
+  if (rankingStage) rankingStage.classList.remove('is-locking-in');
   if (versusArena) versusArena.classList.remove('is-duel-entering');
   if (duelStage) duelStage.classList.remove('is-duel-entering');
   if (overlay) {
@@ -415,12 +417,13 @@ function ensureDuelClashOverlay() {
   return overlay;
 }
 
-function runDuelEntranceSequence({ fromSmashPicker = true } = {}) {
+function runDuelEntranceSequence({ fromSmashPicker = true, fromRankingStage = false } = {}) {
   cancelDuelTransition();
   syncDuelTransitionCssVars();
 
   const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reducedMotion || !selectedLeftId || !selectedRightId) {
+    isRankingView = false;
     smashPickerForceOpen = false;
     updateArena();
     return;
@@ -430,12 +433,14 @@ function runDuelEntranceSequence({ fromSmashPicker = true } = {}) {
   const leftBase = getBaseCarById(selectedLeftId);
   const rightBase = getBaseCarById(selectedRightId);
   const smashStage = document.getElementById('smash-picker-stage');
+  const rankingStage = document.getElementById('ranking-stage');
   const versusArena = document.getElementById('versus-arena');
   const duelStage = document.querySelector('.duel-stage');
 
   const startClashBeat = () => {
     const overlay = ensureDuelClashOverlay();
     if (!overlay || !leftBase || !rightBase) {
+      isRankingView = false;
       smashPickerForceOpen = false;
       updateArena();
       return;
@@ -460,6 +465,8 @@ function runDuelEntranceSequence({ fromSmashPicker = true } = {}) {
     if (nameR) nameR.textContent = getSmashGridLabel(rightBase);
 
     if (smashStage) smashStage.classList.remove('is-locking-in');
+    if (rankingStage) rankingStage.classList.remove('is-locking-in');
+  if (rankingStage) rankingStage.classList.remove('is-locking-in');
 
     // Restart overlay CSS animations cleanly while keeping sidebars hidden until reveal
     overlay.classList.remove('is-active', 'is-exiting');
@@ -479,6 +486,7 @@ function runDuelEntranceSequence({ fromSmashPicker = true } = {}) {
         const fromLeft = imgL ? imgL.getBoundingClientRect() : null;
         const fromRight = imgR ? imgR.getBoundingClientRect() : null;
 
+        isRankingView = false;
         smashPickerForceOpen = false;
         updateArena();
 
@@ -547,6 +555,16 @@ function runDuelEntranceSequence({ fromSmashPicker = true } = {}) {
     smashPickerForceOpen = true;
     updateArena();
     smashStage.classList.add('is-locking-in');
+    smashLockInTimer = setTimeout(() => {
+      smashLockInTimer = null;
+      if (!isHomeView && selectedLeftId && selectedRightId) {
+        startClashBeat();
+      }
+    }, DUEL_TRANSITION_TIMING.lockInMs);
+  } else if (fromRankingStage && rankingStage) {
+    isRankingView = true;
+    updateArena();
+    rankingStage.classList.add('is-locking-in');
     smashLockInTimer = setTimeout(() => {
       smashLockInTimer = null;
       if (!isHomeView && selectedLeftId && selectedRightId) {
@@ -1485,14 +1503,14 @@ function buildFusedStatConsoleHtml(leftCar, rightCar) {
   const allExpanded = expandedPillars.size === STAT_PILLARS.length;
 
   const formatScoreHtml = (val, cmp) =>
-    cmp.isSPlus
-      ? `<span class="stat-stock-val score-s-plus" title="S+ (9.6–10)">✦ ${val.toFixed(1)}</span>`
-      : cmp.isS
-        ? `<span class="stat-stock-val score-s" title="S (9.0–9.5)">✦ ${val.toFixed(1)}</span>`
+    cmp.isLR
+      ? `<span class="stat-stock-val score-lr" title="LR (9.6–10.0)">✦ ${val.toFixed(1)}</span>`
+      : cmp.isUR
+        ? `<span class="stat-stock-val score-ur" title="UR (9.1–9.5)">✦ ${val.toFixed(1)}</span>`
         : `<span class="stat-stock-val ${cmp.valueColorClass}">${val.toFixed(1)}</span>`;
 
-  const buildSegmentsHtml = (val, oppVal, isSPlus) => {
-    const segClass = isSPlus ? 'seg-s-plus' : val < oppVal ? 'seg-loss' : 'seg-win';
+  const buildSegmentsHtml = (val, oppVal, isTopTier) => {
+    const segClass = isTopTier ? 'seg-s-plus' : val < oppVal ? 'seg-loss' : 'seg-win';
     return Array.from({ length: 10 }, (_, idx) => {
       const fillRatio = Math.max(0, Math.min(1, val - idx));
       const fillPct = Math.round(fillRatio * 100);
@@ -1610,8 +1628,8 @@ function buildFusedStatConsoleHtml(leftCar, rightCar) {
       .map((tag) => `<span class="pillar-sub-tag">${tag.trim()}</span>`)
       .join('');
 
-    const leftSegmentsHtml = buildSegmentsHtml(leftVal, rightVal, leftCmp.isSPlus);
-    const rightSegmentsHtml = buildSegmentsHtml(rightVal, leftVal, rightCmp.isSPlus);
+    const leftSegmentsHtml = buildSegmentsHtml(leftVal, rightVal, leftCmp.isLR || leftCmp.isUR);
+    const rightSegmentsHtml = buildSegmentsHtml(rightVal, leftVal, rightCmp.isLR || rightCmp.isUR);
 
     return `
       <div class="pillar-cluster fused-pillar-cluster ${isExpanded ? 'expanded' : ''}" data-pillar-id="${pillar.id}">
@@ -2251,12 +2269,13 @@ function openStatDossier(statKey, side) {
   const dossier = getSubStatDossier(currentCar, statKey);
   const oppDossier = oppSubObj && oppSubObj.dossier ? oppSubObj.dossier[currentLang] || null : null;
 
-  const isSPlus = subObj.score >= 9.6;
-  const isS = subObj.score >= 9.0 && subObj.score < 9.6;
-  const scoreDisplayHtml = isSPlus
-    ? `<span class="stat-stock-val score-s-plus" title="S+ (9.6–10)">✦ ${subObj.score.toFixed(1)}</span>`
-    : isS
-      ? `<span class="stat-stock-val score-s" title="S (9.0–9.5)">✦ ${subObj.score.toFixed(1)}</span>`
+  const rScore = Math.round(Number(subObj.score || 0) * 10) / 10;
+  const isLR = rScore >= 9.6;
+  const isUR = rScore >= 9.1 && rScore < 9.6;
+  const scoreDisplayHtml = isLR
+    ? `<span class="stat-stock-val score-lr" title="LR (9.6–10.0)">✦ ${subObj.score.toFixed(1)}</span>`
+    : isUR
+      ? `<span class="stat-stock-val score-ur" title="UR (9.1–9.5)">✦ ${subObj.score.toFixed(1)}</span>`
       : `<span class="stat-stock-val">${subObj.score.toFixed(1)}</span>`;
 
   const isLowScore = Number(subObj.score || 0) < 7.0;
@@ -2612,7 +2631,7 @@ function openStatDossier(statKey, side) {
         </div>
       </div>
       <div class="dossier-rating-block">
-        <div class="dossier-score-chip ${isSPlus ? 'is-s-plus' : isS ? 'is-s' : ''}">
+        <div class="dossier-score-chip ${isLR ? 'is-s-plus' : isUR ? 'is-s' : ''}">
           ${scoreDisplayHtml} <span class="dossier-score-denom">/ 10</span>
         </div>
       </div>

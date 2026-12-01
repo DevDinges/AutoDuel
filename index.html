@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/duel-arena.css?v=20261127v19" />
   <link rel="stylesheet" href="css/modals-popovers.css?v=20261127v19" />
   <link rel="stylesheet" href="css/vehicle-indepth.css?v=20261127v19" />
+  <link rel="stylesheet" href="css/top10-ranking.css?v=20261201v1" />
 </head>
 <body class="is-home-view">
   <!-- Armored Split-Door Intro Overlay (Plays on initial load/refresh) -->
@@ -84,6 +85,9 @@
             </button>
             <div class="nav-compare-hint" id="nav-compare-hint" role="status" aria-live="polite" aria-hidden="true"></div>
           </div>
+          <button type="button" class="stage-nav-btn" id="nav-ranking-btn" data-nav="ranking">
+            <span id="nav-ranking-label">Top 10</span>
+          </button>
         </nav>
       </div>
 
@@ -156,27 +160,39 @@
             </div>
             <div class="tier-hierarchy-list">
               <div class="tier-row">
-                <span class="tier-badge-cell class-s-plus">✦ S+</span>
+                <span class="tier-badge-cell class-lr">✦ LR</span>
                 <span class="tier-range-cell">9.6 – 10.0</span>
               </div>
               <div class="tier-row">
-                <span class="tier-badge-cell class-s">✦ S</span>
-                <span class="tier-range-cell">9.0 – 9.5</span>
+                <span class="tier-badge-cell class-ur">✦ UR</span>
+                <span class="tier-range-cell">9.1 – 9.5</span>
+              </div>
+              <div class="tier-row">
+                <span class="tier-badge-cell class-s-plus">S+</span>
+                <span class="tier-range-cell">8.6 – 9.0</span>
+              </div>
+              <div class="tier-row">
+                <span class="tier-badge-cell class-s">S</span>
+                <span class="tier-range-cell">8.1 – 8.5</span>
               </div>
               <div class="tier-row">
                 <span class="tier-badge-cell class-a">A</span>
-                <span class="tier-range-cell">8.0 – 8.9</span>
+                <span class="tier-range-cell">7.6 – 8.0</span>
               </div>
               <div class="tier-row">
                 <span class="tier-badge-cell class-b">B</span>
-                <span class="tier-range-cell">7.0 – 7.9</span>
+                <span class="tier-range-cell">7.1 – 7.5</span>
               </div>
               <div class="tier-row">
                 <span class="tier-badge-cell class-c">C</span>
-                <span class="tier-range-cell">6.0 – 6.9</span>
+                <span class="tier-range-cell">6.6 – 7.0</span>
               </div>
               <div class="tier-row">
                 <span class="tier-badge-cell class-d">D</span>
+                <span class="tier-range-cell">6.0 – 6.5</span>
+              </div>
+              <div class="tier-row">
+                <span class="tier-badge-cell class-e">E</span>
                 <span class="tier-range-cell">5.0 – 5.9</span>
               </div>
               <div class="tier-row">
@@ -221,7 +237,7 @@
           <div class="home-dev-banner-inner">
             <div class="home-dev-banner-content">
               <span class="home-dev-badge" id="home-dev-badge">DEV</span>
-              <span class="home-dev-notice" id="home-dev-notice">(Under active development) Version 1.1 — new features roll out every other day.</span>
+              <span class="home-dev-notice" id="home-dev-notice">(Under active development) Version 1.2 — new features roll out every other day.</span>
               <span class="home-dev-sep" aria-hidden="true">•</span>
               <span class="home-dev-commit-wrap" id="home-dev-commit-wrap">
                 <span class="home-dev-commit-meta">Last change (Nov 26, 2026):</span>
@@ -242,12 +258,27 @@
               Pick two contenders, choose their engines, and put them head-to-head across 5 categories and 19 ratings. Adjust your priority weights to match what matters most and find the everyday car that suits you best.
             </p>
             <div class="home-pillars-strip" id="home-pillars-strip"></div>
-            <div class="home-cta-wrap">
-              <button type="button" class="home-start-btn" id="home-start-btn">
-                <span class="home-start-btn-text" id="home-start-btn-text">CHOOSE YOUR CONTENDERS</span>
-                <span class="home-start-btn-arrow" aria-hidden="true">➔</span>
-              </button>
-              <span class="home-roster-meta" id="home-roster-meta">15 FAHRZEUGE • 121 MOTORISIERUNGEN • EIGENE GEWICHTUNG</span>
+            <div class="home-cta-row">
+              <div class="home-cta-col">
+                <button type="button" class="home-start-btn" id="home-start-btn">
+                  <span class="home-start-btn-text" id="home-start-btn-text">CHOOSE YOUR CONTENDERS</span>
+                  <span class="home-start-btn-arrow" aria-hidden="true">➔</span>
+                </button>
+                <span class="home-roster-meta" id="home-roster-meta">15 FAHRZEUGE • 121 MOTORISIERUNGEN • EIGENE GEWICHTUNG</span>
+              </div>
+              <div class="home-cta-col">
+                <button type="button" class="home-start-btn is-ranking-cta" id="home-open-ranking-btn">
+                  <svg class="home-ranking-btn-icon" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="30" x2="32" y2="30" />
+                    <path d="M6 30v-6h6v6" />
+                    <path d="M13 30V18h10v12" />
+                    <path d="M24 30v-8h6v8" />
+                    <polygon points="18,4 19.7,7.7 23.8,8.2 20.8,11.1 21.6,15.1 18,13.1 14.4,15.1 15.2,11.1 12.2,8.2 16.3,7.7" />
+                  </svg>
+                  <span class="home-start-btn-text" id="home-upcoming-ranking">TOP 10 RANKING</span>
+                </button>
+                <span class="home-roster-meta" id="home-upcoming-ranking-sub">OVERALL SCORE • BEST ENGINES • AND MORE</span>
+              </div>
             </div>
           </div>
 
@@ -270,25 +301,17 @@
                 </span>
               </div>
 
-              <div class="home-upcoming-card is-ranking" aria-disabled="true">
+              <div class="home-upcoming-card is-mystery" aria-disabled="true">
                 <span class="home-upcoming-icon" aria-hidden="true">
-                  <svg viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="4" y1="30" x2="32" y2="30" />
-                    <path d="M6 30v-6h6v6" />
-                    <path d="M13 30V18h10v12" />
-                    <path d="M24 30v-8h6v8" />
-                    <polygon points="18,4 19.7,7.7 23.8,8.2 20.8,11.1 21.6,15.1 18,13.1 14.4,15.1 15.2,11.1 12.2,8.2 16.3,7.7" />
-                    <line x1="8" y1="5" x2="10.5" y2="6.5" />
-                    <line x1="6.5" y1="9.5" x2="9.5" y2="9.5" />
-                    <line x1="8" y1="14" x2="10.5" y2="12.5" />
-                    <line x1="28" y1="5" x2="25.5" y2="6.5" />
-                    <line x1="29.5" y1="9.5" x2="26.5" y2="9.5" />
-                    <line x1="28" y1="14" x2="25.5" y2="12.5" />
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="16" cy="16" r="11" />
+                    <path d="M12.7 12.4a3.5 3.5 0 0 1 6.7 1.2c0 2.1-3.4 2.7-3.4 4.9" />
+                    <circle cx="16" cy="22.4" r="0.9" fill="currentColor" stroke="none" />
                   </svg>
                 </span>
                 <span class="home-upcoming-copy">
-                  <span class="home-upcoming-title" id="home-upcoming-ranking">TOP-10-RANKING</span>
-                  <span class="home-upcoming-sub" id="home-upcoming-ranking-sub">Beste Motoren, niedrigster Verbrauch und mehr</span>
+                  <span class="home-upcoming-title" id="home-upcoming-mystery">COMING SOON...</span>
+                  <span class="home-upcoming-sub" id="home-upcoming-mystery-sub">Mobile optimization (V2.0) and...</span>
                 </span>
               </div>
 
@@ -371,6 +394,8 @@
       </div>
 
       <!-- Single-Car Vehicle View (Hero-Only In-Depth Look) -->
+      <section class="ranking-stage is-hidden" id="ranking-stage" aria-hidden="true"></section>
+
       <div class="vehicle-stage is-hidden" id="vehicle-stage" aria-hidden="true">
         <div class="vehicle-stage-inner">
           <div class="vehicle-breadcrumb-bar">
@@ -602,6 +627,7 @@
   <script src="js/home-catalog.js?v=20261127v19"></script>
   <script src="js/duel-arena.js?v=20261127v19"></script>
   <script src="js/vehicle-indepth.js?v=20261127v19"></script>
+  <script src="js/top10-ranking.js?v=20261201v1"></script>
   <script src="js/app.js?v=20261127v19"></script>
 </body>
 </html>

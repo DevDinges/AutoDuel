@@ -32,6 +32,7 @@ function openVehicleView(carId, engineId = null, gearboxId = null) {
     vehicleActiveTab = 'overview';
   }
   isHomeView = false;
+  isRankingView = false;
   isVehicleView = true;
   smashPickerForceOpen = false;
 
@@ -620,17 +621,18 @@ function computeVehicleMissionProfile(car, vt) {
 
 function getScoreTierMeta(score, includeTierLetter = false) {
   const val = Number(score || 0);
+  const r = Math.round(val * 10) / 10;
   const numStr = val.toFixed(1);
-  if (val >= 9.6) {
+  if (r >= 9.6) {
     return {
-      cls: 'score-s-plus',
-      text: includeTierLetter ? `✦ S+ · ${numStr}` : `✦ ${numStr}`
+      cls: 'score-lr',
+      text: includeTierLetter ? `✦ LR · ${numStr}` : `✦ ${numStr}`
     };
   }
-  if (val >= 9.0) {
+  if (r >= 9.1) {
     return {
-      cls: 'score-s',
-      text: includeTierLetter ? `✦ S · ${numStr}` : `✦ ${numStr}`
+      cls: 'score-ur',
+      text: includeTierLetter ? `✦ UR · ${numStr}` : `✦ ${numStr}`
     };
   }
   return { cls: '', text: numStr };
