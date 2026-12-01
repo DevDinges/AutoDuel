@@ -1329,7 +1329,7 @@ registerAutoDuelVehicle({
           peakTorque: { en: '142 Nm + E-Assist', de: '142 Nm + E-Boost', ru: '142 Н·м + Эл. тяга' },
           passingPunch: { en: 'Instant City · Mild Hwy', de: 'Direkt Stadt · Ruhig AB', ru: 'Бодро в городе' },
           brakeSetup: { en: '✓ Regen + 4× Discs', de: '✓ Rekup. + 4× Scheibe', ru: '✓ Рекуп. + 4× Диски' },
-          realWorldFuel: '4.5–5.2 L/100 km',
+          realWorldFuel: '4.5–5.2 L/100km',
           tankRange: '45 L · ~850 km',
           euroNorm: 'Euro 5 / 6',
           taxInsurance: { en: 'Very Low', de: 'Sehr niedrig', ru: 'Очень низкие' },
@@ -1873,7 +1873,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.4,
+            score: 8.8,
             badges: {
               en: ['4.5–5.2 L/100km', 'Silent EV City Mode'],
               de: ['4,5–5,2 L/100km', 'Lautloser EV-Modus'],
@@ -1901,7 +1901,7 @@ registerAutoDuelVehicle({
                 { when: '210–250k km · 12–15 yrs', action: { en: 'NiMH Hybrid Battery Cell Reconditioning / Replacement', de: 'NiMH-Hybridbatterie aufbereiten oder ersetzen', ru: 'Восстановление или замена элементов батареи NiMH' }, cost: '€900–1,800', risk: { en: 'Hybrid warning lights & sharp fuel-economy drop', de: 'Hybrid-Warnmeldung & deutlich steigender Verbrauch', ru: 'Ошибки гибридной системы и резкий рост расхода' }, damage: '€2,200–3,000' }
               ]
             },
-            score: 9.5,
+            score: 9.3,
             badges: {
               en: ['Regen Saves Brake Discs/Pads', 'Zero Clutch, Starter Or Belt'],
               de: ['Rekuperation schont Bremsen', 'Keine Kupplung, Anlasser, ZMS'],
@@ -2013,7 +2013,7 @@ registerAutoDuelVehicle({
           topSpeed: '175 km/h',
           peakTorque: '128 Nm @ 3,800',
           passingPunch: { en: 'Rev-Dependent', de: 'Drehzahlabhängig', ru: 'Нужны обороты' },
-          realWorldFuel: '5.9–6.5 L/100 km',
+          realWorldFuel: '5.9–6.5 L/100km',
           tankRange: '50 L · ~800 km',
           euroNorm: 'Euro 5 / 6',
           taxInsurance: { en: 'Very Low', de: 'Sehr niedrig', ru: 'Очень низкие' },
@@ -2399,7 +2399,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.1,
+            score: 7.4,
             badges: {
               en: ['6.1 L/100km', 'Stop & Start System'],
               de: ['6,1 L/100km', 'Start-Stopp-System'],
@@ -2424,7 +2424,7 @@ registerAutoDuelVehicle({
                 { when: '120–180k km · 8–12 yrs', action: { en: 'Piston Oil-Control Ring Wear (Pre-2014 Units)', de: 'Ölabstreifringe prüfen (Baujahre vor 2014)', ru: 'Износ маслосъёмных колец (выпуск до 2014 г.)' }, cost: '€600–1,200', risk: { en: 'Rising oil burn & catalytic converter fouling', de: 'Steigender Ölverbrauch & Katalysator-Schäden', ru: 'Прогрессирующий масложор и выход из строя катализатора' }, damage: '€1,800–2,600' }
               ]
             },
-            score: 9.2,
+            score: 9.1,
             badges: {
               en: ['Cheap Toyota Service Parts', 'No Turbo / DPF Repair Risk'],
               de: ['Günstige Toyota-Wartungsteile', 'Kein Turbo-/DPF-Risiko'],
@@ -2449,7 +2449,7 @@ registerAutoDuelVehicle({
           {
             id: 'multidrive-s',
             estUsedPrice: '€9,100',
-            specOverrides: { sprint0100: '11.1 s', topSpeed: '190 km/h', realWorldFuel: '6.6–7.3 L/100 km' },
+            specOverrides: { sprint0100: '11.1 s', topSpeed: '190 km/h', realWorldFuel: '6.6–7.3 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.0,
@@ -2460,7 +2460,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.8,
+                score: 6.6,
                 badges: {
                   en: ['6.6–7.3 L/100 km (CVT)'],
                   de: ['6,6–7,3 L/100 km (CVT)'],
@@ -2481,8 +2481,8 @@ registerAutoDuelVehicle({
           topSpeed: '200 km/h',
           peakTorque: '160 Nm @ 4,400',
           passingPunch: { en: 'Smooth · Needs Revs', de: 'Linear · Braucht Drehzahl', ru: 'Ровно · Нужны обороты' },
-          realWorldFuel: '6.4–7.1 L/100 km',
-          tankRange: '50 L · ~730 km',
+          realWorldFuel: '6.4–7.1 L/100km',
+          tankRange: '50 L (~740 km)',
           euroNorm: 'Euro 5 / 6',
           taxInsurance: { en: 'Low', de: 'Niedrig', ru: 'Низкие' },
           timingDrive: { en: '✓ Timing Chain', de: '✓ Steuerkette', ru: '✓ Цепь ГРМ' },
@@ -2866,11 +2866,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 6.5,
+            score: 6.8,
             badges: {
-              en: ['6.6 L/100km', 'Valvematic Lift'],
-              de: ['6,6 L/100km', 'Valvematic-System'],
-              ru: ['6,6 л/100 км', 'Фазы Valvematic']
+              en: ['6.4–7.1 L/100km', 'Valvematic Lift'],
+              de: ['6,4–7,1 L/100km', 'Valvematic-System'],
+              ru: ['6,4–7,1 л/100 км', 'Фазы Valvematic']
             }
           },
           taxInsuranceNorm: {
@@ -2891,7 +2891,7 @@ registerAutoDuelVehicle({
                 { when: '140–210k km · 9–14 yrs', action: { en: 'Valvematic Variable Valve-Lift Actuator Module', de: 'Valvematic-Stellmodul (Ventilhubsteuerung)', ru: 'Блок управления подъёмом клапанов Valvematic' }, cost: '€850–1,250', risk: { en: 'Limp-home mode, rough idle & loss of throttle response', de: 'Notlauf, unrunder Leerlauf & Leistungsverlust', ru: 'Аварийный режим, нестабильный холостой ход' }, damage: '€1,300–1,700' }
               ]
             },
-            score: 9.2,
+            score: 9.1,
             badges: {
               en: ['Simple NA Routine Upkeep', 'No Turbo / High-Pressure Parts'],
               de: ['Günstiger Sauger-Service', 'Kein Turbo-/Hochdruck-Risiko'],
@@ -2924,7 +2924,7 @@ registerAutoDuelVehicle({
           topSpeed: '180 km/h',
           peakTorque: '205 Nm @ 1,800',
           passingPunch: { en: 'Strong Low-End', de: 'Guter Antritt unten', ru: 'Хорошая тяга с низов' },
-          realWorldFuel: '4.6–5.2 L/100 km',
+          realWorldFuel: '4.6–5.2 L/100km',
           tankRange: '50 L · ~1,000 km',
           euroNorm: 'Euro 5 / 6 (DPF)',
           taxInsurance: { en: 'Low–Moderate', de: 'Niedrig–Mittel', ru: 'Низкие–Средние' },
@@ -3348,7 +3348,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.4,
+            score: 8.7,
             badges: {
               en: ['Efficient (4.7 L/100km)', '1,000+ km Tank Range'],
               de: ['Sparsam (4,7 L/100km)', '1.000+ km Reichweite'],
@@ -3373,7 +3373,7 @@ registerAutoDuelVehicle({
                 { when: '140–200k km · 9–13 yrs', action: { en: 'DPF Soot Cleaning & Pressure Sensor', de: 'DPF-Reinigung & Differenzdrucksensor', ru: 'Чистка сажевого фильтра (DPF) и датчик давления' }, cost: '€350–650', risk: { en: 'Blocked DPF raises turbo backpressure & dilutes oil', de: 'Voller DPF belastet Turbolader & verdünnt Motoröl', ru: 'Забитый DPF создаёт противодавление и вредит турбине' }, damage: '€1,400–2,200' }
               ]
             },
-            score: 8.7,
+            score: 8.6,
             badges: {
               en: ['No Dual-Mass Flywheel Cost', 'Regular Diesel Filter & Oil'],
               de: ['Kein ZMS-Wechsel nötig', 'Solide Verschleißkosten'],
@@ -3405,7 +3405,7 @@ registerAutoDuelVehicle({
           topSpeed: '200 km/h',
           peakTorque: '310 Nm @ 1,600',
           passingPunch: { en: 'Effortless Highway', de: 'Souveräner Durchzug', ru: 'Уверенная тяга' },
-          realWorldFuel: '5.2–5.9 L/100 km',
+          realWorldFuel: '5.2–5.9 L/100km',
           tankRange: '50 L · ~900 km',
           euroNorm: 'Euro 5 (DPF)',
           taxInsurance: { en: 'Moderate', de: 'Mittel', ru: 'Средние' },
@@ -3744,7 +3744,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.7,
+            score: 8.0,
             badges: {
               en: ['Efficient (5.3 L/100km)', '940+ km Tank Range'],
               de: ['Sparsam (5,3 L/100km)', '940+ km Reichweite'],
@@ -3770,7 +3770,7 @@ registerAutoDuelVehicle({
                 { when: '160–220k km · 10–14 yrs', action: { en: 'EGR Cooler & Head-Gasket Seepage Check', de: 'AGR-Kühler & Zylinderkopfdichtung prüfen', ru: 'Проверка охладителя EGR и прокладки ГБЦ' }, cost: '€450–750', risk: { en: 'Coolant loss & cylinder-head overheating', de: 'Kühlmittelverlust & Zylinderkopf-Überhitzung', ru: 'Утечка антифриза и перегрев ГБЦ' }, damage: '€2,200–3,200' }
               ]
             },
-            score: 7.3,
+            score: 7.9,
             badges: {
               en: ['Chain-Driven • Watch EGR', 'Costly DPF & DMF Service'],
               de: ['Steuerkette • AGR pflegen', 'Teurere ZMS- & DPF-Arbeiten'],
@@ -3839,7 +3839,7 @@ registerAutoDuelVehicle({
           {
             id: 'multidrive-s',
             estUsedPrice: '€11,300',
-            specOverrides: { sprint0100: '10.5 s', topSpeed: '195 km/h', realWorldFuel: '6.0–6.8 L/100 km' },
+            specOverrides: { sprint0100: '10.5 s', topSpeed: '195 km/h', realWorldFuel: '6.0–6.8 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.3,
@@ -3850,7 +3850,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8.2,
+                score: 7.2,
                 badges: {
                   en: ['6.0–6.8 L/100 km (CVT)'],
                   de: ['6,0–6,8 L/100 km (CVT)'],
@@ -3871,8 +3871,8 @@ registerAutoDuelVehicle({
           topSpeed: '200 km/h',
           peakTorque: '185 Nm @ 1,500',
           passingPunch: { en: 'Punchy Mid-Range', de: 'Kräftige Mitte', ru: 'Бодрая середина' },
-          realWorldFuel: '5.8–6.6 L/100 km',
-          tankRange: '50 L · ~800 km',
+          realWorldFuel: '5.8–6.6 L/100km',
+          tankRange: '50 L (~810 km)',
           euroNorm: 'Euro 6',
           taxInsurance: { en: 'Low', de: 'Niedrig', ru: 'Низкие' },
           timingDrive: { en: '✓ Timing Chain', de: '✓ Steuerkette', ru: '✓ Цепь ГРМ' },
@@ -4294,11 +4294,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.0,
+            score: 7.4,
             badges: {
-              en: ['6.5 L/100km', '106–112 g/km CO2'],
-              de: ['6,5 L/100km', '106–112 g/km CO2'],
-              ru: ['6,5 л/100 км', '106–112 г/км CO2']
+              en: ['5.8–6.6 L/100km', '106–112 g/km CO2'],
+              de: ['5,8–6,6 L/100km', '106–112 g/km CO2'],
+              ru: ['5,8–6,6 л/100 км', '106–112 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -4320,7 +4320,7 @@ registerAutoDuelVehicle({
                 { when: '150–200k km · 10–14 yrs', action: { en: 'Dual-Mass Flywheel (DMF) + Clutch Kit', de: 'Zweimassenschwungrad (ZMS) + Kupplung', ru: 'Двухмассовый маховик + сцепление' }, cost: '€1,050–1,550', risk: { en: 'Juddering take-off & driveline vibration', de: 'Rupfendes Anfahren & Antriebsstrang-Vibration', ru: 'Рывки при старте и вибрации трансмиссии' }, damage: '€1,800–2,400' }
               ]
             },
-            score: 8.4,
+            score: 8.2,
             badges: {
               en: ['Reasonable 1.2T Parts Cost', 'More Complex Than Old 1.6 NA'],
               de: ['Faire 1.2T-Teilepreise', 'Komplexer als der 1.6 Sauger'],
@@ -4431,7 +4431,7 @@ registerAutoDuelVehicle({
           topSpeed: '195 km/h',
           peakTorque: '270 Nm @ 1,750',
           passingPunch: { en: 'Strong Hwy Cruise', de: 'Starker Durchzug', ru: 'Хорошая тяга' },
-          realWorldFuel: '4.8–5.4 L/100 km',
+          realWorldFuel: '4.8–5.4 L/100km',
           tankRange: '50 L · ~960 km',
           euroNorm: 'Euro 6 (DPF)',
           taxInsurance: { en: 'Low–Moderate', de: 'Niedrig–Mittel', ru: 'Низкие–Средние' },
@@ -4820,7 +4820,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.2,
+            score: 8.5,
             badges: {
               en: ['Efficient (5.4 L/100km)', '104–108 g/km CO2'],
               de: ['Sparsam (5,4 L/100km)', '104–108 g/km CO2'],
@@ -4846,7 +4846,7 @@ registerAutoDuelVehicle({
                 { when: '150–200k km · 10–14 yrs', action: { en: 'Dual-Mass Flywheel (DMF) + Clutch Kit', de: 'Zweimassenschwungrad (ZMS) + Kupplung', ru: 'Двухмассовый маховик + сцепление' }, cost: '€1,100–1,650', risk: { en: 'Heavy idle rattle & transmission bearing wear', de: 'Starkes Leerlauf-Rasseln & Getriebelager-Verschleiß', ru: 'Сильный стук на холостых и износ подшипников КПП' }, damage: '€1,900–2,600' }
               ]
             },
-            score: 6.5,
+            score: 6.8,
             badges: {
               en: ['Small Tyres & Brakes', 'Costly BMW-Spec Engine Parts'],
               de: ['Kleine günstige Bremsen', 'Teurere BMW-Motorteile'],
@@ -4933,6 +4933,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.8-hybrid',
     defaultGroupKey: 'hybrid',
+    verdict: {
+      en: 'The Toyota Auris (E180) is built around one overriding priority: **predictable, low-stress ownership**. In 1.8 Hybrid guise it eliminates clutches, dual-mass flywheels, starter motors, and alternators altogether, delivering **sub-5 L/100 km urban economy** and **class-leading TÜV reliability**. Even the simple 1.33 and 1.6 petrols avoid turbo complexity while offering honest, practical daily transport.\n\nIts compromises are clear: **muted steering feedback**, noticeable **e-CVT engine drone** under hard motorway acceleration, and an unremarkable, slightly dated cabin. Rear legroom is also tighter than a Honda Civic or VW Golf, and the 1.2 Turbo or BMW-sourced 1.6 D-4D add complexity without matching the hybrid’s bullet-proof track record. If your goal is minimizing surprise repair bills rather than chasing cornering thrills, the Auris Hybrid is the **benchmark used compact**.',
+      de: 'Der Toyota Auris (E180) verfolgt vor allem ein Ziel: **berechenbare, stressfreie Mobilität**. Als 1.8 Hybrid verzichtet er komplett auf Kupplung, Zweimassenschwungrad, Anlasser und Lichtmaschine, fährt im Stadtverkehr **unter 5 Litern** und zählt im **TÜV-Report zur Spitze**. Auch die einfachen 1.33- und 1.6-Benziner bleiben angenehm unkompliziert für den Alltag.\n\nAbstriche muss man bei der **synthetischen Lenkung**, dem aufheulenden **Planetengetriebe unter Volllast** und dem eher nüchternen Innenraum machen. Zudem fällt die Kniefreiheit im Fond etwas knapper aus als im Golf, und der 1.2 Turbo oder der 1.6 D-4D erreichen nicht ganz die Ausfallsicherheit des Hybrids. Wer ein sparsames, extrem zuverlässiges Alltagsauto sucht, findet im Auris Hybrid den **Maßstab der Kompaktklasse**.',
+      ru: 'Toyota Auris (E180) создана ради одной главной цели — **предсказуемой и беспроблемной эксплуатации**. Версия 1.8 Hybrid полностью лишена сцепления, двухмассового маховика, стартера и генератора, расходуя **менее 5 л/100 км** в городе и лидируя в **рейтингах TÜV**. Простые атмосферные 1.33 и 1.6 тоже избавлены от турбосложностей и хорошо подходят для спокойной езды.\n\nКомпромиссы очевидны: **нейтральная управляемость без азарта**, характерный **гул вариатора e-CVT** при резком разгоне и сдержанный интерьер. Сзади места чуть меньше, чем в Golf VII, а турбированный 1.2 Turbo и дизель 1.6 D-4D уступают гибриду по абсолютной неубиваемости. Если приоритет — минимум внеплановых ремонтов и низкий расход, Auris Hybrid остаётся **эталоном класса**.'
+    },
     engineCosts: {
       '1.8-hybrid':     { group: 'hybrid',       avgFuelL100: 4.8, fuelPrice: 1.75, tax: 36,  ins: 580, service: 260 },
       '1.33-dual-vvti': { group: 'petrol-na',    avgFuelL100: 6.2, fuelPrice: 1.75, tax: 112, ins: 540, service: 290 },
@@ -4963,22 +4968,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check rear subframe, exhaust heat-shields and rear brake discs for surface corrosion on salt-belt cars.',
-            'Verify smooth electric-to-petrol transitions in slow city traffic with zero shudder under light throttle.',
-            'Confirm both rear-seat hybrid battery intake vents are unobstructed and dust-free.',
-            'Inspect water pump housing and inverter coolant reservoir for pink crust or level drops.'
+            'Check rear subframe, exhaust heat-shields, and tailgate bottom seam for surface corrosion on salt-belt cars.',
+            'Test A/C electric compressor cooling at standstill and verify dual-zone climate flaps on both sides.',
+            'Inspect front lower wishbone bushes and strut top mounts over speed bumps for clunking.',
+            'Verify smooth power-folding door mirrors, touchscreen responsiveness, and rear parking camera clarity.'
           ],
           de: [
-            'Hinterachsträger, Hitzeschutzbleche und hintere Bremsscheiben auf Winter-Rost oder Riefenbildung prüfen.',
-            'Sanften Übergang zwischen E-Motor und Benziner im Stadtverkehr ohne Ruckeln unter Teillast testen.',
-            'Beide Lüftungsschlitze der Hybridbatterie unter der Rückbank auf freie, staubfreie Luftzufuhr prüfen.',
-            'Wasserpumpe und Ausgleichsbehälter des Inverter-Kühlkreislaufs auf rosa Krusten oder Verlust checken.'
+            'Hinterachsträger, Hitzeschutzbleche und Heckklappen-Unterkante auf Winter-Rost oder Korrosion prüfen.',
+            'Elektrischen Klimakompressor im Stand auf Kälteleistung und Zwei-Zonen-Stellklappen beidseitig testen.',
+            'Vordere Querlenkerlager und Domlager über Bodenwellen auf Poltern oder Spiel prüfen.',
+            'Elektrisch anklappbare Außenspiegel, Touchscreen-Reaktion sowie Rückfahrkamera auf klare Sicht testen.'
           ],
           ru: [
-            'Осмотреть задний подрамник, тепловые экраны и задние тормозные диски на предмет ржавчины от реагентов.',
-            'Проверить плавность перехода с электротяги на бензин в пробке без толчков и вибраций.',
-            'Убедиться, что решётки охлаждения батареи под задним сиденьем не забиты пылью и ворсом.',
-            'Проверить помпы и бачок охлаждения инвертора на наличие подтёков или розового налёта.'
+            'Осмотреть задний подрамник, тепловые экраны и нижнюю кромку пятой двери на ржавчину от реагентов.',
+            'Проверить охлаждение электрического компрессора кондиционера на месте и работу заслонок климата.',
+            'Проверить передние рычаги и опоры стоек на лежачих полицейских без стуков.',
+            'Проверить электроскладывание зеркал, отклик сенсорного экрана и чёткость камеры заднего вида.'
           ]
         },
         savingsNote: {
@@ -5038,19 +5043,19 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check clutch bite point and listen for Valvematic actuator clicking or timing-chain rattle on cold startup.',
+            'Check clutch bite point, pedal return, and front strut top mounts over speed bumps.',
             'Inspect rear trailing-arm bushes and shock absorbers for leaks on higher-mileage urban examples.',
             'Verify 10,000–15,000 km oil history (prevents piston-ring carbon on 1.33L city cars).',
             'Test all 6 manual gears smoothly and confirm A/C compressor blows cold immediately.'
           ],
           de: [
-            'Kupplungsdruckpunkt prüfen und beim Kaltstart auf ruhigen Kettenlauf sowie unauffälliges Valvematic-Geräusch achten.',
+            'Kupplungsdruckpunkt sowie vordere Domlager über Bodenwellen auf Poltern prüfen.',
             'Hinterachslager und Stoßdämpfer bei höheren Stadt-Laufleistungen auf Ölverlust kontrollieren.',
             'Ölwechsel-Intervalle (10.000–15.000 km) prüfen — schützt beim 1.33 vor verkokten Kolbenringen.',
             'Alle 6 Schaltgänge sauber durchschalten und schnelle Kühlleistung der Klimaanlage testen.'
           ],
           ru: [
-            'Проверить ход сцепления и послушать холодный пуск на отсутствие стука цепи ГРМ или привода Valvematic.',
+            'Проверить ход сцепления и передние опоры стоек на лежачих полицейских без стуков.',
             'Осмотреть задние сайлентблоки и амортизаторы на сухость при городских пробегах.',
             'Убедиться в замене масла раз в 10–15 тыс. км (критично для чистоты колец на моторе 1.33).',
             'Проверить чёткость включения всех 6 передач МКПП и быстрое охлаждение кондиционера.'
@@ -5114,21 +5119,21 @@ registerAutoDuelVehicle({
         extendedChecks: {
           en: [
             'Verify 10,000–12,000 km synthetic oil history and check for hesitation under full-throttle boost from 1,800 rpm.',
-            'Inspect turbocharger coolant lines and plastic thermostat housing for dried coolant residue.',
+            'Inspect front lower wishbone bushes, brake discs, and rear subframe surface rust.',
             'On Multidrive S CVT models, test smooth uphill creeping and verify transmission fluid service if past 60k–80k km.',
-            'Listen for intake valve rough idle when cold — direct-injection carbon builds up on short-trip cars.'
+            'Test A/C condenser cooling at idle, steering-column return, and central door locks.'
           ],
           de: [
             'Kurze 10.000–12.000-km-Ölwechsel prüfen und kräftiges Durchziehen ab 1.800/min ohne Aussetzer testen.',
-            'Kühlmittelschläuche am Turbolader und Thermostatgehäuse auf getrocknete Rückstände kontrollieren.',
+            'Vordere Querlenkerlager, Bremsscheiben und Hinterachsträger auf Rost oder Verschleiß prüfen.',
             'Bei Multidrive-S-CVT sanftes Anrollen am Berg prüfen und Getriebeöl-Service ab 60–80 Tkm erfragen.',
-            'Kaltlauf auf ruhigen Leerlauf prüfen — häufiger Kurzstreckenbetrieb fördert Verkokung an den Ventilen.'
+            'Klimaanlage im Stand, Lenkrückstellung und Zentralverriegelung an allen Türen testen.'
           ],
           ru: [
             'Проверить замены масла каждые 10–12 тыс. км и ровный разгон с 1 800 об/мин без провалов и рывков.',
-            'Осмотреть патрубки охлаждения турбины и корпус термостата на отсутствие следов антифриза.',
+            'Осмотреть передние рычаги, тормозные диски и задний подрамник на износ и ржавчину.',
             'На версиях с вариатором Multidrive S проверить плавность старта в горку и замену масла в КПП.',
-            'Оценить стабильность холостого хода на холодную — при коротких поездках возможен нагар на впуске.'
+            'Проверить охлаждение кондиционера на месте, возврат руля и центральный замок всех дверей.'
           ]
         },
         savingsNote: {
@@ -5188,22 +5193,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check tailpipe soot, active DPF regeneration history, and verify the car was driven on highways rather than short city hops.',
+            'Inspect front lower wishbone bushes, front strut mounts, and brake lines for heavy-nose wear.',
             'Listen at idle with clutch pressed vs. released for dual-mass flywheel chatter/knocking.',
-            'On 1.6 D-4D (BMW N47), listen closely near the firewall for timing-chain rattle; on 2.0 D-4D watch injector & head-gasket health.',
-            'Verify clean cold start with zero white/blue smoke and crisp boost delivery from 1,750 rpm.'
+            'Check rear subframe, sills, and rear brake discs for winter salt corrosion.',
+            'Test A/C condenser cooling at idle and verify crisp 6-speed gearbox shifting without 2nd-gear notchiness.'
           ],
           de: [
-            'Auspuffendrohr (Ruß), DPF-Regenerationen und Langstrecken-Nutzung im Vorbesitz prüfen.',
+            'Vordere Querlenkerlager, Domlager und Bremsleitungen auf Verschleiß durch das höhere Dieselgewicht prüfen.',
             'Im Leerlauf Kupplung treten und lösen — auf Klappern des Zweimassenschwungrads achten.',
-            'Beim 1.6 D-4D (BMW N47) an der Spritzwand auf Kettengeräusche hören; beim 2.0 D-4D Injektoren & Kühlwasser prüfen.',
-            'Sauberen Kaltstart ohne Blaurauch und gleichmäßigen Turboschub ab ca. 1.750/min testen.'
+            'Hinterachsträger, Schweller und hintere Bremsscheiben auf Winter-Korrosion kontrollieren.',
+            'Klimaanlage im Stand sowie sauberes Schalten des 6-Gang-Getriebes ohne Hakeln im 2. Gang testen.'
           ],
           ru: [
-            'Проверить выхлоп на сажу и убедиться, что машина регулярно ездила по трассе (для прожига DPF).',
+            'Осмотреть передние рычаги, опоры стоек и тормозные магистрали на износ от тяжёлого дизеля.',
             'На холостых выжать и отпустить сцепление — не должно быть стука двухмассового маховика.',
-            'На 1.6 D-4D (BMW N47) послушать цепь со стороны моторного щита; на 2.0 D-4D проверить форсунки и антифриз.',
-            'Проверить чистый холодный пуск без дыма и уверенную тягу турбины с 1 750 об/мин.'
+            'Проверить задний подрамник, пороги и задние тормозные диски на зимнюю коррозию.',
+            'Проверить кондиционер на холостых и чёткость 6-ступенчатой МКПП без заеданий на 2-й передаче.'
           ]
         },
         savingsNote: {

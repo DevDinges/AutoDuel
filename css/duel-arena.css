@@ -296,10 +296,10 @@
   position: absolute;
   top: clamp(8px, 1.2vh, 14px);
   left: clamp(10px, 1vw, 16px);
-  max-width: calc(100% - clamp(20px, 2vw, 32px));
+  width: calc(100% - clamp(20px, 2vw, 32px));
   display: flex;
   align-items: center;
-  gap: clamp(5px, 0.6vw, 8px);
+  gap: clamp(6px, 0.7vw, 10px);
   z-index: 30;
 }
 
@@ -311,10 +311,14 @@
 .caption-tag {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   letter-spacing: 0.08em;
-  padding: 4px 9px;
+  min-height: 32px;
+  padding: 5px 11px;
   border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   user-select: none;
   flex-shrink: 0;
 }
@@ -332,23 +336,27 @@
 /* Interactive Engine Selector Button & Dropdown (Top of Left & Right Viewports) */
 .engine-selector-wrapper {
   position: relative;
+  flex: 1 1 auto;
   min-width: 0;
 }
 
 .caption-spec.engine-select-btn {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 32px;
   max-width: 100%;
   min-width: 0;
   background: var(--popover-bg);
   border: 1px solid var(--control-border);
   color: var(--text-main);
   font-family: var(--font-display);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   font-weight: 700;
   letter-spacing: 0.03em;
-  padding: 4px 10px;
+  padding: 5px 11px;
   border-radius: 3px;
   backdrop-filter: blur(6px);
   cursor: pointer;
@@ -356,6 +364,9 @@
 }
 
 .engine-btn-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -397,16 +408,17 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  min-height: 32px;
   max-width: 100%;
   min-width: 0;
   background: var(--popover-bg);
   border: 1px solid var(--control-border);
   color: var(--text-main);
   font-family: var(--font-display);
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 700;
   letter-spacing: 0.03em;
-  padding: 4px 9px;
+  padding: 5px 11px;
   border-radius: 3px;
   backdrop-filter: blur(6px);
   cursor: pointer;
@@ -469,27 +481,13 @@
   color: var(--forza-lime);
 }
 
-.gearbox-dropdown-menu {
-  min-width: 265px;
-  left: auto;
-  right: -24px;
-}
-
-.gearbox-dropdown-menu.engine-dropdown-right {
-  left: -24px;
-  right: auto;
-}
-
 @media (max-width: 1440px) {
-  .engine-btn-text {
-    max-width: clamp(92px, 11vw, 168px);
-  }
   .gearbox-btn-text {
-    max-width: clamp(58px, 7vw, 108px);
+    max-width: clamp(62px, 7.5vw, 118px);
   }
   .caption-spec.swap-car-btn {
-    padding: 4px 8px;
-    font-size: 0.78rem;
+    padding: 5px 9px;
+    font-size: 0.8rem;
   }
 }
 
@@ -497,15 +495,16 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  min-height: 32px;
   background: var(--popover-bg);
   border: 1px solid var(--control-border);
   color: var(--text-sub);
   font-family: var(--font-display);
-  font-size: 0.84rem;
+  font-size: 0.86rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  padding: 4px 10px;
+  padding: 5px 12px;
   border-radius: 3px;
   backdrop-filter: blur(6px);
   cursor: pointer;
@@ -568,6 +567,17 @@
   left: auto;
   right: 0;
   border-top-color: var(--p2-accent);
+}
+
+.engine-dropdown-menu.gearbox-dropdown-menu {
+  min-width: clamp(265px, 20vw, 320px);
+  left: auto;
+  right: 0;
+}
+
+.engine-dropdown-menu.gearbox-dropdown-menu.engine-dropdown-right {
+  left: 0;
+  right: auto;
 }
 
 .engine-dropdown-menu.open {
@@ -670,9 +680,15 @@
   color: var(--text-muted);
 }
 
-.engine-option-pi {
+.engine-option-pi,
+.roster-class-pill.engine-option-pi {
   flex-shrink: 0;
+  align-self: flex-start;
   margin-top: 1px;
+  font-size: 1.08rem;
+  padding: 2px 8px;
+  border-radius: 3px;
+  line-height: 1.2;
 }
 
 /* VS Swap Medallion */

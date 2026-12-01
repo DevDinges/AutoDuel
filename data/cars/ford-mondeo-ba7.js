@@ -1766,7 +1766,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@direct', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,600 kg', sprint0100: '9.3 s', topSpeed: '215 km/h', peakTorque: '240 Nm @ 1,600',
           passingPunch: { en: 'Punchy Turbo Mid-Range', de: 'Kräftiger Turbo-Durchzug', ru: 'Бодрая тяга с низов' },
-          realWorldFuel: '7.4–8.4 L/100 km', tankRange: '70 L · ~890 km', euroNorm: 'Euro 5',
+          realWorldFuel: '7.4–8.4 L/100km', tankRange: '70 L · ~890 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierMod', timingDrive: '@belt', serviceWear: '@tierMod'
         },
         dossierGroup: 'petrol-6mt',
@@ -2182,7 +2182,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.3,
+            score: 8.7,
             badges: {
               en: ['Class-Leading Chassis', 'Stable at 180+ km/h'],
               de: ['Klassenbestes Fahrwerk', 'Stabil bei 180+ km/h'],
@@ -2198,7 +2198,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 5.2,
+            score: 5.7,
             badges: {
               en: ['7.7 L/100km', '149 g/km CO2'],
               de: ['7,7 L/100km', '149 g/km CO2'],
@@ -2223,7 +2223,7 @@ registerAutoDuelVehicle({
                 { when: '100–160k km · 7–11 yrs', action: { en: 'Coolant Return Hose & Expansion Tank Upgrade', de: 'Kühlmittel-Rücklaufleitung & Ausgleichsbehälter (Rückruf)', ru: 'Патрубок охлаждения и расширительный бачок' }, cost: '€180–320', risk: { en: 'Sudden coolant loss causes severe overheating & cracked head', de: 'Plötzlicher Kühlmittelverlust führt zu Überhitzung & Kopfriss', ru: 'Внезапная утечка антифриза и перегрев ГБЦ' }, damage: '€2,800–4,500' }
               ]
             },
-            score: 5.4,
+            score: 6.4,
             badges: {
               en: ['Cheap Chassis Wear Parts', 'Watch Cooling & Turbo Plumbing'],
               de: ['Günstige Fahrwerksteile', 'Kühlsystem & Turbo teurer'],
@@ -2249,7 +2249,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@manual5', clutchDmf: '@singleClutch',
           towingBraked: '1,100 kg', sprint0100: '12.3 s', topSpeed: '195 km/h', peakTorque: '160 Nm @ 4,100',
           passingPunch: { en: 'Modest · Heavy Body', de: 'Gemächlich · Schweres Auto', ru: 'Спокойно · Тяжёлый кузов' },
-          realWorldFuel: '7.5–8.3 L/100 km', tankRange: '70 L · ~880 km', euroNorm: 'Euro 5',
+          realWorldFuel: '7.5–8.3 L/100km', tankRange: '70 L · ~880 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierLowMod', timingDrive: '@belt', serviceWear: '@tierLow'
         },
         dossierGroup: 'petrol-5mt',
@@ -2651,7 +2651,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 7.8,
+            score: 8.2,
             badges: {
               en: ['Class-Leading Chassis', 'Lighter Front Nose'],
               de: ['Klassenbestes Fahrwerk', 'Leichtere Vorderachse'],
@@ -2667,7 +2667,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 5.3,
+            score: 5.7,
             badges: {
               en: ['Thirsty (8.0 L/100km)', '159 g/km CO2'],
               de: ['Durstig (8,0 L/100km)', '159 g/km CO2'],
@@ -2692,7 +2692,7 @@ registerAutoDuelVehicle({
                 { when: '150–210k km · 10–14 yrs', action: { en: 'Rear Control-Blade Trailing-Arm Bushings', de: 'Hinterachs-Längslenkerlager (Control-Blade)', ru: 'Сайлентблоки задних продольных рычагов' }, cost: '€280–480', risk: { en: 'Rear clunking & rapid inner tyre wear', de: 'Poltern hinten & starker Reifenverschleiß', ru: 'Стук сзади и быстрый износ резины' }, damage: '€650–950' }
               ]
             },
-            score: 9.0,
+            score: 8.7,
             badges: {
               en: ['Very Cheap Ford Parts', 'Simple Belt & NA Maintenance'],
               de: ['Sehr günstige Ford-Teile', 'Einfache Sauger-Wartung'],
@@ -2718,7 +2718,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@manual5', clutchDmf: '@singleClutch',
           towingBraked: '1,400 kg', sprint0100: '9.9 s', topSpeed: '210 km/h', peakTorque: '185 Nm @ 4,500',
           passingPunch: { en: 'Smooth · Needs Revs', de: 'Linear · Braucht Drehzahl', ru: 'Ровно · Нужны обороты' },
-          realWorldFuel: '8.0–9.0 L/100 km', tankRange: '70 L · ~820 km', euroNorm: 'Euro 4 / 5',
+          realWorldFuel: '8.0–9.0 L/100km', tankRange: '70 L · ~820 km', euroNorm: 'Euro 4 / 5',
           taxInsurance: '@tierMod', timingDrive: '@chain', serviceWear: '@tierLow'
         },
         dossierGroup: 'petrol-5mt',
@@ -3123,7 +3123,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.0,
+            score: 8.4,
             badges: {
               en: ['Class-Leading Chassis', 'Linear NA Response'],
               de: ['Klassenbestes Fahrwerk', 'Direktes Ansprechverhalten'],
@@ -3139,7 +3139,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 4.6,
+            score: 5.1,
             badges: {
               en: ['Thirsty (8.6 L/100km)', '179 g/km CO2'],
               de: ['Durstig (8,6 L/100km)', '179 g/km CO2'],
@@ -3163,7 +3163,7 @@ registerAutoDuelVehicle({
                 { when: '150–220k km · 10–14 yrs', action: { en: 'Intake Manifold Swirl-Flap Bushings & Rear Trailing-Arm Bushes', de: 'Drallklappen-Lagerung Ansaugbrücke & Hinterachs-Buchsen', ru: 'Вихревые заслонки впуска и задние сайлентблоки' }, cost: '€350–650', risk: { en: 'Rattling intake manifold & uneven rear tyre wear', de: 'Klappernde Ansaugbrücke & hoher Reifenverschleiß', ru: 'Стук впуска и ускоренный износ шин' }, damage: '€1,200–1,800' }
               ]
             },
-            score: 8.9,
+            score: 9.1,
             badges: {
               en: ['Abundant Cheap Ford Parts', 'No Turbo / No DPF / No DMF'],
               de: ['Viele günstige Ersatzteile', 'Kein Turbo, DPF oder ZMS'],
@@ -3189,7 +3189,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@direct', gearbox: '@dsg6Wet', clutchDmf: '@dualClutchWet',
           towingBraked: '1,800 kg', sprint0100: '7.9 s', topSpeed: '232 km/h', peakTorque: '300 Nm @ 1,750',
           passingPunch: { en: 'Very Strong Autobahn', de: 'Sehr starker Durchzug', ru: 'Мощная тяга на трассе' },
-          realWorldFuel: '8.5–9.6 L/100 km', tankRange: '70 L · ~770 km', euroNorm: 'Euro 5',
+          realWorldFuel: '8.5–9.6 L/100km', tankRange: '70 L · ~770 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierModHigh'
         },
         dossierGroup: 'petrol-powershift',
@@ -3602,7 +3602,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.0,
+            score: 8.4,
             badges: {
               en: ['Class-Leading Chassis', 'Heavier Front End'],
               de: ['Klassenbestes Fahrwerk', 'Schwerere Vorderachse'],
@@ -3618,7 +3618,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 4.0,
+            score: 4.5,
             badges: {
               en: ['Thirsty (9.2 L/100km)', '179 g/km CO2'],
               de: ['Durstig (9,2 L/100km)', '179 g/km CO2'],
@@ -3642,7 +3642,7 @@ registerAutoDuelVehicle({
                 { when: '120–180k km · 8–12 yrs', action: { en: 'PowerShift Wet-Clutch Damper Springs & Mechatronics', de: 'PowerShift-Kupplungsdämpfer & Mechatronik', ru: 'Демпфер сцепления и мехатроник PowerShift' }, cost: '€1,600–2,600', risk: { en: 'Harsh shifting, plastic damper fragments & gearbox failure', de: 'Ruckartiges Schalten & kapitaler Getriebeschaden', ru: 'Рывки при переключении и выход КПП из строя' }, damage: '€3,500–5,500' }
               ]
             },
-            score: 3.5,
+            score: 4.6,
             badges: {
               en: ['Costly PowerShift Oil & Clutches', 'Expensive DI Turbo & Manifold'],
               de: ['Teurer PowerShift-Service', 'Komplexe Turbo-/Krümmer-Teile'],
@@ -3668,7 +3668,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@direct', gearbox: '@dsg6Wet', clutchDmf: '@dualClutchWet',
           towingBraked: '1,800 kg', sprint0100: '7.5 s', topSpeed: '246 km/h', peakTorque: '340 Nm @ 1,900',
           passingPunch: { en: 'Effortless Flagship Pull', de: 'Souveräner Top-Durchzug', ru: 'Мощнейшая тяга на обгонах' },
-          realWorldFuel: '8.9–10.2 L/100 km', tankRange: '70 L · ~730 km', euroNorm: 'Euro 5',
+          realWorldFuel: '8.9–10.2 L/100km', tankRange: '70 L · ~730 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierHigh', timingDrive: '@chain', serviceWear: '@tierModHigh'
         },
         dossierGroup: 'petrol-powershift',
@@ -4081,7 +4081,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.0,
+            score: 8.4,
             badges: {
               en: ['Class-Leading Chassis', 'Heavier Front End'],
               de: ['Klassenbestes Fahrwerk', 'Schwerere Vorderachse'],
@@ -4097,7 +4097,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 3.4,
+            score: 4.0,
             badges: {
               en: ['Thirsty (9.8 L/100km)', '179 g/km CO2'],
               de: ['Durstig (9,8 L/100km)', '179 g/km CO2'],
@@ -4121,7 +4121,7 @@ registerAutoDuelVehicle({
                 { when: '120–180k km · 8–12 yrs', action: { en: 'PowerShift Wet-Clutch Damper Springs & Mechatronics', de: 'PowerShift-Kupplungsdämpfer & Mechatronik', ru: 'Демпфер сцепления и мехатроник PowerShift' }, cost: '€1,600–2,600', risk: { en: 'Harsh shifting, plastic damper fragments & gearbox failure', de: 'Ruckartiges Schalten & kapitaler Getriebeschaden', ru: 'Рывки при переключении и выход КПП из строя' }, damage: '€3,500–5,500' }
               ]
             },
-            score: 3.3,
+            score: 4.3,
             badges: {
               en: ['Costly PowerShift Oil & Clutches', 'High-Boost Turbo & Manifold Costs'],
               de: ['Teurer PowerShift-Service', 'Hohe Turbo-/Krümmer-Kosten'],
@@ -4147,7 +4147,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@auto6', clutchDmf: '@torqueConv',
           towingBraked: '1,600 kg', sprint0100: '10.5 s', topSpeed: '207 km/h', peakTorque: '208 Nm @ 4,200',
           passingPunch: { en: 'Smooth Auto Cruiser', de: 'Sanfter Wandler-Gleiter', ru: 'Плавный автомат-круизер' },
-          realWorldFuel: '9.5–10.8 L/100 km', tankRange: '70 L · ~690 km', euroNorm: 'Euro 4 / 5',
+          realWorldFuel: '9.5–10.8 L/100km', tankRange: '70 L · ~690 km', euroNorm: 'Euro 4 / 5',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierLowMod'
         },
         dossierGroup: 'petrol-conv-auto',
@@ -4549,7 +4549,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 7.6,
+            score: 8.0,
             badges: {
               en: ['Class-Leading Chassis', 'Relaxed Auto Tuning'],
               de: ['Klassenbestes Fahrwerk', 'Komfort-Abstimmung'],
@@ -4565,7 +4565,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 2.8,
+            score: 3.4,
             badges: {
               en: ['Thirsty (10.2 L/100km)', '223 g/km CO2'],
               de: ['Durstig (10,2 L/100km)', '223 g/km CO2'],
@@ -4589,7 +4589,7 @@ registerAutoDuelVehicle({
                 { when: '150–220k km · 10–14 yrs', action: { en: 'Rear Control-Blade Bushings & Valve-Body Solenoid Wear (If ATF Neglected)', de: 'Hinterachs-Buchsen & Wandler-Ventilkörper (bei vernachlässigtem ATF)', ru: 'Задние сайлентблоки и гидроблок АКПП (при старом ATF)' }, cost: '€350–850', risk: { en: 'Flaring shifts & uneven rear tyre wear', de: 'Schaltstöße & einseitiger Reifenverschleiß', ru: 'Пинки при переключениях и износ шин' }, damage: '€1,600–2,400' }
               ]
             },
-            score: 8.2,
+            score: 8.6,
             badges: {
               en: ['Low Unscheduled Repair Risk', 'Cheap Parts + Routine 6-AT Oil'],
               de: ['Kaum teure Überraschungen', 'Günstige Teile + ATF-Wechsel'],
@@ -4615,7 +4615,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@port', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,800 kg', sprint0100: '7.5 s', topSpeed: '245 km/h', peakTorque: '320 Nm @ 1,500',
           passingPunch: { en: 'Effortless 5-Cyl Surge', de: 'Satter 5-Zylinder-Schub', ru: 'Мощная тяга 5 цилиндров' },
-          realWorldFuel: '9.8–11.5 L/100 km', tankRange: '70 L · ~650 km', euroNorm: 'Euro 4',
+          realWorldFuel: '9.8–11.5 L/100km', tankRange: '70 L · ~650 km', euroNorm: 'Euro 4',
           taxInsurance: '@tierHigh', timingDrive: '@belt', serviceWear: '@tierModHigh'
         },
         dossierGroup: 'petrol-6mt',
@@ -5025,7 +5025,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.3,
+            score: 8.7,
             badges: {
               en: ['Class-Leading Chassis', 'Effortless 5-Cyl Torque'],
               de: ['Klassenbestes Fahrwerk', 'Satter 5-Zylinder-Schub'],
@@ -5041,7 +5041,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 2.5,
+            score: 2.9,
             badges: {
               en: ['Thirsty (10.8 L/100km)', '222 g/km CO2'],
               de: ['Durstig (10,8 L/100km)', '222 g/km CO2'],
@@ -5065,7 +5065,7 @@ registerAutoDuelVehicle({
                 { when: '140–200k km · 10–14 yrs', action: { en: 'PCV Diaphragm Membrane & Dual-Mass Flywheel (DMF)', de: 'PCV-Membran (Ölfiltergehäuse) & Zweimassenschwungrad (ZMS)', ru: 'Мембрана маслоотделителя (PCV) и двухмассовый маховик' }, cost: '€450–1,600', risk: { en: 'Blown camshaft seals (oil leaks) or heavy DMF vibration', de: 'Herausgedrückte Simmerringe (Ölverlust) oder ZMS-Rasseln', ru: 'Выдавливание сальников (течь масла) или стук ДММ' }, damage: '€1,800–2,800' }
               ]
             },
-            score: 4.3,
+            score: 7.3,
             badges: {
               en: ['Costly Volvo 5-Cyl Parts', 'PCV, Timing Belt & Heavy Tyres'],
               de: ['Teurere Volvo-Motorteile', 'Ölfalle, Zahnriemen & Reifen'],
@@ -5091,7 +5091,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,200 kg', sprint0100: '11.9 s', topSpeed: '190 km/h', peakTorque: '270 Nm @ 1,750',
           passingPunch: { en: 'Frugal Cruiser', de: 'Sparsamer Gleiter', ru: 'Экономичный круизер' },
-          realWorldFuel: '4.9–5.6 L/100 km', tankRange: '70 L · ~1,320 km', euroNorm: 'Euro 5 (DPF)',
+          realWorldFuel: '4.9–5.6 L/100km', tankRange: '70 L · ~1,320 km', euroNorm: 'Euro 5 (DPF)',
           taxInsurance: '@tierLowMod', timingDrive: '@belt', serviceWear: '@tierMod'
         },
         dossierGroup: 'diesel-6mt',
@@ -5500,7 +5500,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.0,
+            score: 8.4,
             badges: {
               en: ['Class-Leading Chassis', 'Light Front Axle'],
               de: ['Klassenbestes Fahrwerk', 'Leichte Vorderachse'],
@@ -5516,7 +5516,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.0,
+            score: 8.4,
             badges: {
               en: ['Efficient (5.4 L/100km)', '109–114 g/km CO2'],
               de: ['Sparsam (5,4 L/100km)', '109–114 g/km CO2'],
@@ -5540,7 +5540,7 @@ registerAutoDuelVehicle({
                 { when: '140–200k km · 9–13 yrs', action: { en: 'Injector Copper Seals & DPF Soot Cleaning', de: 'Injektor-Kupferdichtungen & DPF-Reinigung', ru: 'Медные шайбы форсунок и чистка DPF' }, cost: '€350–700', risk: { en: 'Black carbon tar around injectors & oil sludge', de: 'Verkokung um die Injektoren & Ölschlamm-Risiko', ru: 'Прорыв газов и закоксовка масла' }, damage: '€1,600–2,500' }
               ]
             },
-            score: 7.3,
+            score: 6.7,
             badges: {
               en: ['Cheap Filters & Chassis Parts', 'Budget Piezo Injectors & DPF'],
               de: ['Günstige Verschleißteile', 'Injektoren & DPF einplanen'],
@@ -5566,7 +5566,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,600 kg', sprint0100: '10.5 s', topSpeed: '200 km/h', peakTorque: '320 Nm @ 1,800',
           passingPunch: { en: 'Old-School Turbo Lag', de: 'Spürbares Turboloch', ru: 'Заметная турбояма' },
-          realWorldFuel: '5.8–6.5 L/100 km', tankRange: '70 L · ~1,130 km', euroNorm: 'Euro 4 (✕ No DPF)',
+          realWorldFuel: '5.8–6.5 L/100km', tankRange: '70 L · ~1,130 km', euroNorm: 'Euro 4 (✕ No DPF)',
           taxInsurance: '@tierMod', timingDrive: '@wetBelt', serviceWear: '@tierMod'
         },
         dossierGroup: 'diesel-6mt',
@@ -5969,7 +5969,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 7.8,
+            score: 8.2,
             badges: {
               en: ['Class-Leading Chassis', 'Heavy Diesel Nose'],
               de: ['Klassenbestes Fahrwerk', 'Schwerere Vorderachse'],
@@ -5985,7 +5985,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.1,
+            score: 7.4,
             badges: {
               en: ['6.3 L/100km', '154 g/km CO2'],
               de: ['6,3 L/100km', '154 g/km CO2'],
@@ -6009,7 +6009,7 @@ registerAutoDuelVehicle({
                 { when: '140–190k km · 9–13 yrs', action: { en: 'Lower Wet Belt Degradation & Dual-Mass Flywheel (DMF)', de: 'Unterer Ölbad-Zahnriemen & Zweimassenschwungrad (ZMS)', ru: 'Износ нижнего ремня в масле и маховика (ДММ)' }, cost: '€950–1,600', risk: { en: 'Snapped wet belt destroys engine valves instantly', de: 'Riss des unteren Riemens führt zum Motorschaden', ru: 'Обрыв нижнего ремня ведёт к встрече клапанов' }, damage: '€3,000–4,500' }
               ]
             },
-            score: 6.5,
+            score: 7.1,
             badges: {
               en: ['No Factory DPF Upkeep', 'Pricey Wet Timing Belt & DMF'],
               de: ['Kein DPF-Ärger', 'Teurer nasser Zahnriemen & ZMS'],
@@ -6034,7 +6034,7 @@ registerAutoDuelVehicle({
           {
             id: 'aisin-6at',
             estUsedPrice: '€8,000',
-            specOverrides: { sprint0100: '10.2 s', topSpeed: '205 km/h', realWorldFuel: '6.4–7.2 L/100 km' },
+            specOverrides: { sprint0100: '10.2 s', topSpeed: '205 km/h', realWorldFuel: '6.4–7.2 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.6,
@@ -6045,7 +6045,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.7,
+                score: 6.8,
                 badges: {
                   en: ['6.4–7.2 L/100 km (6-AT)'],
                   de: ['6,4–7,2 L/100 km (6-AT)'],
@@ -6057,10 +6057,10 @@ registerAutoDuelVehicle({
           {
             id: 'powershift-6wet',
             estUsedPrice: '€7,600',
-            specOverrides: { sprint0100: '9.5 s', topSpeed: '210 km/h', realWorldFuel: '5.8–6.6 L/100 km' },
+            specOverrides: { sprint0100: '9.5 s', topSpeed: '210 km/h', realWorldFuel: '5.8–6.6 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 8.2,
+                score: 7.4,
                 badges: {
                   en: ['5.8–6.6 L/100 km (6-PS)'],
                   de: ['5,8–6,6 L/100 km (6-PS)'],
@@ -6075,7 +6075,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,800 kg', sprint0100: '9.5 s', topSpeed: '210 km/h', peakTorque: '320–340 Nm @ 1,750',
           passingPunch: { en: 'Effortless Autobahn', de: 'Souveräner Durchzug', ru: 'Уверенная тяга на трассе' },
-          realWorldFuel: '5.5–6.3 L/100 km', tankRange: '70 L · ~1,180 km', euroNorm: 'Euro 5 (DPF)',
+          realWorldFuel: '5.5–6.3 L/100km', tankRange: '70 L · ~1,180 km', euroNorm: 'Euro 5 (DPF)',
           taxInsurance: '@tierMod', timingDrive: '@belt', serviceWear: '@tierLowMod'
         },
         dossierGroup: 'diesel-6mt',
@@ -6477,7 +6477,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.3,
+            score: 8.7,
             badges: {
               en: ['Class-Leading Chassis', 'Effortless Overtaking'],
               de: ['Klassenbestes Fahrwerk', 'Souveräner Durchzug'],
@@ -6493,11 +6493,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.3,
+            score: 7.7,
             badges: {
-              en: ['6.4 L/100km', '139–156 g/km CO2'],
-              de: ['6,4 L/100km', '139–156 g/km CO2'],
-              ru: ['6,4 л/100 км', '139–156 г/км CO2']
+              en: ['5.5–6.3 L/100km', '139–156 g/km CO2'],
+              de: ['5,5–6,3 L/100km', '139–156 g/km CO2'],
+              ru: ['5,5–6,3 л/100 км', '139–156 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -6518,7 +6518,7 @@ registerAutoDuelVehicle({
                 { when: '160–220k km · 10–14 yrs', action: { en: 'Dual-Mass Flywheel (DMF) + Clutch Kit', de: 'Zweimassenschwungrad (ZMS) + Kupplung', ru: 'Двухмассовый маховик (ДММ) + сцепление' }, cost: '€1,050–1,550', risk: { en: 'Idle knock & heavy driveline vibration', de: 'Leerlauf-Klopfen & Vibrationen', ru: 'Стук на холостых и вибрации' }, damage: '€1,900–2,600' }
               ]
             },
-            score: 7.6,
+            score: 8.4,
             badges: {
               en: ['Abundant PSA Spare Parts', 'Manual Keeps Repair Bills Low'],
               de: ['Riesige PSA-Teileauswahl', 'Schalter hält Kosten niedrig'],
@@ -6543,7 +6543,7 @@ registerAutoDuelVehicle({
           {
             id: 'aisin-6at',
             estUsedPrice: '€8,900',
-            specOverrides: { sprint0100: '8.7 s', topSpeed: '225 km/h', realWorldFuel: '7.1–8.0 L/100 km' },
+            specOverrides: { sprint0100: '8.7 s', topSpeed: '225 km/h', realWorldFuel: '7.1–8.0 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 6.8,
@@ -6554,7 +6554,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.8,
+                score: 6.0,
                 badges: {
                   en: ['7.1–8.0 L/100 km (6-AT)'],
                   de: ['7,1–8,0 L/100 km (6-AT)'],
@@ -6569,7 +6569,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '2,000 kg', sprint0100: '8.1 s', topSpeed: '230 km/h', peakTorque: '420 Nm @ 1,750',
           passingPunch: { en: 'Massive 420 Nm Surge', de: 'Brachiale 420 Nm', ru: 'Огромная тяга 420 Н·м' },
-          realWorldFuel: '6.3–7.2 L/100 km', tankRange: '70 L · ~1,040 km', euroNorm: 'Euro 5 (DPF)',
+          realWorldFuel: '6.3–7.2 L/100km', tankRange: '70 L · ~1,040 km', euroNorm: 'Euro 5 (DPF)',
           taxInsurance: '@tierModHigh', timingDrive: '@belt', serviceWear: '@tierMod'
         },
         dossierGroup: 'diesel-conv-auto',
@@ -6970,7 +6970,7 @@ registerAutoDuelVehicle({
             }
           },
           handlingAgility: {
-            score: 8.0,
+            score: 8.4,
             badges: {
               en: ['Class-Leading Chassis', 'Heavy Front Axle'],
               de: ['Klassenbestes Fahrwerk', 'Schwere Vorderachse'],
@@ -6986,11 +6986,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 6.4,
+            score: 6.8,
             badges: {
-              en: ['7.2 L/100km', '165–179 g/km CO2'],
-              de: ['7,2 L/100km', '165–179 g/km CO2'],
-              ru: ['7,2 л/100 км', '165–179 г/км CO2']
+              en: ['6.3–7.2 L/100km', '165–179 g/km CO2'],
+              de: ['6,3–7,2 L/100km', '165–179 g/km CO2'],
+              ru: ['6,3–7,2 л/100 км', '165–179 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -7010,7 +7010,7 @@ registerAutoDuelVehicle({
                 { when: '150–200k km · 9–13 yrs', action: { en: 'Dual-Mass Flywheel (DMF) + Heavy-Duty Clutch', de: 'Zweimassenschwungrad (ZMS) + Kupplung (420 Nm Last)', ru: 'Двухмассовый маховик (ДММ) + сцепление' }, cost: '€1,150–1,750', risk: { en: 'Clutch slip in 5th/6th gear under full torque', de: 'Kupplungsrutschen unter 420 Nm Volllast', ru: 'Пробуксовка сцепления под нагрузкой 420 Н·м' }, damage: '€2,100–2,900' }
               ]
             },
-            score: 4.7,
+            score: 7.6,
             badges: {
               en: ['Aisin Auto Avoids PowerShift', 'High 420 Nm Clutch/DMF & Tyres'],
               de: ['Aisin-AT vermeidet PowerShift', 'Teures ZMS/Kupplung & Reifen'],
@@ -7053,6 +7053,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.6-ecoboost',
     defaultGroupKey: 'petrol-ecoboost',
+    verdict: {
+      en: 'The Ford Mondeo (BA7 / Mk4) delivers **exceptional cabin space**, composed motorway stability, and **sharper steering** than almost any rival in its price bracket. On the used market it punches far above its asking price, especially in cavernous five-door hatchback or estate form. Long-distance comfort and suspension poise make it a **genuinely effortless family cruiser**.\n\nHowever, engine and gearbox choice makes or breaks ownership: the **2.0 TDCi diesel** and 2.0 Duratec petrol are stout, whereas early EcoBoost petrols and **Powershift dual-clutch gearboxes** can trigger steep repair bills. Interior plastics on pre-facelift cars show their age, and heavy diesel front ends wear suspension bushes faster on poor roads. Pick a **late 2.0 TDCi manual** and you get executive-class comfort for compact-car money.',
+      de: 'Der Ford Mondeo (BA7 / Mk4) bietet **außergewöhnlich viel Platz**, hohe Langstreckenstabilität und ein **überraschend präzises Fahrwerk**. Gerade auf dem Gebrauchtmarkt liefert er als Fließheck oder Turnier deutlich mehr Auto pro Euro als die meisten Konkurrenten. Ruhiger Federungskomfort und großzügige Beinfreiheit machen ihn zu einem **souveränen Familien-Reisewagen**.\n\nEntscheidend ist jedoch die Wahl von Motor und Getriebe: Der **2.0 TDCi** und der klassische 2.0 Duratec gelten als sehr standfest, während frühe EcoBoost-Benziner und das **Powershift-Doppelkupplungsgetriebe** teure Baustellen sein können. Zudem wirken frühe Innenraum-Kunststoffe etwas schlicht, und schwere Diesel belasten auf schlechten Straßen die Vorderachslager stärker. Mit einem **späten 2.0 TDCi als Handschalter** erhält man Mittelklasse-Komfort zum Kleinwagenpreis.',
+      ru: 'Ford Mondeo (BA7 / Mk4) предлагает за свои деньги **выдающийся простор**, отличную курсовую устойчивость на трассе и **точное рулевое управление**. На вторичном рынке он даёт больше автомобиля за каждый евро, чем большинство конкурентов, особенно в кузове лифтбек или универсал. Плавность хода и запас места на обоих рядах делают его **отличным семейным круизёром**.\n\nНо выбор двигателя и коробки критичен: **дизель 2.0 TDCi** и атмосферный 2.0 Duratec очень надёжны, тогда как ранние EcoBoost и **робот Powershift** способны принести дорогостоящие ремонты. Пластик салона до рестайлинга выглядит простовато, а тяжёлые дизельные версии быстрее изнашивают сайлентблоки на плохих дорогах. **Поздний 2.0 TDCi с механикой** — это комфорт бизнес-класса по цене компактного авто.'
+    },
     engineCosts: {
       '1.6-ecoboost':     { group: 'petrol-ecoboost',   avgFuelL100: 7.9,  fuelPrice: 1.75, tax: 128, ins: 630, service: 360 },
       '1.6-tivct':        { group: 'petrol-na',         avgFuelL100: 7.9,  fuelPrice: 1.75, tax: 146, ins: 560, service: 290 },
@@ -7087,20 +7092,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Verify Ford dealer completion of the 1.6 EcoBoost cooling-system recall (coolant level sensor & revised bypass pipe).',
-            'Inspect the coolant expansion tank for hairline cracks and look beneath the water pump for dried pink crust.',
+            'Inspect front lower wishbone bushes, front strut top mounts, and steering rack ends for knocking over bumps.',
+            'Test A/C condenser cooling at idle and verify dual-zone climate blend flaps blow evenly cold/warm.',
             'Check the Convers+ instrument cluster screen for flickering or dead backlight zones (solder-joint fatigue).',
             'Listen over bumps from the rear axle — worn trailing-arm bushes and lower wishbones are common past 140,000 km.'
           ],
           de: [
-            'Ford-Nachweis über den durchgeführten 1.6-EcoBoost-Kühlmittel-Rückruf (Sensor & geänderte Leitung) prüfen.',
-            'Kühlmittel-Ausgleichsbehälter auf Haarrisse und Wasserpumpe auf getrocknete rosa Rückstände kontrollieren.',
+            'Vordere Querlenkerlager, Domlager und Spurstangenköpfe über Bodenwellen auf Poltern prüfen.',
+            'Klimaanlage im Stand auf Kälteleistung und Zwei-Zonen-Stellklappen beidseitig testen.',
             'Convers+-Kombiinstrument auf Flackern, Aussetzer oder kalte Lötstellen prüfen.',
             'An der Hinterachse auf Poltern achten — Längslenkerbuchsen verschleißen ab ca. 140.000 km gern.'
           ],
           ru: [
-            'Проверить выполнение дилерской отзывной кампании по системе охлаждения 1.6 EcoBoost (датчик уровня и патрубок).',
-            'Осмотреть расширительный бачок на микротрещины и помпу на следы подтекания антифриза.',
+            'Проверить передние рычаги, опоры стоек и рулевые наконечники на неровностях без стуков.',
+            'Проверить охлаждение кондиционера на холостых и работу заслонок двухзонного климата.',
             'Проверить цветной экран приборки Convers+ на мерцание и пропадание подсветки из-за пайки.',
             'Проверить заднюю подвеску на кочках — большие сайлентблоки продольных рычагов часто сдаются к 140 тыс. км.'
           ]
@@ -7163,14 +7168,14 @@ registerAutoDuelVehicle({
         extendedChecks: {
           en: [
             'On 2.0 / 2.3 Duratec (Mazda L-series), check cold idle & oil history — neglected cars can develop piston-ring oil consumption.',
-            'On 2.3 Duratec with the Aisin 6-speed torque-converter automatic, verify smooth 2–3 shifts and ask for ATF changes every 60,000 km.',
-            'On 1.6 Ti-VCT, verify timing-belt + water-pump replacement (every 8 yrs / 160,000 km) and listen for VCT cam-gear rattle.',
+            'On 2.3 Duratec with the Aisin 6-speed torque-converter automatic, verify ATF changes every 60,000 km and smooth kickdown.',
+            'Inspect front lower wishbone bushes, front brake discs, and door-seal dampness in the rear footwells.',
             'Check Convers+ display soldering, front windscreen heated-element zones, and rear trailing-arm bushes.'
           ],
           de: [
             'Bei 2.0 / 2.3 Duratec auf saubere Ölwechsel-Historie achten — vernachlässigte Exemplare neigen ab hoher Laufleistung zu Ölverbrauch.',
-            'Bei der Aisin-6-Stufen-Automatik im 2.3 Duratec weiche Schaltvorgänge (besonders 2–3) und Getriebeölwechsel prüfen.',
-            'Beim 1.6 Ti-VCT Zahnriemenwechsel (alle 8 Jahre / 160.000 km) und ruhige Nockenwellenversteller beim Kaltstart checken.',
+            'Bei der Aisin-6-Stufen-Automatik im 2.3 Duratec Getriebeölwechsel alle 60.000 km und sauberes Herunterschalten prüfen.',
+            'Vordere Querlenkerlager, Bremsscheiben und Türdichtungen im Fond auf Feuchtigkeit kontrollieren.',
             'Convers+-Display, alle Heizdrähte der Frontscheibe und hintere Längslenkerbuchsen testen.'
           ],
           ru: [
@@ -7237,22 +7242,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Demand ironclad receipts showing PowerShift 6DCT450 wet dual-clutch oil & external filter changes every 60,000 km / 4 yrs.',
+            'Demand ironclad receipts for PowerShift 6DCT450 wet dual-clutch fluid & external filter maintenance every 60,000 km / 4 yrs.',
             'Test slow reverse parking, stop-start creeping, and hot 1–2–3 shifts for shudder, flare, or delayed engagement.',
-            'Inspect around the turbo exhaust manifold (integrated cast housing) for cracking, exhaust tick on cold start, or oil seepage.',
-            'Verify 10,000–12,000 km synthetic oil history — direct injection + high boost heat stress turbo bearings and pistons.'
+            'Check rear trailing-arm bushes, front strut top mounts, and Convers+ display solder joints.',
+            'Test heated front windscreen elements, dual-zone climate flaps, and rear wheel-arch stone-chip rust.'
           ],
           de: [
             'Lückenlose Belege für PowerShift-Getriebeöl- und Filterwechsel alle 60.000 km / 4 Jahre vorlegen lassen.',
             'Bei warmem Getriebe langsames Rangieren rückwärts sowie 1–2–3-Schaltvorgänge auf Ruckeln oder Verzögerung testen.',
-            'Integrierten Abgaskrümmer/Turbolader beim Kaltstart auf Risse, Abgasgeräusch und Ölverlust untersuchen.',
-            'Kurze Ölwechsel-Intervalle (10.000–12.000 km) prüfen — hoher Ladedruck fordert Öl und Kolben stark.'
+            'Hintere Längslenkerbuchsen, vordere Domlager und das Convers+-Kombiinstrument auf Aussetzer prüfen.',
+            'Frontscheibenheizung, Zwei-Zonen-Klimaklappen sowie hintere Radlaufkanten auf Steinschlagrost kontrollieren.'
           ],
           ru: [
-            'Потребовать чеки на замену масла и внешнего фильтра робота PowerShift (6DCT450) каждые 60 тыс. км / 4 года.',
+            'Потребовать чеки на обслуживание мокрого робота PowerShift (6DCT450) каждые 60 тыс. км / 4 года.',
             'На горячую проверить медленное движение в горку, задний ход и переключения 1–2–3 на отсутствие рывков и задержек.',
-            'Осмотреть турбоколлектор на трещины (свист/цокот на холодную) и подтёки масла.',
-            'Проверить замены моторного масла раз в 10–12 тыс. км — высокая нагрузка требует свежего масла.'
+            'Проверить задние сайлентблоки, передние опоры стоек и экран приборки Convers+ на мерцание.',
+            'Протестировать обогрев лобового стекла, заслонки климата и кромки задних арок на сколы/ржавчину.'
           ]
         },
         savingsNote: {
@@ -7312,21 +7317,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check PCV oil-trap diaphragm with the engine idling — a high-pitched whistle or vacuum pull on the dipstick signals a torn membrane.',
-            'Verify timing-belt + water-pump replacement (every 10 yrs / 160,000–200,000 km) and inspect turbo coolant hoses for age.',
-            'Check clutch & dual-mass flywheel engagement under full 3rd-gear boost and verify unmodified ECU/exhaust if originality matters.',
+            'Listen at idle with the bonnet open for any high-pitched PCV oil-trap whistle from the crankcase ventilation housing.',
+            'Inspect front lower wishbone bushes, front brake discs, and driveshaft CV boots for wear under 220 HP.',
+            'Verify smooth 6-speed manual gear engagement without 2nd/3rd synchro notchiness and check for unmodified ECU/exhaust.',
             'Inspect rear trailing-arm bushes, Convers+ screen solder joints, and heated windscreen function.'
           ],
           de: [
-            'Im Leerlauf Ölpeilstab leicht ziehen — Pfeifen oder starker Unterdruck weist auf eine gerissene Membran der Kurbelgehäuseentlüftung (KGE/PCV) hin.',
-            'Zahnriemen- inkl. Wasserpumpenwechsel (alle 10 Jahre / 160–200 Tkm) und Alter der Kühlmittelschläuche prüfen.',
-            'Kupplung/ZMS unter Volllast im 3. Gang testen und auf unverbastelten Serienzustand achten.',
+            'Im Leerlauf bei geöffneter Haube auf ein Pfeifen der Kurbelgehäuseentlüftung (KGE/PCV) achten.',
+            'Vordere Querlenkerlager, Bremsscheiben und Antriebswellen-Manschetten auf Verschleiß bei 220 PS prüfen.',
+            'Sauberes Schalten des 6-Gang-Getriebes ohne Hakeln in Gang 2/3 testen und auf unverbastelten Serienzustand achten.',
             'Hintere Längslenkerbuchsen, Convers+-Display und Frontscheibenheizung kontrollieren.'
           ],
           ru: [
-            'На холостых приподнять щуп масла: свист или сильное разрежение говорят о порванной мембране маслоотделителя ВКГ (PCV).',
-            'Проверить замену ремня ГРМ с помпой (раз в 10 лет / 160–200 тыс. км) и состояние резиновых патрубков.',
-            'Проверить сцепление и маховик под полной тягой на 3-й передаче, а также отсутствие нештатного чип-тюнинга.',
+            'На холостых с открытым капотом послушать, нет ли свиста мембраны маслоотделителя ВКГ (PCV).',
+            'Проверить передние рычаги, тормозные диски и пыльники ШРУСов под нагрузкой 220 л.с.',
+            'Оценить чёткость 6-ступенчатой МКПП на 2-й и 3-й передачах и отсутствие нештатного чип-тюнинга.',
             'Осмотреть задние сайлентблоки, дисплей Convers+ и обогрев лобового стекла.'
           ]
         },
@@ -7387,19 +7392,19 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Demand documented proof of BOTH the upper timing belt AND the lower oil-bathed wet belt/chain cassette conversion.',
+            'Verify documented invoices for the lower oil-bathed wet-belt or chain cassette conversion.',
             'Listen carefully at idle with clutch pressed vs. released for heavy dual-mass flywheel knocking.',
             'Test cold-start cranking speed — iron filings from DMF wear frequently jam the starter motor.',
             'Inspect rear trailing-arm bushes, Convers+ display flicker, and heated front windscreen operation.'
           ],
           de: [
-            'Zwingend Rechnungen für den oberen Zahnriemen UND den unteren im Ölbad laufenden Zahnriemen (bzw. Ketten-Umbau) prüfen.',
+            'Rechnungen für den unteren im Ölbad laufenden Antrieb (bzw. Ketten-Umbau) zwingend prüfen.',
             'Im Leerlauf Kupplung treten und lösen — starkes Schlagen kündigt ein fälliges Zweimassenschwungrad an.',
             'Kaltstartverhalten testen: Abrieb des ZMS setzt dem Anlasser häufig zu.',
             'Hintere Längslenkerbuchsen, Convers+-Display und Frontscheibenheizung kontrollieren.'
           ],
           ru: [
-            'Обязательно проверить чеки на замену не только верхнего ремня ГРМ, но и нижнего ремня в масляной ванне (или перехода на цепь).',
+            'Обязательно проверить чеки на замену нижнего привода ТНВД в масляной ванне (или перехода на цепь).',
             'На холостых выжать и отпустить сцепление — стук указывает на износ двухмассового маховика.',
             'Проверить бодрость прокрутки стартера: стружка от маховика нередко выводит стартер из строя.',
             'Осмотреть задние сайлентблоки, экран Convers+ и обогрев лобового стекла.'
@@ -7463,20 +7468,20 @@ registerAutoDuelVehicle({
         extendedChecks: {
           en: [
             'Identify the automatic gearbox: 2.2 TDCi uses a tough Aisin 6-AT torque converter, whereas 2.0 TDCi autos (2010+) use PowerShift needing 60,000 km fluid proof.',
-            'Verify timing-belt + water-pump replacement (every 10 yrs / 180,000–200,000 km) and check DPF vaporizer/EGR operation.',
-            'Listen at idle for dual-mass flywheel chatter and inspect around 1.6 TDCi injector seats for black tar blow-by.',
+            'Verify DPF vaporizer / EGR operation and inspect front lower wishbone bushes over speed bumps.',
+            'Listen at idle for dual-mass flywheel chatter and check around 1.6 TDCi injector seats for tar blow-by.',
             'Check rear trailing-arm bushes, Convers+ instrument display flicker, and front/rear park sensor reliability.'
           ],
           de: [
             'Automatik genau unterscheiden: Der 2.2 TDCi nutzt die robuste Aisin-6-Stufen-Wandlerautomatik, der 2.0 TDCi (ab 2010) das PowerShift-DKG (60-Tkm-Ölwechsel nötig).',
-            'Zahnriemen- inkl. Wasserpumpenwechsel (10 Jahre / 180–200 Tkm) sowie einwandfreie DPF-/AGR-Funktion prüfen.',
-            'ZMS im Leerlauf abhören und beim 1.6 TDCi Injektorsitze auf schwarze Verkokung kontrollieren.',
+            'Einwandfreie DPF-/AGR-Funktion sowie vordere Querlenkerlager über Bodenwellen prüfen.',
+            'ZMS im Leerlauf abhören und beim 1.6 TDCi Injektorsitze auf Verkokung kontrollieren.',
             'Hintere Längslenkerbuchsen, Convers+-Tacho und Parksensoren durchchecken.'
           ],
           ru: [
             'Различать тип АКПП: на 2.2 TDCi стоит крепкий гидроавтомат Aisin, а на 2.0 TDCi (2010+) — робот PowerShift с заменой масла раз в 60 тыс. км.',
-            'Проверить замену ремня ГРМ с помпой (10 лет / 180–200 тыс. км), прожиг DPF и работу клапана EGR.',
-            'Послушать маховик на холостых, а на 1.6 TDCi осмотреть колодцы форсунок на предмет сажи.',
+            'Проверить прожиг DPF, работу клапана EGR и передние рычаги на неровностях.',
+            'Послушать маховик на холостых, а на 1.6 TDCi осмотреть колодцы форсунок на нагар.',
             'Проверить задние сайлентблоки, экран Convers+ и исправность датчиков парковки.'
           ]
         },

@@ -179,6 +179,11 @@ public static class JsInDepthValidator {
         var roster = ParseObj(top["roster"]);
         var engineObjs = ParseArrayItems(roster.ContainsKey("engines") ? roster["engines"] : "");
         var inDepth = ParseObj(top["inDepth"]);
+        if (!inDepth.ContainsKey("verdict")) {
+            errs.Add(cid + ": inDepth missing 'verdict' ({ en, de, ru })");
+        } else {
+            CheckLangs(ParseObj(inDepth["verdict"]), cid + ".inDepth.verdict", errs);
+        }
         var engineCosts = ParseObj(inDepth.ContainsKey("engineCosts") ? inDepth["engineCosts"] : "");
         var groups = ParseObj(inDepth.ContainsKey("groups") ? inDepth["groups"] : "");
 
@@ -595,6 +600,20 @@ public static class JsInDepthValidator {
                 if (gbItems.Count == 0) errs.Add(cid + "/" + eid + ": gearboxes[] is empty");
                 var gbIds = new HashSet<string>(StringComparer.Ordinal);
                 string defGid = ep.ContainsKey("defaultGearboxId") ? Unquote(ep["defaultGearboxId"]) : "";
+                var gbFuelList = new List<Tuple<string, double, double>>();
+                string epFuelRaw = "";
+                if (ep.ContainsKey("specOverrides")) {
+                    var epSo = ParseObj(ep["specOverrides"]);
+                    if (epSo.ContainsKey("realWorldFuel")) epFuelRaw = Unquote(epSo["realWorldFuel"]);
+                }
+                double epFuelScore = double.NaN;
+                if (ep.ContainsKey("subStats")) {
+                    var epSs = ParseObj(ep["subStats"]);
+                    if (epSs.ContainsKey("efficiencyFuel")) {
+                        var epEf = ParseObj(epSs["efficiencyFuel"]);
+                        if (epEf.ContainsKey("score")) double.TryParse(epEf["score"].Trim(), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out epFuelScore);
+                    }
+                }
                 foreach (string gi in gbItems) {
                     var go = ParseObj(gi);
                     string gid = go.ContainsKey("id") ? Unquote(go["id"]) : "";
@@ -602,6 +621,38 @@ public static class JsInDepthValidator {
                         errs.Add(cid + "/" + eid + ": gearbox '" + gid + "' not found in sharedGearboxes");
                     } else {
                         gbIds.Add(gid);
+                        string goFuelRaw = "";
+                        if (go.ContainsKey("specOverrides")) {
+                            var gsoTmp = ParseObj(go["specOverrides"]);
+                            if (gsoTmp.ContainsKey("realWorldFuel")) goFuelRaw = Unquote(gsoTmp["realWorldFuel"]);
+                        }
+                        double goFuelScore = double.NaN;
+                        if (go.ContainsKey("subStatDeltas")) {
+                            var gsdTmp = ParseObj(go["subStatDeltas"]);
+                            if (gsdTmp.ContainsKey("efficiencyFuel")) {
+                                var gefTmp = ParseObj(gsdTmp["efficiencyFuel"]);
+                                if (gefTmp.ContainsKey("score")) double.TryParse(gefTmp["score"].Trim(), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out goFuelScore);
+                            }
+                        }
+                        string effFuelRaw = !string.IsNullOrEmpty(goFuelRaw) ? goFuelRaw : epFuelRaw;
+                        double effFuelScore = !double.IsNaN(goFuelScore) ? goFuelScore : epFuelScore;
+                        if (!string.IsNullOrEmpty(effFuelRaw) && effFuelRaw.IndexOf("kg/", StringComparison.OrdinalIgnoreCase) < 0 && effFuelRaw.IndexOf("kWh", StringComparison.OrdinalIgnoreCase) < 0 && !effFuelRaw.StartsWith("@", StringComparison.Ordinal)) {
+                            var fm = Regex.Match(effFuelRaw, @"(\d+(?:\.\d+)?)\s*(?:[\u2013-]\s*(\d+(?:\.\d+)?))?\s*L/100\s*km", RegexOptions.IgnoreCase);
+                            if (fm.Success) {
+                                double f1 = double.Parse(fm.Groups[1].Value, System.Globalization.CultureInfo.InvariantCulture);
+                                double f2 = fm.Groups[2].Success ? double.Parse(fm.Groups[2].Value, System.Globalization.CultureInfo.InvariantCulture) : f1;
+                                double medL = (f1 + f2) / 2.0;
+                                if (!string.IsNullOrEmpty(goFuelRaw) && !double.IsNaN(goFuelScore)) {
+                                    double expectedScore = Math.Round(Math.Max(2.5, Math.Min(9.8, 13.6 - medL)), 1);
+                                    if (Math.Abs(goFuelScore - expectedScore) > 0.21) {
+                                        errs.Add(cid + "/" + eid + "/gearbox." + gid + ": efficiencyFuel.score " + goFuelScore.ToString(System.Globalization.CultureInfo.InvariantCulture) + " drifts >0.2 from formula " + expectedScore.ToString(System.Globalization.CultureInfo.InvariantCulture) + " (median " + medL.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + " L/100km)");
+                                    }
+                                }
+                                if (!double.IsNaN(effFuelScore)) {
+                                    gbFuelList.Add(Tuple.Create(gid, medL, effFuelScore));
+                                }
+                            }
+                        }
                         if (!string.IsNullOrEmpty(defGid) && gid != defGid) {
                             if (!go.ContainsKey("estUsedPrice") || string.IsNullOrEmpty(Unquote(go["estUsedPrice"]))) {
                                 errs.Add(cid + "/" + eid + "/gearbox." + gid + ": non-default gearbox missing estUsedPrice");
@@ -634,6 +685,14 @@ public static class JsInDepthValidator {
                 }
                 if (string.IsNullOrEmpty(defGid) || !gbIds.Contains(defGid)) {
                     errs.Add(cid + "/" + eid + ": defaultGearboxId '" + defGid + "' not found in gearboxes[]");
+                }
+                for (int giA = 0; giA < gbFuelList.Count; giA++) {
+                    for (int giB = 0; giB < gbFuelList.Count; giB++) {
+                        if (giA == giB) continue;
+                        if (gbFuelList[giA].Item2 > gbFuelList[giB].Item2 + 0.05 && gbFuelList[giA].Item3 > gbFuelList[giB].Item3 + 0.01) {
+                            errs.Add(cid + "/" + eid + ": gearbox '" + gbFuelList[giA].Item1 + "' (" + gbFuelList[giA].Item2.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + " L/100km, score " + gbFuelList[giA].Item3.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture) + ") has higher efficiencyFuel.score than lower-consumption '" + gbFuelList[giB].Item1 + "' (" + gbFuelList[giB].Item2.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + " L/100km, score " + gbFuelList[giB].Item3.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture) + ")");
+                        }
+                    }
                 }
                 if (ep.ContainsKey("specOverrides")) {
                     var soMap = ParseObj(ep["specOverrides"]);
@@ -1154,6 +1213,14 @@ try {
       }
       if ($txt -match "efficiencyFuel:[^\r\n]*'\d+(?:[.,]\d+)?\s+[Rr]eal'") {
         Add-Fail "$f has bare 'X.X Real' fuel badge without L/100km unit"
+      }
+      foreach ($mFuel in [regex]::Matches($txt, "realWorldFuel\s*:\s*'([^']+)'")) {
+        $fv = $mFuel.Groups[1].Value
+        if ($fv -notmatch '@fuelDynamic|CNG|kg/|kWh') {
+          if ($fv -notmatch '\d+(?:\.\d+)?[\u2013-]\d+(?:\.\d+)?\s*L/100\s*km') {
+            Add-Fail "$f has non-range liquid realWorldFuel '$fv' (expected 'X.X-Y.Y L/100km')"
+          }
+        }
       }
       if ($txt -match 'dossierBreakdowns:\s*\{\s*gearbox:') {
         Add-Fail "$f has flat dossierBreakdowns.gearbox (must wrap under transmissionDriveline)"

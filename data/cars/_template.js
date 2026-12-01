@@ -230,7 +230,7 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '11.2 s',
               topSpeed: '190 km/h',
-              realWorldFuel: '7.1 L/100km'
+              realWorldFuel: '6.7–7.5 L/100km'
             }
           }
         ],
@@ -270,8 +270,8 @@ registerAutoDuelVehicle({
           topSpeed: '195 km/h',
           peakTorque: '155 Nm @ 4,200 rpm',
           passingPunch: { en: 'Smooth · Needs Downshifts', de: 'Gleichmäßig · Braucht Drehzahl', ru: 'Ровная · Нужны обороты' },
-          realWorldFuel: '6.6 L/100km',
-          tankRange: '50 L (~750 km)',
+          realWorldFuel: '6.2–7.0 L/100km',
+          tankRange: '50 L (~760 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierLowMod',
           timingDrive: '@chain',
@@ -368,7 +368,7 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 5.5, badges: { en: ['Downshifts Needed'], de: ['Braucht Drehzahl'], ru: ['Любит обороты'] } },
           handlingAgility: { score: 6.7, badges: { en: ['Neutral Balance'], de: ['Neutral & Sicher'], ru: ['Надёжное шасси'] } },
           brakingPerformance: { score: 6.8, badges: { en: ['4× Discs · ~36m'], de: ['4× Scheiben · ~36m'], ru: ['4× диски · ~36м'] } },
-          efficiencyFuel: { score: 7.4, badges: { en: ['6.6 L/100 km Real'], de: ['6,6 L/100 km real'], ru: ['6,6 л/100 км'] } },
+          efficiencyFuel: { score: 7.4, badges: { en: ['6.2–7.0 L/100 km Real'], de: ['6.2–7.0 L/100 km real'], ru: ['6,2–7,0 л/100 км'] } },
           taxInsuranceNorm: { score: 7.5, badges: { en: ['Euro 6 · Moderate Class'], de: ['Euro 6 · Günstige Klasse'], ru: ['Euro 6 · Умеренный налог'] } },
           maintenanceRepairCosts: {
             score: 8.2,
@@ -415,6 +415,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.6-petrol',
     defaultGroupKey: 'petrol-na',
+    verdict: {
+      en: 'A balanced, **practical everyday compact** with straightforward mechanicals and **low running costs**. Its simple powertrain avoids turbo-related complexity while delivering predictable commuting manners. Cabin space and luggage capacity are **competitive for the class**, making daily errands effortless.\n\nOn the motorway, **road noise** and modest overtaking punch reflect its family-first tuning. Automatic variants require **smooth shift checks**, and winter-driven cars benefit from a quick underbody rust inspection. Choose a **well-maintained manual** with documented oil changes for trouble-free daily driving.',
+      de: 'Ein ausgewogener, **praktischer Kompaktwagen** mit überschaubarer Technik und **niedrigen Unterhaltskosten**. Der schlichte Antrieb verzichtet auf Turbo-Komplexität und überzeugt im Alltag mit berechenbarem Fahrverhalten. Raumangebot und Kofferraum liegen **auf Klassenniveau** und erleichtern jede Alltagsfahrt.\n\nAuf der Autobahn erinnern **Abrollgeräusche** und moderater Durchzug an die vernünftige Auslegung. Automatikversionen sollten **sauber schalten**, und bei Winterfahrzeugen lohnt ein kurzer Blick auf den Unterboden. Ein **gepflegter Handschalter** mit lückenlosem Serviceheft ist ein unkomplizierter Begleiter.',
+      ru: 'Сбалансированный и **практичный компакт** с понятной механикой и **невысоким содержанием**. Простой силовой агрегат избавлен от турбосложностей и обеспечивает предсказуемое поведение в городе. Запас места и багажник находятся **на достойном уровне** и удобны для ежедневных поездок.\n\nНа трассе **шум от дороги** и умеренная динамика напоминают о семейном характере модели. Автоматические версии требуют **проверки плавности переключений**, а машины из зимних регионов — осмотра днища. **Ухоженный экземпляр на механике** с регулярными заменами масла станет надёжным вариантом на каждый день.'
+    },
     engineCosts: {
       '1.6-petrol': { group: 'petrol-na', avgFuelL100: 6.6, fuelPrice: 1.72, tax: 110, ins: 560, service: 260 }
     },

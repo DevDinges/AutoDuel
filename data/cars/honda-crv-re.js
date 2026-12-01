@@ -2,7 +2,7 @@
 registerAutoDuelVehicle({
   roster: {
     id: 'honda-crv-re',
-    number: '03',
+    number: '06',
     carType: 'suv',
     gridOrder: 6,
     gridLabel: 'Honda CR-V',
@@ -1247,7 +1247,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€10,600',
-            specOverrides: { sprint0100: '12.2 s', topSpeed: '177 km/h', realWorldFuel: '9.0–9.8 L/100 km', towingBraked: '1,500 kg' },
+            specOverrides: { sprint0100: '12.2 s', topSpeed: '177 km/h', realWorldFuel: '9.0–9.8 L/100km', towingBraked: '1,500 kg' },
             subStatDeltas: {
               transmissionDriveline: {
                 score: 8.9,
@@ -1258,8 +1258,8 @@ registerAutoDuelVehicle({
                 badges: { en: ['0–100 km/h: 12.2 s (5-AT)', '177 km/h Top Speed'], de: ['0–100 km/h: 12,2 s (5-AT)', '177 km/h Spitze'], ru: ['0–100 км/ч: 12,2 с (5-АКПП)', 'Макс. 177 км/ч'] }
               },
               efficiencyFuel: {
-                score: 4.5,
-                badges: { en: ['9.0–9.8 L/100km (5-AT)', '5-Speed Torque Converter'], de: ['9,0–9,8 L/100km (5-AT)', '5-Stufen-Wandler'], ru: ['9,0–9,8 л/100 км (5-АКПП)', '5-ст. гидротрансформатор'] }
+                score: 4.2,
+                badges: { en: ['9.0–9.8 L/100km (5-AT)', '5-Speed Torque Converter'], de: ['9.0–9.8 L/100km (5-AT)', '5-Stufen-Wandler'], ru: ['9,0–9,8 л/100 км (5-АКПП)', '5-ст. гидротрансформатор'] }
               }
             }
           }
@@ -1269,7 +1269,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@manual6', clutchDmf: '@singleClutch',
           towingBraked: '1,600 kg', sprint0100: '10.2 s', topSpeed: '190 km/h', peakTorque: '192 Nm @ 4,200',
           passingPunch: { en: 'Needs Downshift', de: 'Braucht Drehzahl', ru: 'Нужны обороты' },
-          realWorldFuel: '8.2–9.0 L/100 km', tankRange: '58 L · ~680 km', euroNorm: 'Euro 4 / 5',
+          realWorldFuel: '8.2–9.0 L/100km', tankRange: '58 L · ~680 km', euroNorm: 'Euro 4 / 5',
           taxInsurance: '@tierMod', timingDrive: '@chain', serviceWear: '@tierLow'
         },
         dossierGroup: 'petrol-awd-mt',
@@ -1688,7 +1688,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 4.6,
+            score: 5.0,
             badges: {
               en: ['Thirsty (8.4 L/100km)', 'SUV Aero & AWD Drag'],
               de: ['Durstig (8,4 L/100km)', 'SUV-Luftwiderstand'],
@@ -1713,7 +1713,7 @@ registerAutoDuelVehicle({
                 { when: '150–210k km · 10–14 yrs', action: { en: 'A/C Compressor Magnetic Clutch & Rear Camber Arms', de: 'Klimakompressor-Kupplung & hintere Sturzstreben', ru: 'Муфта кондиционера и задние развальные рычаги' }, cost: '€280–520', risk: { en: 'Loss of A/C cooling & uneven inner rear tyre wear', de: 'Ausfall Klimaanlage & einseitiger Hinterreifen-Verschleiß', ru: 'Отказ кондиционера и неравномерный износ задних шин' }, damage: '€900–1,400' }
               ]
             },
-            score: 9.0,
+            score: 9.2,
             badges: {
               en: ['Simple Rear Diff Oil Changes', 'No Turbo / No DPF Bills'],
               de: ['Günstiger Hinterachs-Ölwechsel', 'Keine Turbo-/DPF-Kosten'],
@@ -1739,7 +1739,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@auto5', clutchDmf: '@torqueConv',
           towingBraked: '1,500 kg', sprint0100: '11.0 s', topSpeed: '190 km/h', peakTorque: '220 Nm @ 4,200',
           passingPunch: { en: 'Smooth · Relaxed', de: 'Souverän · Ruhig', ru: 'Ровная · Спокойная' },
-          realWorldFuel: '9.5–10.5 L/100 km', tankRange: '58 L · ~580 km', euroNorm: 'Euro 4 / 5',
+          realWorldFuel: '9.5–10.5 L/100km', tankRange: '58 L · ~580 km', euroNorm: 'Euro 4 / 5',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierLowMod'
         },
         dossierGroup: 'petrol-conv-auto',
@@ -2159,7 +2159,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 3.1,
+            score: 3.6,
             badges: {
               en: ['Thirsty (9.6 L/100km)', '2.4 NA + 5-AT Thirst'],
               de: ['Durstig (9,6 L/100km)', 'Durstig im Stadtverkehr'],
@@ -2209,7 +2209,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€9,800',
-            specOverrides: { sprint0100: '10.6 s', topSpeed: '187 km/h', realWorldFuel: '7.5–8.4 L/100 km', towingBraked: '1,500 kg' },
+            specOverrides: { sprint0100: '10.6 s', topSpeed: '187 km/h', realWorldFuel: '7.5–8.4 L/100km', towingBraked: '1,500 kg' },
             subStatDeltas: {
               transmissionDriveline: {
                 score: 8.5,
@@ -2220,8 +2220,8 @@ registerAutoDuelVehicle({
                 badges: { en: ['0–100 km/h: 10.6 s (5-AT)', '187 km/h Top Speed'], de: ['0–100 km/h: 10,6 s (5-AT)', '187 km/h Spitze'], ru: ['0–100 км/ч: 10,6 с (5-АКПП)', 'Макс. 187 км/ч'] }
               },
               efficiencyFuel: {
-                score: 6.3,
-                badges: { en: ['7.5–8.4 L/100km (5-AT)', 'Smooth Highway Cruiser'], de: ['7,5–8,4 L/100km (5-AT)', 'Ruhiger Autobahn-Gleiter'], ru: ['7,5–8,4 л/100 км (5-АКПП)', 'Комфортный трассовый крейсер'] }
+                score: 5.6,
+                badges: { en: ['7.5–8.4 L/100km (5-AT)', 'Smooth Highway Cruiser'], de: ['7.5–8.4 L/100km (5-AT)', 'Ruhiger Autobahn-Gleiter'], ru: ['7,5–8,4 л/100 км (5-АКПП)', 'Комфортный трассовый крейсер'] }
               }
             }
           }
@@ -2231,7 +2231,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '2,000 kg', sprint0100: '9.6 s', topSpeed: '190 km/h', peakTorque: '350 Nm @ 2,000',
           passingPunch: { en: 'Strong Towing Pull', de: 'Kräftiger Durchzug', ru: 'Мощная тяга' },
-          realWorldFuel: '6.6–7.4 L/100 km', tankRange: '58 L · ~830 km', euroNorm: 'Euro 5 (DPF)',
+          realWorldFuel: '6.6–7.4 L/100km', tankRange: '58 L · ~830 km', euroNorm: 'Euro 5 (DPF)',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierMod'
         },
         dossierGroup: 'diesel-awd-mt',
@@ -2650,11 +2650,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 6.2,
+            score: 6.6,
             badges: {
-              en: ['6.7 L/100km', '850+ km Tank Range'],
-              de: ['6,7 L/100km', '850+ km Reichweite'],
-              ru: ['6,7 л/100 км', 'Запас хода 850+ км']
+              en: ['6.6–7.4 L/100km', '850+ km Tank Range'],
+              de: ['6,6–7,4 L/100km', '850+ km Reichweite'],
+              ru: ['6,6–7,4 л/100 км', 'Запас хода 850+ км']
             }
           },
           taxInsuranceNorm: {
@@ -2676,7 +2676,7 @@ registerAutoDuelVehicle({
                 { when: '140–210k km · 9–14 yrs', action: { en: 'DPF Soot Cleaning / Exhaust Manifold Crack Check (i-CTDi)', de: 'DPF-Reinigung / Abgaskrümmer-Prüfung (i-CTDi)', ru: 'Чистка DPF / проверка выпускного коллектора' }, cost: '€400–750', risk: { en: 'Exhaust smell in cabin or limp-home DPF blockage', de: 'Abgasgeruch im Innenraum oder DPF-Notlauf', ru: 'Запах выхлопа в салоне или аварийный режим DPF' }, damage: '€1,500–2,400' }
               ]
             },
-            score: 6.5,
+            score: 8.1,
             badges: {
               en: ['Chain-Driven Block', 'High Clutch, DMF & DPF Costs'],
               de: ['Robuste Steuerkette', 'Teure ZMS-, Kupplungs- & DPF-Jobs'],
@@ -2702,7 +2702,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '2,000 kg', sprint0100: '10.3 s', topSpeed: '187 km/h', peakTorque: '340 Nm @ 2,000',
           passingPunch: { en: 'Strong Low-End', de: 'Starker Antritt', ru: 'Хорошая тяга с низов' },
-          realWorldFuel: '6.8–7.6 L/100 km', tankRange: '58 L · ~810 km', euroNorm: 'Euro 4 (DPF)',
+          realWorldFuel: '6.8–7.6 L/100km', tankRange: '58 L · ~810 km', euroNorm: 'Euro 4 (DPF)',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierMod'
         },
         dossierGroup: 'diesel-awd-mt',
@@ -3127,7 +3127,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 6.0,
+            score: 6.4,
             badges: {
               en: ['7.4 L/100km', '173 g/km CO2 (Euro 4)'],
               de: ['7,4 L/100km', '173 g/km CO2 (Euro 4)'],
@@ -3153,7 +3153,7 @@ registerAutoDuelVehicle({
                 { when: '140–210k km · 9–14 yrs', action: { en: 'DPF Soot Cleaning / Exhaust Manifold Crack Check (i-CTDi)', de: 'DPF-Reinigung / Abgaskrümmer-Prüfung (i-CTDi)', ru: 'Чистка DPF / проверка выпускного коллектора' }, cost: '€400–750', risk: { en: 'Exhaust smell in cabin or limp-home DPF blockage', de: 'Abgasgeruch im Innenraum oder DPF-Notlauf', ru: 'Запах выхлопа в салоне или аварийный режим DPF' }, damage: '€1,500–2,400' }
               ]
             },
-            score: 6.0,
+            score: 7.6,
             badges: {
               en: ['Proven Chain Block', 'Watch Manifold, Clutch & DMF'],
               de: ['Bewährte Steuerkette', 'Krümmer, Kupplung & ZMS teuer'],
@@ -3193,6 +3193,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '2.0-ivtec',
     defaultGroupKey: 'petrol-na',
+    verdict: {
+      en: 'The third-generation Honda CR-V (RE) hits a rare sweet spot among older compact SUVs with **car-like handling** and a generous **flat-floor cabin**. Its wide-opening doors, sliding rear bench, and tall boot make family loading effortless. Both the 2.0 i-VTEC petrol and the 2.2 i-CTDi / i-DTEC diesels enjoy a well-earned reputation for **mechanical longevity**.\n\nAge-related watchouts center on **rear subframe rust** in salted-winter regions and dual-pump **rear-differential fluid neglect** causing tight-turn groaning. The 2.0 petrol feels relaxed rather than quick and drinks noticeably around town, while older diesels demand DPF-friendly motorway usage. Find a rust-free 2.0 i-VTEC or 2.2 i-DTEC with stamped maintenance and you get one of the **most dependable family crossovers** under €12,000.',
+      de: 'Der Honda CR-V der dritten Generation (RE) trifft bei älteren Kompakt-SUVs einen seltenen Sweet Spot aus **PKW-nahem Fahrverhalten** und großzügigem **Innenraum mit ebenem Boden**. Große Türöffnungen, eine verschiebbare Rückbank und der hohe Kofferraum machen den Familienalltag angenehm einfach. Sowohl der 2.0 i-VTEC Sauger als auch die Diesel 2.2 i-CTDi und i-DTEC gelten als **mechanisch ausgesprochen langlebig**.\n\nAltersbedingt sollte man vor allem auf **Korrosion am Hinterachsträger** sowie auf rechtzeitige **Ölwechsel am Allrad-Differential** achten. Der 2.0-Benziner fährt sich eher gelassen als spritzig und verbraucht in der Stadt spürbar mehr, während die Diesel regelmäßige Langstrecken brauchen. Ein rostfreier CR-V mit belegter Wartung zählt zu den **verlässlichsten Familien-SUVs** seiner Preisklasse.',
+      ru: 'Honda CR-V третьего поколения (RE) — редкий пример возрастного кроссовера с **легковой управляемостью** и просторным **салоном с ровным полом**. Широкие дверные проёмы, сдвижной задний диван и вместительный багажник делают его очень удобным для семьи. И бензиновый 2.0 i-VTEC, и дизели 2.2 i-CTDi / i-DTEC заслуженно славятся **высоким ресурсом**.\n\nГлавные возрастные проверки — **коррозия заднего подрамника** в регионах с реагентами и своевременная **замена масла в редукторе**, чтобы не было гула в крутых поворотах. Бензиновый 2.0 не отличается взрывной динамикой и заметно расходует топливо в пробках, а дизелям нужны регулярные выезды на трассу. Живой негнилой экземпляр с подтверждённым обслуживанием — один из **самых надёжных семейных кроссоверов** до €12 000.'
+    },
     engineCosts: {
       '2.0-ivtec': { group: 'petrol-na',    avgFuelL100: 8.6,  fuelPrice: 1.75, tax: 184, ins: 680, service: 290 },
       '2.4-ivtec': { group: 'petrol-na',    avgFuelL100: 10.0, fuelPrice: 1.75, tax: 236, ins: 720, service: 310 },
@@ -3220,21 +3225,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Do tight slow-speed figure-eights in a car park — groaning or binding from the rear axle signals overdue Dual-Pump AWD fluid.',
+            'Test all four electric window regulators, central door-lock actuators, and tailgate release switch.',
             'Inspect rear wheel arch lips, tailgate bottom edge, and rear subframe mounts closely for salt-belt corrosion.',
-            'Verify valve-clearance adjustment records (~100,000 km) and check A/C compressor clutch engagement when warm.',
+            'Check front lower control-arm rear bushes and anti-roll bar drop links over speed bumps for clunking.',
             'On 5-speed automatics, confirm smooth upshifts and periodic Honda ATF-DW1 fluid changes every 60,000 km.'
           ],
           de: [
-            'Enge Kreise bei Schritttempo fahren — Brummen oder Verspannen von hinten deutet auf überfälliges Dual-Pump-AWD-Öl hin.',
+            'Alle vier elektrischen Fensterheber, Zentralverriegelungs-Stellmotoren und Heckklappentaster durchtesten.',
             'Hintere Radlaufkanten, Heckklappen-Unterkante und Hinterachsträger gründlich auf Winter-Rost untersuchen.',
-            'Ventilspiel-Einstellung (~100.000 km) im Serviceheft prüfen und sauberes Einkuppeln der Klimaanlage im Warmzustand testen.',
+            'Vordere Querlenkerlager und Koppelstangen über Bodenwellen auf Poltern prüfen.',
             'Bei der 5-Stufen-Automatik weiche Schaltvorgänge und regelmäßige ATF-Wechsel alle 60.000 km verifizieren.'
           ],
           ru: [
-            'Сделать пару тугих кругов на парковке — гул или вибрация сзади говорят о просроченном масле в заднем редукторе Dual-Pump.',
+            'Проверить все четыре стеклоподъёмника, актуаторы центрального замка и кнопку открытия пятой двери.',
             'Тщательно осмотреть кромки задних арок, низ пятой двери и задний подрамник на наличие ржавчины.',
-            'Уточнить историю регулировки клапанов (~100 тыс. км) и проверить включение муфты кондиционера на горячую.',
+            'Проверить задние сайлентблоки передних рычагов и стойки стабилизатора на неровностях без стуков.',
             'На 5-ст. АКПП убедиться в мягких переключениях и замене оригинальной жидкости ATF каждые 60 тыс. км.'
           ]
         },
@@ -3296,19 +3301,19 @@ registerAutoDuelVehicle({
         extendedChecks: {
           en: [
             'Check DPF differential pressure history and inspect engine oil dipstick for rising level (fuel dilution from aborted regens).',
-            'Listen at idle with clutch half-depressed for dual-mass flywheel knock, or verify 5-speed automatic ATF history.',
+            'Check front strut top mounts and anti-roll bar bushes over speed bumps, plus A/C compressor clutch engagement.',
             'Test Dual-Pump rear AWD engagement on tight low-speed turns for chatter or whining.',
             'Inspect rear subframe, brake lines, and wheel-arch seams for corrosion.'
           ],
           de: [
             'DPF-Differenzdruck prüfen und Ölmessstab auf Ölvermehrung durch abgebrochene Regenerationen kontrollieren.',
-            'Im Leerlauf bei halb getretener Kupplung auf ZMS-Klappern achten bzw. bei der 5-AT den ATF-Wechsel prüfen.',
+            'Vordere Domlager und Stabilisatorlager über Bodenwellen abhören sowie Klimakompressor-Kupplung testen.',
             'Dual-Pump-Allradantrieb bei langsamer enger Kurvenfahrt auf Verspannen oder Lagergeräusche testen.',
             'Hinterachsträger, Bremsleitungen und Radlaufkanten genau auf Rost untersuchen.'
           ],
           ru: [
             'Проверить показания датчика DPF и уровень масла на щупе (разжижение соляркой при частых прерванных прожигах).',
-            'На МКПП послушать двухмассовый маховик при выжиме сцепления; на 5-ст. АКПП проверить историю замены ATF.',
+            'Проверить передние опоры стоек и втулки стабилизатора на неровностях, а также включение кондиционера.',
             'Проверить работу заднего привода Dual-Pump в тугом повороте на отсутствие гула и рывков.',
             'Осмотреть задний подрамник, тормозные магистрали и арки на предмет коррозии.'
           ]
@@ -3370,20 +3375,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Sniff for exhaust fumes inside the cabin at idle — early cast-iron exhaust manifolds commonly crack (updated steel manifold fix).',
-            'Check Bosch injector leak-off smoothness and verify timing chain quietness on cold startup.',
+            'Test A/C compressor clutch engagement when warm and check all four electric door-lock actuators.',
+            'Inspect front lower wishbone bushes and steering rack boots for play or splitting.',
             'Test clutch bite and dual-mass flywheel rattle, plus rear AWD fluid smoothness on full-lock turns.',
             'Inspect rear subframe, sills, and brake pipes thoroughly on 2007–2009 salt-belt examples.'
           ],
           de: [
-            'Im Leerlauf im Innenraum auf Abgasgeruch achten — der frühe Guss-Abgaskrümmer reißt häufig (Update auf Stahlkrümmer prüfen).',
-            'Injektor-Rücklauf und Kaltstart-Kettengeräusche prüfen sowie gleichmäßigen Leerlauf kontrollieren.',
+            'Klimakompressor-Kupplung im warmen Zustand sowie alle vier Türschloss-Stellmotoren testen.',
+            'Vordere Querlenkerlager und Lenkmanschetten auf Spiel oder Risse kontrollieren.',
             'Kupplung/ZMS-Klappern und Dual-Pump-Allrad bei engem Lenkeinschlag genau testen.',
             'Hinterachsträger, Schweller und Bremsleitungen bei 2007–2009er Fahrzeugen intensiv auf Rost prüfen.'
           ],
           ru: [
-            'Проверить отсутствие запаха выхлопа в салоне на холостых — ранний чугунный коллектор часто трескается.',
-            'Оценить ровность работы форсунок Bosch и тишину цепи ГРМ при холодном запуске.',
+            'Проверить включение муфты кондиционера на горячую и работу всех четырёх замков дверей.',
+            'Осмотреть сайлентблоки передних рычагов и пыльники рулевой рейки на люфт и трещины.',
             'Проверить сцепление, двухмассовый маховик и отсутствие хруста/гула заднего редуктора в повороте.',
             'Тщательно осмотреть задний подрамник, пороги и тормозные трубки на машинах 2007–2009 гг.'
           ]

@@ -1876,7 +1876,7 @@ registerAutoDuelVehicle({
             specOverrides: { sprint0100: '10.8 s', topSpeed: '197 km/h', realWorldFuel: '3.6 kg CNG / 5.4 L' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 9,
+                score: 9.6,
                 badges: {
                   en: ['3.6 kg CNG / 5.4 L (DSG)', 'Dual-Clutch Shift Calibration'],
                   de: ['3,6 kg CNG / 5,4 L (DSG)', 'Doppelkupplungs-Abstimmung'],
@@ -2075,7 +2075,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.4,
+            score: 9.6,
             badges: {
               en: ['3.5 kg CNG / 5.2 L/100km', 'Low Running Costs'],
               de: ['3,5 kg Erdgas / 5,2 L/100km', 'Günstig im Alltag'],
@@ -2126,14 +2126,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€11,200',
-            specOverrides: { sprint0100: '9.9 s', topSpeed: '206 km/h', realWorldFuel: '5.8 L/100km' },
+            specOverrides: { sprint0100: '9.9 s', topSpeed: '206 km/h', realWorldFuel: '5.4–6.2 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 8.1,
+                score: 7.8,
                 badges: {
-                  en: ['5.8 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['5,8 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['5,8 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.4–6.2 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,4–6,2 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,4–6,2 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -2209,7 +2209,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,300 kg',
           sprint0100: '9.9 s',
           topSpeed: '206 km/h',
-          realWorldFuel: '5.6 L/100km',
+          realWorldFuel: '5.2–6.0 L/100km',
           tankRange: '50 L (~890 km)',
           euroNorm: 'Euro 6 (Petrol)',
           taxInsurance: '@tierVeryLow',
@@ -2324,11 +2324,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.2,
+            score: 8.0,
             badges: {
-              en: ['5.6 L/100km', 'Low Running Costs'],
-              de: ['5.6 L/100km', 'Günstig im Alltag'],
-              ru: ['5.6 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.2–6.0 L/100km', 'Low Running Costs'],
+              de: ['5,2–6,0 L/100km', 'Günstig im Alltag'],
+              ru: ['5,2–6,0 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -2376,7 +2376,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€9,500',
-            specOverrides: { sprint0100: '10.5 s', topSpeed: '193 km/h', realWorldFuel: '6.1 L/100km' },
+            specOverrides: { sprint0100: '10.5 s', topSpeed: '193 km/h', realWorldFuel: '5.7–6.5 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.5,
@@ -2387,11 +2387,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.7,
+                score: 7.5,
                 badges: {
-                  en: ['6.1 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['6,1 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['6,1 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.7–6.5 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,7–6,5 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,7–6,5 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -2467,8 +2467,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,300 kg',
           sprint0100: '10.3 s',
           topSpeed: '193 km/h',
-          realWorldFuel: '5.9 L/100km',
-          tankRange: '50 L (~845 km)',
+          realWorldFuel: '5.5–6.3 L/100km',
+          tankRange: '50 L (~850 km)',
           euroNorm: 'Euro 5/6 (Petrol)',
           taxInsurance: '@tierLow',
           serviceWear: '@tierLow'
@@ -2582,11 +2582,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.2,
+            score: 7.7,
             badges: {
-              en: ['5.9 L/100km', 'Low Running Costs'],
-              de: ['5.9 L/100km', 'Günstig im Alltag'],
-              ru: ['5.9 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.5–6.3 L/100km', 'Low Running Costs'],
+              de: ['5,5–6,3 L/100km', 'Günstig im Alltag'],
+              ru: ['5,5–6,3 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -2634,7 +2634,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€10,400',
-            specOverrides: { sprint0100: '10.1 s', topSpeed: '198 km/h', realWorldFuel: '6.0 L/100km' },
+            specOverrides: { sprint0100: '10.1 s', topSpeed: '198 km/h', realWorldFuel: '5.6–6.4 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.7,
@@ -2645,11 +2645,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.8,
+                score: 7.6,
                 badges: {
-                  en: ['6.0 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['6,0 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['6,0 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.6–6.4 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,6–6,4 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,6–6,4 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -2725,7 +2725,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,300 kg',
           sprint0100: '9.9 s',
           topSpeed: '198 km/h',
-          realWorldFuel: '5.8 L/100km',
+          realWorldFuel: '5.4–6.2 L/100km',
           tankRange: '50 L (~860 km)',
           euroNorm: 'Euro 6 (Petrol)',
           taxInsurance: '@tierLow',
@@ -2840,11 +2840,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.2,
+            score: 7.8,
             badges: {
-              en: ['5.8 L/100km', 'Low Running Costs'],
-              de: ['5.8 L/100km', 'Günstig im Alltag'],
-              ru: ['5.8 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.4–6.2 L/100km', 'Low Running Costs'],
+              de: ['5,4–6,2 L/100km', 'Günstig im Alltag'],
+              ru: ['5,4–6,2 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -2892,14 +2892,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€11,400',
-            specOverrides: { sprint0100: '9.3 s', topSpeed: '206 km/h', realWorldFuel: '6.2 L/100km' },
+            specOverrides: { sprint0100: '9.3 s', topSpeed: '206 km/h', realWorldFuel: '5.8–6.6 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.5,
+                score: 7.4,
                 badges: {
-                  en: ['6.2 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['6,2 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['6,2 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.8–6.6 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,8–6,6 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,8–6,6 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -2975,7 +2975,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,400 kg',
           sprint0100: '9.3 s',
           topSpeed: '206 km/h',
-          realWorldFuel: '6.0 L/100km',
+          realWorldFuel: '5.6–6.4 L/100km',
           tankRange: '50 L (~830 km)',
           euroNorm: 'Euro 5/6 (Petrol)',
           taxInsurance: '@tierLowMod',
@@ -3090,11 +3090,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.2,
+            score: 7.6,
             badges: {
-              en: ['6.0 L/100km', 'Low Running Costs'],
-              de: ['6.0 L/100km', 'Günstig im Alltag'],
-              ru: ['6.0 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.6–6.4 L/100km', 'Low Running Costs'],
+              de: ['5,6–6,4 L/100km', 'Günstig im Alltag'],
+              ru: ['5,6–6,4 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -3142,14 +3142,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€10,900',
-            specOverrides: { sprint0100: '8.4 s', topSpeed: '213 km/h', realWorldFuel: '6.3 L/100km' },
+            specOverrides: { sprint0100: '8.4 s', topSpeed: '213 km/h', realWorldFuel: '5.9–6.7 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.4,
+                score: 7.3,
                 badges: {
-                  en: ['6.3 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['6,3 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['6,3 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.9–6.7 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,9–6,7 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,9–6,7 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -3225,7 +3225,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '8.4 s',
           topSpeed: '213 km/h',
-          realWorldFuel: '6.1 L/100km',
+          realWorldFuel: '5.7–6.5 L/100km',
           tankRange: '50 L (~820 km)',
           euroNorm: 'Euro 5/6 (Petrol)',
           taxInsurance: '@tierLowMod',
@@ -3340,11 +3340,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.8,
+            score: 7.5,
             badges: {
-              en: ['6.1 L/100km', 'Low Running Costs'],
-              de: ['6.1 L/100km', 'Günstig im Alltag'],
-              ru: ['6.1 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.7–6.5 L/100km', 'Low Running Costs'],
+              de: ['5,7–6,5 L/100km', 'Günstig im Alltag'],
+              ru: ['5,7–6,5 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -3392,14 +3392,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€12,700',
-            specOverrides: { sprint0100: '8.2 s', topSpeed: '220 km/h', realWorldFuel: '6.1 L/100km' },
+            specOverrides: { sprint0100: '8.2 s', topSpeed: '220 km/h', realWorldFuel: '5.7–6.5 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.7,
+                score: 7.5,
                 badges: {
-                  en: ['6.1 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['6,1 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['6,1 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.7–6.5 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,7–6,5 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,7–6,5 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -3475,8 +3475,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '8.2 s',
           topSpeed: '220 km/h',
-          realWorldFuel: '5.9 L/100km',
-          tankRange: '50 L (~845 km)',
+          realWorldFuel: '5.5–6.3 L/100km',
+          tankRange: '50 L (~850 km)',
           euroNorm: 'Euro 6 (Petrol)',
           taxInsurance: '@tierLowMod',
           serviceWear: '@tierLowMod'
@@ -3590,11 +3590,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.8,
+            score: 7.7,
             badges: {
-              en: ['5.9 L/100km', 'Low Running Costs'],
-              de: ['5.9 L/100km', 'Günstig im Alltag'],
-              ru: ['5.9 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.5–6.3 L/100km', 'Low Running Costs'],
+              de: ['5,5–6,3 L/100km', 'Günstig im Alltag'],
+              ru: ['5,5–6,3 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -3642,14 +3642,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€14,600',
-            specOverrides: { sprint0100: '8.2 s', topSpeed: '220 km/h', realWorldFuel: '6.0 L/100km' },
+            specOverrides: { sprint0100: '8.2 s', topSpeed: '220 km/h', realWorldFuel: '5.6–6.4 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.8,
+                score: 7.6,
                 badges: {
-                  en: ['6.0 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['6,0 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['6,0 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.6–6.4 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,6–6,4 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,6–6,4 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -3725,7 +3725,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '8.2 s',
           topSpeed: '220 km/h',
-          realWorldFuel: '5.8 L/100km',
+          realWorldFuel: '5.4–6.2 L/100km',
           tankRange: '50 L (~860 km)',
           euroNorm: 'Euro 6d-TEMP (Petrol)',
           taxInsurance: '@tierLowMod',
@@ -3842,9 +3842,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.8,
             badges: {
-              en: ['5.8 L/100km', 'Low Running Costs'],
-              de: ['5.8 L/100km', 'Günstig im Alltag'],
-              ru: ['5.8 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.4–6.2 L/100km', 'Low Running Costs'],
+              de: ['5,4–6,2 L/100km', 'Günstig im Alltag'],
+              ru: ['5,4–6,2 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -4335,7 +4335,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€13,400',
-            specOverrides: { sprint0100: '6.8 s', topSpeed: '232 km/h', realWorldFuel: '7.4 L/100km' },
+            specOverrides: { sprint0100: '6.8 s', topSpeed: '232 km/h', realWorldFuel: '7.0–7.8 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 8.6,
@@ -4346,11 +4346,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.3,
+                score: 6.2,
                 badges: {
-                  en: ['7.4 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['7,4 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['7,4 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['7.0–7.8 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['7,0–7,8 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['7,0–7,8 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -4425,7 +4425,7 @@ registerAutoDuelVehicle({
           gearbox: '@manual6', clutchDmf: '@dsg6Wet', towingBraked: '1,600 kg',
           sprint0100: '7.2 s', topSpeed: '232 km/h', peakTorque: '250 Nm @ 1,250 rpm',
           passingPunch: { en: 'Rapid 7.2 s Warm-Hatch', de: 'Flotter 7,2-s-Antritt', ru: 'Бодрые 7,2 с до 100' },
-          realWorldFuel: '7.1 L/100km', tankRange: '50 L (~705 km)', euroNorm: 'Euro 6 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '6.7–7.5 L/100km', tankRange: '50 L (~705 km)', euroNorm: 'Euro 6 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -4759,11 +4759,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.1,
+            score: 6.5,
             badges: {
-              en: ['7.1 L/100km', 'Low Running Costs'],
-              de: ['7.1 L/100km', 'Günstig im Alltag'],
-              ru: ['7.1 л/100 км', 'Низкие затраты на топливо']
+              en: ['6.7–7.5 L/100km', 'Low Running Costs'],
+              de: ['6,7–7,5 L/100km', 'Günstig im Alltag'],
+              ru: ['6,7–7,5 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -4810,7 +4810,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq381-7-wet',
             estUsedPrice: '€16,800',
-            specOverrides: { sprint0100: '6.4 s', topSpeed: '244 km/h', realWorldFuel: '7.5 L/100km' },
+            specOverrides: { sprint0100: '6.4 s', topSpeed: '244 km/h', realWorldFuel: '7.1–7.9 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 9,
@@ -4821,11 +4821,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.2,
+                score: 6.1,
                 badges: {
-                  en: ['7.5 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['7,5 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['7,5 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['7.1–7.9 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['7,1–7,9 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['7,1–7,9 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -4900,7 +4900,7 @@ registerAutoDuelVehicle({
           gearbox: '@manual6', clutchDmf: '@dsg7Wet', towingBraked: '1,600 kg',
           sprint0100: '6.7 s', topSpeed: '244 km/h', peakTorque: '320 Nm @ 1,500 rpm',
           passingPunch: { en: 'Effortless 320 Nm Express', de: 'Souveräner 320-Nm-Express', ru: 'Мощный 320-Н·м экспресс' },
-          realWorldFuel: '7.3 L/100km', tankRange: '50 L (~685 km)', euroNorm: 'Euro 6 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '6.9–7.7 L/100km', tankRange: '50 L (~685 km)', euroNorm: 'Euro 6 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -5234,11 +5234,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.1,
+            score: 6.3,
             badges: {
-              en: ['7.3 L/100km', 'Low Running Costs'],
-              de: ['7.3 L/100km', 'Günstig im Alltag'],
-              ru: ['7.3 л/100 км', 'Низкие затраты на топливо']
+              en: ['6.9–7.7 L/100km', 'Low Running Costs'],
+              de: ['6,9–7,7 L/100km', 'Günstig im Alltag'],
+              ru: ['6,9–7,7 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -5286,7 +5286,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€9,900',
-            specOverrides: { sprint0100: '10.9 s', topSpeed: '195 km/h', realWorldFuel: '4.8 L/100km' },
+            specOverrides: { sprint0100: '10.9 s', topSpeed: '195 km/h', realWorldFuel: '4.5–5.1 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.2,
@@ -5299,9 +5299,9 @@ registerAutoDuelVehicle({
               efficiencyFuel: {
                 score: 8.8,
                 badges: {
-                  en: ['4.8 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['4,8 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['4,8 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['4.5–5.1 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['4,5–5,1 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['4,5–5,1 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -5377,7 +5377,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '10.7 s',
           topSpeed: '195 km/h',
-          realWorldFuel: '4.5 L/100km',
+          realWorldFuel: '4.2–4.8 L/100km',
           tankRange: '50 L (~1,110 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierLow',
@@ -5492,7 +5492,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 9.0,
+            score: 9.1,
             badges: {
               en: ['Efficient (4.5 L/100km)', '1,000+ km Tank Range'],
               de: ['Efficient (4.5 L/100km)', 'Über 1.000 km Reichweite'],
@@ -5544,7 +5544,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€11,200',
-            specOverrides: { sprint0100: '10.7 s', topSpeed: '200 km/h', realWorldFuel: '4.7 L/100km' },
+            specOverrides: { sprint0100: '10.7 s', topSpeed: '200 km/h', realWorldFuel: '4.4–5.0 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.3,
@@ -5557,9 +5557,9 @@ registerAutoDuelVehicle({
               efficiencyFuel: {
                 score: 8.9,
                 badges: {
-                  en: ['4.7 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['4,7 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['4,7 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['4.4–5.0 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['4,4–5,0 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['4,4–5,0 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -5635,8 +5635,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '10.5 s',
           topSpeed: '200 km/h',
-          realWorldFuel: '4.4 L/100km',
-          tankRange: '50 L (~1,135 km)',
+          realWorldFuel: '4.1–4.7 L/100km',
+          tankRange: '50 L (~1,140 km)',
           euroNorm: 'Euro 6 (Diesel)',
           taxInsurance: '@tierLow',
           serviceWear: '@tierLowMod'
@@ -5750,7 +5750,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 9.0,
+            score: 9.2,
             badges: {
               en: ['Efficient (4.4 L/100km)', '1,000+ km Tank Range'],
               de: ['Efficient (4.4 L/100km)', 'Über 1.000 km Reichweite'],
@@ -5802,7 +5802,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€13,000',
-            specOverrides: { sprint0100: '10.4 s', topSpeed: '202 km/h', realWorldFuel: '4.8 L/100km' },
+            specOverrides: { sprint0100: '10.4 s', topSpeed: '202 km/h', realWorldFuel: '4.5–5.1 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.5,
@@ -5815,9 +5815,9 @@ registerAutoDuelVehicle({
               efficiencyFuel: {
                 score: 8.8,
                 badges: {
-                  en: ['4.8 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['4,8 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['4,8 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['4.5–5.1 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['4,5–5,1 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['4,5–5,1 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -5893,7 +5893,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '10.2 s',
           topSpeed: '202 km/h',
-          realWorldFuel: '4.5 L/100km',
+          realWorldFuel: '4.2–4.8 L/100km',
           tankRange: '50 L (~1,110 km)',
           euroNorm: 'Euro 6 (Diesel)',
           taxInsurance: '@tierLow',
@@ -6008,7 +6008,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 9.0,
+            score: 9.1,
             badges: {
               en: ['Efficient (4.5 L/100km)', '1,000+ km Tank Range'],
               de: ['Efficient (4.5 L/100km)', 'Über 1.000 km Reichweite'],
@@ -6060,7 +6060,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€13,000',
-            specOverrides: { sprint0100: '8.3 s', topSpeed: '216 km/h', realWorldFuel: '5.2 L/100km' },
+            specOverrides: { sprint0100: '8.3 s', topSpeed: '216 km/h', realWorldFuel: '4.8–5.6 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 7.2,
@@ -6071,11 +6071,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8,
+                score: 8.4,
                 badges: {
-                  en: ['5.2 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['5,2 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['5,2 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['4.8–5.6 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['4,8–5,6 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['4,8–5,6 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -6151,7 +6151,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,600 kg',
           sprint0100: '8.6 s',
           topSpeed: '218 km/h',
-          realWorldFuel: '4.9 L/100km',
+          realWorldFuel: '4.6–5.2 L/100km',
           tankRange: '50 L (~1,020 km)',
           euroNorm: 'Euro 6 (Diesel)',
           taxInsurance: '@tierMod',
@@ -6266,7 +6266,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.6,
+            score: 8.7,
             badges: {
               en: ['Efficient (4.9 L/100km)', '1,000+ km Tank Range'],
               de: ['Efficient (4.9 L/100km)', 'Über 1.000 km Reichweite'],
@@ -6317,7 +6317,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€14,900',
-            specOverrides: { sprint0100: '6.9 s', topSpeed: '230 km/h', realWorldFuel: '5.8 L/100km' },
+            specOverrides: { sprint0100: '6.9 s', topSpeed: '230 km/h', realWorldFuel: '5.4–6.2 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 8.5,
@@ -6328,11 +6328,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.5,
+                score: 7.8,
                 badges: {
-                  en: ['5.8 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['5,8 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['5,8 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.4–6.2 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,4–6,2 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,4–6,2 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -6407,7 +6407,7 @@ registerAutoDuelVehicle({
           gearbox: '@manual6', clutchDmf: '@clutchDmf', towingBraked: '1,800 kg',
           sprint0100: '7.3 s', topSpeed: '234 km/h', peakTorque: '380 Nm @ 1,750 rpm',
           passingPunch: { en: 'Rapid 380 Nm Diesel GTD', de: 'Kräftige 380 Nm (GTD-Niveau)', ru: 'Мощный 380-Н·м дизель' },
-          realWorldFuel: '5.4 L/100km', tankRange: '50 L (~925 km)', euroNorm: 'Euro 6 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierMod'
+          realWorldFuel: '5.0–5.8 L/100km', tankRange: '50 L (~925 km)', euroNorm: 'Euro 6 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -6741,7 +6741,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.1,
+            score: 8.2,
             badges: {
               en: ['Efficient (5.4 L/100km)', '1,000+ km Tank Range'],
               de: ['Efficient (5.4 L/100km)', 'Über 1.000 km Reichweite'],
@@ -6792,14 +6792,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€14,800',
-            specOverrides: { sprint0100: '9.9 s', topSpeed: '206 km/h', realWorldFuel: '5.9 L/100km' },
+            specOverrides: { sprint0100: '9.9 s', topSpeed: '206 km/h', realWorldFuel: '5.5–6.3 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 8,
+                score: 7.7,
                 badges: {
-                  en: ['5.9 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['5,9 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['5,9 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.5–6.3 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,5–6,3 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,5–6,3 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -6874,7 +6874,7 @@ registerAutoDuelVehicle({
           gearbox: '@manual6', clutchDmf: '@singleClutch', towingBraked: '1,300 kg',
           sprint0100: '9.9 s', topSpeed: '206 km/h', peakTorque: '200 Nm @ 2,000 rpm',
           passingPunch: { en: 'Perky Clean Euro-6d Turbo', de: 'Spritziger Euro-6d-Turbo', ru: 'Живой чистый Euro-6d турбо' },
-          realWorldFuel: '5.7 L/100km', tankRange: '50 L (~875 km)', euroNorm: 'Euro 6d-TEMP (OPF)', taxInsurance: '@tierVeryLow', serviceWear: '@tierLow'
+          realWorldFuel: '5.3–6.1 L/100km', tankRange: '50 L (~875 km)', euroNorm: 'Euro 6d-TEMP (OPF)', taxInsurance: '@tierVeryLow', serviceWear: '@tierLow'
         },
         subStats: {
           powertrainDurability: {
@@ -7208,11 +7208,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.2,
+            score: 7.9,
             badges: {
-              en: ['5.7 L/100km', 'Low Running Costs'],
-              de: ['5.7 L/100km', 'Günstig im Alltag'],
-              ru: ['5.7 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.3–6.1 L/100km', 'Low Running Costs'],
+              de: ['5,3–6,1 L/100km', 'Günstig im Alltag'],
+              ru: ['5,3–6,1 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -7263,7 +7263,7 @@ registerAutoDuelVehicle({
             specOverrides: { sprint0100: '9.4 s', topSpeed: '211 km/h', realWorldFuel: '3.6 kg CNG / 5.4 L' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 9,
+                score: 9.6,
                 badges: {
                   en: ['3.6 kg CNG / 5.4 L (DSG)', 'Dual-Clutch Shift Calibration'],
                   de: ['3,6 kg CNG / 5,4 L (DSG)', 'Doppelkupplungs-Abstimmung'],
@@ -7462,7 +7462,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.4,
+            score: 9.6,
             badges: {
               en: ['3.5 kg CNG / 5.2 L/100km', 'Low Running Costs'],
               de: ['3,5 kg Erdgas / 5,2 L/100km', 'Günstig im Alltag'],
@@ -7513,14 +7513,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€16,900',
-            specOverrides: { sprint0100: '8.2 s', topSpeed: '220 km/h', realWorldFuel: '6.1 L/100km' },
+            specOverrides: { sprint0100: '8.2 s', topSpeed: '220 km/h', realWorldFuel: '5.7–6.5 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.7,
+                score: 7.5,
                 badges: {
-                  en: ['6.1 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['6,1 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['6,1 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['5.7–6.5 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['5,7–6,5 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['5,7–6,5 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -7596,8 +7596,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '8.2 s',
           topSpeed: '220 km/h',
-          realWorldFuel: '5.9 L/100km',
-          tankRange: '50 L (~845 km)',
+          realWorldFuel: '5.5–6.3 L/100km',
+          tankRange: '50 L (~850 km)',
           euroNorm: 'Euro 6d-TEMP (OPF)',
           taxInsurance: '@tierLowMod',
           serviceWear: '@tierLowMod'
@@ -7711,11 +7711,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.8,
+            score: 7.7,
             badges: {
-              en: ['5.9 L/100km', 'Low Running Costs'],
-              de: ['5.9 L/100km', 'Günstig im Alltag'],
-              ru: ['5.9 л/100 км', 'Низкие затраты на топливо']
+              en: ['5.5–6.3 L/100km', 'Low Running Costs'],
+              de: ['5,5–6,3 L/100km', 'Günstig im Alltag'],
+              ru: ['5,5–6,3 л/100 км', 'Низкие затраты на топливо']
             }
           },
           taxInsuranceNorm: {
@@ -7828,7 +7828,7 @@ registerAutoDuelVehicle({
           gearbox: '@manual6', clutchDmf: '@dsg7Wet', towingBraked: '1,600 kg',
           sprint0100: '6.8 s', topSpeed: '242 km/h', peakTorque: '320 Nm @ 1,500 rpm',
           passingPunch: { en: 'Swift 320 Nm + Wet 7-DSG', de: 'Starke 320 Nm + Nasses 7-DSG', ru: 'Мощные 320 Н·м + мокрый 7-DSG' },
-          realWorldFuel: '7.4 L/100km', tankRange: '50 L (~675 km)', euroNorm: 'Euro 6d-TEMP (OPF)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '7.0–7.8 L/100km', tankRange: '50 L (~675 km)', euroNorm: 'Euro 6d-TEMP (OPF)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -8657,7 +8657,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€15,000',
-            specOverrides: { sprint0100: '10.6 s', topSpeed: '202 km/h', realWorldFuel: '4.9 L/100km' },
+            specOverrides: { sprint0100: '10.6 s', topSpeed: '202 km/h', realWorldFuel: '4.6–5.2 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.4,
@@ -8668,11 +8668,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8.6,
+                score: 8.7,
                 badges: {
-                  en: ['4.9 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['4,9 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['4,9 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['4.6–5.2 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['4,6–5,2 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['4,6–5,2 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -8747,7 +8747,7 @@ registerAutoDuelVehicle({
           gearbox: '@manual6', clutchDmf: '@clutchDmf', towingBraked: '1,500 kg',
           sprint0100: '10.4 s', topSpeed: '202 km/h', peakTorque: '250 Nm @ 1,500 rpm',
           passingPunch: { en: 'Clean 1,085 km Euro-6d TDI', de: 'Sauberer 1.085-km-Pendler', ru: 'Чистый и экономичный TDI' },
-          realWorldFuel: '4.6 L/100km', tankRange: '50 L (~1,085 km)', euroNorm: 'Euro 6d-TEMP (SCR)', taxInsurance: '@tierLow', serviceWear: '@tierLowMod'
+          realWorldFuel: '4.3–4.9 L/100km', tankRange: '50 L (~1,085 km)', euroNorm: 'Euro 6d-TEMP (SCR)', taxInsurance: '@tierLow', serviceWear: '@tierLowMod'
         },
         subStats: {
           powertrainDurability: {
@@ -9133,7 +9133,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq381-7-wet',
             estUsedPrice: '€17,200',
-            specOverrides: { sprint0100: '8.0 s', topSpeed: '218 km/h', realWorldFuel: '5.3 L/100km' },
+            specOverrides: { sprint0100: '8.0 s', topSpeed: '218 km/h', realWorldFuel: '4.9–5.7 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 7.6,
@@ -9144,11 +9144,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.9,
+                score: 8.3,
                 badges: {
-                  en: ['5.3 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
-                  de: ['5,3 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
-                  ru: ['5,3 L/100km (DSG)', 'Калибровка робота DSG']
+                  en: ['4.9–5.7 L/100km (DSG)', 'Dual-Clutch Shift Calibration'],
+                  de: ['4,9–5,7 L/100km (DSG)', 'Doppelkupplungs-Abstimmung'],
+                  ru: ['4,9–5,7 L/100km (DSG)', 'Калибровка робота DSG']
                 }
               }
             }
@@ -9224,7 +9224,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,600 kg',
           sprint0100: '8.1 s',
           topSpeed: '218 km/h',
-          realWorldFuel: '5.0 L/100km',
+          realWorldFuel: '4.7–5.3 L/100km',
           tankRange: '50 L (~1,000 km)',
           euroNorm: 'Euro 6d-TEMP (SCR)',
           taxInsurance: '@tierMod',
@@ -9456,7 +9456,7 @@ registerAutoDuelVehicle({
           gearbox: '@manual6', clutchDmf: '@clutchDmf', towingBraked: '1,800 kg',
           sprint0100: '6.9 s', topSpeed: '232 km/h', peakTorque: '380 Nm @ 1,750 rpm',
           passingPunch: { en: 'Blistering 380 Nm Quattro', de: 'Brachiale 380 Nm (Quattro)', ru: 'Мощнейшие 380 Н·м (Quattro)' },
-          realWorldFuel: '5.5 L/100km', tankRange: '50 L (~910 km)', euroNorm: 'Euro 6d-TEMP (SCR)', taxInsurance: '@tierModHigh', serviceWear: '@tierMod'
+          realWorldFuel: '5.1–5.9 L/100km', tankRange: '50 L (~910 km)', euroNorm: 'Euro 6d-TEMP (SCR)', taxInsurance: '@tierModHigh', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -9855,8 +9855,13 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '2.0-tdi-150',
     defaultGroupKey: 'tdi-ea288',
+    verdict: {
+      en: 'Built on Volkswagen Group’s crisp MQB platform, the Audi A3 (8V) feels **noticeably lighter, quieter**, and more modern than its 8P predecessor. Its minimalist cabin ages gracefully with **clean physical ergonomics** and solid materials throughout. Practicality is competitive for a compact hatchback, making it equally at home on daily commutes and **long motorway trips**.\n\nThe **belt-driven EA211 1.4 TFSI** and EA288 2.0 TDI engines largely fixed the timing-chain headaches of earlier years. Running costs are slightly higher than a mechanically identical Golf VII due to Audi parts pricing, while the **7-speed dry-clutch S tronic** on smaller engines still warrants a smooth-shift check in traffic. For commuters wanting a compact footprint with genuine motorway refinement, a **1.4 TFSI or 2.0 TDI 150 manual** is the sweet spot.',
+      de: 'Auf der modernen MQB-Plattform fährt sich der Audi A3 (8V) **spürbar leichter, leiser** und agiler als sein Vorgänger 8P. Der aufgeräumte Innenraum mit **echten Tasten** und sauberen Materialien altert hervorragend. Beim Platzangebot und Kofferraum liefert er solide Kompaktklassen-Werte für Alltag und **lange Pendelstrecken**.\n\nDie auf Zahnriemen umgestellten Motoren **1.4 TFSI (EA211)** und 2.0 TDI (EA288) haben die Steuerkettenprobleme früherer Jahrgänge weitgehend abgelegt. Im Unterhalt liegt er bei Teilen und Versicherung etwas über dem Golf VII, und das **7-Gang-Trockenkupplungs-DSG** der kleineren Motoren sollte im Stau sauber schalten. Als kompakter Langstrecken-Allrounder ist ein **1.4 TFSI oder 2.0 TDI 150 als Handschalter** die stimmigste Wahl.',
+      ru: 'Построенный на современной платформе MQB, Audi A3 (8V) ощущается **заметно легче, тише** и собраннее предшественника 8P. Минималистичный салон с **удобными физическими кнопками** и качественной отделкой отлично сопротивляется времени. Практичность и багажник полностью соответствуют ожиданиям от современного хэтчбека C-класса как в городе, так и **на трассе**.\n\nПереход на ременные моторы **1.4 TFSI (EA211)** и 2.0 TDI (EA288) помог избавиться от прежних проблем с цепями ГРМ. Обслуживание и страховка обходятся чуть дороже соплатформенного Golf VII, а **7-ступенчатый «сухой» робот S tronic** у младших версий требует проверки в пробках. Для тех, кто ищет компактный хэтчбек с настоящим комфортом на трассе, оптимумом станут **1.4 TFSI или 2.0 TDI (150 л.с.) на механике**.'
+    },
     engineCosts: {
-      '1.4-g-tron':  { group: 'g-tron',     avgFuelL100: 3.5, fuelPrice: 1.35, tax: 44,  ins: 560, service: 360 },
+      '1.4-g-tron':  { group: 'g-tron',     avgFuelL100: 5.2, fuelPrice: 1.35, tax: 44,  ins: 560, service: 360 },
       '1.0-tfsi':    { group: 'tfsi-ea211', avgFuelL100: 5.6, fuelPrice: 1.75, tax: 48,  ins: 540, service: 310 },
       '1.2-tfsi-105':{ group: 'tfsi-ea211', avgFuelL100: 5.9, fuelPrice: 1.75, tax: 62,  ins: 550, service: 310 },
       '1.2-tfsi-110':{ group: 'tfsi-ea211', avgFuelL100: 5.8, fuelPrice: 1.75, tax: 60,  ins: 560, service: 310 },
@@ -9873,7 +9878,7 @@ registerAutoDuelVehicle({
       '2.0-tdi-150': { group: 'tdi-ea288',  avgFuelL100: 4.9, fuelPrice: 1.65, tax: 204, ins: 670, service: 360 },
       '2.0-tdi-184': { group: 'tdi-ea288',  avgFuelL100: 5.4, fuelPrice: 1.65, tax: 222, ins: 740, service: 390 },
       '30-tfsi':     { group: 'tfsi-ea211', avgFuelL100: 5.7, fuelPrice: 1.75, tax: 66,  ins: 560, service: 320 },
-      '30-g-tron':   { group: 'g-tron',     avgFuelL100: 3.5, fuelPrice: 1.35, tax: 48,  ins: 580, service: 370 },
+      '30-g-tron':   { group: 'g-tron',     avgFuelL100: 5.2, fuelPrice: 1.35, tax: 48,  ins: 580, service: 370 },
       '35-tfsi':     { group: 'tfsi-ea211', avgFuelL100: 5.9, fuelPrice: 1.75, tax: 96,  ins: 630, service: 340 },
       '40-tfsi':     { group: 'tfsi-ea888', avgFuelL100: 7.4, fuelPrice: 1.75, tax: 158, ins: 740, service: 400 },
       '40-e-tron':   { group: 'e-tron',     avgFuelL100: 3.5, fuelPrice: 1.75, tax: 28,  ins: 660, service: 420 },
@@ -9902,19 +9907,19 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Inspect the plastic water-pump/thermostat module underneath the intake side for pink coolant crust past 80,000 km.',
+            'Inspect front strut top mounts and rear suspension bushes over speed bumps for knocking.',
             'On S tronic automatics (7-speed dry DQ200), test gentle uphill creeping and slow traffic shifts for clutch judder.',
             'On 1.4/1.5 TFSI COD (35 TFSI), verify seamless 2-cylinder deactivation on steady cruise and smooth low-speed cold starts.',
             'Verify smooth pop-up MMI screen retraction (no gear grinding) and clean 15,000 km oil-change records.'
           ],
           de: [
-            'Kunststoff-Wasserpumpen-/Thermostatmodul ab 80.000 km auf rosa Kühlmittelkrusten oder schleichenden Verlust prüfen.',
+            'Vordere Domlager und hintere Achsbuchsen über Bodenwellen auf Poltern oder Spiel prüfen.',
             'Bei S tronic (trockenes 7-Gang-DQ200) langsames Anrollen am Berg und Schaltvorgänge unter Teillast auf Rupfen testen.',
             'Beim 1.4/1.5 TFSI COD (35 TFSI) unmerkliche Zweizylinder-Abschaltung bei Konstantfahrt sowie ruckfreien Kaltlauf prüfen.',
             'Ausfahrenden MMI-Bildschirm auf geräuschfreie Mechanik testen und kurze 15.000-km-Ölwechsel bevorzugen.'
           ],
           ru: [
-            'Осмотреть пластиковый модуль помпы и термостата на наличие розового налёта и подтёков антифриза после 80 тыс. км.',
+            'Проверить передние опоры стоек и сайлентблоки задней подвески на неровностях без стуков.',
             'С роботом S tronic (сухая 7-DSG DQ200) проверить плавное трогание в горку без дрожи сцеплений.',
             'На 1.4/1.5 TFSI COD (35 TFSI) убедиться в незаметном отключении 2 цилиндров на трассе и ровном холодном пуске.',
             'Проверить выдвижной экран MMI без посторонних скрипов и историю замены масла каждые 15 тыс. км.'
@@ -10052,19 +10057,19 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check the EA288 switchable water-pump sleeve — overheating on highway climbs indicates a stuck coolant shroud.',
+            'Inspect front wishbone bushes, brake discs, and rear subframe surface rust on high-mileage fleet cars.',
             'Check AdBlue system status (on 2016+ Euro 6d-TEMP 30/35/40 TDI): ensure no countdown warnings or crystallized injector leaks.',
             'Verify clean DPF regeneration history and listen at idle for dual-mass flywheel chatter past 160,000 km.',
             'On 1.6 TDI automatics (dry DQ200), check uphill creep carefully; 2.0 TDI automatics use the tougher wet 6/7-speed DSG (verify 60k oil).'
           ],
           de: [
-            'Schaltbare Wasserpumpe des EA288 prüfen — steigende Temperatur unter Autobahnbelastung deutet auf klemmenden Regelschieber hin.',
+            'Vordere Querlenkerlager, Bremsscheiben und Hinterachsträger bei Vielfahrer-Exemplaren auf Verschleiß/Rost prüfen.',
             'Bei späten Euro-6d-TEMP-Modellen (30/35/40 TDI) AdBlue-System auf Fehlermeldungen und kristallisierte Dosierventile checken.',
             'DPF-Füllstand auslesen und ab ca. 160.000 km im Leerlauf auf Klackern des Zweimassenschwungrads achten.',
             'Beim 1.6 TDI Automatik (trockenes DQ200) sanftes Anfahren testen; beim 2.0 TDI auf 60.000-km-Ölwechsel des nassen DSG achten.'
           ],
           ru: [
-            'Проверить управляемую помпу EA288 — скачки температуры под нагрузкой говорят о подклинивании шторки.',
+            'Осмотреть сайлентблоки передних рычагов, тормозные диски и задний подрамник у трассовых машин.',
             'На поздних версиях Euro 6d-TEMP (30/35/40 TDI) проверить систему AdBlue на отсутствие ошибок и кристаллизации форсунки.',
             'Считать заполнение сажевого фильтра DPF и послушать двухмассовый маховик на холостых при пробеге за 160 тыс. км.',
             'На 1.6 TDI с сухой 7-DSG проверить плавность старта; на 2.0 TDI подтвердить смену масла в мокрой DSG каждые 60 тыс. км.'
@@ -10202,22 +10207,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Run a full electric charge test and verify real EV range (~30–40 km mild weather) plus clean high-voltage charging-port lock operation.',
+            'Test the high-voltage charging-port lock under the front badge and inspect Mode 2/3 cables for damage.',
             'Confirm Audi recall completion for the 8.8 kWh HV battery housing seal (2014–2016) and test electric heater / A/C operation in EV mode.',
             'Verify 60,000 km oil service on the dedicated 6-speed wet e-tron DSG (DQ400e) and test smooth electric-to-petrol handover under throttle.',
-            'Inspect rear brake discs for heavy rust lips and confirm the 280 L boot + Mode 2/3 charging cables fit your daily routine.'
+            'Check front wishbone bushes over speed bumps and confirm the 280 L boot fits your daily routine.'
           ],
           de: [
-            'Vollständige AC-Ladung testen, reale E-Reichweite (ca. 30–40 km bei mildem Wetter) prüfen und Verriegelung des Ladeanschlusses kontrollieren.',
+            'Verriegelung des Ladeanschlusses unter dem Audi-Emblem sowie Mode-2/3-Ladekabel auf Beschädigungen prüfen.',
             'Rückruf-Erledigung zur Abdichtung der 8,8-kWh-HV-Batterie (2014–2016) belegen lassen und E-Heizung/Klima im EV-Modus testen.',
             '60.000-km-Ölwechsel beim speziellen 6-Gang-Hybrid-DSG (DQ400e) prüfen und sanftes Zuschalten des 1.4 TFSI unter Last testen.',
-            'Hintere Bremsscheiben auf Rostränder prüfen und testen, ob 280 L Kofferraum plus Ladekabel im Alltag reichen.'
+            'Vordere Querlenkerlager über Bodenwellen abhören und prüfen, ob der 280-Liter-Kofferraum im Alltag reicht.'
           ],
           ru: [
-            'Проверить полную зарядку от сети, реальный запас хода на электротяге (~30–40 км) и чёткую фиксацию лючка/разъёма под эмблемой Audi.',
+            'Проверить чёткую фиксацию зарядного разъёма под эмблемой Audi и целостность кабелей Mode 2/3.',
             'Убедиться в прохождении отзыва по герметизации батареи 8,8 кВт·ч (2014–2016) и работе электроотопителя в режиме EV.',
             'Проверить замену масла в специальной мокрой гибридной КПП DQ400e каждые 60 000 км и плавный старт ДВС под тягой.',
-            'Осмотреть задние тормозные диски на предмет ржавчины и оценить достаточность 280-литрового багажника с кабелями.'
+            'Проверить передние рычаги на неровностях и оценить достаточность 280-литрового багажника.'
           ]
         },
         savingsNote: {

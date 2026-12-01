@@ -157,8 +157,11 @@ function renderHomeLanding() {
   const metaEl = document.getElementById('home-roster-meta');
   const upcomingLabelEl = document.getElementById('home-upcoming-label');
   const upcomingEnthusiastEl = document.getElementById('home-upcoming-enthusiast');
+  const upcomingEnthusiastSubEl = document.getElementById('home-upcoming-enthusiast-sub');
   const upcomingRankingEl = document.getElementById('home-upcoming-ranking');
+  const upcomingRankingSubEl = document.getElementById('home-upcoming-ranking-sub');
   const upcomingSuggestionEl = document.getElementById('home-upcoming-suggestion');
+  const upcomingSuggestionSubEl = document.getElementById('home-upcoming-suggestion-sub');
   const pillarsStrip = document.getElementById('home-pillars-strip');
   const brandHomeBtn = document.getElementById('hud-brand-home-btn');
 
@@ -184,8 +187,11 @@ function renderHomeLanding() {
   if (metaEl) metaEl.textContent = formatCounts(ui.homeRosterMeta);
   if (upcomingLabelEl) upcomingLabelEl.textContent = ui.homeUpcomingLabel;
   if (upcomingEnthusiastEl) upcomingEnthusiastEl.textContent = ui.homeUpcomingEnthusiast;
+  if (upcomingEnthusiastSubEl) upcomingEnthusiastSubEl.textContent = ui.homeUpcomingEnthusiastSub;
   if (upcomingRankingEl) upcomingRankingEl.textContent = ui.homeUpcomingRanking;
+  if (upcomingRankingSubEl) upcomingRankingSubEl.textContent = ui.homeUpcomingRankingSub;
   if (upcomingSuggestionEl) upcomingSuggestionEl.textContent = ui.homeUpcomingSuggestion;
+  if (upcomingSuggestionSubEl) upcomingSuggestionSubEl.textContent = ui.homeUpcomingSuggestionSub;
   if (brandHomeBtn) brandHomeBtn.title = ui.homeBrandTooltip;
 
   if (pillarsStrip) {
@@ -265,6 +271,15 @@ function renderHomeLanding() {
 
 function getSmashGridLabel(baseCar) {
   return baseCar.gridLabel || baseCar.shortTitle || baseCar.fullName;
+}
+
+function getCarAlphabeticalSortKey(baseCar) {
+  const brand = getCarBrand(baseCar);
+  const label = getSmashGridLabel(baseCar);
+  if (!brand) return label;
+  if (label.toLowerCase().startsWith(brand.toLowerCase())) return label;
+  const cleaned = label.replace(/^(?:VW|Mercedes)\s+/i, '');
+  return `${brand} ${cleaned}`.trim();
 }
 
 function getCarThumbSrc(imagePath) {
@@ -911,8 +926,9 @@ function renderSmashPicker() {
   let items = CAR_ROSTER.map((baseCar) => {
     const idx = calculateLineupAverageIndex(baseCar);
     const medianUsedNum = calculateMedianUsedPrice(baseCar);
+    const usedPriceRange = getUsedPriceRange(baseCar);
     const maxHp = Math.max(...(baseCar.engines || []).map((e) => getEngineHp(e)), 0);
-    return { baseCar, idx, medianUsedNum, maxHp };
+    return { baseCar, idx, medianUsedNum, usedPriceRange, maxHp };
   });
 
   if (catalogFilter !== 'all') {
@@ -932,11 +948,15 @@ function renderSmashPicker() {
   } else if (catalogSort === 'score-desc') {
     items.sort((a, b) => b.idx.piNum - a.idx.piNum);
   } else if (catalogSort === 'price-asc') {
-    items.sort((a, b) => a.medianUsedNum - b.medianUsedNum);
+    items.sort(
+      (a, b) =>
+        (a.usedPriceRange.min - b.usedPriceRange.min) ||
+        (a.usedPriceRange.max - b.usedPriceRange.max)
+    );
   } else if (catalogSort === 'power-desc') {
     items.sort((a, b) => b.maxHp - a.maxHp);
   } else if (catalogSort === 'name-asc') {
-    items.sort((a, b) => getSmashGridLabel(a.baseCar).localeCompare(getSmashGridLabel(b.baseCar)));
+    items.sort((a, b) => getCarAlphabeticalSortKey(a.baseCar).localeCompare(getCarAlphabeticalSortKey(b.baseCar)));
   }
 
   if (!items.length) {
@@ -944,7 +964,7 @@ function renderSmashPicker() {
     return;
   }
 
-  gridEl.innerHTML = items.map(({ baseCar, idx, medianUsedNum }) => {
+  gridEl.innerHTML = items.map(({ baseCar, idx, medianUsedNum, usedPriceRange }) => {
     const isP1 = baseCar.id === selectedLeftId;
     const isP2 = baseCar.id === selectedRightId;
     let stateClass = '';
@@ -955,7 +975,10 @@ function renderSmashPicker() {
     const clearTarget = isP1 && isP2 ? 'both' : isP1 ? 'p1' : isP2 ? 'p2' : '';
     const mirrorClass = (baseCar.imageFacing || 'right') === 'left' ? 'mirrored-car' : '';
     const thumbSrc = getCarThumbSrc(baseCar.image);
-    const medianPriceStr = formatEuroAmount(medianUsedNum);
+    const usedPriceStr =
+      usedPriceRange.min > 0 && usedPriceRange.max > usedPriceRange.min
+        ? `${formatEuroAmount(usedPriceRange.min)} – ${formatEuroAmount(usedPriceRange.max)}`
+        : formatEuroAmount(usedPriceRange.min || medianUsedNum);
     const powerRange = getCarPowerRange(baseCar);
     const engineCountStr = formatEngineCount((baseCar.engines || []).length);
 
@@ -978,7 +1001,7 @@ function renderSmashPicker() {
             <h3 class="catalog-card-title">${getSmashGridLabel(baseCar)}</h3>
           </div>
           <div class="catalog-card-meta">
-            <span title="${ui.medianUsedPriceTitle}">${ui.estUsedMarket}: <strong class="catalog-price-val">${medianPriceStr}</strong></span>
+            <span title="${ui.medianUsedPriceTitle}">${ui.estUsedMarket}: <strong class="catalog-price-val">${usedPriceStr}</strong></span>
             <span>${powerRange} · ${engineCountStr}</span>
           </div>
         </div>

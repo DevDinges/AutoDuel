@@ -29,7 +29,7 @@ function openVehicleView(carId, engineId = null, gearboxId = null) {
   closeAllMenusAndModals(true);
   const wasInVehicleView = isVehicleView;
   if (!wasInVehicleView) {
-    vehicleActiveTab = null;
+    vehicleActiveTab = 'overview';
   }
   isHomeView = false;
   isVehicleView = true;
@@ -315,6 +315,16 @@ function renderVehicleView() {
         if (gbTrig) gbTrig.setAttribute('aria-expanded', 'false');
         const open = jumpWrap.classList.toggle('open');
         jumpTrig.setAttribute('aria-expanded', String(open));
+        if (open) {
+          const menu = jumpWrap.querySelector('.vehicle-jump-menu');
+          const selectedOpt = menu && menu.querySelector('.sort-custom-option.selected');
+          if (menu && selectedOpt) {
+            requestAnimationFrame(() => {
+              const targetTop = selectedOpt.offsetTop - menu.clientHeight / 2 + selectedOpt.offsetHeight / 2;
+              menu.scrollTop = Math.max(0, targetTop);
+            });
+          }
+        }
       });
       jumpWrap.querySelectorAll('[data-jump-car]').forEach((opt) => {
         opt.addEventListener('click', (e) => {
@@ -629,7 +639,27 @@ function getScoreTierMeta(score, includeTierLetter = false) {
 function buildVehicleTabOverviewHtml(car, vt) {
   const ui = t();
   const bf = getBuyerFit(car);
+  const { entry, grp } = getCarInDepthEngineData(car);
   const { roles, best } = computeVehicleMissionProfile(car, vt);
+
+  const verdictObj = (grp && grp.verdict) || (entry && entry.verdict) || null;
+  const verdictText = verdictObj ? (verdictObj[currentLang] || verdictObj.en || '') : '';
+  const verdictParagraphs = Array.isArray(verdictText)
+    ? verdictText.map((p) => String(p || '').trim()).filter(Boolean)
+    : String(verdictText || '')
+        .split(/\n\s*\n/)
+        .map((p) => p.trim())
+        .filter(Boolean);
+  const formatVerdictParagraph = (text) =>
+    String(text || '').replace(/\*\*(.+?)\*\*/g, '<strong class="v-verdict-key">$1</strong>');
+  const verdictHtml = verdictParagraphs.length
+    ? `
+      <div class="v-overview-verdict">
+        <h3 class="v-sub-heading">${vt.verdictTitle}</h3>
+        ${verdictParagraphs.map((p) => `<p class="v-verdict-body">${formatVerdictParagraph(p)}</p>`).join('')}
+      </div>
+    `
+    : '';
 
   const missionHtml = `
     <div class="v-mission-box">
@@ -637,7 +667,6 @@ function buildVehicleTabOverviewHtml(car, vt) {
         <h3>${vt.missionTitle}</h3>
         <span class="v-mission-role-pill">${vt.bestRoleLabel}: ${best.label}</span>
       </div>
-      ${bf && bf.summary ? `<p class="v-mission-verdict">${bf.summary}</p>` : ''}
       <div class="v-mission-bars">
         ${roles
           .map(
@@ -700,35 +729,14 @@ function buildVehicleTabOverviewHtml(car, vt) {
     `
     : '';
 
-  const pillarsHtml = STAT_PILLARS.map((p) => {
-    const score = getPillarScore(car, p);
-    const pNum = String(p.number).padStart(2, '0');
-    const sMeta = getScoreTierMeta(score, true);
-    return `
-      <button type="button" class="v-pillar-bar-item" data-v-jump-pillar="${p.id}">
-        <div class="v-pillar-bar-head">
-          <span class="v-pillar-bar-name">
-            <span class="pillar-icon-plain">${PILLAR_ICONS[p.id] || ''}</span>
-            <span class="v-pillar-num">${pNum} //</span>
-            <span>${p.label[currentLang] || p.label.en}</span>
-          </span>
-          <span class="v-pillar-bar-score ${sMeta.cls}">${sMeta.text}</span>
-        </div>
-        ${buildVehiclePipBar(score, { variant: 'lime' })}
-      </button>
-    `;
-  }).join('');
-
   return `
     <div class="v-overview-grid">
       <div class="v-ed-card">
+        ${verdictHtml}
         ${missionHtml}
-        ${buyerFitHtml}
       </div>
-      <div class="v-ed-card v-overview-pillars-card">
-        <h3>${vt.pillarsTitle}</h3>
-        <p class="v-card-hint">${vt.clickToExpandHint}</p>
-        <div class="v-pillar-overview-list">${pillarsHtml}</div>
+      <div class="v-ed-card v-overview-buyerfit-card">
+        ${buyerFitHtml}
       </div>
     </div>
   `;
@@ -1146,6 +1154,67 @@ function buildVehicleTabReliabilityHtml(car, vt) {
   const routine = guide && Array.isArray(guide.routine) ? guide.routine : [];
   const critical = guide && Array.isArray(guide.critical) ? guide.critical : [];
 
+  const repairsHtml =
+    routine.length || critical.length
+      ? `
+    <div class="v-rg-wrap">
+      <h3 class="v-section-heading">${vt.relRepairTitle}</h3>
+      <div class="v-rg-grid">
+        <div class="v-rg-section is-routine">
+          <div class="v-rg-head">
+            <span>${vt.relRoutineTitle}</span>
+            <span class="v-rg-count">${routine.length}</span>
+          </div>
+          ${routine
+            .map(
+              (item) => `
+            <div class="v-rg-row">
+              <div class="v-rg-row-top">
+                <span class="v-rg-when">${pick(item.when)}</span>
+                <span class="v-rg-cost">${pick(item.cost)}</span>
+              </div>
+              <div class="v-rg-action">${pick(item.action)}</div>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+        <div class="v-rg-section is-critical">
+          <div class="v-rg-head">
+            <span>${vt.relCriticalTitle}</span>
+            <span class="v-rg-count">${critical.length}</span>
+          </div>
+          ${
+            critical.length
+              ? critical
+                  .map(
+                    (item) => `
+                <div class="v-rg-row">
+                  <div class="v-rg-row-top">
+                    <span class="v-rg-when is-crit">${pick(item.when)}</span>
+                    <span class="v-rg-cost">${pick(item.cost)}</span>
+                  </div>
+                  <div class="v-rg-action">${pick(item.action)}</div>
+                  ${
+                    item.risk
+                      ? `<div class="v-rg-risk">
+                          <span>↳ <strong>${vt.relIfIgnored}</strong> ${pick(item.risk)}</span>
+                          ${item.damage ? `<span class="v-rg-damage">${pick(item.damage)}</span>` : ''}
+                        </div>`
+                      : ''
+                  }
+                </div>
+              `
+                  )
+                  .join('')
+              : `<div class="v-rg-empty">${vt.relNoneCritical}</div>`
+          }
+        </div>
+      </div>
+    </div>
+  `
+      : '';
+
   let depthContentHtml = '';
   if (vehicleReliabilityDepth === 'simple') {
     depthContentHtml = `
@@ -1155,69 +1224,9 @@ function buildVehicleTabReliabilityHtml(car, vt) {
           ${beforeBuy.map((item) => `<li><span class="v-check-box" aria-hidden="true">☐</span><span>${item}</span></li>`).join('')}
         </ul>
       </div>
+      ${repairsHtml}
     `;
   } else {
-    const repairsHtml =
-      routine.length || critical.length
-        ? `
-      <div class="v-rg-wrap">
-        <h3 class="v-section-heading">${vt.relRepairTitle}</h3>
-        <div class="v-rg-grid">
-          <div class="v-rg-section is-routine">
-            <div class="v-rg-head">
-              <span>${vt.relRoutineTitle}</span>
-              <span class="v-rg-count">${routine.length}</span>
-            </div>
-            ${routine
-              .map(
-                (item) => `
-              <div class="v-rg-row">
-                <div class="v-rg-row-top">
-                  <span class="v-rg-when">${pick(item.when)}</span>
-                  <span class="v-rg-cost">${pick(item.cost)}</span>
-                </div>
-                <div class="v-rg-action">${pick(item.action)}</div>
-              </div>
-            `
-              )
-              .join('')}
-          </div>
-          <div class="v-rg-section is-critical">
-            <div class="v-rg-head">
-              <span>${vt.relCriticalTitle}</span>
-              <span class="v-rg-count">${critical.length}</span>
-            </div>
-            ${
-              critical.length
-                ? critical
-                    .map(
-                      (item) => `
-                  <div class="v-rg-row">
-                    <div class="v-rg-row-top">
-                      <span class="v-rg-when is-crit">${pick(item.when)}</span>
-                      <span class="v-rg-cost">${pick(item.cost)}</span>
-                    </div>
-                    <div class="v-rg-action">${pick(item.action)}</div>
-                    ${
-                      item.risk
-                        ? `<div class="v-rg-risk">
-                            <span>↳ <strong>${vt.relIfIgnored}</strong> ${pick(item.risk)}</span>
-                            ${item.damage ? `<span class="v-rg-damage">${pick(item.damage)}</span>` : ''}
-                          </div>`
-                        : ''
-                    }
-                  </div>
-                `
-                    )
-                    .join('')
-                : `<div class="v-rg-empty">${vt.relNoneCritical}</div>`
-            }
-          </div>
-        </div>
-      </div>
-    `
-        : '';
-
     const roadmapHtml = highMileage.length
       ? `
       <div class="v-roadmap-wrap">
@@ -1614,14 +1623,6 @@ function renderVehicleInDepthTabs(car) {
 
   if (vehicleActiveTab === 'overview') {
     panel.innerHTML = buildVehicleTabOverviewHtml(car, vt);
-    panel.querySelectorAll('[data-v-jump-pillar]').forEach((el) => {
-      el.addEventListener('click', () => {
-        const pid = el.getAttribute('data-v-jump-pillar');
-        vehicleActiveTab = 'ratings';
-        if (pid) vehicleExpandedPillars.add(pid);
-        renderVehicleInDepthTabs(car);
-      });
-    });
   } else if (vehicleActiveTab === 'ratings') {
     panel.innerHTML = buildVehicleTabRatingsHtml(car, vt);
     const expAllBtn = document.getElementById('v-expand-all-btn');

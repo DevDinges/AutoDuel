@@ -1448,7 +1448,7 @@ registerAutoDuelVehicle({
           payloadRoof: '520 kg · 75 kg', towingBraked: '1,300 kg',
           sprint0100: '11.0 s', topSpeed: '195 km/h', peakTorque: '160 Nm @ 4,400 rpm',
           passingPunch: { en: 'Needs Revs To Overtake', de: 'Braucht Drehzahl', ru: 'Нужны обороты для обгона' },
-          realWorldFuel: '7.2 L/100km', tankRange: '60 L (~830 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierLow'
+          realWorldFuel: '6.8–7.6 L/100km', tankRange: '60 L (~830 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierLow'
         },
         subStats: {
           powertrainDurability: {
@@ -1795,7 +1795,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 9.2,
+            score: 8.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change Multidrive S CVT fluid (if automatic) or 6-MT gearbox oil', de: 'Multidrive-S-CVT-Öl (bei Automatik) oder 6-Gang-Getriebeöl wechseln', ru: 'Замена жидкости вариатора Multidrive S (если CVT) или масла 6-МКПП' }, cost: '€160–290' },
@@ -1831,14 +1831,14 @@ registerAutoDuelVehicle({
           {
             id: 'multidrive-s',
             estUsedPrice: '€9,100',
-            specOverrides: { sprint0100: '10.4 s', topSpeed: '200 km/h', realWorldFuel: '7.6 L/100km' },
+            specOverrides: { sprint0100: '10.4 s', topSpeed: '200 km/h', realWorldFuel: '7.2–8.0 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 6.6,
+                score: 6.0,
                 badges: {
-                  en: ['7.6 L/100km (CVT)'],
-                  de: ['7,6 L/100km (CVT)'],
-                  ru: ['7,6 L/100km (CVT)']
+                  en: ['7.2–8.0 L/100km (CVT)'],
+                  de: ['7,2–8,0 L/100km (CVT)'],
+                  ru: ['7,2–8,0 L/100km (CVT)']
                 }
               }
             }
@@ -1928,7 +1928,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@singleClutch', towingBraked: '1,500 kg',
           sprint0100: '10.4 s', topSpeed: '200 km/h', peakTorque: '180 Nm @ 4,000 rpm',
           passingPunch: { en: 'Relaxed Linear Pull', de: 'Gleichmäßiger Durchzug', ru: 'Ровная спокойная тяга' },
-          realWorldFuel: '7.4 L/100km', tankRange: '60 L (~810 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierLow'
+          realWorldFuel: '7.0–7.8 L/100km', tankRange: '60 L (~810 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierLow'
         },
         subStats: {
           powertrainDurability: {
@@ -2261,9 +2261,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 6.2,
             badges: {
-              en: ['7.4 L/100km', '148–153 g/km CO2 (Euro 5)'],
-              de: ['7,4 L/100km', '148–153 g/km CO2 (Euro 5)'],
-              ru: ['7,4 л/100 км', '148–153 г/км CO2 (Евро-5)']
+              en: ['7.0–7.8 L/100km', '148–153 g/km CO2 (Euro 5)'],
+              de: ['7,0–7,8 L/100km', '148–153 g/km CO2 (Euro 5)'],
+              ru: ['7,0–7,8 л/100 км', '148–153 г/км CO2 (Евро-5)']
             }
           },
           taxInsuranceNorm: {
@@ -2275,7 +2275,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 9.1,
+            score: 8.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change Multidrive S CVT fluid (if automatic) or 6-MT gearbox oil', de: 'Multidrive-S-CVT-Öl (bei Automatik) oder 6-Gang-Getriebeöl wechseln', ru: 'Замена жидкости вариатора Multidrive S (если CVT) или масла 6-МКПП' }, cost: '€160–290' },
@@ -2311,7 +2311,7 @@ registerAutoDuelVehicle({
           {
             id: 'multidrive-s',
             estUsedPrice: '€8,800',
-            specOverrides: { sprint0100: '10.0 s', topSpeed: '205 km/h', realWorldFuel: '8.0 L/100km' },
+            specOverrides: { sprint0100: '10.0 s', topSpeed: '205 km/h', realWorldFuel: '7.6–8.4 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.8,
@@ -2322,11 +2322,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.0,
+                score: 5.6,
                 badges: {
-                  en: ['8.0 L/100km (CVT)'],
-                  de: ['8,0 L/100km (CVT)'],
-                  ru: ['8,0 L/100km (CVT)']
+                  en: ['7.6–8.4 L/100km (CVT)'],
+                  de: ['7,6–8,4 L/100km (CVT)'],
+                  ru: ['7,6–8,4 L/100km (CVT)']
                 }
               }
             }
@@ -2409,7 +2409,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@singleClutch', towingBraked: '1,500 kg',
           sprint0100: '9.8 s', topSpeed: '205 km/h', peakTorque: '196 Nm @ 4,000 rpm',
           passingPunch: { en: 'Smooth Confident Delivery', de: 'Souveräner ruhiger Antritt', ru: 'Плавная уверенная тяга' },
-          realWorldFuel: '7.8 L/100km', tankRange: '60 L (~770 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierLow'
+          realWorldFuel: '7.4–8.2 L/100km', tankRange: '60 L (~770 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierLow'
         },
         subStats: {
           powertrainDurability: {
@@ -2742,9 +2742,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 5.8,
             badges: {
-              en: ['7.8 L/100km', '155–159 g/km CO2 (Euro 5)'],
-              de: ['7,8 L/100km', '155–159 g/km CO2 (Euro 5)'],
-              ru: ['7,8 л/100 км', '155–159 г/км CO2 (Евро-5)']
+              en: ['7.4–8.2 L/100km', '155–159 g/km CO2 (Euro 5)'],
+              de: ['7,4–8,2 L/100km', '155–159 g/km CO2 (Euro 5)'],
+              ru: ['7,4–8,2 л/100 км', '155–159 г/км CO2 (Евро-5)']
             }
           },
           taxInsuranceNorm: {
@@ -2876,7 +2876,7 @@ registerAutoDuelVehicle({
           payloadRoof: '520 kg · 75 kg', towingBraked: '1,500 kg',
           sprint0100: '12.0 s', topSpeed: '190 km/h', peakTorque: '270 Nm @ 1,750 rpm',
           passingPunch: { en: 'Frugal 270 Nm Cruise', de: 'Sparsame 270 Nm', ru: 'Экономичные 270 Н·м' },
-          realWorldFuel: '5.0 L/100km', tankRange: '60 L (~1,200 km)', euroNorm: 'Euro 6 (Diesel)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
+          realWorldFuel: '4.7–5.3 L/100km', tankRange: '60 L (~1,200 km)', euroNorm: 'Euro 6 (Diesel)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -3333,7 +3333,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', timingDrive: '@chain', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,500 kg', sprint0100: '10.5 s', topSpeed: '200 km/h', peakTorque: '310 Nm @ 1,600 rpm',
           passingPunch: { en: 'Easy 310 Nm Highway Pull', de: 'Solide 310 Nm ab 1.600/min', ru: 'Уверенные 310 Н·м с низов' },
-          realWorldFuel: '5.9 L/100km', tankRange: '60 L (~1,015 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '5.5–6.3 L/100km', tankRange: '60 L (~1,015 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -3680,7 +3680,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.0,
+            score: 6.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Clean EGR valve, replace diesel fuel filter & change gearbox oil', de: 'AGR-Ventil reinigen, Dieselfilter & Getriebeöl wechseln', ru: 'Чистка клапана EGR, замена топливного фильтра и масла в КПП' }, cost: '€200–330' },
@@ -3790,7 +3790,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', timingDrive: '@chain', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,500 kg', sprint0100: '10.7 s', topSpeed: '200 km/h', peakTorque: '310 Nm @ 1,600 rpm',
           passingPunch: { en: 'Smooth 310 Nm Mid-Range', de: 'Ruhige 310 Nm Durchzug', ru: 'Ровная тяга 310 Н·м' },
-          realWorldFuel: '5.7 L/100km', tankRange: '60 L (~1,050 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '5.3–6.1 L/100km', tankRange: '60 L (~1,050 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -4137,7 +4137,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.2,
+            score: 6.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Clean EGR valve, replace diesel fuel filter & change gearbox oil', de: 'AGR-Ventil reinigen, Dieselfilter & Getriebeöl wechseln', ru: 'Чистка клапана EGR, замена топливного фильтра и масла в КПП' }, cost: '€200–330' },
@@ -4255,7 +4255,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', timingDrive: '@chain', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,500 kg', sprint0100: '9.7 s', topSpeed: '210 km/h', peakTorque: '320 Nm @ 1,750 rpm',
           passingPunch: { en: 'Brisk 320 Nm Euro-6 Pull', de: 'Flotte 320 Nm (Euro 6)', ru: 'Бодрые 320 Н·м (Euro 6)' },
-          realWorldFuel: '5.5 L/100km', tankRange: '60 L (~1,090 km)', euroNorm: 'Euro 6 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '5.1–5.9 L/100km', tankRange: '60 L (~1,090 km)', euroNorm: 'Euro 6 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -4602,7 +4602,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.7,
+            score: 7.2,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace diesel fuel filter & inspect 6-MT gearbox oil', de: 'Dieselfilter wechseln & 6-Gang-Getriebeöl prüfen', ru: 'Замена топливного фильтра и проверка масла в 6-МКПП' }, cost: '€140–220' },
@@ -4637,7 +4637,7 @@ registerAutoDuelVehicle({
           {
             id: 'aisin-6at',
             estUsedPrice: '€7,600',
-            specOverrides: { sprint0100: '9.8 s', topSpeed: '205 km/h', realWorldFuel: '7.3 L/100km' },
+            specOverrides: { sprint0100: '9.8 s', topSpeed: '205 km/h', realWorldFuel: '6.9–7.7 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.9,
@@ -4650,9 +4650,9 @@ registerAutoDuelVehicle({
               efficiencyFuel: {
                 score: 6.3,
                 badges: {
-                  en: ['7.3 L/100km (6-AT)'],
-                  de: ['7,3 L/100km (6-AT)'],
-                  ru: ['7,3 L/100km (6-AT)']
+                  en: ['6.9–7.7 L/100km (6-AT)'],
+                  de: ['6,9–7,7 L/100km (6-AT)'],
+                  ru: ['6,9–7,7 L/100km (6-AT)']
                 }
               }
             }
@@ -4747,7 +4747,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', towingBraked: '1,800 kg',
           sprint0100: '9.5 s', topSpeed: '205 km/h', peakTorque: '340 Nm @ 1,400 rpm',
           passingPunch: { en: 'Strong 340 Nm Tow Torque', de: 'Kräftige 340 Nm Zugkraft', ru: 'Мощная тяга 340 Н·м' },
-          realWorldFuel: '6.6 L/100km', tankRange: '60 L (~910 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
+          realWorldFuel: '6.2–7.0 L/100km', tankRange: '60 L (~910 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -5089,9 +5089,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.0,
             badges: {
-              en: ['6.6 L/100km', '149–159 g/km CO2 (Euro 5)'],
-              de: ['6,6 L/100km', '149–159 g/km CO2 (Euro 5)'],
-              ru: ['6,6 л/100 км', '149–159 г/км CO2 (Евро-5)']
+              en: ['6.2–7.0 L/100km', '149–159 g/km CO2 (Euro 5)'],
+              de: ['6,2–7,0 L/100km', '149–159 g/km CO2 (Euro 5)'],
+              ru: ['6,2–7,0 л/100 км', '149–159 г/км CO2 (Евро-5)']
             }
           },
           taxInsuranceNorm: {
@@ -5103,7 +5103,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.9,
+            score: 5.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Clean EGR valve, replace diesel fuel filter & change gearbox oil', de: 'AGR-Ventil reinigen, Dieselfilter & Getriebeöl wechseln', ru: 'Чистка клапана EGR, замена топливного фильтра и масла в КПП' }, cost: '€200–330' },
@@ -5138,7 +5138,7 @@ registerAutoDuelVehicle({
           {
             id: 'aisin-6at',
             estUsedPrice: '€8,600',
-            specOverrides: { sprint0100: '8.9 s', topSpeed: '215 km/h', realWorldFuel: '7.8 L/100km' },
+            specOverrides: { sprint0100: '8.9 s', topSpeed: '215 km/h', realWorldFuel: '7.4–8.2 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 6.7,
@@ -5151,9 +5151,9 @@ registerAutoDuelVehicle({
               efficiencyFuel: {
                 score: 5.8,
                 badges: {
-                  en: ['7.8 L/100km (6-AT)'],
-                  de: ['7,8 L/100km (6-AT)'],
-                  ru: ['7,8 L/100km (6-AT)']
+                  en: ['7.4–8.2 L/100km (6-AT)'],
+                  de: ['7,4–8,2 L/100km (6-AT)'],
+                  ru: ['7,4–8,2 L/100km (6-AT)']
                 }
               }
             }
@@ -5248,7 +5248,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,800 kg',
           sprint0100: '8.4 s', topSpeed: '220 km/h', peakTorque: '400 Nm @ 1,500 rpm',
           passingPunch: { en: 'Massive 400 Nm Surge', de: 'Wuchtiger 400-Nm-Schub', ru: 'Мощнейший рывок 400 Н·м' },
-          realWorldFuel: '7.2 L/100km', tankRange: '60 L (~830 km)', euroNorm: 'Euro 5 (D-CAT)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '6.8–7.6 L/100km', tankRange: '60 L (~830 km)', euroNorm: 'Euro 5 (D-CAT)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -5590,9 +5590,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 6.4,
             badges: {
-              en: ['7.2 L/100km', '156–165 g/km CO2 (Euro 5)'],
-              de: ['7,2 L/100km', '156–165 g/km CO2 (Euro 5)'],
-              ru: ['7,2 л/100 км', '156–165 г/км CO2 (Евро-5)']
+              en: ['6.8–7.6 L/100km', '156–165 g/km CO2 (Euro 5)'],
+              de: ['6,8–7,6 L/100km', '156–165 g/km CO2 (Euro 5)'],
+              ru: ['6,8–7,6 л/100 км', '156–165 г/км CO2 (Евро-5)']
             }
           },
           taxInsuranceNorm: {
@@ -5604,7 +5604,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.2,
+            score: 4.6,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Clean EGR valve, replace diesel fuel filter & change gearbox oil', de: 'AGR-Ventil reinigen, Dieselfilter & Getriebeöl wechseln', ru: 'Чистка клапана EGR, замена топливного фильтра и масла в КПП' }, cost: '€200–330' },
@@ -5650,6 +5650,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.8-valvematic',
     defaultGroupKey: 'petrol-na',
+    verdict: {
+      en: 'The third-generation Toyota Avensis (T27) is an understated, **supremely comfortable family cruiser** built for effortless **long-term reliability**. Its wide cabin, supportive seats, and composed suspension make long motorway journeys relaxing for four adults. Naturally aspirated **1.6, 1.8, and 2.0 Valvematic** petrols paired with a 6-speed manual are among the most dependable powertrains in the midsize class.\n\nIt won’t excite keen drivers like a Mondeo or Mazda 6, and early **Multidrive S CVTs** feel rubbery under hard acceleration. Pre-2015 **2.0/2.2 D-4D diesels** can also suffer EGR and head-gasket issues if neglected, and early electric parking brake actuators are a known wear point. Pick a **1.8 Valvematic manual** and you get quiet, spacious motorway comfort with minimal mechanical risk.',
+      de: 'Der Toyota Avensis der dritten Generation (T27) ist ein unaufgeregter, **sehr komfortabler Reisewagen** mit Fokus auf **langfristige Zuverlässigkeit**. Großzügige Platzverhältnisse, bequeme Sitze und eine ruhige Abstimmung machen lange Autobahnetappen ausgesprochen entspannt. Die **1.6-, 1.8- und 2.0-Valvematic-Benziner** mit 6-Gang-Schaltgetriebe zählen zu den standfestesten Antrieben der Mittelklasse.\n\nSportliche Fahrer finden bei Mondeo oder Mazda 6 mehr Rückmeldung, und das stufenlose **Multidrive-S-Getriebe** wirkt unter Last etwas zäh. Frühe **2.0/2.2 D-4D Diesel** vor 2015 reagieren empfindlicher auf Kurzstrecken und AGR-Verkokung, und bei frühen Baujahren lohnt ein Blick auf die elektrische Parkbremse. Als **1.8 Valvematic Handschalter** bietet er ruhigen Langstreckenkomfort bei minimalem Defektrisiko.',
+      ru: 'Toyota Avensis третьего поколения (T27) — спокойный, **очень комфортный семейный автомобиль**, созданный с прицелом на **многолетнюю безотказность**. Просторный салон, удобные сиденья и мягкая настройка шасси делают дальние поездки по трассе максимально расслабленными. Атмосферные бензиновые **1.6, 1.8 и 2.0 Valvematic** с 6-ступенчатой механикой считаются одними из самых живучих в D-классе.\n\nОн не дарит такого драйва, как Mondeo или Mazda 6, а **вариатор Multidrive S** кажется монотонным при активном разгоне. Ранние дизели **2.0/2.2 D-4D** (до 2015 года) чувствительны к коротким поездкам и состоянию ЕГР, а на первых выпусках стоит проверить электроручник. **Версия 1.8 Valvematic на механике** подарит тихий просторный салон и минимальный риск дорогих поломок.'
+    },
     engineCosts: {
       '1.6-valvematic': { group: 'petrol-na',     avgFuelL100: 7.2, fuelPrice: 1.75, tax: 142, ins: 560, service: 300 },
       '1.8-valvematic': { group: 'petrol-na',     avgFuelL100: 7.4, fuelPrice: 1.75, tax: 158, ins: 600, service: 310 },
@@ -5684,19 +5689,19 @@ registerAutoDuelVehicle({
           en: [
             'Engage and release the electric parking brake (EPB) several times — check for error warnings or sluggish rear actuator sound.',
             'On 1.8 / 2.0 Valvematic cars with Multidrive S CVT, test smooth uphill creeping and verify 60,000–80,000 km CVT fluid service.',
-            'Check cold startup for silent timing-chain operation and steady idle without Valvematic controller warning codes.',
+            'Check front lower wishbone bushes and anti-roll bar drop links over speed bumps for knocking.',
             'Inspect rear wheel-arch stone-chip lips and rear brake discs for rust scoring on low-mileage cars.'
           ],
           de: [
             'Elektrische Parkbremse (EPB) mehrfach anziehen und lösen — auf Fehlermeldungen oder träge Stellmotoren achten.',
             'Bei Multidrive-S-CVT sanftes Anfahren am Berg prüfen und Getriebeölwechsel alle 60.000–80.000 km erfragen.',
-            'Kaltstart auf ruhige Steuerkette und sauberen Leerlauf ohne Fehler der Valvematic-Steuerung testen.',
+            'Vordere Querlenkerlager und Koppelstangen über Bodenwellen auf Poltern prüfen.',
             'Hintere Radlaufkanten auf Steinschlagrost und hintere Bremsscheiben auf Tragbild prüfen.'
           ],
           ru: [
             'Несколько раз включить и выключить электроручник (EPB) — не должно быть ошибок и тугого жужжания моторчиков.',
             'На версиях с вариатором Multidrive S проверить плавный старт в горку и историю замены масла раз в 60–80 тыс. км.',
-            'Послушать тишину цепи на холодную и убедиться в отсутствии ошибок блока Valvematic.',
+            'Проверить задние сайлентблоки передних рычагов и стойки стабилизатора на неровностях без стуков.',
             'Осмотреть кромки задних арок на сколы и задние тормозные диски на предмет ржавчины.'
           ]
         },
@@ -5757,19 +5762,19 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'On 2008–2011 126 HP cars, check the coolant expansion tank cap & overflow hose for crusty white/pink residue (head-gasket check).',
+            'Check front strut top mounts, steering-column intermediate shaft knock on cobbles, and rear subframe surface rust.',
             'Verify clean EGR operation & DPF regeneration history — hesitant throttle around 1,800 rpm signals soot buildup.',
             'Test the electric parking brake (EPB) and listen at idle with clutch depressed vs. released for dual-mass flywheel chatter.',
             'Ensure 2012+ 124 HP examples have documented 15,000 km oil history and clean cold starts with zero smoke.'
           ],
           de: [
-            'Bei 2008–2011er 126-PS-Modellen Ausgleichsbehälter & Überlaufschlauch auf weiße/rosa Krusten (Kopfdichtung) prüfen.',
+            'Vordere Domlager, Lenksäulen-Kreuzgelenk auf Kopfsteinpflaster sowie Hinterachsträger auf Oberflächenrost prüfen.',
             'Ruckelfreien Durchzug um 1.800/min prüfen — Zögern deutet oft auf verkoktes AGR-Ventil oder vollen DPF hin.',
             'Elektrische Parkbremse (EPB) testen und im Leerlauf auf Klappern des Zweimassenschwungrads achten.',
             'Bei 124-PS-Modellen ab 2012 jährliche Ölwechsel (max. 15.000 km) und rauchfreien Kaltstart prüfen.'
           ],
           ru: [
-            'На ранних 126 л.с. (2008–2011 гг.) осмотреть бачок охлаждения и трубку сброса на белый/розовый налёт (проверка ГБЦ).',
+            'Проверить передние опоры стоек, стук крестовины рулевого вала на брусчатке и задний подрамник на ржавчину.',
             'Проверить плавность тяги около 1 800 об/мин — подёргивания часто выдают забитый клапан EGR или DPF.',
             'Проверить электроручник (EPB) и послушать двухмассовый маховик при выжиме сцепления на холостых.',
             'На версиях 124 л.с. с 2012 года убедиться в замене масла каждые 15 тыс. км и чистом холодном пуске.'
@@ -5832,20 +5837,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Listen closely near the passenger-side firewall on a cold start for metallic timing-chain rasp (BMW N47-derived rear-chain layout).',
-            'Verify Toyota dealer proof that the EGR-cooler safety recall (coolant leak/fire risk) has been completed.',
+            'Inspect front wishbone bushes, brake lines, and rear wheel-arch stone-chip lips for winter salt corrosion.',
+            'Test dual-zone A/C cooling, boot/tailgate seals for dampness, and all four electric window switches.',
             'Inspect 10,000–15,000 km oil service logs (long 20k/30k km intervals accelerate chain wear on 1WW/2WW diesels).',
             'Test the electric parking brake (EPB), Toyota Safety Sense sensors, and smooth 6-MT clutch engagement.'
           ],
           de: [
-            'Beim Kaltstart an der Spritzwand genau hinhören — Rasseln deutet auf gelängte hintere Steuerkette (BMW N47-Basis 1WW/2WW) hin.',
-            'Toyota-Nachweis über den durchgeführten AGR-Kühler-Rückruf (Kühlmittelverlust-Risiko) vorlegen lassen.',
+            'Vordere Querlenkerlager, Bremsleitungen und hintere Radlaufkanten auf Winter-Korrosion kontrollieren.',
+            'Zwei-Zonen-Klimaanlage, Kofferraumdichtungen auf Feuchtigkeit und alle vier Fensterheber testen.',
             'Kurze Ölwechsel-Intervalle (10.000–15.000 km) prüfen — lange Intervalle beschleunigen den Kettenverschleiß deutlich.',
             'Elektrische Parkbremse (EPB), Toyota Safety Sense und Kupplungsdruckpunkt testen.'
           ],
           ru: [
-            'На холодную внимательно послушать мотор со стороны моторного щита — шелест/звон выдаёт заднюю цепь ГРМ (1WW/2WW, база BMW N47).',
-            'Запросить у дилера Toyota подтверждение выполненной отзывной кампании по охладителю EGR.',
+            'Осмотреть передние рычаги, тормозные трубки и кромки задних арок на зимнюю коррозию.',
+            'Проверить двухзонный кондиционер, уплотнители багажника на сухость и все четыре стеклоподъёмника.',
             'Проверить частые замены масла (раз в 10–15 тыс. км) — длинные интервалы быстро изнашивают цепь.',
             'Протестировать электроручник (EPB), датчики Toyota Safety Sense и работу сцепления 6-МКПП.'
           ]
@@ -5907,20 +5912,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Drive hard uphill for 10 minutes and inspect the coolant overflow tank for bubbling or dried white/pink crust (2AD head-gasket test).',
-            'On 177 HP D-CAT, check tailpipe for white smoke puffs (failing 5th DPNR injector) and verify clean idle without piezo knock.',
+            'Inspect front brake discs, lower ball joints, and front strut top mounts for heavy-nose diesel wear.',
+            'Check rear wheel-arch lips, underbody brake pipes, and dual-zone A/C cooling at idle.',
             'On 150 HP 6-speed torque-converter automatics, check smooth hot shifting and ask for ATF change history.',
             'Test the electric parking brake (EPB) and inspect rear suspension bushes & brake lines.'
           ],
           de: [
-            'Bei zügiger Autobahn-/Bergfahrt prüfen, ob Kühlmittel über den Ausgleichsbehälter gedrückt wird (2AD-Kopfdichtung).',
-            'Beim 177-PS-D-CAT auf weißen Qualm aus dem Auspuff (5. Injektor / DPNR) und ruhigen Piezo-Injektor-Lauf achten.',
+            'Vordere Bremsscheiben, Traggelenke und Domlager auf Verschleiß durch das hohe Diesel-Gewicht prüfen.',
+            'Hintere Radläufe, Bremsleitungen am Unterboden und Zwei-Zonen-Klimaanlage im Stand kontrollieren.',
             'Bei der 150-PS-6-Stufen-Automatik weiches Schalten im warmen Zustand und Getriebeölwechsel prüfen.',
             'Elektrische Parkbremse (EPB) sowie hintere Achslager und Bremsleitungen kontrollieren.'
           ],
           ru: [
-            'После активного разгона под нагрузкой осмотреть расширительный бачок на следы выброса антифриза (проверка ГБЦ 2AD).',
-            'На D-CAT (177 л.с.) проверить отсутствие белого дыма из выхлопа (5-я форсунка DPNR) и ровный звук пьезофорсунок.',
+            'Проверить передние тормозные диски, шаровые и опоры стоек на износ от тяжёлого дизеля.',
+            'Осмотреть задние арки, тормозные трубки под днищем и работу двухзонного кондиционера.',
             'На 6-АКПП (150 л.с.) убедиться в плавных переключениях на горячую и наличии замен ATF.',
             'Проверить электроручник (EPB), сайлентблоки задней подвески и тормозные магистрали.'
           ]

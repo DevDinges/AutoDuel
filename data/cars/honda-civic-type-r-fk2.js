@@ -2,7 +2,7 @@
 registerAutoDuelVehicle({
   roster: {
     id: 'honda-civic-type-r-fk2',
-    number: '06',
+    number: '03',
     carType: 'hot-hatch',
     gridOrder: 3,
     gridLabel: 'Civic Type-R',
@@ -776,7 +776,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@direct', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '0 kg (No Tow)', sprint0100: '5.7 s', topSpeed: '270 km/h', peakTorque: '400 Nm @ 2,500',
           passingPunch: { en: 'Ferocious Turbo Punch', de: 'Brachialer Turbo-Schub', ru: 'Ураганный турбо-подхват' },
-          realWorldFuel: '8.5–10.5 L/100 km', tankRange: '50 L · ~530 km', euroNorm: 'Euro 6',
+          realWorldFuel: '8.5–10.5 L/100km', tankRange: '50 L · ~530 km', euroNorm: 'Euro 6',
           taxInsurance: '@tierHigh', timingDrive: '@chain', serviceWear: '@tierHigh'
         },
         dossierGroup: 'petrol-6mt-lsd',
@@ -1196,7 +1196,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 3.1,
+            score: 4.1,
             badges: {
               en: ['Thirsty (9.8 L/100km)', '170 g/km CO2'],
               de: ['Durstig (9,8 L/100km)', '170 g/km CO2'],
@@ -1222,7 +1222,7 @@ registerAutoDuelVehicle({
                 { when: '80–140k km · 6–10 yrs', action: { en: '350 mm Brembo Front Discs & Adaptive Damper Seepage', de: '350 mm Brembo-Scheiben vorn & adaptive Dämpfer prüfen', ru: 'Передние диски Brembo 350 мм и адаптивные амортизаторы' }, cost: '€750–1,400', risk: { en: 'Brake judder or harsh knocking damper', de: 'Bremsrubbeln oder polternder Stoßdämpfer', ru: 'Биение тормозов или стук амортизатора' }, damage: '€1,800–2,600' }
               ]
             },
-            score: 3.5,
+            score: 7.3,
             badges: {
               en: ['Pricey 19" Tyres & Brembo Pads', 'Frequent Fluid & Spark Care'],
               de: ['Teure 19-Zoll-Reifen & Brembo', 'Kurze Sport-Serviceintervalle'],
@@ -1256,6 +1256,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '2.0-vtec-turbo',
     defaultGroupKey: 'petrol-turbo',
+    verdict: {
+      en: 'The FK2 Civic Type R is an uncompromising, track-bred hot hatch that pairs Honda’s **durable K20C1 turbo engine** with a crisp **6-speed manual**. It delivers **ferocious front-axle grip** and Brembo stopping power that embarrasses far pricier sports cars. Underneath the aggressive aero, it still retains genuine five-door hatchback practicality with a 475-litre boot and Magic Seats.\n\nThe trade-off is a **firm, loud daily experience**—especially in +R mode—over broken urban roads. Running costs are also steep, with **19-inch tyres, Brembo brakes**, and insurance sitting well above normal family hatchbacks, alongside occasional 2nd-gear synchro sensitivity. Buy an unmodified example with full service records, and it stands as **one of the most reliable hot hatches** on the market.',
+      de: 'Der Civic Type R (FK2) ist ein kompromissloser Kompaktsportler, der den **standfesten K20C1-Turbomotor** mit einem knackigen **6-Gang-Schaltgetriebe** verbindet. Auf kurvigen Strecken liefert er **enorme Vorderachs-Traktion** und standfeste Brembo-Bremsen auf Sportwagen-Niveau. Unter der auffälligen Karosserie behält er zudem volle Fünftürer-Alltagstauglichkeit mit 475 Liter Kofferraum und Magic Seats bei.\n\nIm Alltag verlangt er dafür ein **straffes Fahrwerk** und präsente Abrollgeräusche, besonders im +R-Modus auf schlechtem Asphalt. Außerdem liegen die Kosten für **19-Zoll-Reifen, Bremsen** und Versicherung deutlich über einem normalen Kompaktwagen, und bei harter Gangart sollte der 2. Gang sauber einrasten. Ein unverbasteltes Exemplar mit lückenloser Wartung zählt zu den **zuverlässigsten Hot Hatches** überhaupt.',
+      ru: 'Civic Type R (FK2) — бескомпромиссный хот-хэтч, сочетающий **выносливый турбомотор K20C1** и эталонную **6-ступенчатую механику**. Он дарит **феноменальный зацеп** передней оси и тормоза Brembo, способные тягаться с гораздо более дорогими спорткарами. При всей внешней агрессии автомобиль сохраняет полноценную практичность пятидверного хэтчбека с 475-литровым багажником и Magic Seats.\n\nРасплата за характер — **жёсткая подвеска** и шум в салоне на неровном асфальте, особенно в режиме +R. Затраты на **19-дюймовые шины, тормоза** и страховку заметно выше, чем у обычных версий, а при осмотре важно проверить чёткость включения 2-й передачи. Немодифицированный экземпляр с прозрачной историей станет **одним из самых надёжных хот-хэтчей** на рынке.'
+    },
     engineCosts: {
       '2.0-vtec-turbo': { group: 'petrol-turbo', avgFuelL100: 9.6, fuelPrice: 1.75, tax: 176, ins: 980, service: 560 }
     },
@@ -1283,19 +1288,19 @@ registerAutoDuelVehicle({
             'Test fast cold-to-warm upshifts into 2nd and 4th gears — abused track cars can show early 2nd-gear synchro crunch.',
             'Measure remaining thickness on the 350 mm Brembo front rotors and check for heat-checked pads or uneven 19" tyre wear.',
             'Inspect the low carbon-effect front splitter and side skirts for curb scrapes, and check all 4 adaptive dampers for oil mist.',
-            'Verify clean service history with 98 RON fuel use, strict 6,000–10,000 km oil changes, and stock ECU software.'
+            'Check A/C condenser cooling at idle, test dual-zone climate flaps, and confirm stock ECU software with no aftermarket mods.'
           ],
           de: [
             'Schnelles Hochschalten in den 2. und 4. Gang testen — hart bewegte Exemplare neigen zu Synchronring-Kratzen im 2. Gang.',
             'Reststärke der 350-mm-Brembo-Scheiben vorn sowie Zustand der 19"-Sportreifen genau prüfen.',
             'Tiefen Front-Splitter auf Aufsetzer checken und alle 4 adaptiven Stoßdämpfer auf Ölnebel kontrollieren.',
-            'Saubere Historie mit Super Plus (98 ROZ), kurzen Ölwechseln alle 6–10 Tkm und originaler Motorsoftware verifizieren.'
+            'Klimaanlage im Stand auf kalte Luft prüfen, Zwei-Zonen-Klappen testen und serienmäßige Motorsoftware ohne Tuning-Eingriffe bestätigen.'
           ],
           ru: [
             'Проверить быстрое включение 2-й и 4-й передач — после жёстких заездов бывает хруст синхронизатора 2-й передачи.',
             'Замерить остаток передних дисков Brembo 350 мм и проверить равномерность износа шин 19".',
             'Осмотреть низкую переднюю губу на сколы и все 4 адаптивных амортизатора на сухость без подтёков.',
-            'Убедиться в заправке АИ-98, частых заменах масла (раз в 6–10 тыс. км) и отсутствии сомнительного чип-тюнинга.'
+            'Проверить охлаждение кондиционера на холостых, работу заслонок климата и отсутствие сомнительного чип-тюнинга.'
           ]
         },
         savingsNote: {

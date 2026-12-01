@@ -14,10 +14,10 @@
 ## 2. Current Roster (`CAR_ROSTER` — 15 Cars, 75 Assets)
 1. `#01` `toyota-auris-e180` (`hatchback`, `gridOrder: 1`) — `Toyota Auris`
 2. `#02` `honda-civic-fk` (`hatchback`, `gridOrder: 2`) — `Honda Civic`
-3. `#06` `honda-civic-type-r-fk2` (`hot-hatch`, `gridOrder: 3`) — `Civic Type-R`
+3. `#03` `honda-civic-type-r-fk2` (`hot-hatch`, `gridOrder: 3`) — `Civic Type-R`
 4. `#04` `peugeot-308-gti-t9` (`hot-hatch`, `gridOrder: 4`) — `308 GTi`
 5. `#05` `ford-mondeo-ba7` (`sedan`, `gridOrder: 5`) — `Ford Mondeo`
-6. `#03` `honda-crv-re` (`suv`, `gridOrder: 6`) — `Honda CR-V`
+6. `#06` `honda-crv-re` (`suv`, `gridOrder: 6`) — `Honda CR-V`
 7. `#07` `honda-accord-cu` (`sedan`, `gridOrder: 7`) — `Honda Accord`
 8. `#08` `honda-jazz-ge` (`subcompact`, `gridOrder: 8`) — `Honda Jazz`
 9. `#09` `mercedes-c-class-w204` (`sedan`, `gridOrder: 9`) — `Mercedes C-Class`
@@ -32,7 +32,7 @@
 - **Metadata:** Always set `id` (`<brand>-<model>-<chassis>`), zero-padded `number`, `carType` (`subcompact | hatchback | hot-hatch | sedan | suv`), `gridOrder`, `gridLabel`, `yearMake`, `shortTitle`, and `fullName`. Use `data/cars/_template.js` + `.agents/skills/add-car/SKILL.md` (`/add-car`), get the next free slot via `powershell -ExecutionPolicy Bypass -File ./scripts/build-manifest.ps1 -NextSlot`, and rebuild `data/manifest.js` via `powershell -ExecutionPolicy Bypass -File ./scripts/build-manifest.ps1` after any `data/cars/*.js` change.
 - **Engines:** Always set `fuelType` (`petrol | diesel | hybrid`) and numeric `hp` on every engine; keep trait wording non-technical.
 - **All 19 `subStats` Keys & Calibrated `0–10` Rubric (Required on Every Engine):**
-  - Intra-pillar `100%` weights live on `STAT_PILLARS[].subRatings[].weight` (`30/30/25/15`, `45/25/15/15`, `35/30/20/15`, `30/25/25/20`, `40/40/20`). Score `0.0–10.0` across the full rubric (`6.0–7.4` = class average, `2.0–4.4` = major `€3k–€6k` failure risk, `9.5–10.0` = benchmark) and never embed `(X.X/10)` in headlines:
+  - Intra-pillar `100%` weights live on `STAT_PILLARS[].subRatings[].weight` (`30/30/25/15`, `45/25/15/15`, `40/25/20/15`, `30/25/25/20`, `40/40/20`). Score `0.0–10.0` across the full rubric (`6.0–7.4` = class average, `2.0–4.4` = major `€3k–€6k` failure risk, `9.5–10.0` = benchmark) and never embed `(X.X/10)` in headlines:
   - `reliabilityQuality`: `powertrainDurability`, `transmissionDriveline`, `buildQualityRust`, `electronicsReliability`
   - `comfortCabin`: `rideNoiseComfort`, `interiorQualityFeatures`, `visibilityManeuverability`, `safetyProtection`
   - `spacePracticality`: `passengerSpaceErgonomics`, `interiorBootSpace`, `payloadTowing`

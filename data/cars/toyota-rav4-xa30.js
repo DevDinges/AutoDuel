@@ -1400,7 +1400,7 @@ registerAutoDuelVehicle({
           {
             id: 'multidrive-s',
             estUsedPrice: '€11,500',
-            specOverrides: { sprint0100: '11.0 s', topSpeed: '185 km/h', realWorldFuel: '8.5 L/100km' },
+            specOverrides: { sprint0100: '11.0 s', topSpeed: '185 km/h', realWorldFuel: '8.1–8.9 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.0,
@@ -1411,11 +1411,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 5.8,
+                score: 5.1,
                 badges: {
-                  en: ['8.5 L/100km (CVT)'],
-                  de: ['8,5 L/100km (CVT)'],
-                  ru: ['8,5 L/100km (CVT)']
+                  en: ['8.1–8.9 L/100km (CVT)'],
+                  de: ['8,1–8,9 L/100km (CVT)'],
+                  ru: ['8,1–8,9 L/100km (CVT)']
                 }
               }
             }
@@ -1515,7 +1515,7 @@ registerAutoDuelVehicle({
           topSpeed: '185 km/h',
           peakTorque: '198 Nm @ 4,400 rpm',
           passingPunch: { en: 'Needs Revs Above 4,000 rpm', de: 'Braucht Drehzahl >4.000/min', ru: 'Тяга выше 4 000 об/мин' },
-          realWorldFuel: '8.3 L/100km',
+          realWorldFuel: '7.9–8.7 L/100km',
           tankRange: '60 L (~720 km)',
           euroNorm: 'Euro 5 (Petrol)',
           taxInsurance: '@tierMod',
@@ -1869,7 +1869,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.9,
+            score: 9.1,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km / 4 yrs', de: 'Alle 60.000 km / 4 J.', ru: 'Каждые 60 000 км / 4 г.' }, action: { en: 'Change AWD transfer case & rear differential oil (+ CVT fluid if automatic)', de: 'Verteilergetriebe- & Hinterachsöl wechseln (+ CVT-Öl bei Automatik)', ru: 'Замена масла в раздатке и заднем редукторе (+ жидкость CVT)' }, cost: '€180–340' },
@@ -1905,7 +1905,7 @@ registerAutoDuelVehicle({
           {
             id: '4-at',
             estUsedPrice: '€9,100',
-            specOverrides: { sprint0100: '12.0 s', topSpeed: '175 km/h', realWorldFuel: '9.8 L/100km' },
+            specOverrides: { sprint0100: '12.0 s', topSpeed: '175 km/h', realWorldFuel: '9.3–10.3 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 4.3,
@@ -1916,11 +1916,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 4.4,
+                score: 3.8,
                 badges: {
-                  en: ['9.8 L/100km (4-AT)'],
-                  de: ['9,8 L/100km (4-AT)'],
-                  ru: ['9,8 L/100km (4-AT)']
+                  en: ['9.3–10.3 L/100km (4-AT)'],
+                  de: ['9,3–10,3 L/100km (4-AT)'],
+                  ru: ['9,3–10,3 L/100km (4-AT)']
                 }
               }
             }
@@ -2017,7 +2017,7 @@ registerAutoDuelVehicle({
           topSpeed: '185 km/h',
           peakTorque: '194 Nm @ 4,000 rpm',
           passingPunch: { en: 'Modest · High-Revving', de: 'Gemütlich · Drehzahlorientiert', ru: 'Спокойная · Любит обороты' },
-          realWorldFuel: '9.1 L/100km',
+          realWorldFuel: '8.6–9.6 L/100km',
           tankRange: '60 L (~660 km)',
           euroNorm: 'Euro 4 (Petrol)',
           taxInsurance: '@tierMod',
@@ -2371,7 +2371,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.9,
+            score: 9.2,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km / 4 yrs', de: 'Alle 60.000 km / 4 J.', ru: 'Каждые 60 000 км / 4 г.' }, action: { en: 'Change 4-speed ATF (if auto) plus AWD transfer case & rear diff oil', de: '4-Gang-Automatiköl (falls AT) sowie Verteiler- & Hinterachsöl wechseln', ru: 'Замена масла в 4-АКПП (если есть), раздатке и заднем редукторе' }, cost: '€180–300' },
@@ -2494,7 +2494,7 @@ registerAutoDuelVehicle({
           topSpeed: '180 km/h',
           peakTorque: '310 Nm @ 2,000 rpm',
           passingPunch: { en: 'Strong Mid-Range Pull', de: 'Kräftiger Durchzug', ru: 'Уверенная тяга в середине' },
-          realWorldFuel: '7.1 L/100km',
+          realWorldFuel: '6.7–7.5 L/100km',
           tankRange: '60 L (~845 km)',
           euroNorm: 'Euro 4 (Diesel)',
           taxInsurance: '@tierHigh',
@@ -2847,7 +2847,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.2,
+            score: 6.6,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Clean EGR valve & intake ports; refresh 6-MT, transfer & rear diff oil', de: 'AGR-Ventil reinigen; 6-Gang-, Verteiler- & Hinterachsöl wechseln', ru: 'Чистка клапана EGR; замена масла в МКПП, раздатке и редукторе' }, cost: '€240–380' },
@@ -2882,7 +2882,7 @@ registerAutoDuelVehicle({
           {
             id: 'aisin-6at',
             estUsedPrice: '€10,700',
-            specOverrides: { sprint0100: '10.8 s', topSpeed: '185 km/h', realWorldFuel: '7.6 L/100km' },
+            specOverrides: { sprint0100: '10.8 s', topSpeed: '185 km/h', realWorldFuel: '7.2–8.0 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.1,
@@ -2893,11 +2893,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.8,
+                score: 6.0,
                 badges: {
-                  en: ['7.6 L/100km (6-AT)'],
-                  de: ['7,6 L/100km (6-AT)'],
-                  ru: ['7,6 L/100km (6-AT)']
+                  en: ['7.2–8.0 L/100km (6-AT)'],
+                  de: ['7,2–8,0 L/100km (6-AT)'],
+                  ru: ['7,2–8,0 L/100km (6-AT)']
                 }
               }
             }
@@ -3002,7 +3002,7 @@ registerAutoDuelVehicle({
           topSpeed: '190 km/h',
           peakTorque: '340 Nm @ 2,000 rpm',
           passingPunch: { en: 'Effortless 340 Nm Surge', de: 'Souveräner 340-Nm-Durchzug', ru: 'Уверенная тяга 340 Н·м' },
-          realWorldFuel: '6.8 L/100km',
+          realWorldFuel: '6.4–7.2 L/100km',
           tankRange: '60 L (~880 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierModHigh',
@@ -3341,9 +3341,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 6.8,
             badges: {
-              en: ['6.8 L/100km (MT)', '~7.9 L/100km on 6-AT'],
-              de: ['6,8 L/100km (MT)', 'Ca. 7,9 L/100km (6-AT)'],
-              ru: ['6,8 л/100 км (МКПП)', 'Около 7,9 л (АКПП)']
+              en: ['6.4–7.2 L/100km (MT)', '~7.9 L/100km on 6-AT'],
+              de: ['6,4–7,2 L/100km (MT)', 'Ca. 7,9 L/100km (6-AT)'],
+              ru: ['6,4–7,2 л/100 км (МКПП)', 'Около 7,9 л (АКПП)']
             }
           },
           taxInsuranceNorm: {
@@ -3355,7 +3355,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.0,
+            score: 7.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change Aisin 6-AT / 6-MT fluid plus AWD transfer & rear diff oil', de: 'Aisin-6-AT- / 6-Gang-Öl sowie Verteiler- & Hinterachsöl wechseln', ru: 'Замена масла в АКПП Aisin / МКПП, раздатке и заднем редукторе' }, cost: '€240–390' },
@@ -3480,7 +3480,7 @@ registerAutoDuelVehicle({
           topSpeed: '200 km/h',
           peakTorque: '400 Nm @ 2,000 rpm',
           passingPunch: { en: 'Muscular 400 Nm Push', de: 'Wuchtiger 400-Nm-Schub', ru: 'Мощный подхват 400 Н·м' },
-          realWorldFuel: '7.7 L/100km',
+          realWorldFuel: '7.3–8.1 L/100km',
           tankRange: '60 L (~780 km)',
           euroNorm: 'Euro 4/5 (D-CAT)',
           taxInsurance: '@tierHigh',
@@ -3833,7 +3833,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.2,
+            score: 5.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Clean EGR valve & 5th exhaust injector; change 6-MT & AWD oils', de: 'AGR-Ventil & 5. Einspritzdüse reinigen; Getriebe- & Allradöle wechseln', ru: 'Чистка EGR и 5-й форсунки; замена масла в МКПП и редукторах' }, cost: '€260–420' },
@@ -3879,6 +3879,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '2.0-valvematic',
     defaultGroupKey: 'petrol-valvematic',
+    verdict: {
+      en: 'The Toyota RAV4 (XA30) remains a **benchmark for dependable SUVs**, offering **upright visibility**, easy cabin access, and a practical flat-floor boot. For mixed or shorter trips, the **2.0 Valvematic and VVT-i** petrols are virtually bullet-proof and shrug off cold winter starts. Its compact exterior dimensions also make it far easier to thread through tight city streets than modern crossovers.\n\nBy contrast, the **2.2 D-4D / D-CAT diesels** require caution due to head-gasket, EGR, and fifth-injector issues. Expect firm, slightly bouncy ride comfort, older interior plastics, and a **side-hinged tailgate** that needs extra clearance in tight parallel parking spots. Choose a **rust-checked 2.0 petrol** and it will shrug off years of daily family and winter duty.',
+      de: 'Der Toyota RAV4 (XA30) gilt unter älteren Kompakt-SUVs als **Inbegriff von Verlässlichkeit** und punktet mit **hoher Sitzposition** und sehr guter Übersicht. Für Alltag und Kurzstrecken sind die **2.0-VVT-i- und Valvematic-Benziner** nahezu unverwüstlich und starten auch im Winter klaglos. Dank kompakter Außenmaße lässt er sich zudem deutlich handlicher bewegen als viele neuere SUVs.\n\nVorsicht ist hingegen bei den **2.2-D-4D/D-CAT-Dieseln** wegen möglicher Zylinderkopfdichtungs- und AGR-Probleme geboten. Im Gegenzug muss man mit etwas straffer Federung, schlichten Kunststoffen und der **seitlich öffnenden Hecktür** leben, die beim Einparken Platz braucht. Ein **rostgeprüfter 2.0-Benziner** meistert Familienalltag und Winter souverän.',
+      ru: 'Toyota RAV4 (XA30) остаётся **ориентиром среди возрастных кроссоверов** благодаря **высокой посадке**, отличной обзорности и простому, выносливому шасси. Для смешанного цикла и города лучшим выбором станут **бензиновые 2.0 VVT-i и Valvematic**, которые не доставляют хлопот даже зимой. Компактные габариты также делают его заметно удобнее в тесных дворах, чем современные крупные кроссоверы.\n\nНапротив, **дизели 2.2 D-4D и D-CAT** требуют осторожности из-за риска пробоя прокладки ГБЦ, проблем с ЕГР и пятой форсункой. Из особенностей — жёстковатый ход, простой пластик салона и **распашная задняя дверь**, требующая места на парковке. **Живой бензиновый 2.0** без коррозии днища уверенно отработает ещё много лет.'
+    },
     engineCosts: {
       '2.0-valvematic': { group: 'petrol-valvematic', avgFuelL100: 8.3, fuelPrice: 1.75, tax: 174, ins: 680, service: 290 },
       '2.0-vvti':       { group: 'petrol-vvti',       avgFuelL100: 9.1, fuelPrice: 1.75, tax: 196, ins: 660, service: 280 },
@@ -3982,20 +3987,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Ask about oil consumption between 10,000 km services — early neglected 1AZ-FE units can burn oil if intervals were stretched.',
-            'Inspect rear AWD coupling bearing for whine at 50–70 km/h and verify rear differential oil changes.',
+            'Inspect rear lower control-arm bushes and front strut top mounts over speed bumps for clunking.',
+            'Test A/C compressor cooling at idle, all four electric window regulators, and rear door check-strap.',
             'Check steering intermediate shaft for subtle knocking over cobblestones (common, inexpensive Toyota fix).',
             'Inspect rear wheel-arch seams, subframe, and exhaust flanges for 15+ yr corrosion.'
           ],
           de: [
-            'Nach Ölverbrauch zwischen den 10.000-km-Intervallen fragen — überzogene Ölwechsel fördern bei frühen 1AZ-FE Ringverkokung.',
-            'Hintere AWD-Kupplung bei 50–70 km/h auf Lagergeräusche prüfen und Hinterachsöl-Service checken.',
+            'Hintere Querlenkerlager und vordere Domlager über Bodenwellen auf Poltern oder Spiel prüfen.',
+            'Klimaanlage im Stand auf Kälteleistung, alle vier Fensterheber und Hecktür-Fangband testen.',
             'Lenkzwischenwelle auf leichtes Klackern auf Kopfsteinpflaster testen (bekannte, günstige Kleinigkeit).',
             'Radläufe, Hinterachsträger und Auspuffflansche gründlich auf Altersrost prüfen.'
           ],
           ru: [
-            'Уточнить расход масла между заменами в 10 тыс. км — при затянутых интервалах 1AZ-FE склонен к закоксовке колец.',
-            'Послушать подшипник задней муфты AWD на 50–70 км/ч и проверить замену масла в редукторе.',
+            'Проверить задние рычаги и передние опоры стоек на лежачих полицейских без стуков.',
+            'Проверить охлаждение кондиционера, все четыре стеклоподъёмника и ограничитель пятой двери.',
             'Проверить промежуточный вал рулевой колонки на лёгкий стук на мелких кочках.',
             'Осмотреть задние арки, подрамник и фланцы выхлопа на предмет возрастной коррозии.'
           ]
@@ -4057,22 +4062,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Inspect the coolant expansion bottle and surrounding hoses for dried pink spray crust — classic sign of 2AD head-gasket blow-by.',
-            'Verify whether the car received Toyota’s updated replacement short-block/head gasket repair before 180,000 km.',
-            'Test clean pull from 1,500 rpm without soot clouds or limp mode (clogged EGR cooler/valve).',
-            'Listen for dual-mass flywheel knock at idle and test 6-speed gearbox synchros.'
+            'Inspect rear subframe mounts, brake pipes, and rear wheel-arch lips for winter salt corrosion.',
+            'Check front lower wishbone bushes and steering intermediate shaft over rough cobbles for knocking.',
+            'Test A/C condenser cooling at idle and verify the side-hinged tailgate hinges haven’t sagged.',
+            'Test 6-speed gearbox synchros cleanly from cold to warm and check clutch pedal bite point.'
           ],
           de: [
-            'Ausgleichsbehälter und Schläuche auf getrocknete rosa Kühlmittelspuren prüfen — typisches Warnzeichen für 2AD-Kopfdichtungsschaden.',
-            'Erfragen, ob der Motor bereits den verbesserten Toyota-Tauschblock bzw. eine neue Kopfdichtung erhalten hat.',
-            'Sauberes Durchziehen ab 1.500/min ohne Rußwolken oder Notlauf testen (AGR-Ventil/Kühler).',
-            'Im Leerlauf auf ZMS-Klappern achten und alle 6 Gänge sauber durchschalten.'
+            'Hinterachsträger-Aufnahmen, Bremsleitungen und hintere Radlaufkanten gründlich auf Winter-Rost prüfen.',
+            'Vordere Querlenkerlager und Lenkzwischenwelle auf Kopfsteinpflaster auf Poltern testen.',
+            'Klimaanlage im Stand prüfen und kontrollieren, ob die seitlich öffnende Hecktür sauber schließt.',
+            'Alle 6 Gänge von kalt bis warm sauber durchschalten und Kupplungsdruckpunkt prüfen.'
           ],
           ru: [
-            'Осмотреть расширительный бачок и шланги на розовые подтёки — классический признак пробоя прокладки ГБЦ на моторах 2AD.',
-            'Уточнить, менялся ли шорт-блок или прокладка ГБЦ на усиленный вариант.',
-            'Проверить разгон с 1 500 об/мин без чёрного дыма и провалов (засорённый клапан/охладитель EGR).',
-            'Послушать двухмассовый маховик на холостых и проверить включение всех 6 передач.'
+            'Осмотреть крепления заднего подрамника, тормозные трубки и задние арки на зимнюю коррозию.',
+            'Проверить передние рычаги и рулевой вал на мелких кочках на отсутствие стуков.',
+            'Проверить кондиционер на холостых и убедиться, что петли распашной задней двери не просели.',
+            'Проверить чёткость включения всех 6 передач МКПП и рабочий ход сцепления.'
           ]
         },
         savingsNote: {
@@ -4132,22 +4137,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Verify clean warm & cold starts — slow cranking or stalling points to a worn fuel-pump SCV (suction control valve).',
+            'Inspect front lower wishbone bushes, strut top mounts, and brake lines for heavy-nose diesel wear.',
             'Ask for motorway usage history and inspect DPF differential pressure / EGR cleaning records.',
             'On 6-speed automatic versions, verify smooth shifting and ATF replacement every 80,000 km.',
-            'Check rear AWD coupling noise and subframe/wheel-arch rust.'
+            'Test A/C cooling, tailgate check-strap, and inspect rear subframe/wheel-arch lips for rust.'
           ],
           de: [
-            'Kalt- und Warmstart testen — zögerliches Anspringen weist oft auf ein verschlissenes SCV-Ventil an der Hochdruckpumpe hin.',
+            'Vordere Querlenkerlager, Domlager und Bremsleitungen auf Verschleiß durch das höhere Dieselgewicht prüfen.',
             'Langstrecken-Anteil erfragen und DPF-/AGR-Wartung anhand von Belegen prüfen.',
             'Bei der 6-Stufen-Automatik weiche Schaltvorgänge und ATF-Wechsel alle 80.000 km verifizieren.',
-            'AWD-Kupplung auf Geräusche sowie Unterboden/Radläufe auf Rost prüfen.'
+            'Klimaanlage, Hecktür-Fangband sowie Hinterachsträger und Radläufe auf Rost prüfen.'
           ],
           ru: [
-            'Проверить быстрый запуск на холодную и горячую — долгий старт часто указывает на клапан SCV топливного насоса.',
+            'Проверить передние рычаги, опоры стоек и тормозные трубки на износ от тяжёлого дизеля.',
             'Убедиться в преобладании трассовых пробегов и отсутствии ошибок по сажевому фильтру DPF и EGR.',
             'На версиях с 6-АКПП проверить плавность переключений и замену ATF каждые 80 тыс. км.',
-            'Оценить тишину задней муфты AWD и состояние подрамника.'
+            'Проверить кондиционер, ограничитель задней двери и состояние подрамника и арок.'
           ]
         },
         savingsNote: {
@@ -4207,21 +4212,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Warm up fully and accelerate hard under load — thick white smoke signals a failing 5th exhaust injector or blocked D-CAT catalyst.',
-            'Inspect coolant bottle and hoses for pink spray crust (critical on 2006–2008 units without Toyota block replacement).',
-            'Check for clean piezo injector receipts and recent EGR/DPNR cleaning; reject cars used for short school runs.',
+            'Inspect rear subframe mounts, brake pipes, and rear wheel-arch lips for winter salt corrosion.',
+            'Check front lower wishbone bushes, front brake discs, and steering intermediate shaft over cobbles.',
+            'Test A/C condenser cooling at idle and verify smooth side-hinged tailgate hinges and check-strap.',
             'Listen for dual-mass flywheel chatter (400 Nm torque stresses clutch/DMF heavily).'
           ],
           de: [
-            'Warmfahren und kräftig beschleunigen — dichter weißer Rauch weist auf ein defektes 5. Einspritzventil oder verstopften D-CAT hin.',
-            'Ausgleichsbehälter auf rosa Kühlmittelkrusten prüfen (kritisch bei 2006–2008 ohne Tauschblock).',
-            'Belege über Piezo-Injektoren und AGR-/DPNR-Reinigung prüfen; reine Kurzstreckenfahrzeuge meiden.',
+            'Hinterachsträger, Bremsleitungen und hintere Radlaufkanten gründlich auf Winter-Rost prüfen.',
+            'Vordere Querlenkerlager, Bremsscheiben und Lenkzwischenwelle auf Kopfsteinpflaster testen.',
+            'Klimaanlage im Stand prüfen und die Scharniere der seitlich öffnenden Hecktür kontrollieren.',
             'Bei 400 Nm Drehmoment besonders auf ZMS-Klappern und rutschende Kupplung achten.'
           ],
           ru: [
-            'На прогретом авто резко ускориться под нагрузкой — густой белый дым указывает на неисправную 5-ю форсунку или забитый D-CAT.',
-            'Проверить бачок антифриза на розовые следы (критично для авто 2006–2008 гг. без замены блока).',
-            'Запросить чеки по пьезофорсункам и чистке EGR/DPNR; от машин с городской эксплуатацией лучше отказаться.',
+            'Осмотреть крепления заднего подрамника, тормозные трубки и задние арки на зимнюю коррозию.',
+            'Проверить передние рычаги, тормозные диски и рулевой вал на мелких кочках.',
+            'Проверить кондиционер на холостых и петли/ограничитель распашной задней двери.',
             'При моменте 400 Н·м тщательно проверить состояние сцепления и двухмассового маховика.'
           ]
         },

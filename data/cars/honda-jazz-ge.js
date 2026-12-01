@@ -1151,7 +1151,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@manual5', clutchDmf: '@singleClutch',
           towingBraked: '1,000 kg', sprint0100: '12.6 s', topSpeed: '177 km/h', peakTorque: '114 Nm @ 4,900',
           passingPunch: { en: 'City-Focused · Revvy', de: 'Stadt-Motor · Drehfreudig', ru: 'Городской · Любит обороты' },
-          realWorldFuel: '5.5–6.1 L/100 km', tankRange: '42 L · ~720 km', euroNorm: 'Euro 5',
+          realWorldFuel: '5.5–6.1 L/100km', tankRange: '42 L · ~720 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierVeryLow', timingDrive: '@chain', serviceWear: '@tierVeryLow'
         },
         dossierGroup: 'petrol-5mt',
@@ -1568,7 +1568,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.5,
+            score: 7.8,
             badges: {
               en: ['5.6 L/100km', '123 g/km CO2'],
               de: ['5,6 L/100km', '123 g/km CO2'],
@@ -1618,7 +1618,7 @@ registerAutoDuelVehicle({
           {
             id: 'cvt',
             estUsedPrice: '€7,400',
-            specOverrides: { sprint0100: '12.6 s', topSpeed: '175 km/h', realWorldFuel: '5.9–6.6 L/100 km' },
+            specOverrides: { sprint0100: '12.6 s', topSpeed: '175 km/h', realWorldFuel: '5.9–6.6 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 4.0,
@@ -1629,7 +1629,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8.3,
+                score: 7.3,
                 badges: {
                   en: ['5.9–6.6 L/100 km (CVT)'],
                   de: ['5,9–6,6 L/100 km (CVT)'],
@@ -1644,7 +1644,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@manual5', clutchDmf: '@singleClutch',
           towingBraked: '1,000 kg', sprint0100: '11.4 s', topSpeed: '182 km/h', peakTorque: '127 Nm @ 4,800',
           passingPunch: { en: 'Peppy City · High Revs Hwy', de: 'Spritzig Stadt · Drehzahl AB', ru: 'Бодро в городе · Обороты на трассе' },
-          realWorldFuel: '5.6–6.2 L/100 km', tankRange: '42 L · ~710 km', euroNorm: 'Euro 5',
+          realWorldFuel: '5.6–6.2 L/100km', tankRange: '42 L · ~710 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierVeryLow', timingDrive: '@chain', serviceWear: '@tierVeryLow'
         },
         dossierGroup: 'petrol-cvt',
@@ -2057,11 +2057,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.4,
+            score: 7.7,
             badges: {
-              en: ['5.8 L/100km', '126 g/km CO2'],
-              de: ['5,8 L/100km', '126 g/km CO2'],
-              ru: ['5,8 л/100 км', '126 г/км CO2']
+              en: ['5.6–6.2 L/100km', '126 g/km CO2'],
+              de: ['5,6–6,2 L/100km', '126 g/km CO2'],
+              ru: ['5,6–6,2 л/100 км', '126 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -2082,7 +2082,7 @@ registerAutoDuelVehicle({
                 { when: '140–200k km · 10–14 yrs', action: { en: 'Manual Gearbox Input-Shaft Bearing (Whirring Noise)', de: 'Getriebeeingangslager (Mahlgeräusch im Leerlauf)', ru: 'Подшипник первичного вала МКПП (шум на нейтрали)' }, cost: '€550–850', risk: { en: 'Loud bearing whine & eventual gearbox wear', de: 'Lauter werdendes Getriebegeräusch & Lagerschaden', ru: 'Усиление гула и износ подшипников КПП' }, damage: '€1,200–1,800' }
               ]
             },
-            score: 9.4,
+            score: 9.5,
             badges: {
               en: ['Tiny 15" Tyres & Cheap Parts', '40k km Fluid On CVT Trims'],
               de: ['Günstige Kleinwagen-Teile', 'Bei CVT alle 40k km Ölwechsel'],
@@ -2109,7 +2109,7 @@ registerAutoDuelVehicle({
           bootVolume: '300 L / 1,320 L', towingBraked: '0 kg (No Tow)', sprint0100: '12.1 s', topSpeed: '175 km/h',
           peakTorque: { en: '167 Nm System', de: '167 Nm System', ru: '167 Н·м системн.' },
           passingPunch: { en: 'Smooth City E-Boost', de: 'Sanfter E-Schub Stadt', ru: 'Плавный подхват в городе' },
-          brakeSetup: '@discsRegen', realWorldFuel: '4.6–5.3 L/100 km', tankRange: '40 L · ~800 km',
+          brakeSetup: '@discsRegen', realWorldFuel: '4.6–5.3 L/100km', tankRange: '40 L · ~800 km',
           euroNorm: 'Euro 5', taxInsurance: '@tierVeryLow', timingDrive: '@chain', serviceWear: '@tierLow'
         },
         dossierGroup: 'hybrid-cvt',
@@ -2565,7 +2565,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.3,
+            score: 8.6,
             badges: {
               en: ['Efficient (4.8 L/100km)', '104 g/km CO2'],
               de: ['Sparsam (4,8 L/100km)', '104 g/km CO2'],
@@ -2590,7 +2590,7 @@ registerAutoDuelVehicle({
                 { when: '150–230k km · 10–15 yrs', action: { en: '0.6 kWh NiMH IMA Hybrid Battery Pack Refresh', de: '0,6 kWh NiMH IMA-Hybridakku aufbereiten / tauschen', ru: 'Восстановление или замена батареи IMA (0.6 кВт·ч)' }, cost: '€750–1,400', risk: { en: 'IMA warning light & loss of electric assist', de: 'IMA-Warnleuchte & Wegfall der E-Unterstützung', ru: 'Ошибка IMA и отключение электропомощи' }, damage: '€1,500–2,200' }
               ]
             },
-            score: 9.0,
+            score: 8.9,
             badges: {
               en: ['Regen Saves Brake Wear', '40k CVT Oil • Ageing NiMH Pack'],
               de: ['Rekuperation schont Bremsen', 'CVT-Öl (40k) • Alterung IMA-Akku'],
@@ -2627,6 +2627,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.3-ivtec',
     defaultGroupKey: 'petrol-na',
+    verdict: {
+      en: 'The Honda Jazz (GE) is a **masterclass in urban packaging**, squeezing a 379-litre boot and tall **Magic Seats** into a sub-four-metre footprint. Its naturally aspirated 1.2 and 1.4 i-VTEC engines are **famously frugal**, simple to service, and nearly immune to expensive failures when oil changes are kept regular. Light controls and huge glasshouse visibility make tight city parking effortless.\n\nCompromises are straightforward: **modest motorway acceleration**, noticeable wind and road noise above 110 km/h, and hard interior plastics. Winter-driven examples also require careful **sill and arch rust checks**, and the rare automated I-SHIFT gearbox is best avoided in favour of the slick manual or later CVT. For city commuting or ultra-low running costs, very few small cars rival its **reliability-to-space ratio**.',
+      de: 'Der Honda Jazz (GE) ist ein **Raumwunder unter vier Metern** und kombiniert einen 379-Liter-Kofferraum mit den extrem variablen **Magic Seats**. Seine einfachen Saugmotoren mit 1,2 und 1,4 Litern laufen **sparsam und anspruchslos** und kennen bei regelmäßigen Ölwechseln kaum teure Defekte. Leichtgängige Bedienung und die hervorragende Rundumsicht machen das Rangieren in engen Städten zum Kinderspiel.\n\nAuf der Autobahn spürt man jedoch die **bescheidene Durchzugskraft**, deutliche Windgeräusche oberhalb von 110 km/h und schlichte Hartplastik-Verkleidungen. Bei Winterfahrzeugen lohnt zudem ein genauer Blick auf **Rost an Schwellern und Radläufen**, und statt des ruckeligen I-SHIFT-Getriebes empfiehlt sich der Handschalter oder das spätere CVT. Für Stadtverkehr und minimale Unterhaltskosten ist das **Verhältnis aus Platz und Zuverlässigkeit** kaum zu schlagen.',
+      ru: 'Honda Jazz (GE) — **эталон городской компоновки**: при длине менее четырёх метров он вмещает 379-литровый багажник и сверхпрактичные **сиденья Magic Seats**. Простые атмосферники 1.2 и 1.4 i-VTEC отличаются **низким расходом и живучестью** при регулярной замене масла. Лёгкий руль и отличная обзорность делают маневрирование и парковку в тесных дворах предельно простыми.\n\nКомпромиссы ожидаемы: **скромная динамика на трассе**, заметный шум после 110 км/ч и жёсткий пластик салона. Машины из регионов с реагентами нужно осматривать на **коррозию порогов и арок**, а робота I-SHIFT лучше избегать в пользу механики или более позднего вариатора. Для города и минимальных затрат на содержание мало кто сравнится с ним по **надёжности и вместительности**.'
+    },
     engineCosts: {
       '1.2-ivtec': { group: 'petrol-na', avgFuelL100: 5.8, fuelPrice: 1.75, tax: 60, ins: 460, service: 220 },
       '1.3-ivtec': { group: 'petrol-na', avgFuelL100: 5.9, fuelPrice: 1.75, tax: 68, ins: 480, service: 240 },
@@ -2655,19 +2660,19 @@ registerAutoDuelVehicle({
           en: [
             'Lift the boot carpet and spare-wheel well for dampness — aging roof-rail seam sealer near the tailgate hinges can weep rain.',
             'Listen at idle with clutch released vs. pressed for light whirring from manual gearbox input-shaft bearings.',
-            'Inspect rear brake discs for deep corrosion grooves and verify parking brake releases cleanly on both rear calipers.',
+            'Test A/C condenser cooling, all 4 cabin fan speeds, and power-folding door mirror motors.',
             'If fitted with optional CVT automatic (2011+ 1.3), verify 40,000 km fluid changes and zero takeoff shudder.'
           ],
           de: [
             'Kofferraumboden und Reserveradmulde auf Feuchtigkeit prüfen — alte Dichtnähte an der Dachrinne/Heckklappe können lecken.',
             'Im Leerlauf Kupplung lösen und treten: auf leichtes Mahlen vom Getriebeeingangslager achten.',
-            'Hintere Bremsscheiben auf Rostränder prüfen und sicherstellen, dass die Handbremse sauber löst.',
+            'Klimaanlage auf Kälteleistung, alle 4 Gebläsestufen sowie elektrische Anklappspiegel testen.',
             'Bei 1.3 CVT-Automatik (ab 2011) strikte 40.000-km-Getriebeölwechsel und ruckfreies Anfahren kontrollieren.'
           ],
           ru: [
             'Поднять коврик багажника и проверить нишу запаски на влагу — старый герметик швов крыши у петель может подтекать.',
             'На холостых послушать коробку с отпущенным и нажатым сцеплением на предмет гула входного подшипника.',
-            'Осмотреть задние тормозные диски на коррозию и проверить, не подклинивают ли задние суппорты.',
+            'Проверить охлаждение кондиционера, все 4 скорости вентилятора печки и электроскладывание зеркал.',
             'На версии 1.3 с вариатором CVT (2011+) убедиться в замене масла каждые 40 тыс. км и отсутствии рывков при старте.'
           ]
         },
@@ -2728,22 +2733,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Watch the dash IMA battery gauge during a 15-minute test drive: sudden drops from full to 1–2 bars indicate aging NiMH cells.',
+            'Check 12V auxiliary battery age and verify clean Eco-Idle stop-start engagement once the engine is warm.',
             'Verify strict 40,000 km / 3-yr Honda CVT transmission fluid receipts and test smooth creeping uphill without judder.',
-            'Confirm all 8 twin-spark plugs were replaced on schedule (~80–100k km) and check for smooth Eco-Idle restart.',
-            'Check the rear under-floor IMA battery compartment for boot water-leak moisture and clean cooling duct airflow.'
+            'Inspect rear wheel-arch lips, rocker sills, and front subframe mounts for winter salt corrosion.',
+            'Test A/C cooling, central locking on all doors, and smooth electric steering return with zero pull.'
           ],
           de: [
-            'IMA-Ladeanzeige auf 15-minütiger Probefahrt beobachten: plötzliche Sprünge von voll auf leer deuten auf gealterte Zellen hin.',
+            'Alter der 12V-Starterbatterie prüfen und bei warmem Motor sauberes Einsetzen der Start-Stopp-Automatik testen.',
             'Belege für strikte CVT-Ölwechsel alle 40.000 km / 3 Jahre prüfen und sanftes Anfahren am Berg ohne Ruckeln testen.',
-            'Wechsel aller 8 Zündkerzen (Doppelzündung) laut Serviceheft prüfen und sauberen Start-Stopp-Wiederanlauf testen.',
-            'Unterbodenfach des IMA-Akkus im Kofferraum auf Feuchtigkeit (Dachnaht-Undichtigkeit) und freie Kühlluftzufuhr prüfen.'
+            'Hintere Radläufe, Schweller und vordere Hilfsrahmen-Aufnahmen auf Winter-Korrosion kontrollieren.',
+            'Klimaanlage, Zentralverriegelung aller Türen sowie gleichmäßige Rückstellung der elektrischen Servolenkung prüfen.'
           ],
           ru: [
-            'На 15-минутной поездке следить за шкалой заряда IMA: резкие провалы с максимума до 1–2 делений говорят об износе ячеек NiMH.',
+            'Проверить возраст 12В аккумулятора и корректную работу системы старт-стоп Eco-Idle на прогретом моторе.',
             'Проверить чеки замены масла Honda CVT каждые 40 000 км и плавный старт в горку без рывков.',
-            'Убедиться в своевременной замене всех 8 свечей зажигания и мягком перезапуске двигателя в режиме старт-стоп.',
-            'Осмотреть отсек батареи IMA под полом багажника на сухость и чистоту воздуховода охлаждения.'
+            'Осмотреть кромки задних арок, пороги и крепления переднего подрамника на зимнюю коррозию.',
+            'Проверить кондиционер, центральный замок всех дверей и плавный возврат электроусилителя руля.'
           ]
         },
         savingsNote: {

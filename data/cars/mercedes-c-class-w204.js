@@ -1560,14 +1560,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€6,400',
-            specOverrides: { sprint0100: '9.5 s', topSpeed: '223 km/h', realWorldFuel: '7.8 L/100km' },
+            specOverrides: { sprint0100: '9.5 s', topSpeed: '223 km/h', realWorldFuel: '7.4–8.2 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 6.5,
+                score: 5.8,
                 badges: {
-                  en: ['7.8 L/100km (6-MT)'],
-                  de: ['7,8 L/100km (6-MT)'],
-                  ru: ['7,8 L/100km (6-MT)']
+                  en: ['7.4–8.2 L/100km (6-MT)'],
+                  de: ['7,4–8,2 L/100km (6-MT)'],
+                  ru: ['7,4–8,2 L/100km (6-MT)']
                 }
               }
             }
@@ -1656,7 +1656,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '535 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '9.5 s', topSpeed: '223 km/h', peakTorque: '230 Nm @ 2,800 rpm',
           passingPunch: { en: 'Instant Supercharger Pull', de: 'Spontaner Kompressor-Antritt', ru: 'Мгновенная тяга компрессора' },
-          realWorldFuel: '8.2 L/100km', tankRange: '66 L (~805 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '7.8–8.6 L/100km', tankRange: '66 L (~805 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -2004,7 +2004,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G-Tronic (722.6) ATF + filter & inspect cam-magnet oil blocker leads', de: '5G-Tronic-Öl (722.6) + Filter wechseln & Ölstoppkabel an Nockenwellenmagneten prüfen', ru: 'Замена масла/фильтра 5G-Tronic (722.6) и проверка магнитов фазовращателей' }, cost: '€240–360' },
@@ -2039,14 +2039,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€6,800',
-            specOverrides: { sprint0100: '9.5 s', topSpeed: '230 km/h', realWorldFuel: '7.4 L/100km' },
+            specOverrides: { sprint0100: '9.5 s', topSpeed: '230 km/h', realWorldFuel: '7.0–7.8 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.1,
+                score: 6.2,
                 badges: {
-                  en: ['7.4 L/100km (6-MT)'],
-                  de: ['7,4 L/100km (6-MT)'],
-                  ru: ['7,4 L/100km (6-MT)']
+                  en: ['7.0–7.8 L/100km (6-MT)'],
+                  de: ['7,0–7,8 L/100km (6-MT)'],
+                  ru: ['7,0–7,8 L/100km (6-MT)']
                 }
               }
             }
@@ -2132,7 +2132,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '535 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '9.5 s', topSpeed: '230 km/h', peakTorque: '230 Nm @ 3,000 rpm',
           passingPunch: { en: 'Crisp Low-End Kompressor', de: 'Spontaner Kompressor-Schub', ru: 'Бодрый отклик компрессора' },
-          realWorldFuel: '7.8 L/100km', tankRange: '66 L (~845 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
+          realWorldFuel: '7.4–8.2 L/100km', tankRange: '66 L (~845 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -2465,9 +2465,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 5.8,
             badges: {
-              en: ['7.8 L/100km', '159 g/km CO2'],
-              de: ['7,8 L/100km', '159 g/km CO2'],
-              ru: ['7,8 л/100 км', '159 г/км CO2']
+              en: ['7.4–8.2 L/100km', '159 g/km CO2'],
+              de: ['7,4–8,2 L/100km', '159 g/km CO2'],
+              ru: ['7,4–8,2 л/100 км', '159 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -2479,7 +2479,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G-Tronic (722.6) ATF + filter & inspect cam-magnet oil blocker leads', de: '5G-Tronic-Öl (722.6) + Filter wechseln & Ölstoppkabel an Nockenwellenmagneten prüfen', ru: 'Замена масла/фильтра 5G-Tronic (722.6) и проверка магнитов фазовращателей' }, cost: '€240–360' },
@@ -2514,14 +2514,14 @@ registerAutoDuelVehicle({
           {
             id: '5g-tronic',
             estUsedPrice: '€8,000',
-            specOverrides: { sprint0100: '9.0 s', topSpeed: '223 km/h', realWorldFuel: '8.0 L/100km' },
+            specOverrides: { sprint0100: '9.0 s', topSpeed: '223 km/h', realWorldFuel: '7.6–8.4 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 6.5,
+                score: 5.6,
                 badges: {
-                  en: ['8.0 L/100km (5G-AT)'],
-                  de: ['8,0 L/100km (5G-AT)'],
-                  ru: ['8,0 L/100km (5G-AT)']
+                  en: ['7.6–8.4 L/100km (5G-AT)'],
+                  de: ['7,6–8,4 L/100km (5G-AT)'],
+                  ru: ['7,6–8,4 L/100km (5G-AT)']
                 }
               }
             }
@@ -2529,14 +2529,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€7,800',
-            specOverrides: { sprint0100: '8.9 s', topSpeed: '225 km/h', realWorldFuel: '7.2 L/100km' },
+            specOverrides: { sprint0100: '8.9 s', topSpeed: '225 km/h', realWorldFuel: '6.8–7.6 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.4,
+                score: 6.4,
                 badges: {
-                  en: ['7.2 L/100km (6-MT)'],
-                  de: ['7,2 L/100km (6-MT)'],
-                  ru: ['7,2 L/100km (6-MT)']
+                  en: ['6.8–7.6 L/100km (6-MT)'],
+                  de: ['6,8–7,6 L/100km (6-MT)'],
+                  ru: ['6,8–7,6 L/100km (6-MT)']
                 }
               }
             }
@@ -2625,7 +2625,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '525 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '8.9 s', topSpeed: '225 km/h', peakTorque: '250 Nm @ 1,600 rpm',
           passingPunch: { en: 'Smooth 250 Nm Turbo Wave', de: 'Souveräne 250 Nm ab 1.600/min', ru: 'Плавная волна 250 Н·м' },
-          realWorldFuel: '7.6 L/100km', tankRange: '66 L (~870 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierModHigh'
+          realWorldFuel: '7.2–8.0 L/100km', tankRange: '66 L (~870 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -2967,9 +2967,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 6.0,
             badges: {
-              en: ['7.6 L/100km', '155 g/km CO2'],
-              de: ['7,6 L/100km', '155 g/km CO2'],
-              ru: ['7,6 л/100 км', '155 г/км CO2']
+              en: ['7.2–8.0 L/100km', '155 g/km CO2'],
+              de: ['7,2–8,0 L/100km', '155 g/km CO2'],
+              ru: ['7,2–8,0 л/100 км', '155 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -2981,7 +2981,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.8,
+            score: 5.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G/7G-Tronic Plus ATF + filter & replace spark plugs', de: '5G/7G-Tronic-Plus-Öl + Filter wechseln & Zündkerzen erneuern', ru: 'Замена масла/фильтра АКПП 5G/7G-Tronic и свечей зажигания' }, cost: '€280–420' },
@@ -3016,14 +3016,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€10,200',
-            specOverrides: { sprint0100: '8.5 s', topSpeed: '225 km/h', realWorldFuel: '6.7 L/100km' },
+            specOverrides: { sprint0100: '8.5 s', topSpeed: '225 km/h', realWorldFuel: '6.3–7.1 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 8.3,
+                score: 6.9,
                 badges: {
-                  en: ['6.7 L/100km (6-MT)'],
-                  de: ['6,7 L/100km (6-MT)'],
-                  ru: ['6,7 L/100km (6-MT)']
+                  en: ['6.3–7.1 L/100km (6-MT)'],
+                  de: ['6,3–7,1 L/100km (6-MT)'],
+                  ru: ['6,3–7,1 L/100km (6-MT)']
                 }
               }
             }
@@ -3121,7 +3121,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '525 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '8.5 s', topSpeed: '225 km/h', peakTorque: '250 Nm @ 1,250 rpm',
           passingPunch: { en: 'Refined 250 Nm From 1,250', de: 'Ruhige 250 Nm ab 1.250/min', ru: 'Тяга 250 Н·м уже с 1 250' },
-          realWorldFuel: '7.0 L/100km', tankRange: '66 L (~940 km)', euroNorm: 'Euro 5/6 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
+          realWorldFuel: '6.6–7.4 L/100km', tankRange: '66 L (~940 km)', euroNorm: 'Euro 5/6 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -3454,9 +3454,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 6.6,
             badges: {
-              en: ['7.0 L/100km', '136 g/km CO2'],
-              de: ['7,0 L/100km', '136 g/km CO2'],
-              ru: ['7,0 л/100 км', '136 г/км CO2']
+              en: ['6.6–7.4 L/100km', '136 g/km CO2'],
+              de: ['6,6–7,4 L/100km', '136 g/km CO2'],
+              ru: ['6,6–7,4 л/100 км', '136 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -3468,7 +3468,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.4,
+            score: 8.1,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic Plus (722.9) ATF + filter & replace spark plugs', de: '7G-Tronic-Plus-Öl (722.9) + Filter wechseln & Zündkerzen erneuern', ru: 'Замена масла/фильтра 7G-Tronic Plus и свечей зажигания' }, cost: '€300–450' },
@@ -3503,14 +3503,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€7,100',
-            specOverrides: { sprint0100: '8.6 s', topSpeed: '235 km/h', realWorldFuel: '8.1 L/100km' },
+            specOverrides: { sprint0100: '8.6 s', topSpeed: '235 km/h', realWorldFuel: '7.7–8.5 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 6.1,
+                score: 5.5,
                 badges: {
-                  en: ['8.1 L/100km (6-MT)'],
-                  de: ['8,1 L/100km (6-MT)'],
-                  ru: ['8,1 L/100km (6-MT)']
+                  en: ['7.7–8.5 L/100km (6-MT)'],
+                  de: ['7,7–8,5 L/100km (6-MT)'],
+                  ru: ['7,7–8,5 L/100km (6-MT)']
                 }
               }
             }
@@ -3599,7 +3599,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '535 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '8.6 s', topSpeed: '235 km/h', peakTorque: '250 Nm @ 2,800 rpm',
           passingPunch: { en: 'Brisk Lag-Free Supercharger', de: 'Kräftiger Kompressor-Schub', ru: 'Бодрый безынерционный подхват' },
-          realWorldFuel: '8.5 L/100km', tankRange: '66 L (~775 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '8.1–8.9 L/100km', tankRange: '66 L (~775 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -3947,7 +3947,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G-Tronic (722.6) ATF + filter & inspect cam-magnet oil blocker leads', de: '5G-Tronic-Öl (722.6) + Filter wechseln & Ölstoppkabel an Nockenwellenmagneten prüfen', ru: 'Замена масла/фильтра 5G-Tronic (722.6) и проверка магнитов фазовращателей' }, cost: '€240–360' },
@@ -3982,7 +3982,7 @@ registerAutoDuelVehicle({
           {
             id: '5g-tronic',
             estUsedPrice: '€9,300',
-            specOverrides: { sprint0100: '8.1 s', topSpeed: '235 km/h', realWorldFuel: '8.2 L/100km' },
+            specOverrides: { sprint0100: '8.1 s', topSpeed: '235 km/h', realWorldFuel: '7.8–8.6 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 7.4,
@@ -3993,11 +3993,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.3,
+                score: 5.4,
                 badges: {
-                  en: ['8.2 L/100km (5G-AT)'],
-                  de: ['8,2 L/100km (5G-AT)'],
-                  ru: ['8,2 L/100km (5G-AT)']
+                  en: ['7.8–8.6 L/100km (5G-AT)'],
+                  de: ['7,8–8,6 L/100km (5G-AT)'],
+                  ru: ['7,8–8,6 L/100km (5G-AT)']
                 }
               }
             }
@@ -4005,14 +4005,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€9,200',
-            specOverrides: { sprint0100: '7.8 s', topSpeed: '237 km/h', realWorldFuel: '7.4 L/100km' },
+            specOverrides: { sprint0100: '7.8 s', topSpeed: '237 km/h', realWorldFuel: '7.0–7.8 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.2,
+                score: 6.2,
                 badges: {
-                  en: ['7.4 L/100km (6-MT)'],
-                  de: ['7,4 L/100km (6-MT)'],
-                  ru: ['7,4 L/100km (6-MT)']
+                  en: ['7.0–7.8 L/100km (6-MT)'],
+                  de: ['7,0–7,8 L/100km (6-MT)'],
+                  ru: ['7,0–7,8 L/100km (6-MT)']
                 }
               }
             }
@@ -4101,7 +4101,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '525 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '7.8 s', topSpeed: '237 km/h', peakTorque: '270 Nm @ 1,800 rpm',
           passingPunch: { en: 'Brisk 270 Nm Autobahn Pull', de: 'Flotter 270-Nm-Durchzug', ru: 'Уверенный подхват 270 Н·м' },
-          realWorldFuel: '7.8 L/100km', tankRange: '66 L (~845 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierModHigh'
+          realWorldFuel: '7.4–8.2 L/100km', tankRange: '66 L (~845 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -4443,9 +4443,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 5.8,
             badges: {
-              en: ['7.8 L/100km', '154 g/km CO2'],
-              de: ['7,8 L/100km', '154 g/km CO2'],
-              ru: ['7,8 л/100 км', '154 г/км CO2']
+              en: ['7.4–8.2 L/100km', '154 g/km CO2'],
+              de: ['7,4–8,2 L/100km', '154 g/km CO2'],
+              ru: ['7,4–8,2 л/100 км', '154 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -4457,7 +4457,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.8,
+            score: 5.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G/7G-Tronic Plus ATF + filter & replace spark plugs', de: '5G/7G-Tronic-Plus-Öl + Filter wechseln & Zündkerzen erneuern', ru: 'Замена масла/фильтра АКПП 5G/7G-Tronic и свечей зажигания' }, cost: '€280–420' },
@@ -4492,7 +4492,7 @@ registerAutoDuelVehicle({
           {
             id: '5g-tronic',
             estUsedPrice: '€10,600',
-            specOverrides: { sprint0100: '7.4 s', topSpeed: '240 km/h', realWorldFuel: '8.7 L/100km' },
+            specOverrides: { sprint0100: '7.4 s', topSpeed: '240 km/h', realWorldFuel: '8.2–9.2 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 8.0,
@@ -4503,11 +4503,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 5.7,
+                score: 4.9,
                 badges: {
-                  en: ['8.7 L/100km (5G-AT)'],
-                  de: ['8,7 L/100km (5G-AT)'],
-                  ru: ['8,7 L/100km (5G-AT)']
+                  en: ['8.2–9.2 L/100km (5G-AT)'],
+                  de: ['8,2–9,2 L/100km (5G-AT)'],
+                  ru: ['8,2–9,2 L/100km (5G-AT)']
                 }
               }
             }
@@ -4599,7 +4599,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '525 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '7.2 s', topSpeed: '240 km/h', peakTorque: '310 Nm @ 2,000 rpm',
           passingPunch: { en: 'Strong 310 Nm Mid-Range', de: 'Kräftige 310 Nm Durchzug', ru: 'Мощная тяга 310 Н·м' },
-          realWorldFuel: '8.2 L/100km', tankRange: '66 L (~805 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
+          realWorldFuel: '7.8–8.6 L/100km', tankRange: '66 L (~805 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -4955,7 +4955,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.8,
+            score: 5.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G/7G-Tronic Plus ATF + filter & replace spark plugs', de: '5G/7G-Tronic-Plus-Öl + Filter wechseln & Zündkerzen erneuern', ru: 'Замена масла/фильтра АКПП 5G/7G-Tronic и свечей зажигания' }, cost: '€280–420' },
@@ -4990,14 +4990,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€7,900',
-            specOverrides: { sprint0100: '8.4 s', topSpeed: '240 km/h', realWorldFuel: '9.4 L/100km' },
+            specOverrides: { sprint0100: '8.4 s', topSpeed: '240 km/h', realWorldFuel: '8.9–9.9 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 5.2,
+                score: 4.2,
                 badges: {
-                  en: ['9.4 L/100km (6-MT)'],
-                  de: ['9,4 L/100km (6-MT)'],
-                  ru: ['9,4 L/100km (6-MT)']
+                  en: ['8.9–9.9 L/100km (6-MT)'],
+                  de: ['8,9–9,9 L/100km (6-MT)'],
+                  ru: ['8,9–9,9 L/100km (6-MT)']
                 }
               }
             }
@@ -5086,7 +5086,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '8.4 s', topSpeed: '240 km/h', peakTorque: '245 Nm @ 2,900 rpm',
           passingPunch: { en: 'Silky V6 Linear Revs', de: 'Seidiger V6-Sauger', ru: 'Бархатный линейный V6' },
-          realWorldFuel: '9.8 L/100km', tankRange: '66 L (~675 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
+          realWorldFuel: '9.3–10.3 L/100km', tankRange: '66 L (~675 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -5433,7 +5433,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 5.4,
+            score: 7.2,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic (722.9) ATF + filter & rear diff / 4MATIC oil', de: '7G-Tronic-Öl (722.9) + Filter & Hinterachs-/4MATIC-Öl wechseln', ru: 'Замена масла 7G-Tronic + фильтр и масло в редукторе / 4MATIC' }, cost: '€320–480' },
@@ -5547,7 +5547,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '7.2 s', topSpeed: '250 km/h', peakTorque: '300 Nm @ 2,500 rpm',
           passingPunch: { en: 'Effortless 3.0L V6 Pull', de: 'Souveräner 3.0L-V6-Schub', ru: 'Благородная тяга 3.0 V6' },
-          realWorldFuel: '10.2 L/100km', tankRange: '66 L (~645 km)', euroNorm: 'Euro 4/5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierModHigh'
+          realWorldFuel: '9.7–10.7 L/100km', tankRange: '66 L (~645 km)', euroNorm: 'Euro 4/5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -5894,7 +5894,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.9,
+            score: 7.3,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic (722.9) ATF + filter & rear diff / 4MATIC oil', de: '7G-Tronic-Öl (722.9) + Filter & Hinterachs-/4MATIC-Öl wechseln', ru: 'Замена масла 7G-Tronic + фильтр и масло в редукторе / 4MATIC' }, cost: '€320–480' },
@@ -6008,7 +6008,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '6.4 s', topSpeed: '250 km/h', peakTorque: '350 Nm @ 2,400 rpm',
           passingPunch: { en: 'Effortless 350 Nm V6 Surge', de: 'Souveräner 350-Nm-V6-Schub', ru: 'Мощная ровная тяга 350 Н·м' },
-          realWorldFuel: '10.8 L/100km', tankRange: '66 L (~610 km)', euroNorm: 'Euro 4/5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '10.3–11.3 L/100km', tankRange: '66 L (~610 km)', euroNorm: 'Euro 4/5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -6355,7 +6355,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.5,
+            score: 6.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic (722.9) ATF + filter & rear diff / 4MATIC oil', de: '7G-Tronic-Öl (722.9) + Filter & Hinterachs-/4MATIC-Öl wechseln', ru: 'Замена масла 7G-Tronic + фильтр и масло в редукторе / 4MATIC' }, cost: '€320–480' },
@@ -6472,7 +6472,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '525 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '6.2 s', topSpeed: '250 km/h', peakTorque: '365 Nm @ 3,000 rpm',
           passingPunch: { en: 'Crisp 292 HP V6 Punch', de: 'Druckvoller 292-PS-V6', ru: 'Сочный подхват 292 л.с. V6' },
-          realWorldFuel: '9.6 L/100km', tankRange: '66 L (~685 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '9.1–10.1 L/100km', tankRange: '66 L (~685 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -6819,7 +6819,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 3.9,
+            score: 6.3,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic (722.9) ATF + filter & rear diff / 4MATIC oil', de: '7G-Tronic-Öl (722.9) + Filter & Hinterachs-/4MATIC-Öl wechseln', ru: 'Замена масла 7G-Tronic + фильтр и масло в редукторе / 4MATIC' }, cost: '€320–480' },
@@ -6941,7 +6941,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '530 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '6.0 s', topSpeed: '250 km/h', peakTorque: '370 Nm @ 3,500 rpm',
           passingPunch: { en: 'Rapid 306 HP V6 Express', de: 'Souveräner 306-PS-Express', ru: 'Мощнейший 306-сильный V6' },
-          realWorldFuel: '8.8 L/100km', tankRange: '66 L (~750 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierModHigh'
+          realWorldFuel: '8.3–9.3 L/100km', tankRange: '66 L (~750 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierHigh', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -7288,7 +7288,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.0,
+            score: 7.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic Plus (722.9) ATF + filter & rear differential oil', de: '7G-Tronic-Plus-Öl (722.9) + Filter & Hinterachsöl wechseln', ru: 'Замена масла 7G-Tronic Plus + фильтр и масло в заднем редукторе' }, cost: '€320–480' },
@@ -7323,14 +7323,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€7,300',
-            specOverrides: { sprint0100: '10.5 s', topSpeed: '208 km/h', realWorldFuel: '5.0 L/100km' },
+            specOverrides: { sprint0100: '10.5 s', topSpeed: '208 km/h', realWorldFuel: '4.7–5.3 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 9.3,
+                score: 8.6,
                 badges: {
-                  en: ['5.0 L/100km (6-MT)'],
-                  de: ['5,0 L/100km (6-MT)'],
-                  ru: ['5,0 L/100km (6-MT)']
+                  en: ['4.7–5.3 L/100km (6-MT)'],
+                  de: ['4,7–5,3 L/100km (6-MT)'],
+                  ru: ['4,7–5,3 L/100km (6-MT)']
                 }
               }
             }
@@ -7422,7 +7422,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '530 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '10.5 s', topSpeed: '208 km/h', peakTorque: '300 Nm @ 1,400 rpm',
           passingPunch: { en: 'Understressed 300 Nm Torque', de: 'Entspannte 300 Nm ab 1.400/min', ru: 'Спокойная тяга 300 Н·м' },
-          realWorldFuel: '5.3 L/100km', tankRange: '66 L (~1,245 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
+          realWorldFuel: '4.9–5.7 L/100km', tankRange: '66 L (~1,245 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -7804,14 +7804,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€6,300',
-            specOverrides: { sprint0100: '10.4 s', topSpeed: '215 km/h', realWorldFuel: '5.8 L/100km' },
+            specOverrides: { sprint0100: '10.4 s', topSpeed: '215 km/h', realWorldFuel: '5.4–6.2 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 8.7,
+                score: 7.8,
                 badges: {
-                  en: ['5.8 L/100km (6-MT)'],
-                  de: ['5,8 L/100km (6-MT)'],
-                  ru: ['5,8 L/100km (6-MT)']
+                  en: ['5.4–6.2 L/100km (6-MT)'],
+                  de: ['5,4–6,2 L/100km (6-MT)'],
+                  ru: ['5,4–6,2 L/100km (6-MT)']
                 }
               }
             }
@@ -7900,7 +7900,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '10.4 s', topSpeed: '215 km/h', peakTorque: '270 Nm @ 1,600 rpm',
           passingPunch: { en: 'Steady Taxi-Grade Pull', de: 'Ruhiger Dauerläufer-Schub', ru: 'Ровная выносливая тяга' },
-          realWorldFuel: '6.1 L/100km', tankRange: '66 L (~1,080 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierLowMod'
+          realWorldFuel: '5.7–6.5 L/100km', tankRange: '66 L (~1,080 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierLowMod'
         },
         subStats: {
           powertrainDurability: {
@@ -8233,9 +8233,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.5,
             badges: {
-              en: ['6.1 L/100km', '156 g/km CO2'],
-              de: ['6,1 L/100km', '156 g/km CO2'],
-              ru: ['6,1 л/100 км', '156 г/км CO2']
+              en: ['5.7–6.5 L/100km', '156 g/km CO2'],
+              de: ['5,7–6,5 L/100km', '156 g/km CO2'],
+              ru: ['5,7–6,5 л/100 км', '156 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -8247,7 +8247,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.0,
+            score: 8.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G-Tronic (722.6) ATF + filter & replace diesel fuel filter', de: '5G-Tronic-Öl (722.6) + Filter & Dieselfilter wechseln', ru: 'Замена масла 5G-Tronic + фильтр и топливный фильтр' }, cost: '€250–380' },
@@ -8282,14 +8282,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€7,800',
-            specOverrides: { sprint0100: '9.1 s', topSpeed: '218 km/h', realWorldFuel: '5.2 L/100km' },
+            specOverrides: { sprint0100: '9.1 s', topSpeed: '218 km/h', realWorldFuel: '4.8–5.6 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 9.1,
+                score: 8.4,
                 badges: {
-                  en: ['5.2 L/100km (6-MT)'],
-                  de: ['5,2 L/100km (6-MT)'],
-                  ru: ['5,2 L/100km (6-MT)']
+                  en: ['4.8–5.6 L/100km (6-MT)'],
+                  de: ['4,8–5,6 L/100km (6-MT)'],
+                  ru: ['4,8–5,6 L/100km (6-MT)']
                 }
               }
             }
@@ -8375,7 +8375,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '530 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '9.1 s', topSpeed: '218 km/h', peakTorque: '360 Nm @ 1,600 rpm',
           passingPunch: { en: 'Strong 360 Nm Mid-Range', de: 'Souveräne 360 Nm Durchzug', ru: 'Уверенная тяга 360 Н·м' },
-          realWorldFuel: '5.5 L/100km', tankRange: '66 L (~1,200 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '5.1–5.9 L/100km', tankRange: '66 L (~1,200 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -8721,7 +8721,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.1,
+            score: 7.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic Plus / 5G-Tronic ATF + filter & diesel fuel filter', de: '7G/5G-Tronic-Öl + Filter & Dieselfilter wechseln', ru: 'Замена масла АКПП 7G/5G-Tronic + фильтр и топливный фильтр' }, cost: '€280–420' },
@@ -8756,14 +8756,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€7,100',
-            specOverrides: { sprint0100: '8.5 s', topSpeed: '229 km/h', realWorldFuel: '5.9 L/100km' },
+            specOverrides: { sprint0100: '8.5 s', topSpeed: '229 km/h', realWorldFuel: '5.5–6.3 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 8.6,
+                score: 7.7,
                 badges: {
-                  en: ['5.9 L/100km (6-MT)'],
-                  de: ['5,9 L/100km (6-MT)'],
-                  ru: ['5,9 L/100km (6-MT)']
+                  en: ['5.5–6.3 L/100km (6-MT)'],
+                  de: ['5,5–6,3 L/100km (6-MT)'],
+                  ru: ['5,5–6,3 L/100km (6-MT)']
                 }
               }
             }
@@ -8852,7 +8852,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '8.5 s', topSpeed: '229 km/h', peakTorque: '400 Nm @ 2,000 rpm',
           passingPunch: { en: 'Effortless 400 Nm Cruiser', de: 'Souveräne 400 Nm Zugkraft', ru: 'Уверенная тяга 400 Н·м' },
-          realWorldFuel: '6.3 L/100km', tankRange: '66 L (~1,045 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierLowMod'
+          realWorldFuel: '5.9–6.7 L/100km', tankRange: '66 L (~1,045 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierLowMod'
         },
         subStats: {
           powertrainDurability: {
@@ -9185,9 +9185,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.3,
             badges: {
-              en: ['6.3 L/100km', '159 g/km CO2'],
-              de: ['6,3 L/100km', '159 g/km CO2'],
-              ru: ['6,3 л/100 км', '159 г/км CO2']
+              en: ['5.9–6.7 L/100km', '159 g/km CO2'],
+              de: ['5,9–6,7 L/100km', '159 g/km CO2'],
+              ru: ['5,9–6,7 л/100 км', '159 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -9199,7 +9199,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.0,
+            score: 8.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 5G-Tronic (722.6) ATF + filter & replace diesel fuel filter', de: '5G-Tronic-Öl (722.6) + Filter & Dieselfilter wechseln', ru: 'Замена масла 5G-Tronic + фильтр и топливный фильтр' }, cost: '€250–380' },
@@ -9234,14 +9234,14 @@ registerAutoDuelVehicle({
           {
             id: '6-mt',
             estUsedPrice: '€9,100',
-            specOverrides: { sprint0100: '8.1 s', topSpeed: '232 km/h', realWorldFuel: '5.3 L/100km' },
+            specOverrides: { sprint0100: '8.1 s', topSpeed: '232 km/h', realWorldFuel: '4.9–5.7 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 9.1,
+                score: 8.3,
                 badges: {
-                  en: ['5.3 L/100km (6-MT)'],
-                  de: ['5,3 L/100km (6-MT)'],
-                  ru: ['5,3 L/100km (6-MT)']
+                  en: ['4.9–5.7 L/100km (6-MT)'],
+                  de: ['4,9–5,7 L/100km (6-MT)'],
+                  ru: ['4,9–5,7 L/100km (6-MT)']
                 }
               }
             }
@@ -9330,7 +9330,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '530 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '8.1 s', topSpeed: '232 km/h', peakTorque: '400 Nm @ 1,400 rpm',
           passingPunch: { en: 'Instant 400 Nm Twin-Turbo', de: 'Sofortige 400 Nm (Bi-Turbo)', ru: 'Мгновенные 400 Н·м (Би-турбо)' },
-          realWorldFuel: '5.6 L/100km', tankRange: '66 L (~1,180 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '5.2–6.0 L/100km', tankRange: '66 L (~1,180 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -9663,9 +9663,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 8.0,
             badges: {
-              en: ['5.6 L/100km', '128 g/km CO2'],
-              de: ['5,6 L/100km', '128 g/km CO2'],
-              ru: ['5,6 л/100 км', '128 г/км CO2']
+              en: ['5.2–6.0 L/100km', '128 g/km CO2'],
+              de: ['5,2–6,0 L/100km', '128 g/km CO2'],
+              ru: ['5,2–6,0 л/100 км', '128 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -9677,7 +9677,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.9,
+            score: 7.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic Plus / 5G-Tronic ATF + filter & diesel fuel filter', de: '7G/5G-Tronic-Öl + Filter & Dieselfilter wechseln', ru: 'Замена масла АКПП 7G/5G-Tronic + фильтр и топливный фильтр' }, cost: '€280–420' },
@@ -9799,7 +9799,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '530 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '7.0 s', topSpeed: '240 km/h', peakTorque: '500 Nm @ 1,600 rpm',
           passingPunch: { en: 'Ferocious 500 Nm 4-Cyl Surge', de: 'Brachiale 500 Nm (4-Zyl.)', ru: 'Ураганные 500 Н·м' },
-          realWorldFuel: '5.9 L/100km', tankRange: '66 L (~1,120 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
+          realWorldFuel: '5.5–6.3 L/100km', tankRange: '66 L (~1,120 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -10146,7 +10146,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.5,
+            score: 7.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic Plus / 5G-Tronic ATF + filter & diesel fuel filter', de: '7G/5G-Tronic-Öl + Filter & Dieselfilter wechseln', ru: 'Замена масла АКПП 7G/5G-Tronic + фильтр и топливный фильтр' }, cost: '€280–420' },
@@ -10263,7 +10263,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '6.9 s', topSpeed: '250 km/h', peakTorque: '510 Nm @ 1,600 rpm',
           passingPunch: { en: 'Silky 510 Nm V6 Wave', de: 'Seidige 510-Nm-V6-Welle', ru: 'Бархатная волна 510 Н·м V6' },
-          realWorldFuel: '7.6 L/100km', tankRange: '66 L (~870 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '7.2–8.0 L/100km', tankRange: '66 L (~870 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -10610,7 +10610,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 3.7,
+            score: 6.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic (722.9) ATF + filter & 4MATIC/diff oil + fuel filter', de: '7G-Tronic-Öl (722.9) + Filter, Diff-/4MATIC-Öl & Dieselfilter wechseln', ru: 'Замена масла 7G-Tronic + фильтр, масла редукторов и топливный фильтр' }, cost: '€360–520' },
@@ -10727,7 +10727,7 @@ registerAutoDuelVehicle({
           payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '6.4 s', topSpeed: '250 km/h', peakTorque: '540 Nm @ 1,600 rpm',
           passingPunch: { en: 'All-Weather 540 Nm V6', de: 'Allwetter-540-Nm-V6', ru: 'Всепогодные 540 Н·м V6' },
-          realWorldFuel: '7.5 L/100km', tankRange: '66 L (~880 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '7.1–7.9 L/100km', tankRange: '66 L (~880 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -11071,7 +11071,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 3.9,
+            score: 7.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic (722.9) ATF + filter & 4MATIC/diff oil + fuel filter', de: '7G-Tronic-Öl (722.9) + Filter, Diff-/4MATIC-Öl & Dieselfilter wechseln', ru: 'Замена масла 7G-Tronic + фильтр, масла редукторов и топливный фильтр' }, cost: '€360–520' },
@@ -11185,7 +11185,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@torqueConv', payloadRoof: '540 kg · 100 kg', towingBraked: '1,800 kg',
           sprint0100: '6.0 s', topSpeed: '250 km/h', peakTorque: '620 Nm @ 1,600 rpm',
           passingPunch: { en: 'Locomotive 620 Nm V6 Thrust', de: 'Lokomotiv-Schub (620 Nm)', ru: 'Локомотивная тяга 620 Н·м' },
-          realWorldFuel: '7.2 L/100km', tankRange: '66 L (~915 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '6.8–7.6 L/100km', tankRange: '66 L (~915 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -11532,7 +11532,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.7,
+            score: 7.2,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Flush 7G-Tronic (722.9) ATF + filter & 4MATIC/diff oil + fuel filter', de: '7G-Tronic-Öl (722.9) + Filter, Diff-/4MATIC-Öl & Dieselfilter wechseln', ru: 'Замена масла 7G-Tronic + фильтр, масла редукторов и топливный фильтр' }, cost: '€360–520' },
@@ -11580,6 +11580,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: 'c220-cdi-om651',
     defaultGroupKey: 'cdi-4cyl',
+    verdict: {
+      en: 'The Mercedes-Benz C-Class (W204) delivers **solid German engineering**, combining **rear-wheel-drive balance** and long-distance refinement with far better durability than its W203 predecessor. Post-2011 facelift models lift cabin materials, steering feel, and efficiency noticeably. In **C220 CDI (OM651)** guise it eats motorway miles effortlessly while keeping fuel consumption remarkably modest.\n\nOn the flip side, single-row timing-chain **M271 Evo CGI** turbo petrols and **corroded rear subframes** require a sharp pre-purchase inspection. Rear legroom is tighter than front-drive rivals, and OEM parts and servicing carry a premium badge markup. Buy a **facelift car with verified subframe** condition and documented servicing for an enduring, classy daily driver.',
+      de: 'Die Mercedes-Benz C-Klasse (W204) bietet **solide deutsche Ingenieurskunst** und verbindet souveräne **Hinterradantriebs-Balance** mit deutlich besserer Haltbarkeit als der Vorgänger W203. Besonders die Facelift-Modelle ab 2011 heben Innenraumqualität, Effizienz und Anmutung spürbar an. Als **C220 CDI (OM651)** bewältigt sie hohe Autobahn-Laufleistungen mühelos und bleibt dabei erfreulich sparsam.\n\nAuf der anderen Seite verlangen die CGI-Turbobenziner (**M271 Evo**) eine genaue Kontrolle der Steuerkette, und grundsätzlich gehört der **Hinterachsträger auf Rost** geprüft. Im Fond fällt der Platz knapper aus als bei Fronttrieblern, und Ersatzteile sowie Werkstattkosten tragen den typischen Premium-Aufschlag. Mit **geprüftem Facelift-Modell** und sauberer Wartungshistorie bleibt der W204 eine stilvolle Bank.',
+      ru: 'Mercedes-Benz C-Class (W204) ощущается монолитным, **по-настоящему крепким автомобилем** с благородной **заднеприводной управляемостью** и гораздо более высокой надёжностью, чем у W203. Рестайлинг с 2011 года ощутимо улучшил отделку салона и экономичность. В версии **C220 CDI (OM651)** он легко переносит большие трассовые пробеги при скромном расходе топлива.\n\nС другой стороны, у бензиновых турбомоторов **M271 Evo CGI** важно тщательно проверять цепь ГРМ, а у всех машин — **состояние заднего подрамника** на коррозию. Задний ряд теснее, чем у переднеприводных одноклассников, а оригинальные запчасти недёшевы. **Ухоженный рестайлинг** с живым подрамником станет статусным и выносливым автомобилем на каждый день.'
+    },
     engineCosts: {
       'c180-kompressor-1.8':    { group: 'kompressor', avgFuelL100: 8.2,  fuelPrice: 1.75, tax: 184, ins: 680, service: 390 },
       'c180-kompressor-1.6-be': { group: 'kompressor', avgFuelL100: 7.8,  fuelPrice: 1.75, tax: 146, ins: 660, service: 380 },
@@ -11625,19 +11630,19 @@ registerAutoDuelVehicle({
         extendedChecks: {
           en: [
             'Inspect the rear axle subframe thoroughly on a lift — salt corrosion often triggers Mercedes goodwill replacement.',
-            'Listen closely on cold startup for 2–3 seconds of M271 timing-chain rattle and check camshaft adjuster oil weeping.',
+            'Inspect front lower control-arm bushes, ball joints, and steering rack boots over rough cobbles.',
             'Confirm smooth steering-lock (ESL) release when inserting the key; slow or silent clicks signal imminent failure.',
             'Verify 5G-Tronic ATF fluid changes every 60,000 km and smooth shifting with zero torque-converter shudder.'
           ],
           de: [
             'Hinterachsträger auf der Hebebühne gründlich ableuchten — Durchrostungen werden oft auf Kulanz getauscht.',
-            'Beim Kaltstart genau auf kurzes Rasseln der M271-Steuerkette achten und Nockenwellenversteller auf Ölverlust prüfen.',
+            'Vordere Querlenkerlager, Traggelenke und Lenkmanschetten auf Kopfsteinpflaster auf Spiel prüfen.',
             'Beim Einstecken des Schlüssels auf sattes Entriegeln der ELV-Lenksäule achten — Verzögerung kündigt Defekt an.',
             'Regelmäßige 60.000-km-Ölwechsel der 5G-Tronic prüfen und auf ruckfreie Wandlerübergänge achten.'
           ],
           ru: [
             'Тщательно осмотреть задний подрамник на подъёмнике — скрытая сквозная коррозия часто встречается у машин с солёных дорог.',
-            'На холодном пуске послушать отсутствие 2–3-секундного треска цепи M271 и проверить магниты фазорегуляторов на течь масла.',
+            'Проверить сайлентблоки передних рычагов, шаровые опоры и пыльники рулевой рейки на брусчатке.',
             'Проверить чёткий звук разблокировки руля (ESL/ELV) при вставлении ключа — заминка говорит о скором отказе.',
             'Проверить историю замены масла в АКПП 5G-Tronic каждые 60 000 км и плавность переключений под нагрузкой.'
           ]
@@ -11699,21 +11704,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'On 1.8L M271 EVO CGI engines (C 180/200/250 CGI), insist on invoices for timing chain and cam-adjuster replacement.',
-            'Check the oil filler cap and dipstick for strong petrol smell (fuel dilution on short-trip CGI direct-injection cars).',
-            'On late 2012+ C 180 1.6L Turbo (M274), inspect the plastic thermostat housing and water pump for dried coolant crusts.',
+            'Confirm smooth steering-lock (ESL) release when inserting the key and test COMAND/Audio 20 rotary dial.',
+            'Inspect front lower control-arm bushes, ball joints, and front brake discs for vibration under braking.',
+            'Test dual-zone Thermatic climate cooling at idle and check rear wheel-arch stone-chip lips.',
             'Check the rear subframe on a lift and verify 7G-Tronic Plus transmission oil service every 60,000 km.'
           ],
           de: [
-            'Bei 1,8L M271 EVO (C 180/200/250 CGI) zwingend Rechnungen über erneuerte Steuerkette und Nockenwellenversteller vorlegen lassen.',
-            'Öldeckel und Messstab auf starken Benzingeruch prüfen — Kurzstreckenbetrieb führt bei CGI-Direkteinspritzern zu Ölverdünnung.',
-            'Beim späten C 180 1.6 Turbo (M274 ab 2012) Kunststoff-Thermostatgehäuse und Wasserpumpe auf Kühlmittelspuren prüfen.',
+            'Beim Einstecken des Schlüssels auf sattes Entriegeln der ELV-Lenksäule achten und COMAND-Drehregler testen.',
+            'Vordere Querlenkerlager, Traggelenke und Bremsscheiben auf Zittern beim Abbremsen prüfen.',
+            'Zwei-Zonen-Klimaanlage im Stand sowie hintere Radlaufkanten auf Steinschlagrost kontrollieren.',
             'Hinterachsträger auf der Bühne kontrollieren und 60.000-km-Getriebeölwechsel der 7G-Tronic Plus nachweisen lassen.'
           ],
           ru: [
-            'На 1.8 M271 EVO (C 180/200/250 CGI) обязательно проверить заказ-наряды на замену цепи ГРМ и фазорегуляторов.',
-            'Понюхать масляный щуп и крышку горловины — частые короткие поездки вызывают попадание бензина в масло.',
-            'На позднем C 180 1.6 Turbo (M274, с 2012 г.) осмотреть пластиковый корпус термостата и помпу на следы антифриза.',
+            'Проверить чёткий звук разблокировки руля (ESL/ELV) при вставлении ключа и работу шайбы COMAND/Audio 20.',
+            'Проверить передние рычаги, шаровые опоры и тормозные диски на биение при торможении.',
+            'Проверить двухзонный кондиционер на холостых и кромки задних арок на сколы/коррозию.',
             'Осмотреть задний подрамник на подъёмнике и подтвердить замену масла в 7G-Tronic Plus каждые 60 000 км.'
           ]
         },
@@ -11774,21 +11779,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'For 2007 M272 V6 models (C 230 / C 280 / C 350), verify engine serial number is past the balance-shaft sprocket update.',
-            'Listen on C 350 M276 (2011–2012) cold start for a 1-second chain tensioner rattle — check for updated check-valve retrofit.',
-            'Check the M272 plastic intake manifold swirl-flap linkage for snapping and listen for quiet 7G-Tronic downshifts.',
+            'Verify 7G-Tronic ATF fluid changes every 60,000 km and listen for quiet downshifts without flare.',
+            'Test steering-lock (ESL) release when inserting the key and check dual-zone climate cooling at idle.',
+            'Inspect front lower control-arm bushes, ball joints, and steering rack boots over rough cobbles.',
             'Inspect rear axle subframe, brake pipes, and rear tyre inner edges (high V6 torque wears rear tyres quickly).'
           ],
           de: [
-            'Bei frühen M272-V6 (2007, C 230 / C 280 / C 350) Motornummer auf verbesserte Ausgleichswelle prüfen.',
-            'Beim C 350 M276 (2011–2012) beim Kaltstart auf kurzes 1-Sekunden-Rasseln achten (Rückschlagventil-Nachrüstung).',
-            'Kunststoff-Saugrohrklappen (Drallklappen) beim M272 auf Bruch prüfen und sanftes Zurückschalten der 7G-Tronic testen.',
+            '60.000-km-Ölwechsel der 7G-Tronic belegen lassen und auf weiche, ruckfreie Rückschaltungen achten.',
+            'ELV-Lenksäulenentriegelung beim Schlüsselstecken sowie Zwei-Zonen-Klimaanlage im Stand testen.',
+            'Vordere Querlenkerlager, Traggelenke und Lenkmanschetten auf Kopfsteinpflaster auf Spiel prüfen.',
             'Hinterachsträger, Bremsleitungen und Innenkanten der Hinterreifen begutachten (hohes Drehmoment fordert Reifen).'
           ],
           ru: [
-            'На ранних M272 (2007 г., C 230 / C 280 / C 350) проверить по номеру двигателя отсутствие дефектной шестерни балансирного вала.',
-            'На C 350 M276 (2011–2012) при холодном пуске проверить отсутствие стука цепи (установка обратных клапанов).',
-            'Осмотреть тяги вихревых заслонок впускного коллектора M272 и оценить плавность понижений 7G-Tronic.',
+            'Проверить замену масла в 7G-Tronic каждые 60 000 км и оценить плавность понижений без рывков.',
+            'Проверить чёткий звук разблокировки руля (ESL/ELV) и охлаждение двухзонного климата на месте.',
+            'Проверить сайлентблоки передних рычагов, шаровые опоры и пыльники рулевой рейки на брусчатке.',
             'Проверить задний подрамник, тормозные трубки и внутренний износ задних шин.'
           ]
         },
@@ -11850,21 +11855,21 @@ registerAutoDuelVehicle({
         extendedChecks: {
           en: [
             'Check the rear axle subframe carefully for hidden corrosion and verify Mercedes recall/goodwill replacement history.',
-            'On OM651 (2009–2011 C 200/220/250 CDI), confirm Delphi piezo injectors were replaced under recall and inspect plastic fuel-filter housing for coolant leaks.',
-            'Listen at the rear of the OM651 engine on cold startup for timing-chain slap (rear-mounted simplex chain).',
-            'On OM646 (2007–2009), check injector copper-washer seats ("black death" tar) and verify 60,000 km 5G/7G-Tronic ATF flushes.'
+            'Inspect front lower control-arm bushes, ball joints, and front brake discs for heavy-nose diesel wear.',
+            'Test steering-lock (ESL) release when inserting the key and verify dual-zone climate cooling at idle.',
+            'Verify 60,000 km 5G/7G-Tronic ATF flushes and smooth torque-converter lockup on motorway climbs.'
           ],
           de: [
             'Hinterachsträger gründlich auf Rostbefall untersuchen und prüfen, ob bereits ein Kulanz-Austausch erfolgt ist.',
-            'Beim OM651 (2009–2011) Beleg für den Delphi-Injektor-Rückruf prüfen sowie Kunststoff-Kraftstofffiltergehäuse auf Kühlmittelverlust checken.',
-            'Beim Kaltstart des OM651 hinten zur Spritzwand auf Schleif- oder Rasselgeräusche der rückseitigen Steuerkette achten.',
-            'Beim OM646 Injektorsitze auf Verkokung kontrollieren und regelmäßige 60.000-km-Ölwechsel der Automatik prüfen.'
+            'Vordere Querlenkerlager, Traggelenke und Bremsscheiben auf Verschleiß durch das höhere Dieselgewicht prüfen.',
+            'ELV-Lenksäulenentriegelung beim Schlüsselstecken sowie Zwei-Zonen-Klimaanlage im Stand testen.',
+            'Regelmäßige 60.000-km-Ölwechsel der 5G/7G-Tronic sowie saubere Wandlerüberbrückung am Berg prüfen.'
           ],
           ru: [
             'Внимательно проверить задний подрамник на коррозию и наличие отметки о замене по отзывной кампании.',
-            'На OM651 (2009–2011) убедиться в замене пьезофорсунок Delphi и осмотреть пластиковый корпус топливного фильтра на течь антифриза.',
-            'При холодном пуске OM651 послушать заднюю часть мотора у моторного щита на предмет шума цепи ГРМ.',
-            'На OM646 осмотреть колодцы форсунок на отсутствие нагара и проверить историю замены масла в 5G/7G-Tronic.'
+            'Проверить передние рычаги, шаровые и тормозные диски на износ от тяжёлого дизельного мотора.',
+            'Проверить чёткий звук разблокировки руля (ESL/ELV) и охлаждение двухзонного климата на месте.',
+            'Проверить историю замены масла в 5G/7G-Tronic каждые 60 000 км и плавную блокировку гидротрансформатора.'
           ]
         },
         savingsNote: {
@@ -11925,21 +11930,21 @@ registerAutoDuelVehicle({
         extendedChecks: {
           en: [
             'Inspect under the bellhousing and lower engine tray for dark oil dripping down from the V-valley oil cooler seals (€900–€1,400 labor).',
-            'Check the intake swirl-flap actuator (M55 motor) underneath the turbo intake — oil dripping from the PCV seal kills it.',
+            'Test steering-lock (ESL) release when inserting the key and verify dual-zone climate cooling at idle.',
             'Verify smooth 7G-Tronic shifts (plus 4MATIC transfer-case quietness on C 300/350 CDI 4MATIC) and check front suspension arms.',
-            'Inspect exhaust manifold cracks/soot smell in the cabin and check rear axle subframe corrosion on a lift.'
+            'Inspect front brake discs, wheel-arch lips, and rear axle subframe corrosion on a lift.'
           ],
           de: [
             'Getriebeglocke und Unterfahrschutz auf Öl-Tropfen aus dem V-Raum prüfen (undichter Ölkühler kostet ca. 900–1.400 € Arbeitszeit).',
-            'Drallklappen-Stellmotor (M55) unter dem Turbolader-Ansaugrohr auf Ölbenetzung und Fehlercodes prüfen.',
+            'ELV-Lenksäulenentriegelung beim Schlüsselstecken sowie Zwei-Zonen-Klimaanlage im Stand testen.',
             'Sanfte Schaltvorgänge der 7G-Tronic (sowie ruhiges 4MATIC-Verteilergetriebe) und spielfreie Vorderachs-Lenker testen.',
-            'Abgaskrümmer auf Rußgeruch im Innenraum sowie Hinterachsträger auf Durchrostung kontrollieren.'
+            'Vordere Bremsscheiben, Radlaufkanten sowie den Hinterachsträger auf der Bühne auf Korrosion kontrollieren.'
           ],
           ru: [
             'Осмотреть стык ДВС и АКПП снизу на подтёки масла из развала блока (прокладки теплообменника OM642 требуют трудоёмкой замены).',
-            'Проверить сервопривод вихревых заслонок под впуском турбины — масло из сапуна часто выводит его из строя.',
+            'Проверить чёткий звук разблокировки руля (ESL/ELV) при вставлении ключа и охлаждение двухзонного климата.',
             'Оценить плавность 7G-Tronic, тишину раздатки на 4MATIC и состояние передних рычагов подвески.',
-            'Проверить отсутствие запаха выхлопа под капотом (выпускные коллекторы) и состояние заднего подрамника.'
+            'Осмотреть передние тормозные диски, кромки арок и задний подрамник на подъёмнике.'
           ]
         },
         savingsNote: {

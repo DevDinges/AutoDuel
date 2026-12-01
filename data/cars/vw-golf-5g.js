@@ -719,8 +719,8 @@ registerAutoDuelVehicle({
           topSpeed: '180 km/h',
           peakTorque: '175 Nm @ 2,000 rpm',
           passingPunch: { en: 'Adequate Urban · Plan Overtakes', de: 'Stadttauglich · Überholen planen', ru: 'Для города · Обгон с запасом' },
-          realWorldFuel: '5.4 L/100km',
-          tankRange: '50 L (~920 km)',
+          realWorldFuel: '5.0–5.8 L/100km',
+          tankRange: '50 L (~930 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierVeryLow',
           timingDrive: '@belt',
@@ -814,7 +814,7 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 5.4, badges: { en: ['175 Nm @ 2,000', 'Adequate Urban · Plan Overtakes'], de: ['175 Nm @ 2,000', 'Stadttauglich · Überholen planen'], ru: ['175 Н·м @ 2,000', 'Для города · Обгон с запасом'] } },
           handlingAgility: { score: 6.9, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 7.3, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 8.2, badges: { en: ['5.4 L/100km', '50 L (~920 km)'], de: ['5,4 L/100km', '50 L (~920 km)'], ru: ['5,4 л/100 км', '50 L (~920 km)'] } },
+          efficiencyFuel: { score: 8.2, badges: { en: ['5.0–5.8 L/100km', '50 L (~930 km)'], de: ['5.0–5.8 L/100km', '50 L (~930 km)'], ru: ['5,0–5,8 л/100 км', '50 L (~930 km)'] } },
           taxInsuranceNorm: { score: 9, badges: { en: ['Euro 6', 'Low Petrol Tax'], de: ['Euro 6', 'Günstige Steuer'], ru: ['Euro 6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
             score: 8.1,
@@ -846,12 +846,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '9.9 s',
               topSpeed: '196 km/h',
-              realWorldFuel: '5.5 L/100km'
+              realWorldFuel: '5.1–5.9 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 6.2, badges: { en: ['9.9s 0–100 km/h'], de: ['9,9s 0–100 km/h'], ru: ['9,9с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.1, badges: { en: ['5.5 L/100km', '50L Tank Range'], de: ['5,5 L/100km', '50L Tankreichweite'], ru: ['5,5 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 8.1, badges: { en: ['5.1–5.9 L/100km', '50L Tank Range'], de: ['5.1–5.9 L/100km', '50L Tankreichweite'], ru: ['5,1–5,9 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -883,8 +883,8 @@ registerAutoDuelVehicle({
           topSpeed: '196 km/h',
           peakTorque: '200 Nm @ 2,000 rpm',
           passingPunch: { en: 'Responsive · Smooth Turbo Pull', de: 'Elastisch · Sauberer Turbo-Schub', ru: 'Бодрый отклик с низких оборотов' },
-          realWorldFuel: '5.5 L/100km',
-          tankRange: '50 L (~900 km)',
+          realWorldFuel: '5.1–5.9 L/100km',
+          tankRange: '50 L (~910 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierLow',
           timingDrive: '@belt',
@@ -978,10 +978,10 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 5.9, badges: { en: ['200 Nm @ 2,000', 'Responsive · Smooth Turbo Pull'], de: ['200 Nm @ 2,000', 'Elastisch · Sauberer Turbo-Schub'], ru: ['200 Н·м @ 2,000', 'Бодрый отклик с низких оборотов'] } },
           handlingAgility: { score: 7.1, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 8.1, badges: { en: ['5.5 L/100km', '50 L (~900 km)'], de: ['5,5 L/100km', '50 L (~900 km)'], ru: ['5,5 л/100 км', '50 L (~900 km)'] } },
+          efficiencyFuel: { score: 8.1, badges: { en: ['5.1–5.9 L/100km', '50 L (~910 km)'], de: ['5.1–5.9 L/100km', '50 L (~910 km)'], ru: ['5,1–5,9 л/100 км', '50 L (~910 km)'] } },
           taxInsuranceNorm: { score: 8.8, badges: { en: ['Euro 6', 'Low Petrol Tax'], de: ['Euro 6', 'Günstige Steuer'], ru: ['Euro 6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 8,
+            score: 8.1,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1011,12 +1011,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '9.7 s',
               topSpeed: '198 km/h',
-              realWorldFuel: '5.5 L/100km'
+              realWorldFuel: '5.1–5.9 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 6.4, badges: { en: ['9.7s 0–100 km/h'], de: ['9,7s 0–100 km/h'], ru: ['9,7с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.1, badges: { en: ['5.5 L/100km', '50L Tank Range'], de: ['5,5 L/100km', '50L Tankreichweite'], ru: ['5,5 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 8.1, badges: { en: ['5.1–5.9 L/100km', '50L Tank Range'], de: ['5.1–5.9 L/100km', '50L Tankreichweite'], ru: ['5,1–5,9 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -1044,8 +1044,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,300 kg',
           sprint0100: '9.7 s',
           topSpeed: '198 km/h',
-          realWorldFuel: '5.5 L/100km',
-          tankRange: '50 L (~900 km)',
+          realWorldFuel: '5.1–5.9 L/100km',
+          tankRange: '50 L (~910 km)',
           euroNorm: 'Euro 6d-TEMP',
           taxInsurance: '@tierLow',
           serviceWear: '@tierLow'
@@ -1064,10 +1064,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 6.3, badges: { en: ['9.7s 0–100 km/h', '198 km/h Top'], de: ['9,7s 0–100 km/h', '198 km/h Spitze'], ru: ['9,7с 0–100 км/ч', 'Макс. 198 км/ч'] } },
           handlingAgility: { score: 7.1, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 8.1, badges: { en: ['5.5 L/100km', '50 L (~900 km)'], de: ['5,5 L/100km', '50 L (~900 km)'], ru: ['5,5 л/100 км', '50 L (~900 km)'] } },
+          efficiencyFuel: { score: 8.1, badges: { en: ['5.1–5.9 L/100km', '50 L (~910 km)'], de: ['5.1–5.9 L/100km', '50 L (~910 km)'], ru: ['5,1–5,9 л/100 км', '50 L (~910 km)'] } },
           taxInsuranceNorm: { score: 8.8, badges: { en: ['Euro 6d-TEMP', 'Low Petrol Tax'], de: ['Euro 6d-TEMP', 'Günstige Steuer'], ru: ['Euro 6d-TEMP', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 8,
+            score: 8.1,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1119,7 +1119,7 @@ registerAutoDuelVehicle({
           topSpeed: '179 km/h',
           peakTorque: '160 Nm @ 1,400 rpm',
           passingPunch: { en: 'Adequate Urban · Plan Overtakes', de: 'Stadttauglich · Überholen planen', ru: 'Для города · Обгон с запасом' },
-          realWorldFuel: '5.8 L/100km',
+          realWorldFuel: '5.4–6.2 L/100km',
           tankRange: '50 L (~860 km)',
           euroNorm: 'Euro 5/6',
           taxInsurance: '@tierVeryLow',
@@ -1214,7 +1214,7 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 5.3, badges: { en: ['160 Nm @ 1,400', 'Adequate Urban · Plan Overtakes'], de: ['160 Nm @ 1,400', 'Stadttauglich · Überholen planen'], ru: ['160 Н·м @ 1,400', 'Для города · Обгон с запасом'] } },
           handlingAgility: { score: 6.9, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 7.8, badges: { en: ['5.8 L/100km', '50 L (~860 km)'], de: ['5,8 L/100km', '50 L (~860 km)'], ru: ['5,8 л/100 км', '50 L (~860 km)'] } },
+          efficiencyFuel: { score: 7.8, badges: { en: ['5.4–6.2 L/100km', '50 L (~860 km)'], de: ['5.4–6.2 L/100km', '50 L (~860 km)'], ru: ['5,4–6,2 л/100 км', '50 L (~860 km)'] } },
           taxInsuranceNorm: { score: 8.8, badges: { en: ['Euro 5/6', 'Low Petrol Tax'], de: ['Euro 5/6', 'Günstige Steuer'], ru: ['Euro 5/6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
             score: 8,
@@ -1247,12 +1247,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '10.2 s',
               topSpeed: '192 km/h',
-              realWorldFuel: '5.9 L/100km'
+              realWorldFuel: '5.5–6.3 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 5.9, badges: { en: ['10.2s 0–100 km/h'], de: ['10,2s 0–100 km/h'], ru: ['10,2с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 7.7, badges: { en: ['5.9 L/100km', '50L Tank Range'], de: ['5,9 L/100km', '50L Tankreichweite'], ru: ['5,9 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 7.7, badges: { en: ['5.5–6.3 L/100km', '50L Tank Range'], de: ['5.5–6.3 L/100km', '50L Tankreichweite'], ru: ['5,5–6,3 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -1280,8 +1280,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,300 kg',
           sprint0100: '10.2 s',
           topSpeed: '192 km/h',
-          realWorldFuel: '5.9 L/100km',
-          tankRange: '50 L (~845 km)',
+          realWorldFuel: '5.5–6.3 L/100km',
+          tankRange: '50 L (~850 km)',
           euroNorm: 'Euro 5',
           taxInsurance: '@tierLow',
           serviceWear: '@tierLow'
@@ -1300,10 +1300,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 5.9, badges: { en: ['10.2s 0–100 km/h', '192 km/h Top'], de: ['10,2s 0–100 km/h', '192 km/h Spitze'], ru: ['10,2с 0–100 км/ч', 'Макс. 192 км/ч'] } },
           handlingAgility: { score: 7, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 7.7, badges: { en: ['5.9 L/100km', '50 L (~845 km)'], de: ['5,9 L/100km', '50 L (~845 km)'], ru: ['5,9 л/100 км', '50 L (~845 km)'] } },
+          efficiencyFuel: { score: 7.7, badges: { en: ['5.5–6.3 L/100km', '50 L (~850 km)'], de: ['5.5–6.3 L/100km', '50 L (~850 km)'], ru: ['5,5–6,3 л/100 км', '50 L (~850 km)'] } },
           taxInsuranceNorm: { score: 8.5, badges: { en: ['Euro 5', 'Low Petrol Tax'], de: ['Euro 5', 'Günstige Steuer'], ru: ['Euro 5', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 7.9,
+            score: 8.0,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1333,12 +1333,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '9.9 s',
               topSpeed: '195 km/h',
-              realWorldFuel: '5.7 L/100km'
+              realWorldFuel: '5.3–6.1 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 6.2, badges: { en: ['9.9s 0–100 km/h'], de: ['9,9s 0–100 km/h'], ru: ['9,9с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 7.9, badges: { en: ['5.7 L/100km', '50L Tank Range'], de: ['5,7 L/100km', '50L Tankreichweite'], ru: ['5,7 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 7.9, badges: { en: ['5.3–6.1 L/100km', '50L Tank Range'], de: ['5.3–6.1 L/100km', '50L Tankreichweite'], ru: ['5,3–6,1 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -1366,8 +1366,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,300 kg',
           sprint0100: '9.9 s',
           topSpeed: '195 km/h',
-          realWorldFuel: '5.7 L/100km',
-          tankRange: '50 L (~875 km)',
+          realWorldFuel: '5.3–6.1 L/100km',
+          tankRange: '50 L (~880 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierLow',
           serviceWear: '@tierLow'
@@ -1386,10 +1386,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 6.1, badges: { en: ['9.9s 0–100 km/h', '195 km/h Top'], de: ['9,9s 0–100 km/h', '195 km/h Spitze'], ru: ['9,9с 0–100 км/ч', 'Макс. 195 км/ч'] } },
           handlingAgility: { score: 7.1, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 7.9, badges: { en: ['5.7 L/100km', '50 L (~875 km)'], de: ['5,7 L/100km', '50 L (~875 km)'], ru: ['5,7 л/100 км', '50 L (~875 km)'] } },
+          efficiencyFuel: { score: 7.9, badges: { en: ['5.3–6.1 L/100km', '50 L (~880 km)'], de: ['5.3–6.1 L/100km', '50 L (~880 km)'], ru: ['5,3–6,1 л/100 км', '50 L (~880 km)'] } },
           taxInsuranceNorm: { score: 8.6, badges: { en: ['Euro 6', 'Low Petrol Tax'], de: ['Euro 6', 'Günstige Steuer'], ru: ['Euro 6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 8,
+            score: 8.1,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1424,7 +1424,7 @@ registerAutoDuelVehicle({
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 5.4, badges: { en: ['10.9s 0–100 km/h'], de: ['10,9s 0–100 km/h'], ru: ['10,9с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 9.2, badges: { en: ['4.1 kg CNG', '50L Tank Range'], de: ['4,1 kg CNG', '50L Tankreichweite'], ru: ['4,1 kg CNG', 'Бак 50л'] } }
+              efficiencyFuel: { score: 9.3, badges: { en: ['4.1 kg CNG', '50L Tank Range'], de: ['4,1 kg CNG', '50L Tankreichweite'], ru: ['4,1 kg CNG', 'Бак 50л'] } }
             }
           }
         ],
@@ -1475,7 +1475,7 @@ registerAutoDuelVehicle({
           efficiencyFuel: { score: 9.3, badges: { en: ['4.1 kg CNG', '15 kg CNG + 50 L (~1,150 km)'], de: ['4,1 kg CNG', '15 kg CNG + 50 L (~1,150 km)'], ru: ['4,1 kg CNG', '15 kg CNG + 50 L (~1,150 km)'] } },
           taxInsuranceNorm: { score: 9.1, badges: { en: ['Euro 6', 'Low Petrol Tax'], de: ['Euro 6', 'Günstige Steuer'], ru: ['Euro 6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 7.5,
+            score: 7.7,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1505,12 +1505,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '9.1 s',
               topSpeed: '204 km/h',
-              realWorldFuel: '6.0 L/100km'
+              realWorldFuel: '5.6–6.4 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 7, badges: { en: ['9.1s 0–100 km/h'], de: ['9,1s 0–100 km/h'], ru: ['9,1с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 7.7, badges: { en: ['6.0 L/100km', '50L Tank Range'], de: ['6,0 L/100km', '50L Tankreichweite'], ru: ['6,0 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 7.6, badges: { en: ['5.6–6.4 L/100km', '50L Tank Range'], de: ['5.6–6.4 L/100km', '50L Tankreichweite'], ru: ['5,6–6,4 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -1538,7 +1538,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,400 kg',
           sprint0100: '9.1 s',
           topSpeed: '204 km/h',
-          realWorldFuel: '6.0 L/100km',
+          realWorldFuel: '5.6–6.4 L/100km',
           tankRange: '50 L (~830 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierLowMod',
@@ -1558,10 +1558,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 6.8, badges: { en: ['9.1s 0–100 km/h', '204 km/h Top'], de: ['9,1s 0–100 km/h', '204 km/h Spitze'], ru: ['9,1с 0–100 км/ч', 'Макс. 204 км/ч'] } },
           handlingAgility: { score: 7.5, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 7.6, badges: { en: ['6.0 L/100km', '50 L (~830 km)'], de: ['6,0 L/100km', '50 L (~830 km)'], ru: ['6,0 л/100 км', '50 L (~830 km)'] } },
+          efficiencyFuel: { score: 7.6, badges: { en: ['5.6–6.4 L/100km', '50 L (~830 km)'], de: ['5.6–6.4 L/100km', '50 L (~830 km)'], ru: ['5,6–6,4 л/100 км', '50 L (~830 km)'] } },
           taxInsuranceNorm: { score: 8.4, badges: { en: ['Euro 6', 'Low Petrol Tax'], de: ['Euro 6', 'Günstige Steuer'], ru: ['Euro 6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 8,
+            score: 8.3,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1591,12 +1591,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '8.4 s',
               topSpeed: '212 km/h',
-              realWorldFuel: '6.1 L/100km'
+              realWorldFuel: '5.7–6.5 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 7.6, badges: { en: ['8.4s 0–100 km/h'], de: ['8,4s 0–100 km/h'], ru: ['8,4с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 7.6, badges: { en: ['6.1 L/100km', '50L Tank Range'], de: ['6,1 L/100km', '50L Tankreichweite'], ru: ['6,1 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 7.5, badges: { en: ['5.7–6.5 L/100km', '50L Tank Range'], de: ['5.7–6.5 L/100km', '50L Tankreichweite'], ru: ['5,7–6,5 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -1624,7 +1624,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '8.4 s',
           topSpeed: '212 km/h',
-          realWorldFuel: '6.1 L/100km',
+          realWorldFuel: '5.7–6.5 L/100km',
           tankRange: '50 L (~820 km)',
           euroNorm: 'Euro 5/6',
           taxInsurance: '@tierLowMod',
@@ -1644,7 +1644,7 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 7.3, badges: { en: ['8.4s 0–100 km/h', '212 km/h Top'], de: ['8,4s 0–100 km/h', '212 km/h Spitze'], ru: ['8,4с 0–100 км/ч', 'Макс. 212 км/ч'] } },
           handlingAgility: { score: 7.6, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 7.5, badges: { en: ['6.1 L/100km', '50 L (~820 km)'], de: ['6,1 L/100km', '50 L (~820 km)'], ru: ['6,1 л/100 км', '50 L (~820 km)'] } },
+          efficiencyFuel: { score: 7.5, badges: { en: ['5.7–6.5 L/100km', '50 L (~820 km)'], de: ['5.7–6.5 L/100km', '50 L (~820 km)'], ru: ['5,7–6,5 л/100 км', '50 L (~820 km)'] } },
           taxInsuranceNorm: { score: 8.1, badges: { en: ['Euro 5/6', 'Low Petrol Tax'], de: ['Euro 5/6', 'Günstige Steuer'], ru: ['Euro 5/6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
             score: 7.7,
@@ -1677,12 +1677,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '8.2 s',
               topSpeed: '216 km/h',
-              realWorldFuel: '6.1 L/100km'
+              realWorldFuel: '5.7–6.5 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 7.8, badges: { en: ['8.2s 0–100 km/h'], de: ['8,2s 0–100 km/h'], ru: ['8,2с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 7.6, badges: { en: ['6.1 L/100km', '50L Tank Range'], de: ['6,1 L/100km', '50L Tankreichweite'], ru: ['6,1 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 7.5, badges: { en: ['5.7–6.5 L/100km', '50L Tank Range'], de: ['5.7–6.5 L/100km', '50L Tankreichweite'], ru: ['5,7–6,5 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -1710,7 +1710,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '8.2 s',
           topSpeed: '216 km/h',
-          realWorldFuel: '6.1 L/100km',
+          realWorldFuel: '5.7–6.5 L/100km',
           tankRange: '50 L (~820 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierLowMod',
@@ -1730,10 +1730,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 7.5, badges: { en: ['8.2s 0–100 km/h', '216 km/h Top'], de: ['8,2s 0–100 km/h', '216 km/h Spitze'], ru: ['8,2с 0–100 км/ч', 'Макс. 216 км/ч'] } },
           handlingAgility: { score: 7.7, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 7.5, badges: { en: ['6.1 L/100km', '50 L (~820 km)'], de: ['6,1 L/100km', '50 L (~820 km)'], ru: ['6,1 л/100 км', '50 L (~820 km)'] } },
+          efficiencyFuel: { score: 7.5, badges: { en: ['5.7–6.5 L/100km', '50 L (~820 km)'], de: ['5.7–6.5 L/100km', '50 L (~820 km)'], ru: ['5,7–6,5 л/100 км', '50 L (~820 km)'] } },
           taxInsuranceNorm: { score: 8.1, badges: { en: ['Euro 6', 'Low Petrol Tax'], de: ['Euro 6', 'Günstige Steuer'], ru: ['Euro 6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 7.8,
+            score: 7.9,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1762,12 +1762,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '9.1 s',
               topSpeed: '210 km/h',
-              realWorldFuel: '5.6 L/100km'
+              realWorldFuel: '5.2–6.0 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 7, badges: { en: ['9.1s 0–100 km/h'], de: ['9,1s 0–100 km/h'], ru: ['9,1с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.2, badges: { en: ['5.6 L/100km', '50L Tank Range'], de: ['5,6 L/100km', '50L Tankreichweite'], ru: ['5,6 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 8.0, badges: { en: ['5.2–6.0 L/100km', '50L Tank Range'], de: ['5.2–6.0 L/100km', '50L Tankreichweite'], ru: ['5,2–6,0 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -1799,7 +1799,7 @@ registerAutoDuelVehicle({
           topSpeed: '210 km/h',
           peakTorque: '200 Nm @ 1,400 rpm',
           passingPunch: { en: 'Responsive · Smooth Turbo Pull', de: 'Elastisch · Sauberer Turbo-Schub', ru: 'Бодрый отклик с низких оборотов' },
-          realWorldFuel: '5.6 L/100km',
+          realWorldFuel: '5.2–6.0 L/100km',
           tankRange: '50 L (~890 km)',
           euroNorm: 'Euro 6d-TEMP',
           taxInsurance: '@tierLowMod',
@@ -1894,7 +1894,7 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 5.9, badges: { en: ['200 Nm @ 1,400', 'Responsive · Smooth Turbo Pull'], de: ['200 Nm @ 1,400', 'Elastisch · Sauberer Turbo-Schub'], ru: ['200 Н·м @ 1,400', 'Бодрый отклик с низких оборотов'] } },
           handlingAgility: { score: 7.5, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 8.0, badges: { en: ['5.6 L/100km', '50 L (~890 km)'], de: ['5,6 L/100km', '50 L (~890 km)'], ru: ['5,6 л/100 км', '50 L (~890 km)'] } },
+          efficiencyFuel: { score: 8.0, badges: { en: ['5.2–6.0 L/100km', '50 L (~890 km)'], de: ['5.2–6.0 L/100km', '50 L (~890 km)'], ru: ['5,2–6,0 л/100 км', '50 L (~890 km)'] } },
           taxInsuranceNorm: { score: 8.5, badges: { en: ['Euro 6d-TEMP', 'Low Petrol Tax'], de: ['Euro 6d-TEMP', 'Günstige Steuer'], ru: ['Euro 6d-TEMP', 'Низкий налог'] } },
           maintenanceRepairCosts: {
             score: 7.8,
@@ -1969,7 +1969,7 @@ registerAutoDuelVehicle({
           efficiencyFuel: { score: 9.4, badges: { en: ['4.0 kg CNG', '17.3 kg CNG + 9 L (~490 km)'], de: ['4,0 kg CNG', '17.3 kg CNG + 9 L (~490 km)'], ru: ['4,0 kg CNG', '17.3 kg CNG + 9 L (~490 km)'] } },
           taxInsuranceNorm: { score: 9, badges: { en: ['Euro 6d-TEMP', 'Low Petrol Tax'], de: ['Euro 6d-TEMP', 'Günstige Steuer'], ru: ['Euro 6d-TEMP', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.7,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -1999,12 +1999,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '8.3 s',
               topSpeed: '216 km/h',
-              realWorldFuel: '6.0 L/100km'
+              realWorldFuel: '5.6–6.4 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 7.7, badges: { en: ['8.3s 0–100 km/h'], de: ['8,3s 0–100 km/h'], ru: ['8,3с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 7.8, badges: { en: ['6.0 L/100km', '50L Tank Range'], de: ['6,0 L/100km', '50L Tankreichweite'], ru: ['6,0 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 7.6, badges: { en: ['5.6–6.4 L/100km', '50L Tank Range'], de: ['5.6–6.4 L/100km', '50L Tankreichweite'], ru: ['5,6–6,4 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -2032,7 +2032,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '8.3 s',
           topSpeed: '216 km/h',
-          realWorldFuel: '6.0 L/100km',
+          realWorldFuel: '5.6–6.4 L/100km',
           tankRange: '50 L (~830 km)',
           euroNorm: 'Euro 6d-TEMP',
           taxInsurance: '@tierLowMod',
@@ -2052,7 +2052,7 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 7.5, badges: { en: ['8.3s 0–100 km/h', '216 km/h Top'], de: ['8,3s 0–100 km/h', '216 km/h Spitze'], ru: ['8,3с 0–100 км/ч', 'Макс. 216 км/ч'] } },
           handlingAgility: { score: 7.7, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 7.6, badges: { en: ['6.0 L/100km', '50 L (~830 km)'], de: ['6,0 L/100km', '50 L (~830 km)'], ru: ['6,0 л/100 км', '50 L (~830 km)'] } },
+          efficiencyFuel: { score: 7.6, badges: { en: ['5.6–6.4 L/100km', '50 L (~830 km)'], de: ['5.6–6.4 L/100km', '50 L (~830 km)'], ru: ['5,6–6,4 л/100 км', '50 L (~830 km)'] } },
           taxInsuranceNorm: { score: 8.2, badges: { en: ['Euro 6d-TEMP', 'Low Petrol Tax'], de: ['Euro 6d-TEMP', 'Günstige Steuer'], ru: ['Euro 6d-TEMP', 'Низкий налог'] } },
           maintenanceRepairCosts: {
             score: 7.8,
@@ -2107,8 +2107,8 @@ registerAutoDuelVehicle({
           topSpeed: '217 km/h',
           peakTorque: '280 Nm @ 1,350 rpm',
           passingPunch: { en: 'Strong · Clean Mid-Range Pull', de: 'Kräftig · Souveräner Durchzug', ru: 'Уверенная тяга в середине' },
-          realWorldFuel: '7.7 L/100km',
-          tankRange: '55 L (~715 km)',
+          realWorldFuel: '7.3–8.1 L/100km',
+          tankRange: '55 L (~710 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierModHigh',
           timingDrive: '@chain',
@@ -2202,10 +2202,10 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 7.2, badges: { en: ['280 Nm @ 1,350', 'Strong · Clean Mid-Range Pull'], de: ['280 Nm @ 1,350', 'Kräftig · Souveräner Durchzug'], ru: ['280 Н·м @ 1,350', 'Уверенная тяга в середине'] } },
           handlingAgility: { score: 8.1, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 5.9, badges: { en: ['7.7 L/100km', '55 L (~715 km)'], de: ['7,7 L/100km', '55 L (~715 km)'], ru: ['7,7 л/100 км', '55 L (~715 km)'] } },
+          efficiencyFuel: { score: 5.9, badges: { en: ['7.3–8.1 L/100km', '55 L (~710 km)'], de: ['7.3–8.1 L/100km', '55 L (~710 km)'], ru: ['7,3–8,1 л/100 км', '55 L (~710 km)'] } },
           taxInsuranceNorm: { score: 6.8, badges: { en: ['Euro 6', 'Low Petrol Tax'], de: ['Euro 6', 'Günstige Steuer'], ru: ['Euro 6', 'Низкий налог'] } },
           maintenanceRepairCosts: {
-            score: 6.7,
+            score: 6.9,
             badges: { en: ['Wide Parts Supply', 'Chain Drive'], de: ['Günstige Teilelage', 'Steuerkette'], ru: ['Доступные запчасти', 'Цепь ГРМ'] },
             repairGuide: {
               routine: [
@@ -2257,7 +2257,7 @@ registerAutoDuelVehicle({
           topSpeed: '185 km/h',
           peakTorque: '230 Nm @ 1,400 rpm',
           passingPunch: { en: 'Adequate Urban · Plan Overtakes', de: 'Stadttauglich · Überholen planen', ru: 'Для города · Обгон с запасом' },
-          realWorldFuel: '4.5 L/100km',
+          realWorldFuel: '4.2–4.8 L/100km',
           tankRange: '50 L (~1,110 km)',
           euroNorm: 'Euro 5/6',
           taxInsurance: '@tierMod',
@@ -2352,7 +2352,7 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 6.4, badges: { en: ['230 Nm @ 1,400', 'Adequate Urban · Plan Overtakes'], de: ['230 Nm @ 1,400', 'Stadttauglich · Überholen planen'], ru: ['230 Н·м @ 1,400', 'Для города · Обгон с запасом'] } },
           handlingAgility: { score: 6.8, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 9.1, badges: { en: ['4.5 L/100km', '50 L (~1,110 km)'], de: ['4,5 L/100km', '50 L (~1,110 km)'], ru: ['4,5 л/100 км', '50 L (~1,110 km)'] } },
+          efficiencyFuel: { score: 9.1, badges: { en: ['4.2–4.8 L/100km', '50 L (~1,110 km)'], de: ['4.2–4.8 L/100km', '50 L (~1,110 km)'], ru: ['4,2–4,8 л/100 км', '50 L (~1,110 km)'] } },
           taxInsuranceNorm: { score: 7.4, badges: { en: ['Euro 5/6', 'Moderate Tax'], de: ['Euro 5/6', 'Mittlere Steuer'], ru: ['Euro 5/6', 'Средний налог'] } },
           maintenanceRepairCosts: {
             score: 7.3,
@@ -2385,12 +2385,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '10.7 s',
               topSpeed: '192 km/h',
-              realWorldFuel: '4.6 L/100km'
+              realWorldFuel: '4.3–4.9 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 5.5, badges: { en: ['10.7s 0–100 km/h'], de: ['10,7s 0–100 km/h'], ru: ['10,7с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.8, badges: { en: ['4.6 L/100km', '50L Tank Range'], de: ['4,6 L/100km', '50L Tankreichweite'], ru: ['4,6 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 9.0, badges: { en: ['4.3–4.9 L/100km', '50L Tank Range'], de: ['4.3–4.9 L/100km', '50L Tankreichweite'], ru: ['4,3–4,9 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -2418,8 +2418,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '10.7 s',
           topSpeed: '192 km/h',
-          realWorldFuel: '4.6 L/100km',
-          tankRange: '50 L (~1,085 km)',
+          realWorldFuel: '4.3–4.9 L/100km',
+          tankRange: '50 L (~1,090 km)',
           euroNorm: 'Euro 5',
           taxInsurance: '@tierMod',
           serviceWear: '@tierMod'
@@ -2438,10 +2438,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 5.6, badges: { en: ['10.7s 0–100 km/h', '192 km/h Top'], de: ['10,7s 0–100 km/h', '192 km/h Spitze'], ru: ['10,7с 0–100 км/ч', 'Макс. 192 км/ч'] } },
           handlingAgility: { score: 6.9, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 9.0, badges: { en: ['4.6 L/100km', '50 L (~1,085 km)'], de: ['4,6 L/100km', '50 L (~1,085 km)'], ru: ['4,6 л/100 км', '50 L (~1,085 km)'] } },
+          efficiencyFuel: { score: 9.0, badges: { en: ['4.3–4.9 L/100km', '50 L (~1,090 km)'], de: ['4.3–4.9 L/100km', '50 L (~1,090 km)'], ru: ['4,3–4,9 л/100 км', '50 L (~1,090 km)'] } },
           taxInsuranceNorm: { score: 7.2, badges: { en: ['Euro 5', 'Moderate Tax'], de: ['Euro 5', 'Mittlere Steuer'], ru: ['Euro 5', 'Средний налог'] } },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.4,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -2471,12 +2471,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '10.5 s',
               topSpeed: '195 km/h',
-              realWorldFuel: '4.5 L/100km'
+              realWorldFuel: '4.2–4.8 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 8.0, badges: { en: ['Crisp 6-MT'], de: ['Präzises 6-Gang'], ru: ['Чёткая 6-МКПП'] } },
               accelerationOvertaking: { score: 5.7, badges: { en: ['10.5s 0–100 km/h'], de: ['10,5s 0–100 km/h'], ru: ['10,5с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.9, badges: { en: ['4.5 L/100km', '50L Tank Range'], de: ['4,5 L/100km', '50L Tankreichweite'], ru: ['4,5 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 9.1, badges: { en: ['4.2–4.8 L/100km', '50L Tank Range'], de: ['4.2–4.8 L/100km', '50L Tankreichweite'], ru: ['4,2–4,8 л/100 км', 'Бак 50л'] } }
             }
           },
           {
@@ -2485,12 +2485,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '10.5 s',
               topSpeed: '195 km/h',
-              realWorldFuel: '4.5 L/100km'
+              realWorldFuel: '4.2–4.8 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 5.7, badges: { en: ['10.5s 0–100 km/h'], de: ['10,5s 0–100 km/h'], ru: ['10,5с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.9, badges: { en: ['4.5 L/100km', '50L Tank Range'], de: ['4,5 L/100km', '50L Tankreichweite'], ru: ['4,5 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 9.1, badges: { en: ['4.2–4.8 L/100km', '50L Tank Range'], de: ['4.2–4.8 L/100km', '50L Tankreichweite'], ru: ['4,2–4,8 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -2518,7 +2518,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '10.5 s',
           topSpeed: '195 km/h',
-          realWorldFuel: '4.5 L/100km',
+          realWorldFuel: '4.2–4.8 L/100km',
           tankRange: '50 L (~1,110 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierMod',
@@ -2538,10 +2538,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 5.8, badges: { en: ['10.5s 0–100 km/h', '195 km/h Top'], de: ['10,5s 0–100 km/h', '195 km/h Spitze'], ru: ['10,5с 0–100 км/ч', 'Макс. 195 км/ч'] } },
           handlingAgility: { score: 7, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 9.1, badges: { en: ['4.5 L/100km', '50 L (~1,110 km)'], de: ['4,5 L/100km', '50 L (~1,110 km)'], ru: ['4,5 л/100 км', '50 L (~1,110 km)'] } },
+          efficiencyFuel: { score: 9.1, badges: { en: ['4.2–4.8 L/100km', '50 L (~1,110 km)'], de: ['4.2–4.8 L/100km', '50 L (~1,110 km)'], ru: ['4,2–4,8 л/100 км', '50 L (~1,110 km)'] } },
           taxInsuranceNorm: { score: 7.4, badges: { en: ['Euro 6', 'Moderate Tax'], de: ['Euro 6', 'Mittlere Steuer'], ru: ['Euro 6', 'Средний налог'] } },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.4,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -2571,12 +2571,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '10.2 s',
               topSpeed: '198 km/h',
-              realWorldFuel: '4.6 L/100km'
+              realWorldFuel: '4.3–4.9 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 6.5, badges: { en: ['Snappy 7-DSG (Dry Clutch)'], de: ['Flinkes Trocken-7-DSG'], ru: ['Быстрый сухой 7-DSG'] } },
               accelerationOvertaking: { score: 5.9, badges: { en: ['10.2s 0–100 km/h'], de: ['10,2s 0–100 km/h'], ru: ['10,2с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.8, badges: { en: ['4.6 L/100km', '50L Tank Range'], de: ['4,6 L/100km', '50L Tankreichweite'], ru: ['4,6 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 9.0, badges: { en: ['4.3–4.9 L/100km', '50L Tank Range'], de: ['4.3–4.9 L/100km', '50L Tankreichweite'], ru: ['4,3–4,9 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -2604,8 +2604,8 @@ registerAutoDuelVehicle({
           towingBraked: '1,500 kg',
           sprint0100: '10.2 s',
           topSpeed: '198 km/h',
-          realWorldFuel: '4.6 L/100km',
-          tankRange: '50 L (~1,085 km)',
+          realWorldFuel: '4.3–4.9 L/100km',
+          tankRange: '50 L (~1,090 km)',
           euroNorm: 'Euro 6d-TEMP',
           taxInsurance: '@tierMod',
           serviceWear: '@tierMod'
@@ -2624,10 +2624,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 6.0, badges: { en: ['10.2s 0–100 km/h', '198 km/h Top'], de: ['10,2s 0–100 km/h', '198 km/h Spitze'], ru: ['10,2с 0–100 км/ч', 'Макс. 198 км/ч'] } },
           handlingAgility: { score: 7, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 9.0, badges: { en: ['4.6 L/100km', '50 L (~1,085 km)'], de: ['4,6 L/100km', '50 L (~1,085 km)'], ru: ['4,6 л/100 км', '50 L (~1,085 km)'] } },
+          efficiencyFuel: { score: 9.0, badges: { en: ['4.3–4.9 L/100km', '50 L (~1,090 km)'], de: ['4.3–4.9 L/100km', '50 L (~1,090 km)'], ru: ['4,3–4,9 л/100 км', '50 L (~1,090 km)'] } },
           taxInsuranceNorm: { score: 7.6, badges: { en: ['Euro 6d-TEMP', 'Moderate Tax'], de: ['Euro 6d-TEMP', 'Mittlere Steuer'], ru: ['Euro 6d-TEMP', 'Средний налог'] } },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.4,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -2657,12 +2657,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '8.6 s',
               topSpeed: '216 km/h',
-              realWorldFuel: '5.1 L/100km'
+              realWorldFuel: '4.7–5.5 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 8.0, badges: { en: ['Smooth Wet DSG'], de: ['Robustes Nass-DSG'], ru: ['Надёжный мокрый DSG'] } },
               accelerationOvertaking: { score: 7.4, badges: { en: ['8.6s 0–100 km/h'], de: ['8,6s 0–100 km/h'], ru: ['8,6с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.4, badges: { en: ['5.1 L/100km', '50L Tank Range'], de: ['5,1 L/100km', '50L Tankreichweite'], ru: ['5,1 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 8.5, badges: { en: ['4.7–5.5 L/100km', '50L Tank Range'], de: ['4.7–5.5 L/100km', '50L Tankreichweite'], ru: ['4,7–5,5 л/100 км', 'Бак 50л'] } }
             }
           },
           {
@@ -2671,12 +2671,12 @@ registerAutoDuelVehicle({
             specOverrides: {
               sprint0100: '8.6 s',
               topSpeed: '216 km/h',
-              realWorldFuel: '5.1 L/100km'
+              realWorldFuel: '4.7–5.5 L/100km'
             },
             subStatDeltas: {
               transmissionDriveline: { score: 8.2, badges: { en: ['Smooth Wet DSG'], de: ['Robustes Nass-DSG'], ru: ['Надёжный мокрый DSG'] } },
               accelerationOvertaking: { score: 7.4, badges: { en: ['8.6s 0–100 km/h'], de: ['8,6s 0–100 km/h'], ru: ['8,6с 0–100 км/ч'] } },
-              efficiencyFuel: { score: 8.4, badges: { en: ['5.1 L/100km', '50L Tank Range'], de: ['5,1 L/100km', '50L Tankreichweite'], ru: ['5,1 л/100 км', 'Бак 50л'] } }
+              efficiencyFuel: { score: 8.5, badges: { en: ['4.7–5.5 L/100km', '50L Tank Range'], de: ['4.7–5.5 L/100km', '50L Tankreichweite'], ru: ['4,7–5,5 л/100 км', 'Бак 50л'] } }
             }
           }
         ],
@@ -2704,7 +2704,7 @@ registerAutoDuelVehicle({
           towingBraked: '1,600 kg',
           sprint0100: '8.6 s',
           topSpeed: '216 km/h',
-          realWorldFuel: '5.1 L/100km',
+          realWorldFuel: '4.7–5.5 L/100km',
           tankRange: '50 L (~980 km)',
           euroNorm: 'Euro 6',
           taxInsurance: '@tierModHigh',
@@ -2724,10 +2724,10 @@ registerAutoDuelVehicle({
           accelerationOvertaking: { score: 7.2, badges: { en: ['8.6s 0–100 km/h', '216 km/h Top'], de: ['8,6s 0–100 km/h', '216 km/h Spitze'], ru: ['8,6с 0–100 км/ч', 'Макс. 216 км/ч'] } },
           handlingAgility: { score: 7.6, badges: { en: ['MQB XDS+', 'Neutral Grip'], de: ['MQB XDS+', 'Sicheres Fahrverhalten'], ru: ['Шасси MQB XDS+', 'Точный руль'] } },
           brakingPerformance: { score: 8.4, badges: { en: ['4× Discs · ~35m', 'Multi-Collision Brake'], de: ['4× Scheiben · ~35m', 'Multikollisionsbremse'], ru: ['4× диски · ~35м', 'Тормоз при ДТП'] } },
-          efficiencyFuel: { score: 8.5, badges: { en: ['5.1 L/100km', '50 L (~980 km)'], de: ['5,1 L/100km', '50 L (~980 km)'], ru: ['5,1 л/100 км', '50 L (~980 km)'] } },
+          efficiencyFuel: { score: 8.5, badges: { en: ['4.7–5.5 L/100km', '50 L (~980 km)'], de: ['4.7–5.5 L/100km', '50 L (~980 km)'], ru: ['4,7–5,5 л/100 км', '50 L (~980 km)'] } },
           taxInsuranceNorm: { score: 7.1, badges: { en: ['Euro 6', 'Moderate Tax'], de: ['Euro 6', 'Mittlere Steuer'], ru: ['Euro 6', 'Средний налог'] } },
           maintenanceRepairCosts: {
-            score: 7.2,
+            score: 7.6,
             badges: { en: ['Wide Parts Supply', '180–210k Belt'], de: ['Günstige Teilelage', '180–210 Tkm Riemen'], ru: ['Доступные запчасти', 'Ремень 180–210 тыс.'] },
             repairGuide: {
               routine: [
@@ -2784,6 +2784,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.4-tsi-125',
     defaultGroupKey: 'tsi-mid',
+    verdict: {
+      en: 'The Volkswagen Golf VII (5G) sets the **all-rounder benchmark** for the compact segment, blending **crisp MQB chassis poise**, class-leading cabin ergonomics, and strong residual values. Moving to belt-driven **EA211 TSI petrols**—especially the 1.4 TSI 125 and 150—and EA288 TDI diesels cured the worst timing-chain flaws of the Golf VI era. Quiet motorway refinement and intuitive physical controls make it effortless to live with every day.\n\nKey watchouts include **coolant-pump and thermostat leaks**, plus occasional mechatronics or clutch wear on **7-speed dry-clutch DSG** automatics. Higher-spec used examples also command steep asking prices compared to mechanically similar rivals, and early 1.0 TSI models feel strained when fully loaded. A well-serviced **1.4 TSI manual** delivers near-premium refinement without Audi pricing.',
+      de: 'Der VW Golf VII (5G) setzt im Kompaktsegment bis heute den **Maßstab als Allrounder** und verbindet ein **ausgewogenes MQB-Fahrwerk** mit vorbildlicher Ergonomie und hoher Wertstabilität. Mit den Zahnriemen-Benzinern der **EA211-Reihe** (besonders 1.4 TSI 125/150 PS) und den EA288-Dieseln wurden die größten Kettenschwächen des Vorgängers behoben. Ruhige Autobahngeräusche und logische Bedienung machen ihn zu einem mühelosen Begleiter im Alltag.\n\nZu prüfen sind vor allem **Undichtigkeiten an Wasserpumpe/Thermostat** sowie ein ruckfreies Schaltverhalten beim **7-Gang-DSG mit Trockenkupplung**. Gut ausgestattete Gebrauchte werden zudem oft recht teuer gehandelt, und der kleine 1.0 TSI wirkt voll beladen etwas angestrengt. Ein gepflegter **1.4 TSI Handschalter** bietet nahezu Premium-Qualität zum fairen Kurs.',
+      ru: 'Volkswagen Golf VII (5G) задаёт **эталон универсальности** в C-классе, сочетая **выверенную платформу MQB**, образцовую эргономику салона и высокую ликвидность. Переход на ременные бензиновые моторы **EA211** (особенно 1.4 TSI 125 и 150 л.с.) и дизели EA288 избавил модель от цепных проблем прошлых лет. Тишина на трассе и понятная физическая эргономика делают его исключительно удобным в повседневной жизни.\n\nПри покупке стоит проверить **течи помпы и термостата**, а также плавность работы **7-ступенчатого «сухого» DSG** на версиях с автоматом. Кроме того, ухоженные экземпляры в богатых комплектациях стоят немало на вторичке, а базовый 1.0 TSI при полной загрузке чувствует себя на пределе. Ухоженный **1.4 TSI с механикой** дарит уровень комфорта, близкий к премиум-классу, без переплаты за марку.'
+    },
     engineCosts: {      '1.0-tsi-85': { group: 'tsi-small', avgFuelL100: 5.4, fuelPrice: 1.76, tax: 96, ins: 490, service: 270 },
       '1.0-tsi-110': { group: 'tsi-small', avgFuelL100: 5.5, fuelPrice: 1.76, tax: 96, ins: 490, service: 270 },
       '1.0-tsi-115': { group: 'tsi-small', avgFuelL100: 5.5, fuelPrice: 1.76, tax: 96, ins: 490, service: 270 },
@@ -2824,9 +2829,9 @@ registerAutoDuelVehicle({
           ]
         },
         extendedChecks: {
-          en: ['Inspect coolant level and thermostat/water-pump housing for seepage.', 'Verify smooth 1st–2nd shifting if fitted with DQ200 7-DSG.'],
-          de: ['Kühlmittelstand und Wasserpumpenmodul auf Dichtheit prüfen.', 'Bei 7-Gang-DSG (DQ200) ruhiges Anfahren in Gang 1–2 testen.'],
-          ru: ['Проверьте уровень антифриза и корпус помпы на течи.', 'На 7-DSG DQ200 проверьте плавность трогания без рывков.']
+          en: ['Inspect front strut top mounts and rear brake discs for inner-face corrosion.', 'Verify smooth 1st–2nd shifting if fitted with DQ200 7-DSG.'],
+          de: ['Vordere Domlager und hintere Bremsscheiben auf Innenkorrosion prüfen.', 'Bei 7-Gang-DSG (DQ200) ruhiges Anfahren in Gang 1–2 testen.'],
+          ru: ['Осмотрите передние опоры стоек и задние тормозные диски на коррозию.', 'На 7-DSG DQ200 проверьте плавность трогания без рывков.']
         },
         savingsNote: {
           en: 'Small-displacement TSI models combine low road tax and insurance with ~5.5 L/100km mixed consumption.',
@@ -2864,20 +2869,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Confirm 15,000 km annual oil history rather than stretched 30,000 km LongLife intervals.',
-            'Inspect plastic thermostat/water-pump housing for pink coolant crust or seepage.',
+            'Inspect front wishbone rear bushes over speed bumps and check rear brake discs for inner-face corrosion.',
+            'Verify dual-zone Climatronic airflow on both sides and check door/boot rubber seals for cabin dampness.',
             'Test DQ200 7-DSG warm in slow stop-and-go traffic and uphill starts for any clutch judder.',
             'Check all MIB1/MIB2 touchscreen corners, electric parking brake, and rear subframe for rust.'
           ],
           de: [
-            'Kurze 15.000-km-Ölwechsel statt überzogener 30.000-km-LongLife-Intervalle belegen lassen.',
-            'Wasserpumpen-/Thermostatmodul auf rosa Kühlmittelkrusten oder leichte Undichtigkeit prüfen.',
+            'Vordere Querlenkerlager über Bodenwellen abhören und hintere Bremsscheiben auf Rostriefen innen prüfen.',
+            'Zwei-Zonen-Climatronic beidseitig auf kalte/warme Luft sowie Tür- und Kofferraumdichtungen auf Feuchtigkeit testen.',
             '7-Gang-DSG (DQ200) warm im Stop-and-Go sowie am Berg auf sanftes Anfahren testen.',
             'MIB1/MIB2-Touchscreen-Ecken, elektrische Parkbremse und Hinterachsträger auf Rost prüfen.'
           ],
           ru: [
-            'Проверьте историю замены масла каждые 15 тыс. км вместо редких 30-тысячных LongLife.',
-            'Осмотрите корпус помпы и термостата на розовые следы подтёков антифриза.',
+            'Проверить задние сайлентблоки передних рычагов на лежачих полицейских и задние диски на внутреннюю ржавчину.',
+            'Проверить двухзонный климат с обеих сторон и уплотнители дверей/багажника на сухость салона.',
             'На прогретом 7-DSG DQ200 проверьте плавность трогания в пробке и в горку без рывков.',
             'Проверьте все углы экрана MIB1/MIB2, электроручник и задний подрамник на коррозию.'
           ]
@@ -3073,9 +3078,9 @@ registerAutoDuelVehicle({
           ]
         },
         extendedChecks: {
-          en: ['Verify 60,000 km wet-DSG oil service, timing belt/water pump, and AdBlue system health (late Euro 6d).'],
-          de: ['60.000-km-DSG-Ölwechsel, Wasserpumpe/Zahnriemen und ggf. AdBlue-System (Euro 6d) prüfen.'],
-          ru: ['Проверьте замену масла в мокром DSG (60 тыс. км), помпу/ГРМ и систему AdBlue (Euro 6d).']
+          en: ['Verify 60,000 km wet-DSG oil service, clean AdBlue dosing (late Euro 6d), and front strut-mount/wishbone wear.'],
+          de: ['60.000-km-DSG-Ölwechsel, AdBlue-System (Euro 6d) sowie Domlager/Querlenker prüfen.'],
+          ru: ['Проверьте замену масла в мокром DSG (60 тыс. км), систему AdBlue (Euro 6d) и опоры стоек/рычаги.']
         },
         savingsNote: {
           en: '340 Nm punch with ~5.1 L/100km consumption — unmatched motorway efficiency for the pace.',

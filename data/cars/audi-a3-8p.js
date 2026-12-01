@@ -2148,8 +2148,9 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€6,700',
-            specOverrides: { sprint0100: '10.8 s', topSpeed: '192 km/h', realWorldFuel: '6.4 L/100km' },
+            specOverrides: { sprint0100: '10.8 s', topSpeed: '192 km/h', realWorldFuel: '6.0–6.8 L/100km' },
             subStatDeltas: {
+              maintenanceRepairCosts: { score: 4.0, badges: { en: ['€1.4k–€2.5k DQ200 Repair Risk', 'Prefer 6-MT on 8P'], de: ['1.400–2.500 € DQ200-Risiko', 'Schalter beim 8P sicherer'], ru: ['Риск ремонта €1.4–2.5k', 'Механика надёжнее на 8P'] } },
               accelerationOvertaking: {
                 score: 5.2,
                 badges: {
@@ -2159,11 +2160,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8.0,
+                score: 7.2,
                 badges: {
-                  en: ['6.4 L/100km (DSG)'],
-                  de: ['6,4 L/100km (DSG)'],
-                  ru: ['6,4 L/100km (DSG)']
+                  en: ['6.0–6.8 L/100km (DSG)'],
+                  de: ['6,0–6,8 L/100km (DSG)'],
+                  ru: ['6,0–6,8 L/100km (DSG)']
                 }
               }
             }
@@ -2240,7 +2241,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@singleClutch', towingBraked: '1,200 kg',
           sprint0100: '10.6 s', topSpeed: '192 km/h', peakTorque: '175 Nm @ 1,550 rpm',
           passingPunch: { en: 'Lively Low-End City Pull', de: 'Spritzig in der Stadt', ru: 'Бодрый подхват в городе' },
-          realWorldFuel: '6.2 L/100km', tankRange: '55 L (~885 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierMod'
+          realWorldFuel: '5.8–6.6 L/100km', tankRange: '55 L (~885 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -2582,9 +2583,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.4,
             badges: {
-              en: ['5.9–6.4 L/100km', 'Efficient Light Turbo'],
-              de: ['5,9–6,4 L/100km', 'Sparsamer Klein-Turbo'],
-              ru: ['5,9–6,4 л/100 км', 'Экономичный турбомотор']
+              en: ['5.8–6.6 L/100km', 'Efficient Light Turbo'],
+              de: ['5,8–6,6 L/100km', 'Sparsamer Klein-Turbo'],
+              ru: ['5,8–6,6 л/100 км', 'Экономичный турбомотор']
             }
           },
           taxInsuranceNorm: {
@@ -2596,7 +2597,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.7,
+            score: 4.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€160–250' },
@@ -2631,14 +2632,14 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€7,200',
-            specOverrides: { sprint0100: '9.3 s', topSpeed: '203 km/h', realWorldFuel: '6.8 L/100km' },
+            specOverrides: { sprint0100: '9.3 s', topSpeed: '203 km/h', realWorldFuel: '6.4–7.2 L/100km' },
             subStatDeltas: {
               efficiencyFuel: {
-                score: 7.7,
+                score: 6.8,
                 badges: {
-                  en: ['6.8 L/100km (DSG)'],
-                  de: ['6,8 L/100km (DSG)'],
-                  ru: ['6,8 L/100km (DSG)']
+                  en: ['6.4–7.2 L/100km (DSG)'],
+                  de: ['6,4–7,2 L/100km (DSG)'],
+                  ru: ['6,4–7,2 L/100km (DSG)']
                 }
               }
             }
@@ -2715,7 +2716,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@singleClutch', towingBraked: '1,200 kg',
           sprint0100: '9.4 s', topSpeed: '203 km/h', peakTorque: '200 Nm @ 1,500 rpm',
           passingPunch: { en: 'Flat 200 Nm Turbo Band', de: 'Breites 200-Nm-Band', ru: 'Ровная полка 200 Н·м' },
-          realWorldFuel: '6.6 L/100km', tankRange: '55 L (~830 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
+          realWorldFuel: '6.2–7.0 L/100km', tankRange: '55 L (~830 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -3057,9 +3058,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.0,
             badges: {
-              en: ['6.4–6.9 L/100km', 'Good Petrol Economy'],
-              de: ['6,4–6,9 L/100km', 'Guter Alltagsverbrauch'],
-              ru: ['6,4–6,9 л/100 км', 'Умеренный расход']
+              en: ['6.2–7.0 L/100km', 'Good Petrol Economy'],
+              de: ['6,2–7,0 L/100km', 'Guter Alltagsverbrauch'],
+              ru: ['6,2–7,0 л/100 км', 'Умеренный расход']
             }
           },
           taxInsuranceNorm: {
@@ -3071,7 +3072,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.9,
+            score: 5.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€160–250' },
@@ -3171,7 +3172,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', timingDrive: '@belt', gearbox: '@manual5', clutchDmf: '@singleClutch',
           towingBraked: '1,200 kg', sprint0100: '11.9 s', topSpeed: '185 km/h', peakTorque: '148 Nm @ 3,800 rpm',
           passingPunch: { en: 'Unrushed · Needs Downshifts', de: 'Gemütlich · Runterschalten', ru: 'Спокойная · Нужны обороты' },
-          realWorldFuel: '7.6 L/100km', tankRange: '55 L (~725 km)', euroNorm: 'Euro 4/5 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierVeryLow'
+          realWorldFuel: '7.2–8.0 L/100km', tankRange: '55 L (~725 km)', euroNorm: 'Euro 4/5 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierVeryLow'
         },
         subStats: {
           powertrainDurability: {
@@ -3518,7 +3519,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 9.1,
+            score: 9.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 120,000 km / 7 yrs', de: 'Alle 120.000 km / 7 J.', ru: 'Каждые 120 000 км / 7 лет' }, action: { en: 'Replace timing belt, tensioner roller & water pump', de: 'Zahnriemen, Spannrolle & Wasserpumpe erneuern', ru: 'Замена ремня ГРМ, ролика и помпы' }, cost: '€380–560' },
@@ -3616,7 +3617,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@direct', timingDrive: '@chain', gearbox: '@manual6', clutchDmf: '@singleClutch',
           towingBraked: '1,200 kg', sprint0100: '10.9 s', topSpeed: '196 km/h', peakTorque: '155 Nm @ 4,000 rpm',
           passingPunch: { en: 'Must Be Revved Hard', de: 'Braucht hohe Drehzahl', ru: 'Требует высоких оборотов' },
-          realWorldFuel: '7.1 L/100km', tankRange: '55 L (~775 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierMod'
+          realWorldFuel: '6.7–7.5 L/100km', tankRange: '55 L (~775 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierLow', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -3972,7 +3973,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.2,
+            score: 5.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, ignition coils & refresh 6-MT gearbox oil', de: 'Zündkerzen, Zündspulen & 6-Gang-Getriebeöl prüfen/wechseln', ru: 'Замена свечей, катушек и масла в 6-МКПП' }, cost: '€160–240' }
@@ -4005,14 +4006,15 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€7,600',
-            specOverrides: { sprint0100: '7.6 s', topSpeed: '222 km/h', realWorldFuel: '8.0 L/100km' },
+            specOverrides: { sprint0100: '7.6 s', topSpeed: '222 km/h', realWorldFuel: '7.6–8.4 L/100km' },
             subStatDeltas: {
+              maintenanceRepairCosts: { score: 2.5, badges: { en: ['€1.4k–€2.5k DQ200 Repair Risk', 'Prefer 6-MT on 8P'], de: ['1.400–2.500 € DQ200-Risiko', 'Schalter beim 8P sicherer'], ru: ['Риск ремонта €1.4–2.5k', 'Механика надёжнее на 8P'] } },
               efficiencyFuel: {
-                score: 6.6,
+                score: 5.6,
                 badges: {
-                  en: ['8.0 L/100km (DSG)'],
-                  de: ['8,0 L/100km (DSG)'],
-                  ru: ['8,0 L/100km (DSG)']
+                  en: ['7.6–8.4 L/100km (DSG)'],
+                  de: ['7,6–8,4 L/100km (DSG)'],
+                  ru: ['7,6–8,4 L/100km (DSG)']
                 }
               }
             }
@@ -4092,7 +4094,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,400 kg',
           sprint0100: '7.7 s', topSpeed: '222 km/h', peakTorque: '250 Nm @ 1,500 rpm',
           passingPunch: { en: 'Instant 250 Nm Surge', de: 'Sofortiger 250-Nm-Schub', ru: 'Мгновенный подхват 250 Н·м' },
-          realWorldFuel: '7.8 L/100km', tankRange: '55 L (~705 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierHigh'
+          realWorldFuel: '7.4–8.2 L/100km', tankRange: '55 L (~705 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -4448,7 +4450,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 2.8,
+            score: 3.2,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change wet 6-DSG oil (if 2.0 TFSI) + spark plugs & PCV valve check', de: 'Nasses 6-DSG-Öl wechseln (bei 2.0 TFSI) + Zündkerzen & KGE prüfen', ru: 'Замена масла в мокром 6-DSG (если есть) + свечи и клапан ВКГ (PCV)' }, cost: '€240–390' },
@@ -4483,7 +4485,7 @@ registerAutoDuelVehicle({
           {
             id: 'aisin-6at',
             estUsedPrice: '€5,100',
-            specOverrides: { sprint0100: '9.5 s', topSpeed: '209 km/h', realWorldFuel: '8.8 L/100km' },
+            specOverrides: { sprint0100: '9.5 s', topSpeed: '209 km/h', realWorldFuel: '8.3–9.3 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 6.2,
@@ -4494,11 +4496,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 5.4,
+                score: 4.8,
                 badges: {
-                  en: ['8.8 L/100km (6-AT)'],
-                  de: ['8,8 L/100km (6-AT)'],
-                  ru: ['8,8 L/100km (6-AT)']
+                  en: ['8.3–9.3 L/100km (6-AT)'],
+                  de: ['8,3–9,3 L/100km (6-AT)'],
+                  ru: ['8,3–9,3 L/100km (6-AT)']
                 }
               }
             }
@@ -4574,7 +4576,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@singleClutch', towingBraked: '1,400 kg',
           sprint0100: '9.1 s', topSpeed: '211 km/h', peakTorque: '200 Nm @ 3,500 rpm',
           passingPunch: { en: 'Linear Pull Above 3,500', de: 'Linear ab 3.500/min', ru: 'Ровная тяга выше 3 500' },
-          realWorldFuel: '8.2 L/100km', tankRange: '55 L (~670 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '7.8–8.6 L/100km', tankRange: '55 L (~670 km)', euroNorm: 'Euro 4 (Petrol)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -4913,7 +4915,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.9,
+            score: 6.6,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 120,000 km / 7 yrs', de: 'Alle 120.000 km / 7 J.', ru: 'Каждые 120 000 км / 7 лет' }, action: { en: 'Replace timing belt kit & water pump; change Aisin 6-AT fluid every 60k', de: 'Zahnriemensatz & Wasserpumpe wechseln; Aisin-6-AT-Öl alle 60.000 km', ru: 'Замена ремня ГРМ и помпы; масло в 6-АКПП Aisin каждые 60 000 км' }, cost: '€480–750' },
@@ -4947,14 +4949,15 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€9,100',
-            specOverrides: { sprint0100: '6.8 s', topSpeed: '236 km/h', realWorldFuel: '9.2 L/100km' },
+            specOverrides: { sprint0100: '6.8 s', topSpeed: '236 km/h', realWorldFuel: '8.7–9.7 L/100km' },
             subStatDeltas: {
+              maintenanceRepairCosts: { score: 4.4, badges: { en: ['€280–€380 DSG Oil Every 60k km', 'Far Tougher Than Dry DQ200'], de: ['280–380 € DSG-Öl alle 60 Tkm', 'Viel robuster als DQ200'], ru: ['€280–€380 масло каждые 60 тыс.', 'Надёжнее сухого DQ200'] } },
               efficiencyFuel: {
-                score: 5.3,
+                score: 4.4,
                 badges: {
-                  en: ['9.2 L/100km (DSG)'],
-                  de: ['9,2 L/100km (DSG)'],
-                  ru: ['9,2 L/100km (DSG)']
+                  en: ['8.7–9.7 L/100km (DSG)'],
+                  de: ['8,7–9,7 L/100km (DSG)'],
+                  ru: ['8,7–9,7 L/100km (DSG)']
                 }
               }
             }
@@ -5034,7 +5037,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@dsg6Wet', towingBraked: '1,400 kg',
           sprint0100: '6.9 s', topSpeed: '238 km/h', peakTorque: '280 Nm @ 1,800 rpm',
           passingPunch: { en: 'Effortless Warm-Hatch Pull', de: 'Souveräner Warm-Hatch-Schub', ru: 'Мощный подхват хот-хэтча' },
-          realWorldFuel: '8.9 L/100km', tankRange: '55 L (~620 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierModHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '8.4–9.4 L/100km', tankRange: '55 L (~620 km)', euroNorm: 'Euro 5 (Petrol)', taxInsurance: '@tierModHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -5390,7 +5393,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.4,
+            score: 4.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change wet 6-DSG oil (if 2.0 TFSI) + spark plugs & PCV valve check', de: 'Nasses 6-DSG-Öl wechseln (bei 2.0 TFSI) + Zündkerzen & KGE prüfen', ru: 'Замена масла в мокром 6-DSG (если есть) + свечи и клапан ВКГ (PCV)' }, cost: '€240–390' },
@@ -5493,7 +5496,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', timingDrive: '@belt', gearbox: '@manual5', clutchDmf: '@singleClutch',
           towingBraked: '1,300 kg', sprint0100: '12.2 s', topSpeed: '180 km/h', peakTorque: '230 Nm @ 1,500 rpm',
           passingPunch: { en: 'Frugal Low-End Commuter', de: 'Sparsam & entspannt', ru: 'Экономичная городская тяга' },
-          realWorldFuel: '4.6 L/100km', tankRange: '55 L (~1,195 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierLow', serviceWear: '@tierMod'
+          realWorldFuel: '4.3–4.9 L/100km', tankRange: '55 L (~1,195 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierLow', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -5834,7 +5837,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.2,
+            score: 6.3,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 180,000–210,000 km / 8 yrs', de: 'Alle 180.000–210.000 km / 8 J.', ru: 'Каждые 180–210 тыс. км / 8 лет' }, action: { en: 'Replace timing belt kit, tensioners & water pump', de: 'Zahnriemensatz, Spannrollen & Wasserpumpe wechseln', ru: 'Замена комплекта ремня ГРМ, роликов и помпы' }, cost: '€580–850' },
@@ -5869,7 +5872,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq200-7-dry',
             estUsedPrice: '€6,900',
-            specOverrides: { sprint0100: '11.7 s', topSpeed: '194 km/h', realWorldFuel: '5.0 L/100km' },
+            specOverrides: { sprint0100: '11.7 s', topSpeed: '194 km/h', realWorldFuel: '4.7–5.3 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 4.6,
@@ -5880,11 +5883,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8.8,
+                score: 8.6,
                 badges: {
-                  en: ['5.0 L/100km (DSG)'],
-                  de: ['5,0 L/100km (DSG)'],
-                  ru: ['5,0 L/100km (DSG)']
+                  en: ['4.7–5.3 L/100km (DSG)'],
+                  de: ['4,7–5,3 L/100km (DSG)'],
+                  ru: ['4,7–5,3 L/100km (DSG)']
                 }
               }
             }
@@ -5964,7 +5967,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,400 kg',
           sprint0100: '11.4 s', topSpeed: '194 km/h', peakTorque: '250 Nm @ 1,500 rpm',
           passingPunch: { en: 'Smooth 250 Nm Cruise', de: 'Ruhige 250 Nm', ru: 'Ровные 250 Н·м' },
-          realWorldFuel: '4.7 L/100km', tankRange: '55 L (~1,170 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
+          realWorldFuel: '4.4–5.0 L/100km', tankRange: '55 L (~1,170 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierLowMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -6311,7 +6314,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 6.2,
+            score: 6.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 180,000–210,000 km / 8 yrs', de: 'Alle 180.000–210.000 km / 8 J.', ru: 'Каждые 180–210 тыс. км / 8 лет' }, action: { en: 'Replace timing belt kit, tensioners & water pump', de: 'Zahnriemensatz, Spannrollen & Wasserpumpe wechseln', ru: 'Замена комплекта ремня ГРМ, роликов и помпы' }, cost: '€580–850' },
@@ -6346,7 +6349,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€5,900',
-            specOverrides: { sprint0100: '11.1 s', topSpeed: '187 km/h', realWorldFuel: '5.5 L/100km' },
+            specOverrides: { sprint0100: '11.1 s', topSpeed: '187 km/h', realWorldFuel: '5.1–5.9 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.0,
@@ -6357,11 +6360,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8.3,
+                score: 8.1,
                 badges: {
-                  en: ['5.5 L/100km (DSG)'],
-                  de: ['5,5 L/100km (DSG)'],
-                  ru: ['5,5 L/100km (DSG)']
+                  en: ['5.1–5.9 L/100km (DSG)'],
+                  de: ['5,1–5,9 L/100km (DSG)'],
+                  ru: ['5,1–5,9 L/100km (DSG)']
                 }
               }
             }
@@ -6438,7 +6441,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,400 kg',
           sprint0100: '11.4 s', topSpeed: '187 km/h', peakTorque: '250 Nm @ 1,900 rpm',
           passingPunch: { en: 'Punchy PD Mid-Range Kick', de: 'Typischer PD-Drehmoment-Kick', ru: 'Бодрый толчок насос-форсунок' },
-          realWorldFuel: '5.1 L/100km', tankRange: '55 L (~1,080 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierLowMod'
+          realWorldFuel: '4.7–5.5 L/100km', tankRange: '55 L (~1,080 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierLowMod'
         },
         subStats: {
           powertrainDurability: {
@@ -6776,7 +6779,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.8,
+            score: 8.3,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 120,000 km / 6 yrs', de: 'Alle 120.000 km / 6 J.', ru: 'Каждые 120 000 км / 6 лет' }, action: { en: 'Replace timing belt kit, rollers & water pump', de: 'Zahnriemensatz, Rollen & Wasserpumpe erneuern', ru: 'Замена ремня ГРМ, роликов и помпы' }, cost: '€520–780' },
@@ -6811,8 +6814,9 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€6,100',
-            specOverrides: { sprint0100: '9.2 s', topSpeed: '207 km/h', realWorldFuel: '6.0 L/100km' },
+            specOverrides: { sprint0100: '9.2 s', topSpeed: '207 km/h', realWorldFuel: '5.6–6.4 L/100km' },
             subStatDeltas: {
+              maintenanceRepairCosts: { score: 4.0, badges: { en: ['€280–€380 DSG Oil Every 60k km', 'Far Tougher Than Dry DQ200'], de: ['280–380 € DSG-Öl alle 60 Tkm', 'Viel robuster als DQ200'], ru: ['€280–€380 масло каждые 60 тыс.', 'Надёжнее сухого DQ200'] } },
               accelerationOvertaking: {
                 score: 6.5,
                 badges: {
@@ -6822,11 +6826,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.9,
+                score: 7.6,
                 badges: {
-                  en: ['6.0 L/100km (DSG)'],
-                  de: ['6,0 L/100km (DSG)'],
-                  ru: ['6,0 L/100km (DSG)']
+                  en: ['5.6–6.4 L/100km (DSG)'],
+                  de: ['5,6–6,4 L/100km (DSG)'],
+                  ru: ['5,6–6,4 L/100km (DSG)']
                 }
               }
             }
@@ -6899,7 +6903,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,500 kg',
           sprint0100: '9.5 s', topSpeed: '207 km/h', peakTorque: '320 Nm @ 1,750 rpm',
           passingPunch: { en: 'Punchy 320 Nm PD Surge', de: 'Kräftiger 320-Nm-PD-Schub', ru: 'Резкий подхват 320 Н·м PD' },
-          realWorldFuel: '5.6 L/100km', tankRange: '55 L (~980 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierModHigh'
+          realWorldFuel: '5.2–6.0 L/100km', tankRange: '55 L (~980 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierModHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -7241,9 +7245,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 8.0,
             badges: {
-              en: ['5.3–5.9 L/100km', 'Very Efficient 2.0L'],
-              de: ['5,3–5,9 L/100km', 'Sparsamer 2.0L'],
-              ru: ['5,3–5,9 л/100 км', 'Экономичный 2.0 л']
+              en: ['5.2–6.0 L/100km', 'Very Efficient 2.0L'],
+              de: ['5,2–6,0 L/100km', 'Sparsamer 2.0L'],
+              ru: ['5,2–6,0 л/100 км', 'Экономичный 2.0 л']
             }
           },
           taxInsuranceNorm: {
@@ -7255,7 +7259,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.9,
+            score: 4.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 120,000 km / 6 yrs', de: 'Alle 120.000 km / 6 J.', ru: 'Каждые 120 000 км / 6 лет' }, action: { en: 'Replace timing belt kit, rollers & water pump', de: 'Zahnriemensatz, Rollen & Wasserpumpe erneuern', ru: 'Замена ремня ГРМ, роликов и помпы' }, cost: '€520–780' },
@@ -7290,7 +7294,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€8,100',
-            specOverrides: { sprint0100: '8.9 s', topSpeed: '209 km/h', realWorldFuel: '5.8 L/100km' },
+            specOverrides: { sprint0100: '8.9 s', topSpeed: '209 km/h', realWorldFuel: '5.4–6.2 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 6.8,
@@ -7301,11 +7305,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 8.1,
+                score: 7.8,
                 badges: {
-                  en: ['5.8 L/100km (DSG)'],
-                  de: ['5,8 L/100km (DSG)'],
-                  ru: ['5,8 L/100km (DSG)']
+                  en: ['5.4–6.2 L/100km (DSG)'],
+                  de: ['5,4–6,2 L/100km (DSG)'],
+                  ru: ['5,4–6,2 L/100km (DSG)']
                 }
               }
             }
@@ -7382,7 +7386,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,600 kg',
           sprint0100: '9.1 s', topSpeed: '209 km/h', peakTorque: '320 Nm @ 1,750 rpm',
           passingPunch: { en: 'Effortless 6th-Gear Passing', de: 'Souverän im 6. Gang', ru: 'Лёгкий обгон на 6-й передаче' },
-          realWorldFuel: '5.4 L/100km', tankRange: '55 L (~1,020 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
+          realWorldFuel: '5.0–5.8 L/100km', tankRange: '55 L (~1,020 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierMod', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -7712,9 +7716,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 8.2,
             badges: {
-              en: ['5.1–5.7 L/100km', '1,000+ km Highway Range'],
-              de: ['5,1–5,7 L/100km', 'Über 1.000 km Reichweite'],
-              ru: ['5,1–5,7 л/100 км', 'Запас хода 1000+ км']
+              en: ['5.0–5.8 L/100km', '1,000+ km Highway Range'],
+              de: ['5,0–5,8 L/100km', 'Über 1.000 km Reichweite'],
+              ru: ['5,0–5,8 л/100 км', 'Запас хода 1000+ км']
             }
           },
           taxInsuranceNorm: {
@@ -7726,7 +7730,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.8,
+            score: 7.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 180,000–210,000 km / 8 yrs', de: 'Alle 180.000–210.000 km / 8 J.', ru: 'Каждые 180–210 тыс. км / 8 лет' }, action: { en: 'Replace timing belt kit, tensioners & water pump', de: 'Zahnriemensatz, Spannrollen & Wasserpumpe wechseln', ru: 'Замена комплекта ремня ГРМ, роликов и помпы' }, cost: '€580–850' },
@@ -7761,8 +7765,9 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€6,500',
-            specOverrides: { sprint0100: '7.9 s', topSpeed: '222 km/h', realWorldFuel: '6.5 L/100km' },
+            specOverrides: { sprint0100: '7.9 s', topSpeed: '222 km/h', realWorldFuel: '6.1–6.9 L/100km' },
             subStatDeltas: {
+              maintenanceRepairCosts: { score: 3.7, badges: { en: ['€280–€380 DSG Oil Every 60k km', 'Far Tougher Than Dry DQ200'], de: ['280–380 € DSG-Öl alle 60 Tkm', 'Viel robuster als DQ200'], ru: ['€280–€380 масло каждые 60 тыс.', 'Надёжнее сухого DQ200'] } },
               accelerationOvertaking: {
                 score: 7.6,
                 badges: {
@@ -7772,11 +7777,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.4,
+                score: 7.1,
                 badges: {
-                  en: ['6.5 L/100km (DSG)'],
-                  de: ['6,5 L/100km (DSG)'],
-                  ru: ['6,5 L/100km (DSG)']
+                  en: ['6.1–6.9 L/100km (DSG)'],
+                  de: ['6,1–6,9 L/100km (DSG)'],
+                  ru: ['6,1–6,9 L/100km (DSG)']
                 }
               }
             }
@@ -7848,7 +7853,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,600 kg',
           sprint0100: '8.2 s', topSpeed: '222 km/h', peakTorque: '350 Nm @ 1,750 rpm',
           passingPunch: { en: 'Huge 350 Nm PD Surge', de: 'Wuchtiger 350-Nm-PD-Schub', ru: 'Мощнейший рывок 350 Н·м PD' },
-          realWorldFuel: '6.1 L/100km', tankRange: '55 L (~900 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierHigh'
+          realWorldFuel: '5.7–6.5 L/100km', tankRange: '55 L (~900 km)', euroNorm: 'Euro 4 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierHigh'
         },
         subStats: {
           powertrainDurability: {
@@ -8190,9 +8195,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.5,
             badges: {
-              en: ['5.8–6.4 L/100km', 'Efficient For 170 HP'],
-              de: ['5,8–6,4 L/100km', 'Sparsam für 170 PS'],
-              ru: ['5,8–6,4 л/100 км', 'Экономичен для 170 л.с.']
+              en: ['5.7–6.5 L/100km', 'Efficient For 170 HP'],
+              de: ['5,7–6,5 L/100km', 'Sparsam für 170 PS'],
+              ru: ['5,7–6,5 л/100 км', 'Экономичен для 170 л.с.']
             }
           },
           taxInsuranceNorm: {
@@ -8204,7 +8209,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.3,
+            score: 4.1,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 120,000 km / 6 yrs', de: 'Alle 120.000 km / 6 J.', ru: 'Каждые 120 000 км / 6 лет' }, action: { en: 'Replace timing belt kit, rollers & water pump', de: 'Zahnriemensatz, Rollen & Wasserpumpe erneuern', ru: 'Замена ремня ГРМ, роликов и помпы' }, cost: '€520–780' },
@@ -8239,7 +8244,7 @@ registerAutoDuelVehicle({
           {
             id: 'dq250-6-wet',
             estUsedPrice: '€8,800',
-            specOverrides: { sprint0100: '7.8 s', topSpeed: '222 km/h', realWorldFuel: '6.1 L/100km' },
+            specOverrides: { sprint0100: '7.8 s', topSpeed: '222 km/h', realWorldFuel: '5.7–6.5 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 7.7,
@@ -8250,11 +8255,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.7,
+                score: 7.5,
                 badges: {
-                  en: ['6.1 L/100km (DSG)'],
-                  de: ['6,1 L/100km (DSG)'],
-                  ru: ['6,1 L/100km (DSG)']
+                  en: ['5.7–6.5 L/100km (DSG)'],
+                  de: ['5,7–6,5 L/100km (DSG)'],
+                  ru: ['5,7–6,5 L/100km (DSG)']
                 }
               }
             }
@@ -8331,7 +8336,7 @@ registerAutoDuelVehicle({
           clutchDmf: '@clutchDmf', towingBraked: '1,600 kg',
           sprint0100: '8.2 s', topSpeed: '224 km/h', peakTorque: '350 Nm @ 1,750 rpm',
           passingPunch: { en: 'GTI-Rivaling 350 Nm Pull', de: 'GTI-ähnlicher 350-Nm-Durchzug', ru: 'Мощная тяга 350 Н·м' },
-          realWorldFuel: '5.7 L/100km', tankRange: '55 L (~965 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierMod'
+          realWorldFuel: '5.3–6.1 L/100km', tankRange: '55 L (~965 km)', euroNorm: 'Euro 5 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierMod'
         },
         subStats: {
           powertrainDurability: {
@@ -8664,9 +8669,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.9,
             badges: {
-              en: ['5.4–6.0 L/100km', 'Great Power-to-Fuel Ratio'],
-              de: ['5,4–6,0 L/100km', 'Top Verhältnis aus Kraft & Verbrauch'],
-              ru: ['5,4–6,0 л/100 км', 'Отличный баланс тяги и расхода']
+              en: ['5.3–6.1 L/100km', 'Great Power-to-Fuel Ratio'],
+              de: ['5,3–6,1 L/100km', 'Top Verhältnis aus Kraft & Verbrauch'],
+              ru: ['5,3–6,1 л/100 км', 'Отличный баланс тяги и расхода']
             }
           },
           taxInsuranceNorm: {
@@ -8678,7 +8683,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.3,
+            score: 7.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 180,000–210,000 km / 8 yrs', de: 'Alle 180.000–210.000 km / 8 J.', ru: 'Каждые 180–210 тыс. км / 8 лет' }, action: { en: 'Replace timing belt kit, tensioners & water pump', de: 'Zahnriemensatz, Spannrollen & Wasserpumpe wechseln', ru: 'Замена комплекта ремня ГРМ, роликов и помпы' }, cost: '€580–850' },
@@ -8725,6 +8730,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '2.0-tdi-140',
     defaultGroupKey: 'tdi-cr',
+    verdict: {
+      en: 'The Audi A3 (8P) remains one of the **best-built compact hatchbacks** of its era, offering an understated cabin that still feels solid even past 200,000 km. Its switchgear, damping, and motorway composure give it a **genuinely upmarket feel** over mainstream rivals. Rear legroom and boot space are merely adequate for a small family, but front-seat ergonomics and **build quality** hold up remarkably well.\n\nIts biggest divide is under the bonnet: post-2009 **Common-Rail 2.0 TDI** diesels and the simple 1.6 MPI petrol are dependable workhorses, whereas early 1.8/2.0 TFSI and 1.4 TFSI engines carry serious **timing-chain and oil-consumption risks**. Firm S line suspension can also feel busy on broken city tarmac, and early 7-speed dry-clutch automatics require smooth-shift checks. Buy a late facelift 2.0 TDI 140 or 1.6 MPI with documented service history and it rewards you with **low-drama premium motoring**.',
+      de: 'Der Audi A3 (8P) zählt zu den **am besten verarbeiteten Kompaktwagen** seiner Zeit und überzeugt mit einem zeitlosen Innenraum, der auch jenseits von 200.000 km solide wirkt. Schalter, Geräuschdämmung und Autobahnstabilität vermitteln bis heute **spürbares Oberklasse-Flair** gegenüber vielen Konkurrenten. Platzangebot im Fond und Kofferraum bleiben zwar klassentypisch überschaubar, doch vorne sitzt man **langstreckentauglich und hochwertig**.\n\nEntscheidend ist die Motorenwahl: Die **Common-Rail-Diesel 2.0 TDI** ab 2009 sowie der simple 1.6 MPI gelten als robuste Dauerläufer, während frühe 1.8/2.0 TFSI und 1.4 TFSI oft unter **Steuerkettenproblemen und hohem Ölverbrauch** leiden. Ein S-line-Sportfahrwerk wirkt auf schlechten Straßen recht straff, und frühe 7-Gang-Trockenkupplungs-DSG sollten sauber anfahren. Mit einem gepflegten Facelift-2.0-TDI oder 1.6 MPI erhält man einen **unaufgeregten, hochwertigen Alltagsbegleiter**.',
+      ru: 'Audi A3 (8P) остаётся одним из **самых добротно собранных хэтчбеков** своего времени с лаконичным салоном, который не теряет качества даже после 200 000 км. Эргономика, шумоизоляция и курсовая устойчивость на трассе дают **ощущение класса выше** по сравнению с массовыми моделями. Запас места сзади и багажник средние для небольшой семьи, но спереди **посадка и материалы** радуют до сих пор.\n\nГлавный водораздел здесь — двигатели: рестайлинговые дизели **2.0 TDI Common Rail** (с 2009 года) и простой 1.6 MPI служат долго, тогда как ранние 1.8/2.0 TFSI и 1.4 TFSI печально известны **цепями ГРМ и масложором**. Жёсткая подвеска S line не любит разбитый асфальт, а 7-ступенчатый робот с сухим сцеплением требует проверки плавности старта. Ухоженный рестайлинговый 2.0 TDI (140 л.с.) или 1.6 MPI с историей обслуживания подарит **спокойную премиальную эксплуатацию**.'
+    },
     engineCosts: {
       '1.2-tfsi':       { group: 'tfsi-chain', avgFuelL100: 6.2, fuelPrice: 1.75, tax: 72,  ins: 520, service: 320 },
       '1.4-tfsi':       { group: 'tfsi-chain', avgFuelL100: 6.6, fuelPrice: 1.75, tax: 92,  ins: 560, service: 340 },
@@ -8762,19 +8772,19 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Verify timing-belt age on 1.6 MPI / 2.0 FSI (change every 5–6 yrs) or listen for cold-start chain rattle on 1.6 FSI.',
+            'Inspect front lower wishbone bushes, front strut top mounts, and steering rack ends over speed bumps.',
             'Test all 5/6 manual gears smoothly; listen for input-shaft bearing whine on older 5-speed DUU/JHT gearboxes.',
             'Inspect rear multi-link trailing arms, wheel-arch edges, and tailgate latch area for early rust bubbles.',
             'Check window regulators for smooth travel and test A/C compressor engagement on warm days.'
           ],
           de: [
-            'Zahnriemenalter bei 1.6 MPI / 2.0 FSI prüfen (alle 5–6 Jahre) bzw. beim 1.6 FSI auf ruhigen Ketten-Kaltstart achten.',
+            'Vordere Querlenkerlager, Domlager und Spurstangenköpfe über Bodenwellen auf Poltern prüfen.',
             '5-/6-Gang-Getriebe sauber durchschalten und bei älteren 5-Gang-Boxen auf ruhigen Lagerlauf im Schiebebetrieb hören.',
             'Hintere Mehrlenker-Achse, Radlaufkanten und Heckklappengriff auf beginnende Korrosion untersuchen.',
             'Alle elektrischen Fensterheber auf gleichmäßigen Lauf und die Klimaanlage auf rasche Kühlleistung testen.'
           ],
           ru: [
-            'Проверить возраст ремня ГРМ на 1.6 MPI / 2.0 FSI или послушать цепь при холодном пуске 1.6 FSI.',
+            'Проверить передние рычаги, опоры стоек и рулевые наконечники на неровностях без стуков.',
             'Проверить чёткость всех передач МКПП и отсутствие гула подшипников на старых 5-ступенчатых коробках.',
             'Осмотреть заднюю многорычажку, кромки арок и зону замка пятой двери на предмет начальной коррозии.',
             'Проверить плавность всех стеклоподъёмников и быстрое включение компрессора кондиционера.'
@@ -8837,22 +8847,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Demand documented proof of updated timing chain & tensioner replacement on 1.2, 1.4, and 1.8 TFSI engines (listen closely on cold start).',
-            'On 1.8 TFSI (EA888 Gen 2, 2009–2012), verify whether oversized piston rings were fitted — ask directly about oil top-up consumption per 1,000 km.',
+            'Inspect rear multi-link trailing arms, front strut top mounts, and rear brake discs for rust.',
+            'Test A/C condenser cooling at idle, dual-zone climate flaps, and electric window regulators.',
             'If equipped with the 7-speed dry DSG (DQ200 on 1.2/1.4/1.8 TFSI), test smooth uphill creep and reverse engagement with zero shudder.',
-            'On 2.0 TFSI, inspect the cam-follower (early EA113) or timing tensioner (later EA888), PCV valve, and diverter valve.'
+            'Check rear tailgate wiper motor, central door-lock actuators, and wheel-arch stone-chip rust.'
           ],
           de: [
-            'Bei 1.2, 1.4 und 1.8 TFSI zwingend Nachweise über erneuerte Steuerkette samt Spanner fordern und Kaltstart genau abhören.',
-            'Beim 1.8 TFSI (EA888 Gen 2) nach einem Kolbenring-Umbau fragen — unbehandelte Motoren verbrauchen oft über 0,5–1,0 L Öl auf 1.000 km.',
+            'Hintere Mehrlenker-Achse, vordere Domlager und hintere Bremsscheiben auf Rost prüfen.',
+            'Klimaanlage im Stand, Zwei-Zonen-Stellklappen sowie alle elektrischen Fensterheber testen.',
             'Beim trockenen 7-Gang-DSG (DQ200 in 1.2/1.4/1.8 TFSI) ruckfreies Anrollen am Berg und Rückwärtsgang-Einlegen prüfen.',
-            'Beim 2.0 TFSI je nach Baujahr Becherstößel der Hochdruckpumpe (EA113) oder Kettenspanner (EA888) sowie KGE prüfen.'
+            'Heckwischermotor, Türschloss-Stellmotoren und Radlaufkanten auf Steinschlagrost kontrollieren.'
           ],
           ru: [
-            'На 1.2, 1.4 и 1.8 TFSI обязательно требовать документы о замене цепи и натяжителя, а также слушать холодный запуск.',
-            'На 1.8 TFSI (EA888 Gen 2) проверить, менялась ли поршневая — без ремонта эти моторы часто расходуют до 0,5–1 л масла на 1 000 км.',
+            'Осмотреть заднюю многорычажку, передние опоры стоек и задние тормозные диски на ржавчину.',
+            'Проверить охлаждение кондиционера на холостых, заслонки двухзонного климата и все стеклоподъёмники.',
             'С сухой 7-DSG (DQ200 на 1.2/1.4/1.8 TFSI) проверить плавность трогания в подъём и включение задней без вибраций.',
-            'На 2.0 TFSI осмотреть толкатель ТНВД (ранний EA113) или натяжитель цепи (поздний EA888), мембрану ВКГ и байпас.'
+            'Проверить моторчик заднего стеклоочистителя, актуаторы замков дверей и кромки арок на сколы.'
           ]
         },
         savingsNote: {
@@ -8912,22 +8922,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'On pre-2007 2.0 TDI PD 140 HP (BKD), check coolant reservoir for pressure/loss (porous cylinder heads) and check oil-pump hex drive updates.',
-            'On 2.0 TDI PD 170 HP (BMN), verify Siemens PPD piezo-injector recall replacement and clean DPF regeneration.',
+            'Inspect front lower wishbone bushes, strut top mounts, and rear wheel-arch lips for rust.',
+            'Test A/C condenser cooling at idle and verify dual-zone climate blend flaps blow evenly cold/warm.',
             'On 1.9 TDI (especially BXE engine code), check service history for regular oil changes and listen for any bottom-end bearing knock.',
-            'Inspect dual-mass flywheel chatter at idle, wet 6-speed DSG 60,000 km oil history, and timing-belt interval.'
+            'Inspect dual-mass flywheel chatter at idle and verify wet 6-speed DSG 60,000 km oil history.'
           ],
           de: [
-            'Beim frühen 2.0 TDI PD 140 PS (BKD vor 2007) Kühlmittelausgleichsbehälter auf Druck/Verlust (Zylinderkopf-Risse) sowie Ölpumpen-Mitnehmer prüfen.',
-            'Beim 2.0 TDI PD 170 PS (BMN) Beleg für den Austausch der Siemens-Piezo-Pumpe-Düse-Elemente und freien DPF verlangen.',
+            'Vordere Querlenkerlager, Domlager und hintere Radlaufkanten auf Rost kontrollieren.',
+            'Klimaanlage im Stand auf Kälteleistung und Zwei-Zonen-Stellklappen beidseitig testen.',
             'Beim 1.9 TDI (besonders Motorkennbuchstabe BXE) auf lückenlose Ölwechsel achten und auf ruhigen Kurbeltrieb hören.',
-            'Zweimassenschwungrad im Leerlauf abhören, 60.000-km-Ölwechsel des nassen 6-DSG und Zahnriemenalter kontrollieren.'
+            'Zweimassenschwungrad im Leerlauf abhören und 60.000-km-Ölwechsel des nassen 6-DSG kontrollieren.'
           ],
           ru: [
-            'На 2.0 TDI PD 140 л.с. (BKD до 2007 г.) проверить бачок антифриза на уход жидкости и газы (трещины ГБЦ) и износ шестигранника маслонасоса.',
-            'На 2.0 TDI PD 170 л.с. (BMN) убедиться в замене проблемных пьезофорсунок Siemens и живом сажевом фильтре.',
+            'Проверить передние рычаги, опоры стоек и кромки задних арок на ржавчину.',
+            'Проверить охлаждение кондиционера на холостых и работу заслонок двухзонного климата.',
             'На 1.9 TDI (особенно код BXE) проверить частую замену масла и отсутствие стука вкладышей под нагрузкой.',
-            'Оценить двухмассовый маховик на холостых, замену масла в мокрой 6-DSG каждые 60 тыс. км и срок ремня ГРМ.'
+            'Оценить двухмассовый маховик на холостых и замену масла в мокрой 6-DSG каждые 60 тыс. км.'
           ]
         },
         savingsNote: {
@@ -8990,19 +9000,19 @@ registerAutoDuelVehicle({
             'On 1.6 TDI (90/105 HP, EA189), test for cold-start knocking injectors and EGR cooler leaks/clogging (expensive under-turbo access).',
             'If equipped with 7-speed dry DSG (on 1.6 TDI 105 HP), verify zero clutch shudder; prefer wet 6-speed DSG (2.0 TDI) with 60,000 km fluid records.',
             'Verify whether the VW EA189 emissions software update was applied (some cars see faster EGR/DPF wear afterward) and check DPF ash load.',
-            'Confirm timing-belt replacement (180k–210k km or 7–8 yrs) and check thermostat operation (gauge must hold steady at 90°C).'
+            'Inspect rear multi-link trailing arms, front strut top mounts, and rear brake discs for rust.'
           ],
           de: [
             'Beim 1.6 TDI (90/105 PS) beim Kaltstart auf nagelnde Injektoren und auf Fehler bzw. Undichtigkeiten des schwer zugänglichen AGR-Kühlers achten.',
             'Bei 1.6 TDI 105 PS mit trockenem 7-DSG (DQ200) auf Ruckeln achten; beim 2.0 TDI das nasse 6-DSG mit 60.000-km-Ölwechsel bevorzugen.',
             'Status des EA189-Software-Updates sowie aktuelle DPF-Aschebeladung per Diagnose prüfen.',
-            'Zahnriemen-Intervall (180–210 Tkm / ca. 7–8 Jahre) und stabiles Erreichen der 90-°C-Kühlmitteltemperatur testen.'
+            'Hintere Mehrlenker-Achse, vordere Domlager und hintere Bremsscheiben auf Rost prüfen.'
           ],
           ru: [
             'На 1.6 TDI (90/105 л.с.) послушать форсунки на холодную и проверить дорогой в замене модуль клапана и охладителя EGR.',
             'На 1.6 TDI 105 л.с. с сухой 7-DSG проверить плавность старта; на 2.0 TDI с мокрой 6-DSG убедиться в замене масла раз в 60 тыс. км.',
             'Проверить заполнение сажевого фильтра DPF и уточнить наличие дилерского обновления ПО EA189.',
-            'Проверить замену ремня ГРМ (180–210 тыс. км или 7–8 лет) и стабильный прогрев двигателя до 90 °C.'
+            'Осмотреть заднюю многорычажку, передние опоры стоек и задние тормозные диски на ржавчину.'
           ]
         },
         savingsNote: {

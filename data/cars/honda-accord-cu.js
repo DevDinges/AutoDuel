@@ -1006,7 +1006,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€9,700',
-            specOverrides: { sprint0100: '10.7 s', topSpeed: '212 km/h', realWorldFuel: '8.1–8.9 L/100 km' },
+            specOverrides: { sprint0100: '10.7 s', topSpeed: '212 km/h', realWorldFuel: '8.1–8.9 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.3,
@@ -1017,7 +1017,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.5,
+                score: 5.1,
                 badges: {
                   en: ['8.1–8.9 L/100 km (5-AT)'],
                   de: ['8,1–8,9 L/100 km (5-AT)'],
@@ -1032,7 +1032,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@manual6', clutchDmf: '@singleClutch',
           towingBraked: '1,500 kg', sprint0100: '9.4 s', topSpeed: '215 km/h', peakTorque: '192 Nm @ 4,100',
           passingPunch: { en: 'Smooth · Likes Revs', de: 'Kultiviert · Drehfreudig', ru: 'Плавно · Любит обороты' },
-          realWorldFuel: '7.4–8.2 L/100 km', tankRange: '65 L · ~830 km', euroNorm: 'Euro 5',
+          realWorldFuel: '7.4–8.2 L/100km', tankRange: '65 L · ~830 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierMod', timingDrive: '@chain', serviceWear: '@tierLow'
         },
         dossierGroup: 'petrol-conv-auto',
@@ -1447,11 +1447,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 5.4,
+            score: 5.8,
             badges: {
-              en: ['7.6 L/100km', '165 g/km CO2'],
-              de: ['7,6 L/100km', '165 g/km CO2'],
-              ru: ['7,6 л/100 км', '165 г/км CO2']
+              en: ['7.4–8.2 L/100km', '165 g/km CO2'],
+              de: ['7,4–8,2 L/100km', '165 g/km CO2'],
+              ru: ['7,4–8,2 л/100 км', '165 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -1472,7 +1472,7 @@ registerAutoDuelVehicle({
                 { when: '150–210k km · 10–14 yrs', action: { en: 'Front Upper Ball Joints & EPS Steering Rack Bushing', de: 'Obere Traggelenke vorn & Lenkgetriebe-Buchse', ru: 'Верхние шаровые опоры и втулка рулевой рейки' }, cost: '€280–520', risk: { en: 'Knocking over bumps & steering play', de: 'Poltern auf Bodenwellen & Lenkungsspiel', ru: 'Стук на неровностях и люфт руля' }, damage: '€900–1,500' }
               ]
             },
-            score: 9.1,
+            score: 9.2,
             badges: {
               en: ['Simple NA Routine Servicing', 'Very Few Unexpected Repairs'],
               de: ['Günstiger Sauger-Service', 'Kaum teure Reparaturen'],
@@ -1497,7 +1497,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€12,200',
-            specOverrides: { sprint0100: '9.7 s', topSpeed: '227 km/h', realWorldFuel: '9.5–10.6 L/100 km' },
+            specOverrides: { sprint0100: '9.7 s', topSpeed: '227 km/h', realWorldFuel: '9.5–10.6 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 6.0,
@@ -1508,7 +1508,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 4.5,
+                score: 3.5,
                 badges: {
                   en: ['9.5–10.6 L/100 km (5-AT)'],
                   de: ['9,5–10,6 L/100 km (5-AT)'],
@@ -1523,7 +1523,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@na', injection: '@port', gearbox: '@manual6', clutchDmf: '@singleClutch',
           towingBraked: '1,600 kg', sprint0100: '8.1 s', topSpeed: '227 km/h', peakTorque: '234 Nm @ 4,300',
           passingPunch: { en: 'Crisp High-Rev Pull', de: 'Drehfreudig & stark', ru: 'Мощный подхват на верхах' },
-          realWorldFuel: '8.8–9.8 L/100 km', tankRange: '65 L · ~700 km', euroNorm: 'Euro 5',
+          realWorldFuel: '8.8–9.8 L/100km', tankRange: '65 L · ~700 km', euroNorm: 'Euro 5',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierLowMod'
         },
         dossierGroup: 'petrol-conv-auto',
@@ -1940,7 +1940,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 3.8,
+            score: 4.3,
             badges: {
               en: ['Thirsty (9.1 L/100km)', '204 g/km CO2'],
               de: ['Durstig (9,1 L/100km)', '204 g/km CO2'],
@@ -1965,7 +1965,7 @@ registerAutoDuelVehicle({
                 { when: '150–210k km · 10–14 yrs', action: { en: 'Front Upper Ball Joints & EPS Steering Rack Bushing', de: 'Obere Traggelenke vorn & Lenkgetriebe-Buchse', ru: 'Верхние шаровые опоры и втулка рулевой рейки' }, cost: '€280–520', risk: { en: 'Knocking over bumps & steering play', de: 'Poltern auf Bodenwellen & Lenkungsspiel', ru: 'Стук на неровностях и люфт руля' }, damage: '€900–1,500' }
               ]
             },
-            score: 7.8,
+            score: 8.8,
             badges: {
               en: ['Low Engine Breakdown Risk', '17"/18" Tyres & 320 mm Brakes'],
               de: ['Kaum Motorschäden bekannt', 'Teurere 17/18" Reifen & Bremsen'],
@@ -1990,7 +1990,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€9,300',
-            specOverrides: { sprint0100: '10.1 s', topSpeed: '207 km/h', realWorldFuel: '6.6–7.4 L/100 km' },
+            specOverrides: { sprint0100: '10.1 s', topSpeed: '207 km/h', realWorldFuel: '6.6–7.4 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.6,
@@ -2001,7 +2001,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 7.4,
+                score: 6.6,
                 badges: {
                   en: ['6.6–7.4 L/100 km (5-AT)'],
                   de: ['6,6–7,4 L/100 km (5-AT)'],
@@ -2016,7 +2016,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@commonRail', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '1,700 kg', sprint0100: '9.6 s', topSpeed: '212 km/h', peakTorque: '350 Nm @ 2,000',
           passingPunch: { en: 'Effortless Highway', de: 'Souveräner Durchzug', ru: 'Мощная тяга на трассе' },
-          realWorldFuel: '5.8–6.6 L/100 km', tankRange: '65 L · ~1,050 km', euroNorm: 'Euro 5 (DPF)',
+          realWorldFuel: '5.8–6.6 L/100km', tankRange: '65 L · ~1,050 km', euroNorm: 'Euro 5 (DPF)',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierMod'
         },
         dossierGroup: 'diesel-conv-auto',
@@ -2428,11 +2428,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.0,
+            score: 7.4,
             badges: {
-              en: ['5.9 L/100km', '147 g/km CO2'],
-              de: ['5,9 L/100km', '147 g/km CO2'],
-              ru: ['5,9 л/100 км', '147 г/км CO2']
+              en: ['5.8–6.6 L/100km', '147 g/km CO2'],
+              de: ['5,8–6,6 L/100km', '147 g/km CO2'],
+              ru: ['5,8–6,6 л/100 км', '147 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -2454,7 +2454,7 @@ registerAutoDuelVehicle({
                 { when: '140–210k km · 9–14 yrs', action: { en: 'DPF Soot Cleaning & Differential Pressure Sensor', de: 'DPF-Reinigung & Differenzdrucksensor', ru: 'Чистка DPF и датчик давления' }, cost: '€350–650', risk: { en: 'Limp mode & turbocharger backpressure wear', de: 'Notlauf & erhöhter Abgasgegendruck am Turbo', ru: 'Аварийный режим и нагрузка на турбину' }, damage: '€1,500–2,300' }
               ]
             },
-            score: 6.2,
+            score: 8.1,
             badges: {
               en: ['Tough Closed-Deck Diesel', 'Costly DPF, Clutch & DMF'],
               de: ['Robuster Diesel-Motorblock', 'Teurer DPF-, Kupplungs- & ZMS-Tausch'],
@@ -2490,6 +2490,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '2.0-ivtec',
     defaultGroupKey: 'petrol-na',
+    verdict: {
+      en: 'The eighth-generation Honda Accord (CU) is a quiet, over-engineered midsize saloon that prioritizes **long-term mechanical integrity** over flashy tech. Its double-wishbone front suspension delivers **composed motorway stability** alongside clean, tactile cabin switchgear. Both naturally aspirated **2.0 and 2.4 i-VTEC petrols** are virtually bulletproof when serviced on time, and the 2.2 i-DTEC diesel handles high mileage effortlessly.\n\nIts main compromises are **tighter rear knee room** and a smaller boot than a Skoda Superb or Ford Mondeo. Original exhaust, DPF, and suspension parts can also be **pricey OEM parts**, and high-mileage diesels still need proper DPF regeneration cycles. For buyers who value durability and serene cruising above sheer cargo volume, it is **one of the safest used sedans** available.',
+      de: 'Der Honda Accord der achten Generation (CU) ist eine ruhige, überdurchschnittlich solide Mittelklasse-Limousine, bei der **langlebige Mechanik** vor Show-Effekten steht. Die Doppelquerlenker-Vorderachse sorgt für **souveränen Geradeauslauf**, während der Innenraum mit klaren Tasten überzeugt. Sowohl die **2.0- und 2.4-i-VTEC-Sauger** als auch der drehmomentstarke 2.2 i-DTEC laufen bei normaler Pflege extrem zuverlässig.\n\nKompromisse muss man vor allem beim **engeren Fondraum** und dem kleineren Kofferraum gegenüber einem Mondeo machen. Zudem können **Original-Ersatzteile** an Auspuff, Partikelfilter oder Fahrwerk spürbar teurer sein, und der Diesel braucht regelmäßigen Langstrecken-Auslauf. Wer einen haltbaren, entspannten Reisebegleiter sucht, findet hier **eine der sichersten Gebraucht-Empfehlungen**.',
+      ru: 'Honda Accord восьмого поколения (CU) — это тихий, с запасом спроектированный седан среднего класса, где **долговечность механики** важнее показного глянца. Передняя двухрычажная подвеска дарит **уверенный ход на трассе**, а салон радует качественной сборкой и удобной эргономикой. Оба атмосферных мотора **2.0 и 2.4 i-VTEC** практически неубиваемы при своевременном ТО, а дизель 2.2 i-DTEC уверенно переваривает большие пробеги.\n\nГлавные компромиссы — **более тесный задний ряд** и скромный по меркам класса багажник на фоне Mondeo. **Оригинальные детали** выхлопа и подвески недёшевы, а дизелю важны полноценные трассовые поездки для регенерации сажевого фильтра. Для тех, кто ценит надёжность и спокойный ход выше максимальной вместимости, это **один из самых надёжных седанов** на вторичке.'
+    },
     engineCosts: {
       '2.0-ivtec': { group: 'petrol-na',   avgFuelL100: 7.8, fuelPrice: 1.75, tax: 168, ins: 640, service: 330 },
       '2.4-ivtec': { group: 'petrol-perf', avgFuelL100: 9.3, fuelPrice: 1.75, tax: 224, ins: 780, service: 390 },
@@ -2516,22 +2521,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check the top windscreen seam, sunroof edge (if fitted), and rear wheel-arch lips for bubbling paint.',
-            'Confirm whether the car has the smooth 5-speed automatic (check 45,000 km ATF changes) or crisp 6-speed manual.',
+            'Test all four electric window regulators, central door-lock motors, and heated seat elements.',
+            'Inspect front brake discs for warping under motorway braking and check rear caliper sliders for seizing.',
             'Test A/C clutch engagement and check the radiator/condenser lower fins for stone damage.',
-            'Verify smooth steering on center without clunks from front upper wishbone ball joints or drop links.'
+            'Check boot-lid wiring harness flex tube and spare-wheel well for rain dampness.'
           ],
           de: [
-            'Oberen Windschutzscheiben-Rahmen, Schiebedachkante (falls vorhanden) und hintere Radläufe auf Rostblasen prüfen.',
-            'Bei der 5-Gang-Wandlerautomatik regelmäßige Ölwechsel (alle 45.000 km) prüfen; beim 6-Gang auf saubere Gänge achten.',
+            'Alle vier elektrischen Fensterheber, Türschloss-Stellmotoren und Sitzheizungen durchtesten.',
+            'Vordere Bremsscheiben auf Schlag beim Bremsen und hintere Bremssattelführungen auf Gangbarkeit prüfen.',
             'Klimakompressor-Kupplung testen und den unteren Klimakondensator auf Steinschläge kontrollieren.',
-            'Auf unebener Straße auf Poltern der oberen Querlenker-Kugelgelenke oder Koppelstangen achten.'
+            'Kabeldurchführung am Kofferraumdeckel und Reserveradmulde auf Feuchtigkeit prüfen.'
           ],
           ru: [
-            'Осмотреть верхнюю рамку лобового стекла, кромку люка (если есть) и задние арки на отсутствие вздутий краски.',
-            'При выборе 5-АКПП проверить замены ATF каждые 45 000 км; на 6-МКПП — чёткость включения передач.',
+            'Проверить все четыре стеклоподъёмника, актуаторы замков дверей и подогрев сидений.',
+            'Оценить передние тормозные диски на биение со скорости и подвижность задних направляющих суппортов.',
             'Проверить включение муфты кондиционера и состояние сот радиатора снизу.',
-            'Проехать по кочкам и прислушаться к стукам шаровых верхних рычагов и стоек стабилизатора.'
+            'Осмотреть гофру проводки крышки багажника и нишу запаски на отсутствие влаги.'
           ]
         },
         savingsNote: {
@@ -2591,21 +2596,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Listen strictly on a cold start for the 1–2 second metallic VTC cam-gear rattle (common K24 trait).',
-            'Check engine oil level & exhaust tailpipes for blue smoke — high-mileage K24Z3 units pushed hard can consume oil.',
-            'Inspect 18-inch alloy rims, brake rotors (320 mm front), and suspension bushes for hard-driving wear.',
+            'Check rear caliper handbrake levers and sliders for sticking, plus front 320 mm rotor runout under braking.',
+            'Test A/C condenser cooling at idle and verify dual-zone climate blend flaps on both sides.',
+            'Inspect front upper wishbone bushes and steering rack ends for play over rough tarmac.',
             'Verify clean 5-AT paddle-shift response or 6-MT 2nd/3rd gear synchro smoothness at higher revs.'
           ],
           de: [
-            'Unbedingt beim echten Kaltstart auf kurzes 1–2-Sekunden-Rasseln des VTC-Nockenwellenverstellers achten.',
-            'Ölstand und Endrohre prüfen — stark beanspruchte K24Z3 können bei hoher Laufleistung etwas Öl verbrauchen.',
-            '18-Zoll-Felgen, 320-mm-Bremsscheiben vorn und Querlenkerbuchsen auf Verschleiß kontrollieren.',
+            'Hintere Handbremshebel und Sattelbolzen auf Gängigkeit sowie 320-mm-Bremsscheiben vorn auf Schlag prüfen.',
+            'Klimaanlage im Stand auf Kälteleistung und Zwei-Zonen-Stellklappen beidseitig testen.',
+            'Obere Querlenkerbuchsen und Spurstangenköpfe auf unebener Straße auf Spiel prüfen.',
             'Bei der 5-AT-Automatik Schaltwippen sauber durchschalten; beim 6-Gang auf Synchronisierung in Gang 2 und 3 achten.'
           ],
           ru: [
-            'Обязательно послушать холодный пуск: кратковременный треск 1–2 сек указывает на износ шестерни VTC.',
-            'Проверить уровень масла и выхлоп: при активной езде моторы K24Z3 на больших пробегах склонны к расходу масла.',
-            'Осмотреть 18-дюймовые диски, передние 320-мм тормоза и сайлентблоки после динамичной эксплуатации.',
+            'Проверить задние суппорты на подклинивание и передние 320-мм диски на биение при торможении.',
+            'Проверить охлаждение кондиционера на холостых и работу заслонок двухзонного климата.',
+            'Оценить сайлентблоки верхних рычагов и рулевые наконечники на неровностях без стуков.',
             'Проверить плавность переключений подрулевых лепестков 5-АКПП или синхронизаторы 2–3 передач на 6-МКПП.'
           ]
         },
@@ -2666,20 +2671,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Pull the oil dipstick before the test drive — level well above the upper dot indicates diesel dilution from aborted DPF regens.',
-            'Inspect silicone differential pressure hoses near the DPF and listen for exhaust soot smell in the cabin.',
+            'Inspect front 320 mm brake discs, upper wishbone bushes, and lower ball joints for heavy-nose diesel wear.',
+            'Test A/C condenser cooling, central door-lock actuators, and boot weather seals for dampness.',
             'Test clutch bite point & dual-mass flywheel noise at idle (on 6-MT) or smooth lock-up on the 5-AT automatic.',
             'Check glow-plug light cold-start delay and verify crisp boost delivery from 1,750 rpm without black smoke.'
           ],
           de: [
-            'Vor der Probefahrt Ölpeilstab ziehen: Stand deutlich über Max zeigt Diesel-Ölverdünnung durch abgebrochene DPF-Regenerationen.',
-            'Silikonschläuche des DPF-Differenzdrucksensors prüfen und im Innenraum auf Abgasgeruch achten.',
+            'Vordere 320-mm-Bremsscheiben, obere Querlenkerlager und Traggelenke auf Verschleiß durch das hohe Diesel-Gewicht prüfen.',
+            'Klimaanlage, Türschloss-Stellmotoren sowie Kofferraumdichtungen auf Feuchtigkeit kontrollieren.',
             'Beim 6-Gang auf ZMS-Rasseln im Leerlauf achten; bei der 5-AT auf saubere Wandlerüberbrückung prüfen.',
             'Vorglühverhalten beim Kaltstart sowie sauberen Ladedruckaufbau ab 1.750/min ohne Rußwolke testen.'
           ],
           ru: [
-            'До поездки вытащить щуп масла: уровень выше максимума говорит о разжижении соляркой из-за частых прерываний прожига DPF.',
-            'Проверить трубки датчика дифференциального давления DPF и отсутствие запаха выхлопа в салоне.',
+            'Проверить передние 320-мм диски, верхние рычаги и шаровые опоры на износ от тяжёлого дизеля.',
+            'Проверить кондиционер, актуаторы замков дверей и уплотнители багажника на сухость.',
             'На 6-МКПП послушать двухмассовый маховик на холостых, на 5-АКПП — плавность блокировки гидротрансформатора.',
             'Оценить уверенный холодный запуск и ровный подхват турбины с 1 750 об/мин без чёрного дыма.'
           ]

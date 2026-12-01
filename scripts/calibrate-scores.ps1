@@ -37,9 +37,27 @@ try {
   }
 
   $carFiles = @(Get-ChildItem -LiteralPath './data/cars' -Filter '*.js' -File | Where-Object { -not $_.Name.StartsWith('_') } | Sort-Object Name)
-  # Shared engine library files use the same engines[] layout, so engine-owned scores calibrate there too
+  $engineLibPt = @{}
   if (Test-Path -LiteralPath './data/engines') {
-    $carFiles += @(Get-ChildItem -LiteralPath './data/engines' -Filter '*.js' -File | Sort-Object Name)
+    $engLibFiles = @(Get-ChildItem -LiteralPath './data/engines' -Filter '*.js' -File | Sort-Object Name)
+    $carFiles += $engLibFiles
+    foreach ($ef in $engLibFiles) {
+      $et = [IO.File]::ReadAllText($ef.FullName, [Text.Encoding]::UTF8)
+      $ptIdx = $et.IndexOf('powertrainDurability:')
+      if ($ptIdx -ge 0) {
+        $bStart = $et.IndexOf('{', $ptIdx)
+        if ($bStart -ge 0) {
+          $d = 0; $bEnd = $bStart
+          for ($p = $bStart; $p -lt $et.Length; $p++) {
+            if ($et[$p] -eq '{') { $d++ }
+            elseif ($et[$p] -eq '}') { $d--; if ($d -eq 0) { $bEnd = $p; break } }
+          }
+          $ptBlk = $et.Substring($bStart, $bEnd - $bStart + 1)
+          $pm = [regex]::Match($ptBlk, '\bscore:\s*(\d+(?:\.\d+)?)')
+          if ($pm.Success) { $engineLibPt[$ef.BaseName] = [double]$pm.Groups[1].Value }
+        }
+      }
+    }
   }
   $drifts = New-Object System.Collections.Generic.List[string]
   $updatedCount = 0
@@ -77,7 +95,7 @@ try {
     $lineEdits = @{}
 
     $computeScores = {
-      param($specs, $fuelType, $msrpStr, $usedStr)
+      param($specs, $fuelType, $msrpStr, $usedStr, $pt, $tr)
       $res = @{}
 
       $sprint = Parse-Num $specs['sprint0100'] '(\d+(?:[.,]\d+)?)\s*s'
@@ -110,7 +128,7 @@ try {
       $fuelStr = [string]$specs['realWorldFuel']
       $parseFuelLiters = {
         param([string]$s)
-        if ($s -match '(\d+(?:[.,]\d+)?)\s*[–-]\s*(\d+(?:[.,]\d+)?)\s*L') {
+        if ($s -match '(\d+(?:[.,]\d+)?)\s*[\u2013-]\s*(\d+(?:[.,]\d+)?)\s*L') {
           $low = [double]($Matches[1] -replace ',', '.')
           $high = [double]($Matches[2] -replace ',', '.')
           return (($low + $high) / 2.0)
@@ -176,6 +194,32 @@ try {
         $res['depreciationResale'] = Clamp-Score ($retBase + $demDelta + $retAdj) 4.0 9.6
       }
 
+      $swTok = [string]$specs['serviceWear']
+      $tierMap = @{
+        '@tierVeryLow'            = 9.5
+        '@tierLow'                = 8.5
+        '@tierLowMod'             = 7.5
+        '@tierMod'                = 6.6
+        '@tierModHigh'            = 5.4
+        '@tierHigh'               = 4.2
+        'Very Low'                = 9.5
+        'Low'                     = 8.5
+        'Low (Long-Life Brakes)'  = 8.5
+        'Low-Moderate'            = 7.5
+        'Moderate'                = 6.6
+        'Moderate-High'           = 5.4
+        'High'                    = 4.2
+      }
+      $swNorm = $swTok -replace '\u2013', '-'
+      if ($null -ne $pt -and $null -ne $tr -and $tierMap.ContainsKey($swNorm)) {
+        $relAnchor = 0.70 * [double]$pt + 0.30 * [double]$tr
+        $rawM = 0.65 * $relAnchor + 0.35 * $tierMap[$swNorm]
+        if ([double]$pt -lt 4.5) {
+          $rawM = [math]::Min($rawM, [double]$pt + 0.6)
+        }
+        $res['maintenanceRepairCosts'] = Clamp-Score $rawM 2.0 9.6
+      }
+
       return $res
     }
 
@@ -202,9 +246,12 @@ try {
       if ($null -eq $engRecord -and $ln -match '^\s{6}\{\s*$') {
         $engRecord = [pscustomobject]@{
           Id = ''
+          EngineRef = ''
           Fuel = 'petrol'
           Msrp = ''
           Used = ''
+          PT = $null
+          TR = $null
           Specs = @{}
           ScoreLines = @{}
           GbDeltas = New-Object System.Collections.Generic.List[object]
@@ -217,6 +264,7 @@ try {
 
       if ($null -ne $engRecord) {
         if ($ln -match "^\s{8}id:\s*'([^']+)'") { $engRecord.Id = $Matches[1] }
+        if ($ln -match "^\s{8}engineRef:\s*'([^']+)'") { $engRecord.EngineRef = $Matches[1] }
         if ($ln -match "^\s{8}fuelType:\s*'([^']+)'") { $engRecord.Fuel = $Matches[1] }
         if ($ln -match "^\s{8}estUsedPrice:\s*'([^']+)'") { $engRecord.Used = $Matches[1] }
         if ($ln -match "^\s{8}originalMsrp:.*en:\s*'([^']+)'") { $engRecord.Msrp = $Matches[1] }
@@ -225,24 +273,38 @@ try {
           foreach ($km in [regex]::Matches($ln, "(\w+):\s*'([^']*)'")) {
             $engRecord.Specs[$km.Groups[1].Value] = $km.Groups[2].Value
           }
+          if ($ln -match "serviceWear:\s*\{\s*en:\s*'([^']+)'") { $engRecord.Specs['serviceWear'] = $Matches[1] }
           if ($ln -notmatch '\}\s*,?\s*$') { $inSpecOverrides = $true }
         } elseif ($inSpecOverrides) {
           foreach ($km in [regex]::Matches($ln, "(\w+):\s*'([^']*)'")) {
             $engRecord.Specs[$km.Groups[1].Value] = $km.Groups[2].Value
           }
+          if ($ln -match "serviceWear:\s*\{\s*en:\s*'([^']+)'") { $engRecord.Specs['serviceWear'] = $Matches[1] }
           if ($ln -match '^\s{8}\}') { $inSpecOverrides = $false }
         }
 
         if ($ln -match '^\s{8}subStats:\s*\{') { $inSubStats = $true }
         elseif ($inSubStats) {
           if ($ln -match '^\s{8}\}') { $inSubStats = $false }
-          foreach ($sk in @('accelerationOvertaking','midRangeTorquePassing','brakingPerformance','efficiencyFuel','interiorBootSpace','payloadTowing','depreciationResale')) {
-            if ($ln -match "^\s{10}${sk}:\s*\{\s*score:\s*(\d+(?:\.\d+)?)" -or ($ln -match "^\s{10}${sk}:\s*\{\s*$" -and $lines[$i+1] -match "score:\s*(\d+(?:\.\d+)?)")) {
-              $targetIdx = if ($ln -match 'score:') { $i } else { $i + 1 }
-              $mSc = [regex]::Match($lines[$targetIdx], 'score:\s*(\d+(?:\.\d+)?)')
-              if ($mSc.Success) {
-                $engRecord.ScoreLines[$sk] = [pscustomobject]@{ LineIdx = $targetIdx; Current = [double]$mSc.Groups[1].Value }
+          elseif ($ln -match '^\s{10}(accelerationOvertaking|midRangeTorquePassing|brakingPerformance|efficiencyFuel|interiorBootSpace|payloadTowing|depreciationResale|powertrainDurability|transmissionDriveline|maintenanceRepairCosts):\s*\{') {
+            $sk = $Matches[1]
+            $subDepth = 0
+            $targetIdx = -1
+            $foundScore = $null
+            for ($j = $i; $j -lt $lines.Length; $j++) {
+              $subLn = $lines[$j]
+              $subDepth += ([regex]::Matches($subLn, '\{')).Count - ([regex]::Matches($subLn, '\}')).Count
+              if ($subLn -match '\bscore:\s*(\d+(?:\.\d+)?)') {
+                $targetIdx = $j
+                $foundScore = [double]$Matches[1]
+                break
               }
+              if ($subDepth -le 0) { break }
+            }
+            if ($targetIdx -ge 0 -and $null -ne $foundScore) {
+              if ($sk -eq 'powertrainDurability') { $engRecord.PT = $foundScore }
+              elseif ($sk -eq 'transmissionDriveline') { $engRecord.TR = $foundScore }
+              else { $engRecord.ScoreLines[$sk] = [pscustomobject]@{ LineIdx = $targetIdx; Current = $foundScore } }
             }
           }
         }
@@ -257,12 +319,14 @@ try {
     $fileChanged = $false
     foreach ($rec in $records) {
       $checkedEngines++
-      $computed = & $computeScores $rec.Specs $rec.Fuel $rec.Msrp $rec.Used
+      $ptVal = if ($rec.EngineRef -and $engineLibPt.ContainsKey($rec.EngineRef)) { $engineLibPt[$rec.EngineRef] } else { $rec.PT }
+      $computed = & $computeScores $rec.Specs $rec.Fuel $rec.Msrp $rec.Used $ptVal $rec.TR
       foreach ($sk in $computed.Keys) {
         if (-not $rec.ScoreLines.ContainsKey($sk)) { continue }
         $sl = $rec.ScoreLines[$sk]
         $targetVal = [double]$computed[$sk]
         $diff = [math]::Abs($sl.Current - $targetVal)
+        $tol = if ($sk -eq 'maintenanceRepairCosts') { 0.51 } else { 0.21 }
         if ($Apply -and $diff -ge 0.05) {
           $oldLine = $lines[$sl.LineIdx]
           $newStr = $targetVal.ToString('0.0', [Globalization.CultureInfo]::InvariantCulture)
@@ -271,7 +335,7 @@ try {
             $lines[$sl.LineIdx] = $newLine
             $fileChanged = $true
           }
-        } elseif ($Check -and $diff -gt 0.21) {
+        } elseif ($Check -and $diff -gt $tol) {
           $drifts.Add("${carId}/$($rec.Id).${sk}: current=$($sl.Current) vs formula=$targetVal")
         }
       }

@@ -784,7 +784,7 @@ registerAutoDuelVehicle({
           forcedInduction: '@turbo', injection: '@direct', gearbox: '@manual6', clutchDmf: '@clutchDmf',
           towingBraked: '0 kg (No Tow)', sprint0100: '6.0 s', topSpeed: '250 km/h', peakTorque: '340 Nm @ 2,100',
           passingPunch: { en: 'Explosive Mid-Range', de: 'Brachialer Durchzug', ru: 'Взрывная середина' },
-          realWorldFuel: '7.5–9.2 L/100 km', tankRange: '53 L · ~630 km', euroNorm: 'Euro 6d-TEMP (OPF)',
+          realWorldFuel: '7.5–9.2 L/100km', tankRange: '53 L · ~630 km', euroNorm: 'Euro 6d-TEMP (OPF)',
           taxInsurance: '@tierModHigh', timingDrive: '@chain', serviceWear: '@tierHigh'
         },
         dossierGroup: 'petrol-6mt-lsd',
@@ -1210,7 +1210,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 4.4,
+            score: 5.2,
             badges: {
               en: ['7.4 L/100km', 'Light 1.6L Efficiency'],
               de: ['7,4 L/100km', 'Sparsamer 1.6L Turbo'],
@@ -1236,7 +1236,7 @@ registerAutoDuelVehicle({
                 { when: '90–140k km · 6–10 yrs', action: { en: 'Intake Valve Carbon Cleaning & High-Pressure Fuel Pump (HPFP)', de: 'Einlassventile entkoken & Hochdruckpumpe (HDP) prüfen', ru: 'Чистка клапанов от нагара и проверка ТНВД' }, cost: '€450–900', risk: { en: 'Boost cuts, misfires & cold-start hesitation', de: 'Zündaussetzer, Ladedruck-Abbruch & Kaltstartprobleme', ru: 'Пропуски зажигания и падение давления наддува' }, damage: '€1,200–1,800' }
               ]
             },
-            score: 2.8,
+            score: 6.0,
             badges: {
               en: ['€1,000+ 380 mm Front Discs', '19" Performance Tyres & 10k Oil'],
               de: ['Über 1.000 € für 380-mm-Bremsen', 'Teure 19-Zoll-Reifen & Wartung'],
@@ -1273,6 +1273,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.6-thp-263',
     defaultGroupKey: 'petrol-turbo',
+    verdict: {
+      en: 'The Peugeot 308 GTi (T9) is a **sleeper hot hatch** that combines a genuine **Torsen limited-slip differential** and light kerb weight with a surprisingly civil five-door cabin. Unlike harsher rivals, it rides with real composure on B-roads while delivering sharp front-end bite and strong midrange punch. Its forged-piston 1.6 THP engine also returns **sensible real-world fuel economy** when driven calmly.\n\nThe biggest ownership catch lies in expensive **380 mm Alcon front brakes** that suffer from caliper piston seizure if winter-salted. It also demands strict warm-up discipline, high-octane fuel, and **short 10,000 km oil intervals** to keep turbo and timing components healthy. Find an unmolested example with **healthy front brakes** and documented servicing for a standout, understated driver’s car.',
+      de: 'Der Peugeot 308 GTi (T9) ist ein **unterschätzter Kompaktsportler**, der ein mechanisches **Torsen-Sperrdifferenzial** und geringes Gewicht mit einem erstaunlich zivilen Fünftürer verbindet. Auf kurvigen Landstraßen bietet er viel Grip und Agilität, ohne im Alltag bretthart zu wirken. Zudem bleibt der geschmiedete 1.6 THP bei ruhiger Fahrweise **überraschend sparsam** für seine Leistungsklasse.\n\nGrößter Kostenfaktor sind die teuren **380-mm-Alcon-Vorderbremsen** sowie festgammelnde Bremskolben bei Winterbetrieb. Außerdem verlangt der hochaufgeladene Turbomotor konsequentes Warmfahren und **kurze 10.000-km-Ölwechselintervalle**. Ein gepflegtes Exemplar mit **frischer Vorderbremse** ist ein echter Geheimtipp für Kenner.',
+      ru: 'Peugeot 308 GTi (T9) — **недооценённый хот-хэтч**, объединяющий механическую **блокировку Torsen** и малую массу со спокойным, качественным пятидверным салоном. Он отлично держит извилистые дороги, не вытрясая душу в городе, и радует острой реакцией на руль. При этом кованый 1.6 THP при спокойной езде показывает **умеренный расход топлива** для 263–272 л.с.\n\nГлавная статья внимания — дорогие **380-мм передние тормоза Alcon** и склонность поршней суппортов к закисанию после зимних реагентов. Мотор также требует аккуратного прогрева, качественного бензина и **замены масла каждые 10 000 км**. Ухоженный экземпляр с **обслуженными тормозами** подарит массу удовольствия без лишней показной агрессии.'
+    },
     engineCosts: {
       '1.6-thp-263': { group: 'petrol-turbo', avgFuelL100: 8.3, fuelPrice: 1.75, tax: 168, ins: 920, service: 490 }
     },
@@ -1297,21 +1302,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Measure the outer lip on the two-piece 380 mm Alcon front brake discs and inspect caliper dust boots for heat cracking.',
-            'Verify 8,000–10,000 km 0W-30/5W-30 synthetic oil invoices and listen on a cold start for timing-chain tensioner rattle.',
-            'Test tight full-throttle corner exits to confirm smooth Torsen LSD lock-up with zero clunking or pulling under braking.',
+            'Inspect front wishbone bushes, lower ball joints, and inner shoulder wear on the 19" Michelin tyres.',
+            'Check intercooler/charge-pipe hose clamps for oil mist and inspect the coolant expansion tank for hairline cracks.',
+            'Check Alcantara bucket-seat side bolsters for wear and test dual-zone climate blend flaps on both sides.',
             'Inspect rear brake discs for rust scoring and verify smooth BSI electronics (infotainment, parking sensors, A/C condenser).'
           ],
           de: [
-            'Randgrat und Verschleiß der zweiteiligen 380-mm-Alcon-Bremsscheiben vorn messen und Staubmanschetten der Sättel auf Hitzerisse prüfen.',
-            'Ölwechsel-Belege im 8.000–10.000-km-Rhythmus prüfen und beim Kaltstart auf ruhigen Lauf des Kettenspanners achten.',
-            'Beim Herausbeschleunigen aus engen Kurven sauber greifende Torsen-Sperre ohne Schlagen oder Ziehen beim Bremsen testen.',
+            'Vordere Querlenkerlager, Traggelenke und inneren Schulterverschleiß der 19"-Michelin-Reifen prüfen.',
+            'Ladeluftschläuche und Schellen auf Ölnebel sowie den Kühlmittel-Ausgleichsbehälter auf Haarrisse kontrollieren.',
+            'Alcantara-Seitenwangen der Schalensitze auf Abrieb und die Zwei-Zonen-Klima-Stellklappen beidseitig testen.',
             'Hintere Bremsscheiben auf Rostriefen kontrollieren und BSI-Elektronik (Touchscreen, Parksensoren, Klima) vollständig testen.'
           ],
           ru: [
-            'Замерить выработку составных передних дисков Alcon 380 мм и осмотреть пыльники 4-поршневых суппортов на трещины от перегрева.',
-            'Проверить заказ-наряды на замену масла каждые 8–10 тыс. км и послушать холодный пуск на отсутствие стука натяжителя цепи.',
-            'В резком разгоне на выходе из поворота оценить плавную работу самоблока Torsen без ударов и уводов при торможении.',
+            'Проверить сайлентблоки передних рычагов, шаровые опоры и износ внутренней кромки шин 19" Michelin.',
+            'Осмотреть патрубки интеркулера и хомуты на масляный налёт, а расширительный бачок — на микротрещины.',
+            'Проверить боковины алькантаровых ковшей на износ и работу заслонок двухзонного климата с обеих сторон.',
             'Осмотреть задние тормозные диски на ржавчину и проверить работу мультимедиа, парктроников и кондиционера.'
           ]
         },
@@ -1390,9 +1395,9 @@ registerAutoDuelVehicle({
             ru: 'Лучший выбор для драйва — механический самоблок Torsen, тормоза Alcon 380 мм, ковши и звук без OPF.'
           },
           highlights: {
-            en: ['Torsen helical LSD & 380 mm Alcon 4-pot brakes', '19" Carbone19 forged alloys & bucket seats', '272 HP pre-OPF Euro 6b calibration'],
-            de: ['Torsen-Sperrdifferential & 380-mm-Alcon-4-Kolben', '19"-Carbone19-Schmiedefelgen & Schalensitze', '272 PS Euro 6b ohne OPF-Filter'],
-            ru: ['Самоблок Torsen и 4-поршневые Alcon 380 мм', 'Кованые диски 19" Carbone19 и ковши', '272 л.с. (Euro 6b, без сажевого фильтра OPF)']
+            en: ['Torsen helical LSD & 380 mm Alcon 4-pot brakes', '19" Carbone forged alloys & bucket seats', '272 HP pre-OPF Euro 6b calibration'],
+            de: ['Torsen-Sperrdifferential & 380-mm-Alcon-4-Kolben', '19"-Carbone-Schmiedefelgen & Schalensitze', '272 PS Euro 6b ohne OPF-Filter'],
+            ru: ['Самоблок Torsen и 4-поршневые Alcon 380 мм', 'Кованые диски 19" Carbone и ковши', '272 л.с. (Euro 6b, без сажевого фильтра OPF)']
           }
         },
         {
@@ -1417,7 +1422,7 @@ registerAutoDuelVehicle({
       matrix: [
         { feature: { en: 'Mechanical Torsen Helical LSD', de: 'Mechanisches Torsen-Sperrdifferential', ru: 'Механический самоблок Torsen' }, vals: ['no', 'std', 'std'] },
         { feature: { en: '380 mm Alcon 4-Piston Front Brakes', de: '380-mm-Alcon-4-Kolben-Bremsanlage', ru: 'Передние тормоза Alcon 380 мм (4 поршня)' }, vals: ['no', 'std', 'std'] },
-        { feature: { en: '19" Lightweight Carbone19 Alloys', de: '19"-Leichtmetall-Schmiedefelgen Carbone19', ru: 'Кованые диски 19" Carbone19' }, vals: ['no', 'std', 'std'] },
+        { feature: { en: '19" Lightweight Carbone Alloys', de: '19"-Leichtmetall-Schmiedefelgen Carbone', ru: 'Кованые диски 19" Carbone' }, vals: ['no', 'std', 'std'] },
         { feature: { en: 'Peugeot Sport Alcantara Bucket Seats', de: 'Peugeot Sport Alcantara-Schalensitze', ru: 'Спортивные ковши Alcantara' }, vals: ['no', 'std', 'std'] },
         { feature: { en: 'Full-LED Headlights & Dynamic Indicators', de: 'Voll-LED-Scheinwerfer & Laufblinker', ru: 'Полностью светодиодные фары' }, vals: ['std', 'std', 'std'] },
         { feature: { en: 'Coupe Franche Two-Tone Paint Option', de: 'Coupe-Franche-Zweifarblackierung', ru: 'Двухцветный окрас Coupe Franche' }, vals: ['no', 'opt', 'opt'] },

@@ -1445,7 +1445,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€7,700',
-            specOverrides: { sprint0100: '10.7 s', topSpeed: '210 km/h', realWorldFuel: '8.2 L/100km' },
+            specOverrides: { sprint0100: '10.7 s', topSpeed: '210 km/h', realWorldFuel: '7.8–8.6 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.2,
@@ -1456,11 +1456,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.3,
+                score: 5.4,
                 badges: {
-                  en: ['8.2 L/100km (5-AT)'],
-                  de: ['8,2 L/100km (5-AT)'],
-                  ru: ['8,2 L/100km (5-AT)']
+                  en: ['7.8–8.6 L/100km (5-AT)'],
+                  de: ['7,8–8,6 L/100km (5-AT)'],
+                  ru: ['7,8–8,6 L/100km (5-AT)']
                 }
               }
             }
@@ -1561,7 +1561,7 @@ registerAutoDuelVehicle({
           topSpeed: '217 km/h',
           peakTorque: '193 Nm @ 4,500 rpm',
           passingPunch: { en: 'Clean Linear Mid-Range', de: 'Sauberer linearer Durchzug', ru: 'Ровная линейная тяга' },
-          realWorldFuel: '7.5 L/100km',
+          realWorldFuel: '7.1–7.9 L/100km',
           tankRange: '64 L (~850 km)',
           euroNorm: 'Euro 5 (Petrol)',
           taxInsurance: '@tierLowMod',
@@ -1899,9 +1899,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 6.1,
             badges: {
-              en: ['7.5 L/100km', '159 g/km CO2 (Euro 5)'],
-              de: ['7,5 L/100km', '159 g/km CO2 (Euro 5)'],
-              ru: ['7,5 л/100 км', '159 г/км CO2 (Евро-5)']
+              en: ['7.1–7.9 L/100km', '159 g/km CO2 (Euro 5)'],
+              de: ['7,1–7,9 L/100km', '159 g/km CO2 (Euro 5)'],
+              ru: ['7,1–7,9 л/100 км', '159 г/км CO2 (Евро-5)']
             }
           },
           taxInsuranceNorm: {
@@ -2037,7 +2037,7 @@ registerAutoDuelVehicle({
           topSpeed: '200 km/h',
           peakTorque: '165 Nm @ 4,300 rpm',
           passingPunch: { en: 'Relaxed · Needs Downshifts', de: 'Gemütlich · Runterschalten', ru: 'Спокойная · Нужны обороты' },
-          realWorldFuel: '7.4 L/100km',
+          realWorldFuel: '7.0–7.8 L/100km',
           tankRange: '64 L (~865 km)',
           euroNorm: 'Euro 4/5 (Petrol)',
           taxInsurance: '@tierLow',
@@ -2425,7 +2425,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€6,600',
-            specOverrides: { sprint0100: '10.8 s', topSpeed: '208 km/h', realWorldFuel: '8.5 L/100km' },
+            specOverrides: { sprint0100: '10.8 s', topSpeed: '208 km/h', realWorldFuel: '8.1–8.9 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.1,
@@ -2436,11 +2436,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 5.7,
+                score: 5.1,
                 badges: {
-                  en: ['8.5 L/100km (5-AT)'],
-                  de: ['8,5 L/100km (5-AT)'],
-                  ru: ['8,5 L/100km (5-AT)']
+                  en: ['8.1–8.9 L/100km (5-AT)'],
+                  de: ['8,1–8,9 L/100km (5-AT)'],
+                  ru: ['8,1–8,9 L/100km (5-AT)']
                 }
               }
             }
@@ -2539,7 +2539,7 @@ registerAutoDuelVehicle({
           topSpeed: '214 km/h',
           peakTorque: '184 Nm @ 4,000 rpm',
           passingPunch: { en: 'Rev-Happy · Best With 6-MT', de: 'Drehfreudig · Top mit 6-Gang', ru: 'Охотно крутится · Лучше с 6-МКПП' },
-          realWorldFuel: '7.8 L/100km',
+          realWorldFuel: '7.4–8.2 L/100km',
           tankRange: '64 L (~820 km)',
           euroNorm: 'Euro 4/5 (Petrol)',
           taxInsurance: '@tierLowMod',
@@ -2876,9 +2876,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 5.8,
             badges: {
-              en: ['7.8 L/100km', '166–182 g/km CO2'],
-              de: ['7,8 L/100km', '166–182 g/km CO2'],
-              ru: ['7,8 л/100 км', '166–182 г/км CO2']
+              en: ['7.4–8.2 L/100km', '166–182 g/km CO2'],
+              de: ['7,4–8,2 L/100km', '166–182 g/km CO2'],
+              ru: ['7,4–8,2 л/100 км', '166–182 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -2890,7 +2890,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.7,
+            score: 8.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000–80,000 km', de: 'Alle 60.000–80.000 km', ru: 'Каждые 60–80 тыс. км' }, action: { en: 'Change 6-MT or 5-AT fluid & inspect belt tensioner', de: '6-Gang- oder 5-AT-Getriebeöl wechseln & Riemenspanner prüfen', ru: 'Замена масла в 6-МКПП или 5-АКПП и проверка натяжителя ремня' }, cost: '€140–250' },
@@ -3014,7 +3014,7 @@ registerAutoDuelVehicle({
           topSpeed: '220 km/h',
           peakTorque: '226 Nm @ 4,000 rpm',
           passingPunch: { en: 'Instant Linear 2.5L Pull', de: 'Spontaner linearer 2.5L-Schub', ru: 'Мгновенный линейный отклик 2.5L' },
-          realWorldFuel: '8.3 L/100km',
+          realWorldFuel: '7.9–8.7 L/100km',
           tankRange: '64 L (~770 km)',
           euroNorm: 'Euro 4/5 (Petrol)',
           taxInsurance: '@tierModHigh',
@@ -3366,7 +3366,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.5,
+            score: 8.6,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000–80,000 km', de: 'Alle 60.000–80.000 km', ru: 'Каждые 60–80 тыс. км' }, action: { en: 'Change 6-MT gearbox oil & inspect serpentine belt / tensioner', de: '6-Gang-Getriebeöl wechseln & Riemenspanner prüfen', ru: 'Замена масла в 6-МКПП и проверка приводного ремня с роликом' }, cost: '€150–230' },
@@ -3489,7 +3489,7 @@ registerAutoDuelVehicle({
           topSpeed: '204 km/h',
           peakTorque: '330 Nm @ 2,000 rpm',
           passingPunch: { en: 'Strong 330 Nm Mid-Range', de: 'Kräftiger 330-Nm-Durchzug', ru: 'Уверенная тяга 330 Н·м' },
-          realWorldFuel: '6.1 L/100km',
+          realWorldFuel: '5.7–6.5 L/100km',
           tankRange: '64 L (~1,050 km)',
           euroNorm: 'Euro 4 (Diesel)',
           taxInsurance: '@tierHigh',
@@ -3851,7 +3851,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.6,
+            score: 5.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 120,000 km / 6 yrs', de: 'Alle 120.000 km / 6 J.', ru: 'Каждые 120 000 км / 6 лет' }, action: { en: 'Replace timing belt, hydraulic tensioner & water pump', de: 'Zahnriemen, hydraulischen Spanner & Wasserpumpe erneuern', ru: 'Замена ремня ГРМ, гидронатяжителя и помпы' }, cost: '€580–850' },
@@ -3975,7 +3975,7 @@ registerAutoDuelVehicle({
           topSpeed: '198 km/h',
           peakTorque: '340 Nm @ 1,800 rpm',
           passingPunch: { en: 'Easy 340 Nm Highway Pull', de: 'Entspannte 340 Nm ab 1.800/min', ru: 'Лёгкая тяга 340 Н·м с 1 800 об/мин' },
-          realWorldFuel: '5.6 L/100km',
+          realWorldFuel: '5.2–6.0 L/100km',
           tankRange: '64 L (~1,140 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierMod',
@@ -4325,7 +4325,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.6,
+            score: 5.5,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Read timing-chain stretch angle via OBD & replace diesel fuel filter', de: 'Steuerketten-Längungswinkel per Diagnose prüfen & Dieselfilter wechseln', ru: 'Проверка угла растяжения цепи сканером и замена топливного фильтра' }, cost: '€100–160' },
@@ -4449,7 +4449,7 @@ registerAutoDuelVehicle({
           topSpeed: '212 km/h',
           peakTorque: '360 Nm @ 1,800 rpm',
           passingPunch: { en: 'Effortless 360 Nm Surge', de: 'Souveräner 360-Nm-Schub', ru: 'Уверенный подхват 360 Н·м' },
-          realWorldFuel: '5.9 L/100km',
+          realWorldFuel: '5.5–6.3 L/100km',
           tankRange: '64 L (~1,085 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierMod',
@@ -4802,7 +4802,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.6,
+            score: 5.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Check timing-chain stretch angle via OBD & replace diesel fuel filter', de: 'Steuerketten-Längung per Diagnose auslesen & Dieselfilter wechseln', ru: 'Контроль растяжения цепи сканером и замена топливного фильтра' }, cost: '€100–160' },
@@ -4926,7 +4926,7 @@ registerAutoDuelVehicle({
           topSpeed: '218 km/h',
           peakTorque: '400 Nm @ 1,800 rpm',
           passingPunch: { en: 'Muscular 400 Nm Mid-Range', de: 'Wuchtige 400 Nm ab 1.800/min', ru: 'Мощнейшая тяга 400 Н·м' },
-          realWorldFuel: '6.2 L/100km',
+          realWorldFuel: '5.8–6.6 L/100km',
           tankRange: '64 L (~1,030 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierModHigh',
@@ -5279,7 +5279,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 4.6,
+            score: 4.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Read timing-chain stretch angle via OBD & replace diesel fuel filter', de: 'Steuerketten-Längung auslesen & Dieselfilter ersetzen', ru: 'Диагностика растяжения цепи и замена топливного фильтра' }, cost: '€100–160' },
@@ -5326,6 +5326,11 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '2.0-mzr-disi',
     defaultGroupKey: 'petrol-disi',
+    verdict: {
+      en: 'The second-generation Mazda 6 (GH) stands out in the midsize class for its **light-footed steering**, crisp manual shift action, and genuinely engaging chassis balance. Cabin and boot space are **generous in hatch or estate guise**, making it a versatile family hauler. Its naturally aspirated **1.8 and 2.0 MZR petrols** are remarkably durable and economical to maintain.\n\nBy contrast, the **2.2 MZR-CD diesel** demands careful injector-seal, oil-dilution, and timing-chain checks before buying. The biggest chassis Achilles heel is **underbody and arch corrosion** in salted climates, alongside audible road noise on coarse motorway asphalt. Inspect the underside thoroughly on a lift, and a **rust-free 2.0 petrol** becomes a rewarding, dependable family tourer.',
+      de: 'Der Mazda 6 der zweiten Generation (GH) hebt sich in der Mittelklasse durch sein **agiles Fahrverhalten**, präzise Schaltbarkeit und leichte Lenkung wohltuend ab. Platzangebot im Innen- und Kofferraum fallen als **Fließheck oder Kombi ausgesprochen großzügig** für Familien aus. Die **1.8- und 2.0-MZR-Benziner** gelten zudem als äußerst langlebig und wartungsfreundlich.\n\nDeutlich mehr Aufmerksamkeit verlangt der **2.2 MZR-CD Diesel** bei Injektordichtungen, Ölverdünnung und Steuerkette. Größter Schwachpunkt der Baureihe bleibt **Rost an Unterboden und Radläufen** bei Winterbetrieb sowie präsente Abrollgeräusche auf rauem Asphalt. Nach einem gründlichen Unterboden-Check ist ein **rostfreier 2.0-Benziner** ein dankbarer, fahraktiver Allrounder.',
+      ru: 'Mazda 6 второго поколения (GH) выделяется в D-классе **лёгкой и точной управляемостью**, чёткой механикой и живым характером шасси. Салон и багажник, особенно в кузове **лифтбек или универсал**, предлагают отличный запас пространства для семьи. Атмосферные бензиновые **1.8 и 2.0 MZR** очень надёжны и недороги в обслуживании.\n\nНа этом фоне **дизель 2.2 MZR-CD** требует придирчивой проверки шайб форсунок, разжижения масла и цепи ГРМ. Главный враг кузова — **коррозия днища и задних арок** в регионах с реагентами, плюс заметный гул шин на шершавом асфальте. После осмотра на подъёмнике **негнилой бензиновый GH 2.0** порадует выносливостью и драйвом.'
+    },
     engineCosts: {
       '2.0-mzr-disi':   { group: 'petrol-disi', avgFuelL100: 7.5, fuelPrice: 1.75, tax: 162, ins: 610, service: 320 },
       '1.8-mzr':        { group: 'petrol-na',   avgFuelL100: 7.4, fuelPrice: 1.75, tax: 146, ins: 560, service: 290 },
@@ -5357,20 +5362,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Inspect rear wheel-arch lips, rocker sills, and the rear multi-link subframe for salt corrosion or flaky underseal.',
-            'Listen for smooth cold idle and crisp throttle response — direct-injection intake valves benefit from periodic cleaning.',
+            'Check front lower wishbone bushes, anti-roll bar drop links, and strut mounts over speed bumps.',
+            'Test dual-zone A/C cooling at idle, steering rack alignment, and all four electric window switches.',
             'On optional 5-speed automatic cars, verify 60,000 km ATF service and smooth gearshifts without flare.',
             'Test Bose amplifier output (if fitted), RVM blind-spot radar warnings, and check all rear brake calipers for sticking.'
           ],
           de: [
-            'Hintere Radlaufkanten, Schweller und den hinteren Mehrlenker-Achsträger gründlich auf Streusalz-Rost prüfen.',
-            'Kaltleerlauf und Gasannahme testen — Direkteinspritzung profitiert von regelmäßiger Ölpflege gegen Verkokung.',
+            'Vordere Querlenkerlager, Koppelstangen und Domlager über Bodenwellen auf Poltern prüfen.',
+            'Zwei-Zonen-Klimaanlage im Stand, Lenkradmittelstellung sowie alle vier Fensterheber testen.',
             'Bei der optionalen 5-Stufen-Automatik auf weiche Schaltvorgänge und erfolgte Getriebeölwechsel achten.',
             'Bose-Verstärker (falls verbaut), Totwinkel-Assistent (RVM) und freigängige hintere Bremssättel testen.'
           ],
           ru: [
-            'Осмотреть кромки задних арок, пороги и задний подрамник на предмет коррозии от зимних реагентов.',
-            'Проверить ровный холодный запуск и отклик газа — прямому впрыску полезны частые замены масла.',
+            'Проверить передние рычаги, стойки стабилизатора и опоры стоек на лежачих полицейских без стуков.',
+            'Проверить двухзонный кондиционер на холостых, ровность руля и все четыре стеклоподъёмника.',
             'На версиях с 5-АКПП убедиться в плавности переключений и наличии замен ATF.',
             'Проверить работу усилителя Bose (если установлен), радара мёртвых зон RVM и задних суппортов.'
           ]
@@ -5432,21 +5437,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check rear wheel arches, sills, and rear subframe closely on 2008–2009 pre-facelift cars for salt rust.',
+            'Test dual-zone A/C cooling, central door-lock actuators, and rear brake calipers for seizing.',
             'Inspect spark plugs & tailpipe soot for signs of piston-ring oil consumption on high-mileage 1.8 / 2.0 MZR units.',
-            'Listen at idle for timing-chain rattle or noisy intake manifold swirl-flap actuators.',
+            'Inspect front lower wishbone bushes and steering rack play over rough tarmac.',
             'Test clutch bite point (especially on 2.5 MZR) and inspect front/rear shock absorbers for weeping oil.'
           ],
           de: [
-            'Bei 2008–2009er Vorfacelift-Modellen hintere Radläufe, Schweller und Hinterachsträger sehr genau auf Rost prüfen.',
+            'Zwei-Zonen-Klimaanlage, Zentralverriegelung und hintere Bremssättel auf Gängigkeit testen.',
             'Endrohr und Service-Historie auf Ölverbrauch über die Kolbenringe bei älteren 1.8 / 2.0 MZR kontrollieren.',
-            'Im Leerlauf auf ruhige Steuerkette und klapperfreie Drallklappen im Saugrohr achten.',
+            'Vordere Querlenkerlager und Lenkgetriebe auf unebener Straße auf Spiel oder Poltern prüfen.',
             'Kupplungsdruckpunkt (besonders beim 2.5 MZR) und trockene Stoßdämpfer prüfen.'
           ],
           ru: [
-            'Тщательно осмотреть задние арки, пороги и подрамник на дорестайлинговых машинах 2008–2009 гг.',
+            'Проверить двухзонный кондиционер, актуаторы замков дверей и подвижность задних суппортов.',
             'Проверить историю расхода масла и отсутствие сизого дыма на пробежных 1.8 / 2.0 MZR.',
-            'На холостых послушать тишину цепи ГРМ и отсутствие стука вихревых заслонок впускного коллектора.',
+            'Проверить передние рычаги и рулевую рейку на неровностях без люфтов и стуков.',
             'Оценить износ сцепления (особенно на 2.5 MZR) и сухость амортизаторов.'
           ]
         },
@@ -5507,22 +5512,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Open the oil filler cap with the engine idling — chuffing smoke/blow-by indicates leaking copper injector washers.',
-            'Demand documented receipts for sump removal & oil pick-up strainer cleaning plus copper washer replacement.',
-            'Verify timing-belt + water-pump replacement (every 120,000 km) and check the oil dipstick X-mark for diesel dilution.',
-            'Inspect dual-mass flywheel noise at idle and check rear wheel arches/subframe thoroughly for rust.'
+            'Inspect front brake discs, lower ball joints, and front strut mounts for heavy-nose wear.',
+            'Test dual-zone A/C condenser cooling at idle and check all four power window regulators.',
+            'Verify smooth 6-speed gearbox shifting into 2nd/3rd gears and inspect front CV boots for splitting.',
+            'Inspect dual-mass flywheel noise at idle and check rear brake calipers for handbrake seizing.'
           ],
           de: [
-            'Bei laufendem Motor Öleinfülldeckel öffnen — deutlicher Qualm/Druck weist auf undichte Injektor-Kupferscheiben hin.',
-            'Belege für abgebaute Ölwanne, gereinigtes Ölsieb und erneuerte Injektor-Dichtringe vorlegen lassen.',
-            'Zahnriemen- inkl. Wasserpumpenwechsel (alle 120.000 km) sowie X-Markierung am Ölpeilstab prüfen.',
-            'Zweimassenschwungrad im Leerlauf abhören und hintere Radläufe/Achsträger auf Rost untersuchen.'
+            'Vordere Bremsscheiben, Traggelenke und Domlager auf Verschleiß durch das höhere Dieselgewicht prüfen.',
+            'Zwei-Zonen-Klimaanlage im Stand sowie alle vier elektrischen Fensterheber durchtesten.',
+            'Sauberes Schalten in Gang 2/3 prüfen und vordere Antriebswellen-Manschetten auf Risse kontrollieren.',
+            'Zweimassenschwungrad im Leerlauf abhören und hintere Bremssättel auf Gängigkeit testen.'
           ],
           ru: [
-            'На работающем двигателе приоткрыть маслозаливную крышку: дым и пульсация газов выдают прогоревшие шайбы форсунок.',
-            'Потребовать чеки на снятие поддона, чистку маслозаборника и замену медных уплотнительных колец.',
-            'Проверить замену ремня ГРМ с помпой (раз в 120 тыс. км) и уровень масла на щупе до метки «X».',
-            'Послушать двухмассовый маховик на холостых и осмотреть задние арки и подрамник на коррозию.'
+            'Проверить передние тормозные диски, шаровые опоры и опоры стоек на износ от тяжёлого дизеля.',
+            'Проверить охлаждение двухзонного кондиционера на холостых и все четыре стеклоподъёмника.',
+            'Проверить чёткость 2-й и 3-й передач МКПП и целостность пыльников передних ШРУСов.',
+            'Послушать двухмассовый маховик на холостых и проверить задние суппорты на подклинивание.'
           ]
         },
         savingsNote: {
@@ -5582,22 +5587,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check timing-chain stretch status (diagnostics cam/crank angle or flashing DPF warning light) and listen for cold-start rattle.',
-            'Inspect oil dipstick for diesel dilution above the X-mark and ask for copper injector washer & sump-strainer service proof.',
+            'Inspect front lower wishbone bushes, steering rack ends, and 18" tyre inner shoulder wear.',
+            'Test dual-zone A/C cooling, Bose audio (if fitted), and RVM blind-spot radar warnings.',
             'Test clutch & dual-mass flywheel engagement under load in 4th/5th gear (especially on 163 / 180 HP models).',
-            'Check rear subframe, brake lines, and rear wheel arches carefully for winter corrosion.'
+            'Check underbody brake pipes, rear shock absorbers, and tailgate/boot seals for dampness.'
           ],
           de: [
-            'Steuerketten-Längung auslesen lassen (bzw. blinkende DPF-Lampe beachten) und beim Kaltstart genau hinhören.',
-            'Ölpeilstab auf Dieselverdünnung über der X-Marke prüfen und Nachweise zu Injektor-Kupferscheiben & Ölsieb erfragen.',
+            'Vordere Querlenkerlager, Spurstangenköpfe und Innenkanten der 18"-Reifen auf Verschleiß prüfen.',
+            'Zwei-Zonen-Klima, Bose-Soundsystem (falls verbaut) und Totwinkel-Assistent (RVM) testen.',
             'Kupplung und Zweimassenschwungrad im 4./5. Gang unter Volllast testen (besonders bei 163 / 180 PS).',
-            'Hinterachsträger, Bremsleitungen und hintere Radläufe gründlich auf Rost kontrollieren.'
+            'Bremsleitungen am Unterboden, hintere Stoßdämpfer und Kofferraumdichtungen auf Feuchtigkeit kontrollieren.'
           ],
           ru: [
-            'Проверить растяжение цепи ГРМ диагностикой (или отсутствие мигающей лампы DPF) и послушать холодный пуск.',
-            'Осмотреть масляный щуп на предмет уровня выше отметки «X» и спросить чеки на шайбы форсунок и чистку поддона.',
-            'Проверить сцепление и маховик под нагрузкой на 4–5 передаче (особенно на версиях 163 и 180 л.с.).',
-            'Осмотреть задний подрамник, тормозные трубки и задние арки на отсутствие ржавчины.'
+            'Проверить передние рычаги, рулевые наконечники и внутреннюю кромку шин 18" на равномерность износа.',
+            'Проверить двухзонный климат, аудиосистему Bose (если есть) и радар мёртвых зон RVM.',
+            'Проверить сцепление и маховик под полной тягой на 4–5-й передаче (особенно на 163 и 180 л.с.).',
+            'Осмотреть тормозные трубки под днищем, задние амортизаторы и уплотнители багажника на сухость.'
           ]
         },
         savingsNote: {

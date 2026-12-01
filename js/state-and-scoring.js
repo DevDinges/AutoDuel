@@ -62,7 +62,7 @@ let vehicleViewEngineId = null;
 let vehicleViewGearboxId = null;
 let vehicleViewAngleIdx = 1;
 let vehicleViewPaintIdx = 0;
-let vehicleActiveTab = null;
+let vehicleActiveTab = 'overview';
 let vehicleExpandedPillars = new Set();
 let vehicleReliabilityDepth = 'simple';
 let vehicleAnnualKm = 15000;
@@ -79,6 +79,18 @@ function parseGearboxFuelL100(fuelVal) {
   if (rangeM) return Math.round(((parseFloat(rangeM[1]) + parseFloat(rangeM[2])) / 2) * 10) / 10;
   const singleM = raw.match(/(\d+(?:\.\d+)?)\s*L\s*\/\s*100/i);
   return singleM ? parseFloat(singleM[1]) : null;
+}
+
+function computeTankRangeFromFuel(tankRangeVal, fuelVal) {
+  const rawTank = resolvePlainSpecText(tankRangeVal);
+  const tankM = rawTank && rawTank.match(/(\d+(?:\.\d+)?)\s*L\b/i);
+  const medianL100 = parseGearboxFuelL100(fuelVal);
+  if (!tankM || !medianL100 || medianL100 <= 0) return tankRangeVal;
+  const tankL = parseFloat(tankM[1]);
+  if (!(tankL > 0)) return tankRangeVal;
+  const km = Math.round(((tankL / medianL100) * 100) / 10) * 10;
+  const kmStr = km.toLocaleString('en-US');
+  return `${tankL} L (~${kmStr} km)`;
 }
 
 function getCarInDepthEngineData(car) {
@@ -438,6 +450,17 @@ function getCarById(id, engineId, gearboxId = null) {
           ...(gbObj && gbObj.specOverrides ? gbObj.specOverrides : {})
         }
       : null;
+
+  if (
+    resolvedSpecs &&
+    gbObj &&
+    gbObj.specOverrides &&
+    gbObj.specOverrides.realWorldFuel &&
+    !gbObj.specOverrides.tankRange &&
+    resolvedSpecs.tankRange
+  ) {
+    resolvedSpecs.tankRange = computeTankRangeFromFuel(resolvedSpecs.tankRange, resolvedSpecs.realWorldFuel);
+  }
 
   let resolvedSubStats = engineObj.subStats;
   if (gbObj && (gbObj.subStatDeltas || gbObj.dossier || gbObj.repairGuideExtra) && engineObj.subStats) {
@@ -1048,6 +1071,20 @@ function calculateMedianUsedPrice(baseCar) {
   const mid = Math.floor(prices.length / 2);
   if (prices.length % 2 === 1) return prices[mid];
   return Math.round((prices[mid - 1] + prices[mid]) / 2);
+}
+
+function getUsedPriceRange(baseCar) {
+  const engines = baseCar.engines || [];
+  const prices = engines
+    .map((e) => parseEuroPrice(e.estUsedPrice))
+    .filter((n) => n > 0)
+    .sort((a, b) => a - b);
+  if (!prices.length) {
+    const fallback = getCarById(baseCar.id, baseCar.defaultEngineId);
+    const val = parseEuroPrice(fallback && fallback.estUsedPrice);
+    return { min: val, max: val };
+  }
+  return { min: prices[0], max: prices[prices.length - 1] };
 }
 
 function buildForzaIndexBlock(idx, compact = true) {

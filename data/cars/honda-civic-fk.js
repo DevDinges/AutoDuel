@@ -1104,7 +1104,7 @@ registerAutoDuelVehicle({
           {
             id: '5-at',
             estUsedPrice: '€9,800',
-            specOverrides: { sprint0100: '10.9 s', topSpeed: '210 km/h', realWorldFuel: '7.2–8.0 L/100 km' },
+            specOverrides: { sprint0100: '10.9 s', topSpeed: '210 km/h', realWorldFuel: '7.2–8.0 L/100km' },
             subStatDeltas: {
               accelerationOvertaking: {
                 score: 5.1,
@@ -1115,7 +1115,7 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.5,
+                score: 6.0,
                 badges: {
                   en: ['7.2–8.0 L/100 km (5-AT)'],
                   de: ['7,2–8,0 L/100 km (5-AT)'],
@@ -1136,8 +1136,8 @@ registerAutoDuelVehicle({
           topSpeed: '215 km/h',
           peakTorque: '174 Nm @ 4,300',
           passingPunch: { en: 'Needs Downshift', de: 'Braucht Herunterschalten', ru: 'Нужно понижать передачу' },
-          realWorldFuel: '6.5–7.2 L/100 km',
-          tankRange: '50 L · ~720 km',
+          realWorldFuel: '6.5–7.2 L/100km',
+          tankRange: '50 L (~720 km)',
           euroNorm: 'Euro 5 / 6',
           taxInsurance: { en: 'Low–Moderate', de: 'Niedrig–Mittel', ru: 'Низкие–Средние' },
           timingDrive: { en: '✓ Timing Chain', de: '✓ Steuerkette', ru: '✓ Цепь ГРМ' },
@@ -1555,11 +1555,11 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 6.4,
+            score: 6.8,
             badges: {
-              en: ['6.3 L/100km', 'ECON Eco Mode'],
-              de: ['6,3 L/100km', 'ECON-Sparmodus'],
-              ru: ['6,3 л/100 км', 'Эко-режим ECON']
+              en: ['6.5–7.2 L/100km', 'ECON Eco Mode'],
+              de: ['6,5–7,2 L/100km', 'ECON-Sparmodus'],
+              ru: ['6,5–7,2 л/100 км', 'Эко-режим ECON']
             }
           },
           taxInsuranceNorm: {
@@ -1580,7 +1580,7 @@ registerAutoDuelVehicle({
                 { when: '160–220k km · 10–15 yrs', action: { en: 'A/C Compressor Clutch Relay & Drive Belt Tensioner', de: 'Klimakompressor-Magnetkupplung & Keilriemenspanner', ru: 'Муфта компрессора кондиционера и натяжитель ремня' }, cost: '€180–340', risk: { en: 'Sudden loss of A/C cooling or charging belt slip', de: 'Plötzlicher Ausfall der Klimaanlage oder rutschender Riemen', ru: 'Отказ кондиционера или проскальзывание приводного ремня' }, damage: '€700–1,100' }
               ]
             },
-            score: 9.1,
+            score: 9.2,
             badges: {
               en: ['Cheap OEM Service & Pads', 'No Turbo / DPF / Injector Risk'],
               de: ['Günstige OEM-Wartung', 'Kein Turbo-/DPF-Risiko'],
@@ -1612,7 +1612,7 @@ registerAutoDuelVehicle({
           topSpeed: '187 km/h',
           peakTorque: '127 Nm @ 4,800',
           passingPunch: { en: 'City-Focused', de: 'Stadt-orientiert', ru: 'Для города' },
-          realWorldFuel: '5.8–6.4 L/100 km',
+          realWorldFuel: '5.8–6.4 L/100km',
           tankRange: '50 L · ~800 km',
           euroNorm: 'Euro 5 / 6',
           taxInsurance: { en: 'Very Low', de: 'Sehr niedrig', ru: 'Очень низкие' },
@@ -2044,7 +2044,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.2,
+            score: 7.5,
             badges: {
               en: ['5.9 L/100km', 'ECON + Idle Stop'],
               de: ['5,9 L/100km', 'ECON & Start-Stopp'],
@@ -2069,7 +2069,7 @@ registerAutoDuelVehicle({
                 { when: '160–220k km · 10–15 yrs', action: { en: 'A/C Compressor Clutch Relay & Drive Belt Tensioner', de: 'Klimakompressor-Magnetkupplung & Keilriemenspanner', ru: 'Муфта компрессора кондиционера и натяжитель ремня' }, cost: '€180–340', risk: { en: 'Sudden loss of A/C cooling or charging belt slip', de: 'Plötzlicher Ausfall der Klimaanlage oder rutschender Riemen', ru: 'Отказ кондиционера или проскальзывание приводного ремня' }, damage: '€700–1,100' }
               ]
             },
-            score: 9.4,
+            score: 9.6,
             badges: {
               en: ['Minimal Wear-Part Bills', 'Tiny Tyres & Simple NA Oil'],
               de: ['Minimale Verschleißkosten', 'Günstige Reifen & einfacher Ölwechsel'],
@@ -2101,7 +2101,7 @@ registerAutoDuelVehicle({
           topSpeed: '207 km/h',
           peakTorque: '300 Nm @ 2,000',
           passingPunch: { en: 'Effortless Highway', de: 'Souveräner Durchzug', ru: 'Уверенная тяга' },
-          realWorldFuel: '4.2–4.9 L/100 km',
+          realWorldFuel: '4.2–4.9 L/100km',
           tankRange: '50 L · ~1,080 km',
           euroNorm: 'Euro 5 / 6 (DPF)',
           taxInsurance: { en: 'Low', de: 'Niedrig', ru: 'Низкие' },
@@ -2531,7 +2531,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 8.7,
+            score: 9.0,
             badges: {
               en: ['Efficient (4.3 L/100km)', '1,100+ km Tank Range'],
               de: ['Sparsam (4,3 L/100km)', '1.100+ km Reichweite'],
@@ -2557,7 +2557,7 @@ registerAutoDuelVehicle({
                 { when: '140–210k km · 9–14 yrs', action: { en: 'DPF Soot Cleaning & Differential Pressure Sensor', de: 'DPF-Reinigung & Differenzdrucksensor', ru: 'Чистка DPF и замена датчика дифф. давления' }, cost: '€350–650', risk: { en: 'Limp mode & excessive turbocharger backpressure', de: 'Notlauf & erhöhter Abgasgegendruck am Turbolader', ru: 'Аварийный режим и перегрузка турбины противодавлением' }, damage: '€1,500–2,300' }
               ]
             },
-            score: 8.3,
+            score: 8.6,
             badges: {
               en: ['Chain-Driven (No Timing Belt)', '15k km Oil • Watch DPF Trips'],
               de: ['Steuerkette statt Zahnriemen', 'DPF braucht Langstrecke'],
@@ -2589,7 +2589,7 @@ registerAutoDuelVehicle({
           topSpeed: '217 km/h',
           peakTorque: '350 Nm @ 2,000',
           passingPunch: { en: 'Very Strong Hwy', de: 'Sehr starker Durchzug', ru: 'Очень мощная тяга' },
-          realWorldFuel: '5.0–5.8 L/100 km',
+          realWorldFuel: '5.0–5.8 L/100km',
           tankRange: '50 L · ~920 km',
           euroNorm: 'Euro 5 (DPF)',
           taxInsurance: { en: 'Moderate', de: 'Mittel', ru: 'Средние' },
@@ -3022,7 +3022,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.8,
+            score: 8.2,
             badges: {
               en: ['Efficient (5.1 L/100km)', '950+ km Tank Range'],
               de: ['Sparsam (5,1 L/100km)', '950+ km Reichweite'],
@@ -3048,7 +3048,7 @@ registerAutoDuelVehicle({
                 { when: '140–210k km · 9–14 yrs', action: { en: 'DPF Soot Cleaning & Differential Pressure Sensor', de: 'DPF-Reinigung & Differenzdrucksensor', ru: 'Чистка DPF и замена датчика дифф. давления' }, cost: '€350–650', risk: { en: 'Limp mode & excessive turbocharger backpressure', de: 'Notlauf & erhöhter Abgasgegendruck am Turbolader', ru: 'Аварийный режим и перегрузка турбины противодавлением' }, damage: '€1,500–2,300' }
               ]
             },
-            score: 6.7,
+            score: 8.1,
             badges: {
               en: ['Durable Chain & Auxiliaries', 'Expensive DMF, Clutch & DPF'],
               de: ['Langlebige Kette & Nebenaggregate', 'Teure Kupplung, ZMS & DPF'],
@@ -3090,8 +3090,13 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.8-ivtec',
     defaultGroupKey: 'petrol-na',
+    verdict: {
+      en: 'The ninth-generation Honda Civic (FK) trades sharp exterior drama for **remarkable everyday cleverness**, led by its huge 477-litre boot and fold-up rear **Magic Seats**. Mechanically it is a standout in the used compact segment, offering **proven durability** across its core lineup. The naturally aspirated 1.8 i-VTEC petrol and frugal 1.6 i-DTEC diesel avoid the timing-chain and carbon headaches common to many turbo rivals.\n\nDownsides include a **busy, firm ride** over rough city tarmac and **thick rear pillars** that make parking sensors or a camera worthwhile. Early infotainment feels dated, and the 1.4 i-VTEC feels modest once loaded for motorway climbs. If practicality and low-risk ownership beat badge prestige, the **Civic 1.8 i-VTEC** is hard to fault.',
+      de: 'Der Honda Civic der neunten Generation (FK) überzeugt weniger durch Konventionen als durch **enorme Alltagstauglichkeit** mit 477 Liter Kofferraum und den variablen **Magic Seats** im Fond. Mechanisch gehört er zur absoluten Spitze seiner Klasse und punktet mit **hoher Langzeithaltbarkeit**. Sowohl der 1.8 i-VTEC Sauger als auch der sparsame 1.6 i-DTEC Diesel bleiben frei von typischen Turbo-Benziner-Schwächen.\n\nAbstriche gibt es beim **etwas trockenen Abrollkomfort** auf schlechten Straßen sowie der **eingeschränkten Sicht** durch die breiten hinteren Säulen. Zudem wirkt das frühe Infotainment heute betagt, und der kleine 1.4 i-VTEC ist auf der Autobahn spürbar gefordert. Wer maximalen Nutzwert und sorgenfreie Technik sucht, trifft mit dem **1.8 i-VTEC** eine hervorragende Wahl.',
+      ru: 'Honda Civic девятого поколения (FK) подкупает **продуманной практичностью**: огромный 477-литровый багажник и складные сиденья **Magic Seats** делают его лидером класса по трансформации. По механике это один из самых надёжных компактных хэтчбеков на рынке с **большим запасом ресурса**. Атмосферный 1.8 i-VTEC и экономичный дизель 1.6 i-DTEC избавлены от типичных болячек турбобензинов.\n\nК минусам относятся **жестковатая подвеска** на плохих дорогах и **ограниченный обзор назад** из-за широких стоек, где выручают парктроники или камера. Мультимедиа ранних лет уже устарела, а базовому 1.4 i-VTEC не хватает тяги на загруженной трассе. Если практичность и предсказуемость содержания важнее статуса марки, **Civic 1.8 i-VTEC** — отличный вариант.'
+    },
     engineCosts: {
-      '1.8-ivtec': { group: 'petrol-na', avgFuelL100: 6.8, fuelPrice: 1.75, tax: 120, ins: 590, service: 280 },
+      '1.8-ivtec': { group: 'petrol-na', avgFuelL100: 6.9, fuelPrice: 1.75, tax: 120, ins: 590, service: 280 },
       '1.4-ivtec': { group: 'petrol-na', avgFuelL100: 6.1, fuelPrice: 1.75, tax: 96,  ins: 520, service: 250 },
       '1.6-idtec': { group: 'diesel',    avgFuelL100: 4.5, fuelPrice: 1.65, tax: 152, ins: 610, service: 330 },
       '2.2-idtec': { group: 'diesel',    avgFuelL100: 5.4, fuelPrice: 1.65, tax: 265, ins: 680, service: 380 }
@@ -3117,19 +3122,19 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check rear brake discs for uneven rust bands and listen for sticky rear caliper sliders on low-mileage city cars.',
+            'Test Magic Seats folding/latching mechanisms, tailgate gas struts, and rear door/boot weather seals.',
             'Inspect clutch bite point, pedal return, and crisp 2nd/3rd gear synchro engagement at full operating temperature.',
             'Confirm A/C compressor engages immediately with cold airflow (compressor clutch relays can tire with age).',
             'Look along the top windscreen edge and tailgate seams for stone-chip surface rust or water ingress in the boot well.'
           ],
           de: [
-            'Hintere Bremsscheiben auf Rostränder und festsitzende Bremssattelführungen bei Kurzstreckenfahrzeugen prüfen.',
+            'Klapp- und Einrastmechanik der Magic Seats, Heckklappendämpfer sowie Tür- und Kofferraumdichtungen prüfen.',
             'Kupplungsdruckpunkt und sauberes, kratzfreies Schalten in den 2. und 3. Gang bei warmem Getriebe testen.',
             'Sofortige Kühlleistung der Klimaanlage prüfen (Relais der Magnetkupplung altert gelegentlich).',
             'Windschutzscheiben-Oberkante und Heckklappendichtung auf Steinschlagrost oder Feuchtigkeit in der Reserveradmulde prüfen.'
           ],
           ru: [
-            'Осмотреть задние тормозные диски на коррозию и проверить направляющие суппортов у городских машин.',
+            'Проверить механизмы складывания сидений Magic Seats, газовые упоры крышки багажника и уплотнители дверей.',
             'Проверить сцепление и чёткость включения 2-й и 3-й передач на полностью прогретой коробке.',
             'Убедиться, что кондиционер сразу дует холодным (реле муфты компрессора со временем устаёт).',
             'Проверить верхнюю кромку лобового стекла на сколы/ржавчину и нишу багажника на сухость.'
@@ -3192,20 +3197,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Check tailpipe for heavy black soot and verify regular motorway journeys so DPF regenerations completed properly.',
-            'Test idle with clutch pedal in vs. out to catch dual-mass flywheel rattle or shudder under low-rpm torque.',
+            'Check front lower wishbone rear bushes and anti-roll bar drop links over speed bumps for knocking.',
+            'Inspect rear wheel-arch lips, underbody jacking points, and rear torsion-beam mounts for winter salt corrosion.',
             'Inspect rubber turbo intake boot and intercooler hoses for hairline splits or oil weeping.',
             'Verify whether 1.6 i-DTEC is Euro 5 (2013–2014) or Euro 6 (2015+ facelift) if urban emission zones matter.'
           ],
           de: [
-            'Endrohr auf Ruß prüfen und Langstrecken-Nutzung im Vorbesitz erfragen, damit der DPF sauber regenerieren konnte.',
-            'Im Leerlauf Kupplung treten und lösen — auf Klappern des Zweimassenschwungrads unter Drehmoment achten.',
+            'Vordere Querlenkerlager und Koppelstangen über Bodenwellen auf Poltern oder Spiel prüfen.',
+            'Hintere Radlaufkanten, Wagenheberaufnahmen und Hinterachs-Aufnahmen auf Winter-Korrosion kontrollieren.',
             'Ansaugschlauch vor dem Turbolader und Ladeluftschläuche auf feine Risse oder Ölnebel kontrollieren.',
             'Bei Umweltzonen genau prüfen, ob der 1.6 i-DTEC Euro 5 (2013–2014) oder Euro 6 (ab Facelift 2015) erfüllt.'
           ],
           ru: [
-            'Осмотреть выхлопную трубу на сажу и убедиться, что машина регулярно ездила по трассе для прожига DPF.',
-            'На холостых выжать и отпустить сцепление — проверить отсутствие стука двухмассового маховика.',
+            'Проверить задние сайлентблоки передних рычагов и стойки стабилизатора на неровностях без стуков.',
+            'Осмотреть кромки задних арок, поддомкратники и крепления задней балки на зимнюю коррозию.',
             'Проверить резиновый патрубок впуска к турбине и шланги интеркулера на трещины и масляный пот.',
             'Уточнить эко-класс 1.6 i-DTEC: Euro 5 (2013–2014) или Euro 6 (рестайлинг 2015+).'
           ]

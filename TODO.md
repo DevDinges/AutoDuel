@@ -20,6 +20,36 @@ Use the `GEMINI.md` Pre-Execution Gate (assumptions / questions / plan) before s
 
 ---
 
+## V1.1 Polish, Fixes & Data Refinements
+
+- [x] **1. Home — "Enthusiast-car showdown" subtitle:** Add small grey text below `"Enthusiast-car showdown"` reading `"Different categories and lots of fun"` (plus `de` / `ru` translations).
+- [x] **2. Home — "Top 10 Rankings" subtitle:** Add small grey text below `"Top 10 Rankings"` reading `"Best engines, lowest fuel economy and more"` (plus `de` / `ru` translations).
+- [x] **3. Home — "Car Suggestion" subtitle:** Add small grey text below `"Car Suggestion"` reading `"Personalized way to find your car"` (plus `de` / `ru` translations).
+- [x] **4. Showroom — "Est. Used Market" price order:** Display `"Est. Used Market"` as lowest price to highest price.
+- [x] **5. Showroom — "Name A-Z" sorting:** Fix A–Z sorting so `"308 GTi"` (Peugeot) and `"Civic Type-R"` (Honda) sort properly by full brand/model name instead of jumping ahead of Audi etc.
+- [x] **6. Vehicle In-Depth — Factory Paint Palette label:** Rename `"Factory Paint Palette"` to `"Factory Paint Palette (under development)"` (plus `de` / `ru` translations).
+- [x] **7. Vehicle In-Depth — "Overview & Verdict" layout swap:**
+  - [x] Remove `"5-Pillar Telemetry Overview"` from `"Overview & Verdict"` and place `"Buyer Fit — Who Is This For?"` there instead.
+  - [x] In the current `"Buyer Fit — Who Is This For?"` slot, add a text box with headline `"Verdict"` containing a 3–6 sentence verdict of the car (trilingual `en` / `de` / `ru` across cars).
+- [x] **8. Vehicle In-Depth — "5-pillar rating" tab sizing:** Compact the `"5-pillar rating"` category tab so it doesn't stretch excessively across the tab box and use up too much space.
+- [x] **9. Home — Everyday car copy update (`en` / `de` / `ru`):**
+  - [x] EN: Change `"Adjust your priority weights to match what matters most and find the car that suits you best."` → `"Adjust your priority weights to match what matters most and find the everyday car that suits you best."`
+  - [x] DE: Change `"Schicke zwei Autos ins direkte Duell über 5 Kategorien und 19 Einzelwertungen. Gewichte, was für dich zählt, und finde deinen persönlichen Sieger."` → `"Schicke zwei Alltagsautos ins direkte Duell über 5 Kategorien und 19 Einzelwertungen. Gewichte, was für dich zählt, und finde deinen persönlichen Favoriten."`
+  - [x] RU: Translate accordingly.
+- [x] **10. Engineering Dossier — "Common Repairs & Wear Guide" visibility:** Show the `"Common Repairs & Wear Guide"` box in `"Simple"` mode as well as `"Thorough"`.
+- [x] **11. Roster `#x` numbering & dropdown order bug:** Investigate why `#x` numbers changed/became unsorted (e.g. dropdown showing `#06 CIVIC TYPE-R`, `#01`, `#02`, `#04`, `#05`, `#03` and Type-R shifting from `#03` to `#06`).
+- [x] **12. Recalibrate Category 4 (`Running Costs & Value`) / reliability-cost balance:** Re-calculate and determine `Running Costs & Value` scoring so sporty cars with very reliable engines (e.g. K20C) aren't overly penalized by tyres/consumables relative to everyday cars with less reliable engines (e.g. Audi 1.8 TFSI).
+- [x] **13. Peugeot 308 GTi (`peugeot-308-gti-t9`) typo & duplicate checks:**
+  - [x] Fix typo `"19" Carbone19 forged alloys & bucket seats"`.
+  - [x] Fix 3 duplicate entries between Simple and Thorough checks (points 1–3 in both): keep the Simple entries and replace the 3 duplicates in Thorough with three 308 GTi–specific checks.
+- [x] **14. Trims & Interior — horizontal scrollbar styling:** Redesign the horizontal scrollbar in `"Trims & Interior"` away from Forza green to a less aggressive color (e.g. darker blue).
+- [x] **15. Database-wide duplicate Simple vs. Thorough check audit:** Scan the entire car/engine database for semantically duplicate entries between Simple (`beforeYouBuy` / quick checks) and Thorough checks (e.g. CR-V tight circle turn / figure-eights AWD fluid groaning) and deduplicate/differentiate them. *(Higher effort)*
+- [x] **16. "Real-World Fuel Economy & Range" — ranges across all cars:** Update all cars to display a fuel economy range rather than a single number (e.g. RAV4 currently `"8.3l/100km"` vs CR-V `"8.2-9.0l/100km"`), and use the median (middle) of the range for calculations and dependent functions.
+- [x] **17. Shared-engine fuel score discrepancy (e.g. 1.4 TFSI Audi A3 8V vs. Golf VII 5G):** Both show `6.0 L/100km` and `50 L (~830 km)` in `Real-World Fuel Economy & Range`, yet A3 scores `8.2` vs Golf VII `7.6` with an identical 1:1 copied engineering dossier. Establish a clean fix (scoring alignment or dossier explanation of chassis/weight/aero/gearing differences) that also scales to future engine-shared vehicles (SEAT, Škoda, Cupra, etc.).
+- [x] **18. Gearbox-level fuel efficiency & range consistency across all cars:** When comparing the same car + engine with different gearboxes (e.g. Honda Civic FK `1.8 i-VTEC` `6-MT` vs. `5-AT`), the `5-AT` consumes ~`0.7 L/100 km` more (`7.2–8.0` vs. `6.5–7.2 L/100 km`) yet currently scores higher in `Real-World Fuel Economy & Range` (`6.5` vs. `6.4`) and shows the same `~720 km` range. Audit all multi-gearbox engines across the roster so higher-consumption gearboxes always get proportionally lower `efficiencyFuel` scores and accurate tank/range figures.
+
+---
+
 ## Deferred / Revisit Later
 - [ ] **Dynamic Car Body Recoloring (Item 2a):** Deferred/scrapped for 2D studio photos (using plain OEM Factory Paint Palette + ambient studio glow).
 - [ ] **Interior View (`≥ 2` pictures per car, Front/Rear):** Add an Interior gallery/toggle in `#vehicle-stage` (`assets/<id>-interior-front.webp`, `assets/<id>-interior-rear.webp` via `scripts/process-assets.ps1`) once interior photos are ready.
@@ -27,6 +57,8 @@ Use the `GEMINI.md` Pre-Execution Gate (assumptions / questions / plan) before s
 ---
 
 ## Upcoming Homepage Modes (Under Development)
+- [ ] **Homepage Split Vehicle Stages:** Rework the Homepage box to split into separate vehicle stages — one for used cars, one for new cars, and one for enthusiasts (per new box).
+- [ ] **Used vs. New Car 5-Category Lists:** List the 5 categories on the used-car stage selection (right) and design a modified set of 5 categories for the new-car stage (left).
 - [ ] **Enthusiast-Car Showdown:** Dedicated enthusiast/performance car duel mode (left racing-red homepage box).
 - [ ] **Top 10 Ranking:** Ranked Top 10 vehicle leaderboard across categories and custom priority weights (center gold homepage box).
 - [ ] **Car Suggestion:** Guided car recommendation / finder flow based on user priorities and budget (right dark-grey homepage box).

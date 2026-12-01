@@ -1638,7 +1638,7 @@ registerAutoDuelVehicle({
           topSpeed: '178 km/h',
           peakTorque: '165 Nm @ 4,850 rpm',
           passingPunch: { en: 'Needs Downshifts To Pass', de: 'Braucht Runterschalten', ru: 'Требует понижения передачи' },
-          realWorldFuel: '7.6 L/100km',
+          realWorldFuel: '7.2–8.0 L/100km',
           tankRange: '55 L (~725 km)',
           euroNorm: 'Euro 5 (Petrol)',
           taxInsurance: '@tierLow',
@@ -1991,7 +1991,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 9.0,
+            score: 8.4,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace iridium spark plugs & inspect 6-MT gearbox oil', de: 'Iridium-Zündkerzen wechseln & 6-Gang-Getriebeöl prüfen', ru: 'Замена иридиевых свечей и проверка масла в 6-МКПП' }, cost: '€150–230' },
@@ -2026,10 +2026,10 @@ registerAutoDuelVehicle({
           {
             id: '6-at',
             estUsedPrice: '€9,400',
-            specOverrides: { sprint0100: '11.2 s', topSpeed: '181 km/h', realWorldFuel: '9.3 L/100km', towingBraked: '1,600 kg' },
+            specOverrides: { sprint0100: '11.2 s', topSpeed: '181 km/h', realWorldFuel: '8.8–9.8 L/100km', towingBraked: '1,600 kg' },
             subStatDeltas: {
               accelerationOvertaking: { score: 4.8, badges: { en: ['0–100 km/h: 11.2 s (6-AT)', '181 km/h Top Speed'], de: ['0–100 km/h: 11,2 s (6-AT)', '181 km/h Spitze'], ru: ['0–100 км/ч: 11,2 с (6-АКПП)', 'Макс. 181 км/ч'] } },
-              efficiencyFuel: { score: 4.4, badges: { en: ['Thirsty Auto (9.3 L/100km)', 'Torque Converter Slip'], de: ['Durstige Automatik (9,3 L/100km)', 'Wandlerschlupf in der Stadt'], ru: ['Высокий расход (9,3 л/100 км)', 'Потери гидротрансформатора'] } }
+              efficiencyFuel: { score: 4.3, badges: { en: ['Thirsty Auto (9.3 L/100km)', 'Torque Converter Slip'], de: ['Durstige Automatik (9,3 L/100km)', 'Wandlerschlupf in der Stadt'], ru: ['Высокий расход (9,3 л/100 км)', 'Потери гидротрансформатора'] } }
             }
           }
         ],
@@ -2125,7 +2125,7 @@ registerAutoDuelVehicle({
           topSpeed: '184 km/h',
           peakTorque: '194 Nm @ 4,600 rpm',
           passingPunch: { en: 'Rev-Dependent · Auto Hunts', de: 'Braucht Drehzahl am Berg', ru: 'Любит обороты на подъёмах' },
-          realWorldFuel: '8.5 L/100km',
+          realWorldFuel: '8.1–8.9 L/100km',
           tankRange: '55 L (~650 km)',
           euroNorm: 'Euro 5 (Petrol)',
           taxInsurance: '@tierMod',
@@ -2475,7 +2475,7 @@ registerAutoDuelVehicle({
             badges: {
               en: ['Thirsty (8.5 L/100km) (9+ AWD)', '179–195 g/km CO2'],
               de: ['Durstig (8,5 L/100km) (9+ AWD)', '179–195 g/km CO2'],
-              ru: ['8,5 л/100 км (9+ с AWD)', '179–195 г/км CO2']
+              ru: ['8,1–8,9 л/100 км (9+ с AWD)', '179–195 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -2487,7 +2487,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 5.2,
+            score: 5.6,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change 6-AT fluid + AWD transfer/rear diff oil & grease AWD splines', de: '6-Gang-Automatiköl + Allradöle wechseln & Verteilerverzahnung fetten', ru: 'Замена масла в 6-АКПП и редукторах + смазка шлицов раздатки' }, cost: '€240–390' },
@@ -2522,10 +2522,10 @@ registerAutoDuelVehicle({
           {
             id: '6-at',
             estUsedPrice: '€11,700',
-            specOverrides: { sprint0100: '10.7 s', topSpeed: '183 km/h', realWorldFuel: '8.8 L/100km', towingBraked: '1,600 kg' },
+            specOverrides: { sprint0100: '10.7 s', topSpeed: '183 km/h', realWorldFuel: '8.3–9.3 L/100km', towingBraked: '1,600 kg' },
             subStatDeltas: {
               accelerationOvertaking: { score: 5.2, badges: { en: ['0–100 km/h: 10.7 s (6-AT)', '183 km/h Top Speed'], de: ['0–100 km/h: 10,7 s (6-AT)', '183 km/h Spitze'], ru: ['0–100 км/ч: 10,7 с (6-АКПП)', 'Макс. 183 км/ч'] } },
-              efficiencyFuel: { score: 4.9, badges: { en: ['8.8 L/100km (6-AT)', 'Smooth Urban Shifts'], de: ['8,8 L/100km (6-AT)', 'Sanfte Schaltvorgänge'], ru: ['8,8 л/100 км (6-АКПП)', 'Плавный городской автомат'] } }
+              efficiencyFuel: { score: 4.8, badges: { en: ['8.3–9.3 L/100km (6-AT)', 'Smooth Urban Shifts'], de: ['8.3–9.3 L/100km (6-AT)', 'Sanfte Schaltvorgänge'], ru: ['8,3–9,3 л/100 км (6-АКПП)', 'Плавный городской автомат'] } }
             }
           }
         ],
@@ -2630,7 +2630,7 @@ registerAutoDuelVehicle({
           topSpeed: '185 km/h',
           peakTorque: '205 Nm @ 4,000 rpm',
           passingPunch: { en: 'Crisper Mid-Range With 6-MT', de: 'Spritziger mit 6-Gang-Box', ru: 'Бодрее с 6-ст. коробкой' },
-          realWorldFuel: '8.1 L/100km',
+          realWorldFuel: '7.7–8.5 L/100km',
           tankRange: '55 L (~680 km)',
           euroNorm: 'Euro 5 (Petrol)',
           taxInsurance: '@tierMod',
@@ -2980,7 +2980,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 5.2,
+            score: 5.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change 6-AT fluid + AWD transfer/diff oil & re-grease AWD splines', de: '6-AT-Öl + Allradöle wechseln & Allrad-Verzahnung fetten', ru: 'Замена масла в 6-АКПП и редукторах + смазка шлицов раздатки' }, cost: '€240–390' },
@@ -3106,7 +3106,7 @@ registerAutoDuelVehicle({
           topSpeed: '173 km/h',
           peakTorque: '260 Nm @ 1,250 rpm',
           passingPunch: { en: 'Brisk Low-End · Fades >120', de: 'Untenrum gut · Zäh >120', ru: 'Бодрый низ · Сдувается >120' },
-          realWorldFuel: '5.8 L/100km',
+          realWorldFuel: '5.4–6.2 L/100km',
           tankRange: '55 L (~950 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierLowMod',
@@ -3458,7 +3458,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 8.3,
+            score: 8.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace diesel fuel filter & change 6-MT gearbox oil', de: 'Dieselfilter ersetzen & 6-Gang-Getriebeöl wechseln', ru: 'Замена топливного фильтра и масла в 6-МКПП' }, cost: '€160–240' },
@@ -3497,7 +3497,7 @@ registerAutoDuelVehicle({
               sprint0100: '11.3 s',
               topSpeed: '181 km/h',
               peakTorque: '373 Nm @ 2,000',
-              realWorldFuel: '7.2 L/100km',
+              realWorldFuel: '6.8–7.6 L/100km',
               towingBraked: '1,600 kg'
             },
             subStatDeltas: {
@@ -3526,11 +3526,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.8,
+                score: 6.4,
                 badges: {
-                  en: ['7.2 L/100km (6-AT)', '179 g/km CO2'],
-                  de: ['7,2 L/100km (6-AT)', '179 g/km CO2'],
-                  ru: ['7,2 л/100 км (6-АКПП)', '179 г/км CO2']
+                  en: ['6.8–7.6 L/100km (6-AT)', '179 g/km CO2'],
+                  de: ['6,8–7,6 L/100km (6-AT)', '179 g/km CO2'],
+                  ru: ['6,8–7,6 л/100 км (6-АКПП)', '179 г/км CO2']
                 }
               }
             }
@@ -3629,7 +3629,7 @@ registerAutoDuelVehicle({
           topSpeed: '182 km/h',
           peakTorque: '320 Nm @ 1,800',
           passingPunch: { en: 'Effortless Highway & Hill Pull', de: 'Souveräner Durchzug am Berg', ru: 'Уверенная тяга на трассе' },
-          realWorldFuel: '6.6 L/100km',
+          realWorldFuel: '6.2–7.0 L/100km',
           tankRange: '55 L (~830 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierMod',
@@ -3967,9 +3967,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 7.0,
             badges: {
-              en: ['6.6 L/100km', '149–162 g/km CO2'],
-              de: ['6,6 L/100km', '149–162 g/km CO2'],
-              ru: ['6,6 л/100 км', '149–162 г/км CO2']
+              en: ['6.2–7.0 L/100km', '149–162 g/km CO2'],
+              de: ['6,2–7,0 L/100km', '149–162 g/km CO2'],
+              ru: ['6,2–7,0 л/100 км', '149–162 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -3981,7 +3981,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.1,
+            score: 7.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change 6-AT fluid + AWD transfer/diff oil & re-grease AWD splines', de: '6-AT-Öl + Allradöle wechseln & Allrad-Verzahnung fetten', ru: 'Замена масла в 6-АКПП и редукторах + смазка шлицов раздатки' }, cost: '€240–390' },
@@ -4020,7 +4020,7 @@ registerAutoDuelVehicle({
               sprint0100: '9.8 s',
               topSpeed: '195 km/h',
               peakTorque: '392 Nm @ 1,800',
-              realWorldFuel: '7.5 L/100km',
+              realWorldFuel: '7.1–7.9 L/100km',
               towingBraked: '1,600 kg'
             },
             subStatDeltas: {
@@ -4041,11 +4041,11 @@ registerAutoDuelVehicle({
                 }
               },
               efficiencyFuel: {
-                score: 6.2,
+                score: 6.1,
                 badges: {
-                  en: ['7.5 L/100km (6-AT)', '189 g/km CO2'],
-                  de: ['7,5 L/100km (6-AT)', '189 g/km CO2'],
-                  ru: ['7,5 л/100 км (6-АКПП)', '189 г/км CO2']
+                  en: ['7.1–7.9 L/100km (6-AT)', '189 g/km CO2'],
+                  de: ['7,1–7,9 L/100km (6-AT)', '189 g/km CO2'],
+                  ru: ['7,1–7,9 л/100 км (6-АКПП)', '189 г/км CO2']
                 }
               }
             }
@@ -4144,8 +4144,8 @@ registerAutoDuelVehicle({
           topSpeed: '195 km/h',
           peakTorque: '383 Nm @ 1,800',
           passingPunch: { en: 'Strong Fast-Lane Muscle', de: 'Kräftiger Autobahn-Durchzug', ru: 'Мощный обгонный запас' },
-          realWorldFuel: '6.8 L/100km',
-          tankRange: '55 L (~775 km)',
+          realWorldFuel: '6.4–7.2 L/100km',
+          tankRange: '55 L (~810 km)',
           euroNorm: 'Euro 5 (Diesel)',
           taxInsurance: '@tierModHigh',
           serviceWear: '@tierModHigh'
@@ -4481,9 +4481,9 @@ registerAutoDuelVehicle({
           efficiencyFuel: {
             score: 6.8,
             badges: {
-              en: ['6.8 L/100km', '161–171 g/km CO2'],
-              de: ['6,8 L/100km', '161–171 g/km CO2'],
-              ru: ['6,8 л/100 км', '161–171 г/км CO2']
+              en: ['6.4–7.2 L/100km', '161–171 g/km CO2'],
+              de: ['6,4–7,2 L/100km', '161–171 g/km CO2'],
+              ru: ['6,4–7,2 л/100 км', '161–171 г/км CO2']
             }
           },
           taxInsuranceNorm: {
@@ -4495,7 +4495,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 5.7,
+            score: 7.1,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change 6-AT fluid + AWD transfer/diff oil & re-grease AWD splines', de: '6-AT-Öl + Allradöle wechseln & Allrad-Verzahnung fetten', ru: 'Замена масла в 6-АКПП и редукторах + смазка шлицов раздатки' }, cost: '€260–410' },
@@ -4542,13 +4542,18 @@ registerAutoDuelVehicle({
   inDepth: {
     defaultEngineId: '1.6-gdi',
     defaultGroupKey: 'petrol-16',
+    verdict: {
+      en: 'The third-generation Kia Sportage (SL) won buyers over with **crisp styling**, generous standard equipment, and straightforward physical ergonomics at an approachable used price. Cabin space is comfortable for four adults with an **upright seating position** and a practical boot for family errands. In everyday use, the **1.6 GDI and 1.7 CRDi** keep insurance and servicing sensibly low, while the 2.0 CRDi adds stronger motorway torque.\n\nOn the downside, the **ride feels firm** over sharp bumps and petrol variants get thirsty in stop-and-go city traffic. All-wheel-drive models have known drivetrain problems, and the **2.0 GDI should be avoided** due to engine-wear risks. Choose a well-kept **1.6 GDI or 1.7 CRDi FWD** if you want a sharp-looking family crossover without premium servicing bills.',
+      de: 'Der Kia Sportage der dritten Generation (SL) überzeugt mit **markantem Design**, guter Serienausstattung und logischer Bedienung zu fairen Gebrauchtpreisen. Die **hohe Sitzposition**, ordentlicher Platz im Fond und der gut nutzbare Kofferraum machen ihn im Familienalltag angenehm praktisch. Im Unterhalt sind der **1.6 GDI und 1.7 CRDi** die vernünftigste Wahl, während der 2.0 CRDi spürbar mehr Kraft auf der Autobahn bietet.\n\nAuf der Kehrseite federt das **Fahrwerk recht straff** über kurze Stöße, und die Benziner verbrauchen im Stadtverkehr spürbar mehr. Allrad-Modelle neigen zu bekannten Antriebsproblemen, und der **2.0 GDI sollte gemieden werden**. Ein gepflegter **1.6 GDI oder 1.7 CRDi mit Frontantrieb** bietet viel Crossover fürs Geld.',
+      ru: 'Kia Sportage третьего поколения (SL) привлекает **выразительным дизайном**, богатым оснащением и понятной эргономикой по разумной цене на вторичке. **Высокая посадка**, достойный запас места сзади и практичный багажник делают его удобным семейным кроссовером. Для спокойной повседневной езды оптимальны **1.6 GDI и 1.7 CRDi** с умеренными расходами, а 2.0 CRDi даёт ощутимый запас тяги на трассе.\n\nС другой стороны, **подвеска довольно жёсткая** на стыках асфальта, а бензиновые версии заметно расходуют топливо в городских пробках. У полноприводных версий встречаются проблемы с трансмиссией, а **2.0 GDI лучше избегать** из-за риска износа двигателя. Ухоженный **переднеприводный 1.6 GDI или 1.7 CRDi** станет практичным и недорогим кроссовером.'
+    },
     engineCosts: {
       '1.6-gdi':      { group: 'petrol-16',      avgFuelL100: 7.6, fuelPrice: 1.75, tax: 138, ins: 610, service: 280 },
       '2.0-cvvt':     { group: 'petrol-20-cvvt', avgFuelL100: 8.5, fuelPrice: 1.75, tax: 184, ins: 650, service: 310 },
       '2.0-gdi':      { group: 'petrol-20-gdi',  avgFuelL100: 8.1, fuelPrice: 1.75, tax: 182, ins: 670, service: 310 },
       '1.7-crdi':     { group: 'diesel-17',      avgFuelL100: 5.8, fuelPrice: 1.65, tax: 218, ins: 660, service: 340 },
       '2.0-crdi-136': { group: 'diesel-20',      avgFuelL100: 6.6, fuelPrice: 1.65, tax: 288, ins: 710, service: 390 },
-      '2.0-crdi-184': { group: 'diesel-20-h',    avgFuelL100: 7.1, fuelPrice: 1.65, tax: 312, ins: 760, service: 420 }
+      '2.0-crdi-184': { group: 'diesel-20-h',    avgFuelL100: 6.8, fuelPrice: 1.65, tax: 312, ins: 760, service: 420 }
     },
     groups: {
       'petrol-16': {
@@ -4571,22 +4576,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Listen on cold start for intake carbon misfire or timing-chain tensioner tick, and verify 10–12k km oil service receipts.',
+            'Test A/C condenser cooling at idle, steering-column coupler feel, and central door-lock actuators.',
             'Inspect rear coil springs for sagging/fractures and bounce-test rear dampers (common Sportage SL wear items).',
             'Test handbrake hold on a slope — rear drum-in-hat parking shoes and cables often seize if neglected.',
-            'Confirm smooth 6-speed manual shifts and check front lower wishbone bushes for knocking.'
+            'Inspect front brake discs, CV boots, and rear wheel-arch stone-chip protection.'
           ],
           de: [
-            'Kaltstart auf ruhigen Leerlauf ohne Aussetzer oder Kettenspanner-Tickern prüfen und 10–12-Tkm-Ölwechsel belegen lassen.',
+            'Klimaanlage im Stand, Lenksäulen-Kupplung ohne Spiel sowie Zentralverriegelung aller Türen testen.',
             'Hintere Schraubenfedern auf Bruch oder Durchhängen sowie Stoßdämpfer auf Ölverlust kontrollieren.',
             'Handbremse am Hang testen — Bremsbacken in der hinteren Scheibentrommel und Seile gammeln gern fest.',
-            'Alle 6 Schaltgänge sauber testen und vordere Querlenkerbuchsen auf Poltern prüfen.'
+            'Vordere Bremsscheiben, Achsmanschetten sowie hintere Radlauf-Steinschlagschutzkanten prüfen.'
           ],
           ru: [
-            'Послушать холодный пуск на отсутствие стука натяжителя цепи и пропусков зажигания, проверить интервал ТО (10–12 тыс. км).',
+            'Проверить охлаждение кондиционера на месте, люфт муфты рулевой колонки и актуаторы замков дверей.',
             'Осмотреть задние пружины (нередко проседают/лопаются) и амортизаторы на подтёки.',
             'Проверить стояночный тормоз на уклоне — механизм в задних барабанах и тросы склонны к закисанию.',
-            'Проверить чёткость всех 6 передач МКПП и отсутствие стука в передних рычагах.'
+            'Осмотреть передние тормозные диски, пыльники ШРУСов и кромки задних арок.'
           ]
         },
         savingsNote: {
@@ -4646,22 +4651,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Listen closely on a dead-cold start for metallic piston-slap knocking from the block and inspect with a borescope if possible.',
-            'If AWD-equipped, check transfer-case splines on wet gravel/grass and verify whether splines were ever greased.',
-            'Check 6-speed automatic fluid history (60,000–80,000 km changes) and smooth torque-converter lockup.',
-            'Inspect rear springs, dampers, and catalytic converter condition (ceramic dust accelerates cylinder scoring).'
+            'Inspect rear coil springs for sagging/fractures and bounce-test rear dampers (common Sportage SL wear items).',
+            'Test handbrake hold on a slope — rear drum-in-hat parking shoes and cables often seize if neglected.',
+            'Inspect front lower wishbone bushes, drop links, and steering coupler for clunking over bumps.',
+            'Test dual-zone A/C cooling, panoramic roof operation (if fitted), and all four electric windows.'
           ],
           de: [
-            'Beim eiskalten Start genau auf metallisches Kolbenkipper-Klopfen achten und idealerweise per Endoskopie die Zylinderwände prüfen.',
-            'Bei Allradversionen Funktion auf losem Untergrund testen und erfragen, ob die Transfer-Verzahnung gefettet wurde.',
-            'Bei der 6-Stufen-Automatik ATF-Wechsel alle 60.000–80.000 km und weiche Schaltvorgänge prüfen.',
-            'Hintere Federn, Dämpfer und den Katalysator kontrollieren (Katalysator-Abrieb fördert Zylinderschäden).'
+            'Hintere Schraubenfedern auf Bruch oder Durchhängen sowie Stoßdämpfer auf Ölverlust kontrollieren.',
+            'Handbremse am Hang testen — Bremsbacken in der hinteren Scheibentrommel und Seile gammeln gern fest.',
+            'Vordere Querlenkerlager, Koppelstangen und Lenksäulen-Kupplung über Bodenwellen auf Poltern prüfen.',
+            'Zwei-Zonen-Klimaanlage, Panoramadach (falls vorhanden) sowie alle vier Fensterheber testen.'
           ],
           ru: [
-            'Обязательно слушать полностью холодный пуск на стук юбок поршней и по возможности сделать эндоскопию цилиндров.',
-            'На версиях 4WD проверить реальную работу задней оси и узнать, смазывались ли шлицы углового редуктора.',
-            'Проверить плавность 6-ст. АКПП и историю замены масла раз в 60–80 тыс. км.',
-            'Оценить состояние катализатора (его разрушение ускоряет задиры) и задних пружин.'
+            'Осмотреть задние пружины (нередко проседают/лопаются) и амортизаторы на подтёки.',
+            'Проверить удержание ручника на уклоне — задние колодки стояночного тормоза и тросы часто закисают.',
+            'Проверить передние рычаги, стойки стабилизатора и муфту руля на неровностях без стуков.',
+            'Проверить двухзонный кондиционер, панорамную крышу (если есть) и все четыре стеклоподъёмника.'
           ]
         },
         savingsNote: {
@@ -4721,22 +4726,22 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Listen to a cold startup for any subtle piston-skirt tap (Nu G4NC is improved over G4KD, yet borescope check stays smart).',
-            'On AWD models, test wet-surface rear drive engagement and ask for transfer-spline greasing history.',
-            'Verify 6-speed automatic fluid changes (~60–80k km) and crisp kickdown shifts.',
-            'Check rear suspension springs, handbrake hold, and intake-valve carbon smoothness.'
+            'Inspect front lower wishbone bushes, steering coupler play, and strut top mounts over speed bumps.',
+            'Test handbrake hold on a slope — rear drum-in-hat parking shoes and cables often seize if neglected.',
+            'Test dual-zone A/C cooling, panoramic roof operation (if fitted), and all four electric windows.',
+            'Check rear suspension springs, rear dampers for oil mist, and intake-valve carbon smoothness.'
           ],
           de: [
-            'Kaltstart genau anhören (der Nu G4NC ist ruhiger als der G4KD, eine Endoskopie schafft trotzdem volle Sicherheit).',
-            'Bei Allradmodellen Heckantrieb auf nassem Grund prüfen und nach dem Fetten der Allrad-Verzahnung fragen.',
-            'Weiche Schaltvorgänge der 6-Gang-Automatik und regelmäßige ATF-Wechsel (60–80 Tkm) prüfen.',
-            'Hintere Federn, Handbremse und saubere Gasannahme testen.'
+            'Vordere Querlenkerlager, Lenksäulen-Kupplung und Domlager über Bodenwellen auf Poltern prüfen.',
+            'Handbremse am Hang testen — Bremsbacken in der hinteren Scheibentrommel und Seile gammeln gern fest.',
+            'Zwei-Zonen-Klimaanlage, Panoramadach (falls verbaut) sowie alle vier Fensterheber testen.',
+            'Hintere Federn, Stoßdämpfer auf Ölnebel und saubere Gasannahme testen.'
           ],
           ru: [
-            'Послушать холодный пуск (мотор Nu G4NC доработан по сравнению с G4KD, но эндоскопия не будет лишней).',
-            'На версиях AWD проверить подключение задней оси и профилактическую смазку шлицов раздатки.',
-            'Проверить плавность 6-ст. автомата и замену ATF каждые 60–80 тыс. км.',
-            'Осмотреть задние пружины, ручник и ровность тяги на малых оборотах.'
+            'Проверить передние рычаги, люфт муфты руля и опоры стоек на лежачих полицейских без стуков.',
+            'Проверить удержание стояночного тормоза на уклоне и свободный ход тросов.',
+            'Проверить двухзонный климат, панорамную крышу (если есть) и все четыре стеклоподъёмника.',
+            'Осмотреть задние пружины, амортизаторы и ровность тяги на малых оборотах.'
           ]
         },
         savingsNote: {
@@ -4796,20 +4801,20 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Hold the clutch pedal down for 30 seconds in 1st gear — a sinking pedal or creeping car signals a worn hydraulic slave/master seal.',
-            'Test smooth highway acceleration above 2,500 rpm (wax/sludge on the in-tank fuel mesh starves power under load).',
+            'Inspect rear coil springs for sagging/fractures and front strut top mounts over speed bumps.',
+            'Test handbrake hold on a slope — rear drum-in-hat parking shoes and cables often seize if neglected.',
             'Inspect rear coil springs, handbrake cable hold, and DPF soot/regen history.',
             'Listen for dual-mass flywheel chatter at idle past 150,000 km.'
           ],
           de: [
-            'Im 1. Gang Kupplung 30 Sekunden getreten halten — sinkt das Pedal ab, ist der Nehmerzylinder undicht.',
-            'Auf der Autobahn über 2.500/min voll beschleunigen — verstopftes Tanksieb führt sonst zu Ruckeln unter Last.',
+            'Hintere Schraubenfedern auf Bruch oder Durchhängen sowie vordere Domlager über Bodenwellen prüfen.',
+            'Handbremse am Hang testen — Bremsbacken in der hinteren Scheibentrommel und Seile gammeln gern fest.',
             'Hintere Federn, Handbremse und DPF-Zustand bei viel Kurzstrecke prüfen.',
             'Ab 150.000 km im Leerlauf auf Klappern des Zweimassenschwungrads achten.'
           ],
           ru: [
-            'Удерживать сцепление выжатым 30 секунд на 1-й передаче — провал педали говорит об износе гидравлики сцепления.',
-            'Разогнаться на трассе выше 2 500 об/мин: забитая сетка топливозаборника в баке вызывает провалы тяги.',
+            'Осмотреть задние пружины на просадку/трещины и передние опоры стоек на неровностях.',
+            'Проверить удержание стояночного тормоза на уклоне — задние колодки и тросы часто закисают.',
             'Проверить задние пружины, ручник и историю регенераций сажевого фильтра DPF.',
             'На пробегах за 150 тыс. км послушать двухмассовый маховик на холостых.'
           ]
@@ -4871,21 +4876,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Test AWD lock/acceleration on wet grass or gravel (or lift the car) — rusted transfer-case splines silently leave many cars FWD-only.',
-            'Inspect the lower front crank belt pulley at idle for wobble or orange rust dust from a splitting rubber damper.',
-            'Check 6-speed automatic fluid changes (every 60k–80k km) or manual dual-mass flywheel smoothness.',
+            'Inspect rear coil springs for sagging/fractures and front lower wishbone bushes over speed bumps.',
+            'Test handbrake hold on a slope and verify rear drum-in-hat parking brake cables release cleanly.',
+            'Check front brake discs, wheel bearings, and panoramic roof drains (if fitted).',
             'Verify clean DPF/EGR operation and motorway usage history.'
           ],
           de: [
-            'Allrad-Traktion auf nassem Gras oder Schotter testen — rundgerostete Transfer-Verzahnungen legen den Heckantrieb unbemerkt lahm.',
-            'Untere Kurbelwellen-Riemenscheibe im Leerlauf auf Taumeln oder rostbraunen Staub am Gummidämpfer prüfen.',
-            'Bei der 6-AT ATF-Wechsel alle 60–80 Tkm prüfen bzw. beim Schalter auf ZMS-Geräusche achten.',
+            'Hintere Schraubenfedern auf Bruch/Durchhängen und vordere Querlenkerlager über Bodenwellen prüfen.',
+            'Handbremse am Hang testen und prüfen, ob die hinteren Bremsseile sauber lösen.',
+            'Vordere Bremsscheiben, Radlager sowie Panoramadach-Abläufe (falls verbaut) kontrollieren.',
             'DPF-/AGR-Zustand und Langstrecken-Nutzung anhand von Belegen verifizieren.'
           ],
           ru: [
-            'Проверить работу 4WD на мокрой траве или гравии — из-за ржавых шлицов многие машины незаметно стали переднеприводными.',
-            'Осмотреть нижний шкив коленвала на холостых: биение или рыжая пыль говорят о расслоении резинового демпфера.',
-            'На 6-АКПП проверить историю замены ATF (раз в 60–80 тыс. км), на МКПП — состояние двухмассового маховика.',
+            'Осмотреть задние пружины на просадку/трещины и передние рычаги на неровностях без стуков.',
+            'Проверить удержание ручника на уклоне и свободный ход тросов заднего стояночного тормоза.',
+            'Проверить передние тормозные диски, ступичные подшипники и дренажи панорамной крыши.',
             'Убедиться в исправности DPF и EGR, а также в наличии трассовых пробегов.'
           ]
         },
@@ -4946,21 +4951,21 @@ registerAutoDuelVehicle({
         },
         extendedChecks: {
           en: [
-            'Floor the throttle on wet gravel/grass to confirm crisp AWD push with zero rear-coupling shudder or warning lights.',
-            'Inspect intercooler rubber boost hoses for oil mist/splits and check the front crank pulley for wobble.',
-            'Look for strict 10,000–12,000 km oil history and 6-speed automatic fluid changes (every 60k km).',
+            'Inspect rear coil springs for sagging/fractures and front lower wishbone bushes over speed bumps.',
+            'Inspect intercooler rubber boost hoses for oil mist/splits and check front brake discs for warping.',
+            'Verify clean DPF regeneration history and test handbrake hold on a slope.',
             'Test xenon/LED lights, panoramic roof drainage/operation, and heated seat elements on loaded Spirit models.'
           ],
           de: [
-            'Auf nassem Untergrund kräftig anfahren — der Allradantrieb muss ohne Schlagen oder Warnleuchten sauber zupacken.',
-            'Ladeluftschläuche auf Ölnebel oder Risse prüfen und vordere Riemenscheibe auf Rundlauf checken.',
-            'Strenge 10–12-Tkm-Ölwechsel sowie ATF-Service der 6-Stufen-Automatik alle 60 Tkm belegen lassen.',
+            'Hintere Schraubenfedern auf Bruch/Durchhängen und vordere Querlenkerlager über Bodenwellen prüfen.',
+            'Ladeluftschläuche auf Ölnebel oder Risse sowie vordere Bremsscheiben auf Schlag kontrollieren.',
+            'DPF-Regenerationshistorie prüfen und Handbremse am Hang auf saubere Haltekraft testen.',
             'Bei voll ausgestatteten Spirit-Modellen Xenon/LED, Panoramadach-Abläufe und Sitzheizung testen.'
           ],
           ru: [
-            'Резко тронуться на мокром гравии или траве — 4WD должен срабатывать уверенно, без вибраций задней муфты и ошибок.',
-            'Осмотреть резиновые патрубки интеркулера на масляный налёт и трещины, а также шкив коленвала на биение.',
-            'Убедиться в замене масла в ДВС каждые 10–12 тыс. км и в 6-ст. АКПП каждые 60 тыс. км.',
+            'Осмотреть задние пружины на просадку и передние рычаги на лежачих полицейских без стуков.',
+            'Осмотреть резиновые патрубки интеркулера на масляный налёт и передние тормозные диски на биение.',
+            'Проверить историю регенераций DPF и удержание стояночного тормоза на уклоне.',
             'На богатых версиях Spirit проверить ксенон, дренаж/механизм панорамной крыши и подогревы всех кресел.'
           ]
         },
