@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /impressum.html
+Disallow: /datenschutz.html
+
+Sitemap: https://autoduel.de/sitemap.xml

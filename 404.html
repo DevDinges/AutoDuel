@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>404 — Seite nicht gefunden | AUTODUEL</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/tokens-base.css?v=20261202v2" />
+  <link rel="stylesheet" href="css/legal-pages.css?v=20261202v1" />
+</head>
+<body>
+  <header class="legal-topbar">
+    <div class="legal-topbar-inner">
+      <a href="index.html" class="legal-back-link">
+        <span aria-hidden="true">←</span>
+        <span class="legal-back-label">Zurück zum Showroom</span>
+      </a>
+      <a href="index.html" class="legal-brand-link" aria-label="AutoDuel Startseite">
+        <span class="legal-brand-name">AUTO<span class="legal-brand-accent">DUEL</span></span>
+        <span class="legal-brand-sub">AUTOMOTIVE SHOWROOM</span>
+      </a>
+      <button type="button" class="legal-theme-btn" id="legal-theme-toggle" title="Dark / Light Theme wechseln" aria-label="Dark / Light Theme wechseln">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <article class="legal-card">
+      <div class="legal-lang-note" lang="en">
+        <strong>404 — Page Not Found:</strong> The requested page could not be found on autoduel.de.
+      </div>
+
+      <h1 class="legal-title">404 — Seite nicht gefunden</h1>
+      <p class="legal-subtitle">Die angeforderte URL existiert auf autoduel.de leider nicht oder wurde verschoben.</p>
+
+      <section class="legal-section">
+        <p>
+          Über den Button unten gelangst du direkt zurück in den Fahrzeug-Showroom und zum Direktduell.
+        </p>
+        <p style="margin-top: 18px;">
+          <a href="index.html" class="legal-back-link">Zurück zum Showroom ➔</a>
+        </p>
+      </section>
+    </article>
+
+    <nav class="legal-footer-nav" aria-label="Rechtliche Navigation">
+      <span>© 2026 AUTODUEL</span>
+      <div class="legal-footer-nav-links">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutzerklärung</a>
+        <a href="index.html">Startseite</a>
+      </div>
+    </nav>
+  </main>
+
+  <script>
+    (function () {
+      var themeBtn = document.getElementById('legal-theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+          document.documentElement.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

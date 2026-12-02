@@ -152,6 +152,11 @@ function applyStaticTranslations() {
   if (nextDosBtn) nextDosBtn.setAttribute('aria-label', ui.ariaNextDossier);
   if (engPickClose) engPickClose.setAttribute('aria-label', ui.closeBtn);
 
+  const footerImpressum = document.getElementById('footer-impressum-link');
+  const footerPrivacy = document.getElementById('footer-privacy-link');
+  if (footerImpressum) footerImpressum.textContent = ui.footerImpressum;
+  if (footerPrivacy) footerPrivacy.textContent = ui.footerPrivacy;
+
   const indexBtnLabel = document.getElementById('index-classes-btn-label');
   const indexPopoverTitle = document.getElementById('index-classes-popover-title');
   if (indexBtnLabel) indexBtnLabel.textContent = ui.indexClassesBtn;

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="badge-clip">
+      <rect x="2" y="2" width="60" height="60" rx="13" />
+    </clipPath>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#141923" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+  <g clip-path="url(#badge-clip)">
+    <rect x="2" y="2" width="30" height="5" fill="#00b4ff" />
+    <rect x="32" y="2" width="30" height="5" fill="#ff8c00" />
+  </g>
+  <g transform="skewX(-10)" font-family="'Barlow Condensed', 'Arial Narrow', Arial, sans-serif" font-weight="800" font-size="33" text-anchor="middle">
+    <text x="27" y="45" fill="#ffffff">A</text>
+    <text x="48" y="45" fill="#ccf600">D</text>
+  </g>
+</svg>
