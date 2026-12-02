@@ -138,7 +138,7 @@ try {
       if ($fuelStr -match 'kg\s*CNG') {
         $kg = Parse-Num $fuelStr '(\d+(?:[.,]\d+)?)\s*kg'
         if ($null -ne $kg) { $res['efficiencyFuel'] = Clamp-Score (13.2 - $kg * 0.95) 7.0 9.6 }
-      } elseif ($fuelStr -match 'kWh') {
+      } elseif ($fuelStr -match 'kWh|\(Chg\)' -or ($fuelType -eq 'hybrid' -and [string]$specs['tankRange'] -match 'kWh')) {
         $lit = & $parseFuelLiters $fuelStr
         if ($null -ne $lit) { $res['efficiencyFuel'] = Clamp-Score (12.2 - $lit * 0.65) 7.5 9.6 }
       } else {
@@ -235,7 +235,7 @@ try {
     for ($i = 0; $i -lt $lines.Length; $i++) {
       $ln = $lines[$i]
       if (-not $inEngines) {
-        if ($ln -match '^\s{4}engines:\s*\[') { $inEngines = $true; $braceDepth = 0 }
+        if ($ln -match '^\s{4}(?:\},\s*)?engines:\s*\[') { $inEngines = $true; $braceDepth = 0 }
         continue
       }
       if ($ln -match '^\s{4}\],?\s*$') { break }
@@ -314,6 +314,10 @@ try {
           $engRecord = $null
         }
       }
+    }
+
+    if ($records.Count -eq 0) {
+      $drifts.Add("${carId}: 0 engines parsed by calibrate-scores.ps1 (check 'engines: [' formatting)")
     }
 
     $fileChanged = $false

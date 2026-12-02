@@ -1236,7 +1236,7 @@ registerAutoDuelVehicle({
                 { when: '90–140k km · 6–10 yrs', action: { en: 'Intake Valve Carbon Cleaning & High-Pressure Fuel Pump (HPFP)', de: 'Einlassventile entkoken & Hochdruckpumpe (HDP) prüfen', ru: 'Чистка клапанов от нагара и проверка ТНВД' }, cost: '€450–900', risk: { en: 'Boost cuts, misfires & cold-start hesitation', de: 'Zündaussetzer, Ladedruck-Abbruch & Kaltstartprobleme', ru: 'Пропуски зажигания и падение давления наддува' }, damage: '€1,200–1,800' }
               ]
             },
-            score: 6.0,
+            score: 6.4,
             badges: {
               en: ['€1,000+ 380 mm Front Discs', '19" Performance Tyres & 10k Oil'],
               de: ['Über 1.000 € für 380-mm-Bremsen', 'Teure 19-Zoll-Reifen & Wartung'],

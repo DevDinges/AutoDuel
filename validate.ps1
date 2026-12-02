@@ -1321,6 +1321,38 @@ try {
   if ($legacyHits.Count -gt 0) { Add-Fail "Deprecated soft-theme or enthusiast references found in: $($legacyHits -join ', ')" }
   else { Add-Pass "Zero deprecated soft-theme or enthusiast references" }
 
+  $sharedGbLeaks = @()
+  $fuelRealLeaks = @()
+  $msrpOutliers = @()
+  foreach ($cf in (Get-ChildItem -LiteralPath './data/cars' -Filter '*.js' -File | Sort-Object Name)) {
+    $cTxt = [IO.File]::ReadAllText($cf.FullName, [Text.Encoding]::UTF8)
+    $sgbM = [regex]::Match($cTxt, 'sharedGearboxes:\s*\{([\s\S]*?)\r?\n\s{4}\},')
+    if ($sgbM.Success -and $sgbM.Groups[1].Value -match '\b(accelerationOvertaking|efficiencyFuel)\b') {
+      $sharedGbLeaks += $cf.Name
+    }
+    if ($cTxt -match 'L/100\s*km\s+[Rr]eal\b') {
+      $fuelRealLeaks += $cf.Name
+    }
+    if (-not $cf.Name.StartsWith('_')) {
+      foreach ($mm in [regex]::Matches($cTxt, "originalMsrp:\s*\{\s*en:\s*'([^']+)'")) {
+        $digits = ($mm.Groups[1].Value -replace '[^\d]', '')
+        if ($digits.Length -eq 0) { $msrpOutliers += "$($cf.Name) ('$($mm.Groups[1].Value)')" }
+        else {
+          $val = [double]$digits
+          if ($val -lt 5000 -or $val -gt 300000) { $msrpOutliers += "$($cf.Name) ('$($mm.Groups[1].Value)' -> $val)" }
+        }
+      }
+    }
+  }
+  if ($sharedGbLeaks.Count -gt 0) { Add-Fail "sharedGearboxes must not contain accelerationOvertaking/efficiencyFuel (move to per-engine gearboxes[]): $($sharedGbLeaks -join ', ')" }
+  else { Add-Pass "Zero engine-specific deltas in sharedGearboxes" }
+
+  if ($fuelRealLeaks.Count -gt 0) { Add-Fail "Remove trailing 'Real'/'real' from L/100km badges in: $($fuelRealLeaks -join ', ')" }
+  else { Add-Pass "Zero 'L/100km Real' badge wording leaks" }
+
+  if ($msrpOutliers.Count -gt 0) { Add-Fail "originalMsrp.en must parse to a single Euro figure (5,000-300,000): $($msrpOutliers -join '; ')" }
+  else { Add-Pass "All originalMsrp values parse cleanly within €5k-€300k" }
+
   # 8. Summary
   $webpFiles = @(Get-ChildItem -LiteralPath './assets' -Filter '*.webp' -File)
   $thumbFiles = @(Get-ChildItem -LiteralPath './assets/thumbs' -Filter '*.webp' -File)

@@ -4724,7 +4724,7 @@ registerAutoDuelVehicle({
           ],
           de: [
             'KOPFDICHTUNGS-PROBLEM BEKANNT (FRÜHE AUTOS)',
-            'HÖHERE 2.2L-STEUER & 6,6 L/100KM REAL',
+            'HÖHERE 2.2L-STEUER & 6,6 L/100KM',
             'DPF & AGR MÖGEN KEINE STADTFAHRTEN'
           ],
           ru: [
@@ -5781,7 +5781,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: 'Moderate ~5.7–5.9 L/100 km real diesel consumption suits 18,000+ km/yr highway drivers, though Euro 5 tax and DPF/DMF upkeep narrow the gap vs. 1.8 Valvematic.',
+          en: 'Moderate ~5.7–5.9 L/100 km diesel consumption suits 18,000+ km/yr highway drivers, though Euro 5 tax and DPF/DMF upkeep narrow the gap vs. 1.8 Valvematic.',
           de: 'Rund 5,7–5,9 L/100 km lohnen ab ca. 18.000 km/Jahr Autobahn, doch Euro-5-Steuer und DPF/ZMS relativieren den Vorteil zum 1.8 Valvematic.',
           ru: 'Расход 5,7–5,9 л/100 км окупается на трассе от 18 тыс. км/год, однако налог Euro 5 и обслуживание DPF/маховика сближают итог с 1.8 Valvematic.'
         },
@@ -5856,7 +5856,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: 'Euro 6 compliance and ~5.0–5.5 L/100 km real fuel use deliver the lowest fuel & city-tax bills in the T27 diesel lineup, provided timing chain maintenance is respected.',
+          en: 'Euro 6 compliance and ~5.0–5.5 L/100 km fuel use deliver the lowest fuel & city-tax bills in the T27 diesel lineup, provided timing chain maintenance is respected.',
           de: 'Euro 6 und ca. 5,0–5,5 L/100 km sorgen für die niedrigsten Sprit- und Steuerkosten der T27-Diesel — sofern die Steuerkette sauber gepflegt wird.',
           ru: 'Нормы Euro 6 и расход 5,0–5,5 л/100 км дают минимальные затраты на топливо среди всех дизелей T27 при условии своевременного контроля цепи ГРМ.'
         },

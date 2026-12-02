@@ -180,9 +180,7 @@ registerAutoDuelVehicle({
         subLabel: { en: 'OEM-AT6 · Hydraulic Torque Converter', de: 'OEM-AT6 · Wandlerautomatik', ru: 'OEM-AT6 · Классический гидроавтомат' },
         specOverrides: { gearbox: '@auto6', clutchDmf: '@torqueConv' },
         subStatDeltas: {
-          transmissionDriveline: { score: 8.0, badges: { en: ['Smooth Torque Auto'], de: ['Sanfte Wandlerautomatik'], ru: ['Плавный гидроавтомат'] } },
-          accelerationOvertaking: { score: 5.5, badges: { en: ['11.2s 0–100 km/h'], de: ['11,2s 0–100 km/h'], ru: ['11,2с до 100 км/ч'] } },
-          efficiencyFuel: { score: 7.0, badges: { en: ['7.1 L/100 km Real'], de: ['7,1 L/100 km real'], ru: ['7,1 л/100 км'] } }
+          transmissionDriveline: { score: 8.0, badges: { en: ['Smooth Torque Auto'], de: ['Sanfte Wandlerautomatik'], ru: ['Плавный гидроавтомат'] } }
         },
         dossier: {
           en: {
@@ -231,6 +229,10 @@ registerAutoDuelVehicle({
               sprint0100: '11.2 s',
               topSpeed: '190 km/h',
               realWorldFuel: '6.7–7.5 L/100km'
+            },
+            subStatDeltas: {
+              accelerationOvertaking: { score: 5.5, badges: { en: ['11.2s 0–100 km/h'], de: ['11,2s 0–100 km/h'], ru: ['11,2с до 100 км/ч'] } },
+              efficiencyFuel: { score: 6.5, badges: { en: ['6.7–7.5 L/100km'], de: ['6,7–7,5 L/100km'], ru: ['6,7–7,5 л/100 км'] } }
             }
           }
         ],
@@ -368,7 +370,7 @@ registerAutoDuelVehicle({
           midRangeTorquePassing: { score: 5.5, badges: { en: ['Downshifts Needed'], de: ['Braucht Drehzahl'], ru: ['Любит обороты'] } },
           handlingAgility: { score: 6.7, badges: { en: ['Neutral Balance'], de: ['Neutral & Sicher'], ru: ['Надёжное шасси'] } },
           brakingPerformance: { score: 6.8, badges: { en: ['4× Discs · ~36m'], de: ['4× Scheiben · ~36m'], ru: ['4× диски · ~36м'] } },
-          efficiencyFuel: { score: 7.4, badges: { en: ['6.2–7.0 L/100 km Real'], de: ['6.2–7.0 L/100 km real'], ru: ['6,2–7,0 л/100 км'] } },
+          efficiencyFuel: { score: 7.4, badges: { en: ['6.2–7.0 L/100 km'], de: ['6.2–7.0 L/100 km'], ru: ['6,2–7,0 л/100 км'] } },
           taxInsuranceNorm: { score: 7.5, badges: { en: ['Euro 6 · Moderate Class'], de: ['Euro 6 · Günstige Klasse'], ru: ['Euro 6 · Умеренный налог'] } },
           maintenanceRepairCosts: {
             score: 8.2,

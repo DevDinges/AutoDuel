@@ -447,7 +447,7 @@ html[data-theme="light"] {
 }
 
 html {
-  /* Continuous 2D viewport scaling across PC monitors & laptops (720pâ€“4K, 100%â€“150% OS DPI) */
+  /* Continuous 2D viewport scaling across PC monitors & laptops (720p-4K, 100%-150% OS DPI) */
   font-size: clamp(13.6px, min(calc(8.6px + 0.54vw), calc(5.6px + 1.32vh)), 19px);
 }
 
@@ -1070,7 +1070,7 @@ body:not(.is-home-view) #hud-brand-home-btn:focus-visible {
   border: 1px solid transparent;
   background:
     linear-gradient(var(--topbar-inset), var(--topbar-inset)) padding-box,
-    linear-gradient(120deg, #00d2ff 0%, #3a7bd5 22%, #ff4b2b 52%, #ff9900 78%, #ffe600 100%) border-box;
+    linear-gradient(120deg, #f5cc54 0%, #38bdf8 62%, #2563eb 100%) border-box;
 }
 
 #class-menu-toggle-btn:hover,
@@ -1078,11 +1078,26 @@ body:not(.is-home-view) #hud-brand-home-btn:focus-visible {
 #class-menu-toggle-btn[aria-expanded="true"] {
   background:
     linear-gradient(var(--topbar-hover), var(--topbar-hover)) padding-box,
-    linear-gradient(120deg, #00d2ff 0%, #3a7bd5 22%, #ff4b2b 52%, #ff9900 78%, #ffe600 100%) border-box;
+    linear-gradient(120deg, #f5cc54 0%, #38bdf8 62%, #2563eb 100%) border-box;
+}
+
+html[data-theme="light"] #class-menu-toggle-btn {
+  background:
+    linear-gradient(var(--topbar-inset), var(--topbar-inset)) padding-box,
+    linear-gradient(120deg, #b87a14 0%, #0284c7 65%, #1d4ed8 100%) border-box;
+}
+
+html[data-theme="light"] #class-menu-toggle-btn:hover,
+html[data-theme="light"] #class-menu-toggle-btn.active,
+html[data-theme="light"] #class-menu-toggle-btn[aria-expanded="true"] {
+  background:
+    linear-gradient(var(--topbar-hover), var(--topbar-hover)) padding-box,
+    linear-gradient(120deg, #b87a14 0%, #0284c7 65%, #1d4ed8 100%) border-box;
 }
 
 #class-menu-toggle-btn .hud-icon {
-  color: #ff8a3d;
+  color: #f5cc54;
+  stroke: url(#hud-index-lr-grad);
 }
 
 .lang-switcher {
@@ -1292,41 +1307,41 @@ html[data-theme="light"] .theme-icon-sun {
   font-weight: 700;
 }
 
-/* Tier Colors (Forza Horizon PI Palette: F=Light Blue -> S+=Forza Green) */
+/* Tier Colors (Official LoL 10-Rank Crest Palette: F=Iron -> LR=Challenger) */
 .class-f {
-  background: #63c4e5;
+  background: #5c5552;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
 .class-e {
-  background: #68d391;
+  background: #9e5736;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
 .class-d {
-  background: #f5be2e;
+  background: #7e8fa3;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.42);
 }
 
 .class-c {
-  background: #f06b1a;
+  background: #c89422;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.38);
 }
 
 .class-b {
-  background: #ea334a;
+  background: #1b8a9c;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
 }
 
 .class-a {
-  background: #a560c9;
+  background: #0e9a56;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
 }
 
 /* Precious Shimmer (ping-pong 0% <-> 100% for seamless multi-stop flow) */
@@ -1341,42 +1356,25 @@ html[data-theme="light"] .theme-icon-sun {
   55%, 100% { transform: translateX(260%) skewX(-24deg); }
 }
 
-@keyframes auraPulseS {
-  0%, 100% {
-    box-shadow: inset 0 0 0 1px rgba(190, 215, 255, 0.55), 0 0 10px rgba(59, 91, 181, 0.55);
-  }
-  50% {
-    box-shadow: inset 0 0 0 1px rgba(220, 235, 255, 0.85), 0 0 18px rgba(85, 130, 255, 0.85);
-  }
-}
-
-@keyframes auraPulseSPlus {
-  0%, 100% {
-    box-shadow: inset 0 0 0 1px rgba(210, 255, 195, 0.6), 0 0 12px rgba(61, 184, 33, 0.6);
-  }
-  50% {
-    box-shadow: inset 0 0 0 1px rgba(240, 255, 225, 0.95), 0 0 22px rgba(102, 240, 65, 0.95);
-  }
-}
-
 @keyframes auraPulseUR {
   0%, 100% {
-    box-shadow: inset 0 0 0 1px rgba(255, 236, 179, 0.72), 0 0 12px rgba(245, 197, 66, 0.65);
+    box-shadow: inset 0 0 0 1px rgba(254, 202, 202, 0.68), 0 0 12px rgba(220, 38, 38, 0.62);
   }
   50% {
-    box-shadow: inset 0 0 0 1px rgba(255, 250, 224, 0.98), 0 0 22px rgba(255, 215, 70, 0.92);
+    box-shadow: inset 0 0 0 1px rgba(255, 232, 232, 0.95), 0 0 22px rgba(255, 90, 54, 0.85);
   }
 }
 
 @keyframes auraPulseLR {
   0%, 100% {
-    box-shadow: inset 0 0 0 1px rgba(255, 245, 210, 0.78), 0 0 14px rgba(255, 90, 140, 0.7), 0 0 24px rgba(36, 200, 255, 0.45);
+    box-shadow: inset 0 0 0 1px rgba(254, 243, 199, 0.8), 0 0 14px rgba(245, 204, 84, 0.75), 0 0 24px rgba(56, 189, 248, 0.65);
   }
   50% {
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 1), 0 0 22px rgba(245, 230, 66, 0.95), 0 0 34px rgba(181, 76, 255, 0.75);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 1), 0 0 22px rgba(245, 204, 84, 0.95), 0 0 34px rgba(37, 99, 235, 0.85);
   }
 }
 
+.class-s-plus,
 .class-ur,
 .class-lr {
   position: relative;
@@ -1384,6 +1382,7 @@ html[data-theme="light"] .theme-icon-sun {
   isolation: isolate;
 }
 
+.class-s-plus::after,
 .class-ur::after,
 .class-lr::after {
   content: '';
@@ -1402,34 +1401,47 @@ html[data-theme="light"] .theme-icon-sun {
   z-index: 1;
 }
 
-/* S-Class (8.1 - 8.5): Static Forza S2 Royal Blue */
+/* S-Class (8.1 - 8.5): Static Diamond Blue */
 .class-s {
-  background: #3b5bb5;
+  background: linear-gradient(135deg, #2a46a8 0%, #4b73e8 58%, #6ea8ff 100%);
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
 }
 
-/* S+-Class (8.6 - 9.0): Static Forza X Green */
+/* S+-Class (8.6 - 9.0): Master Purple (Tier #3, subtle shimmer + soft gloss sweep) */
+.class-s-plus::after {
+  width: 32%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.26) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: tierGlossSweep 4.4s linear infinite;
+}
+
 .class-s-plus {
-  background: #3db821;
+  background: linear-gradient(120deg, #6b1d99 0%, #9b2ee0 35%, #d96bff 55%, #8a2be2 78%, #6b1d99 100%);
+  background-size: 200% 200%;
+  animation: preciousShimmer 4.8s ease-in-out infinite;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
-/* Ultra Rare UR-Class (9.1 - 9.5): Uses former S-Class animation cadence with holographic palette */
+/* Ultra Rare UR-Class (9.1 - 9.5): Grandmaster Crimson-Ember (Tier #2, medium shimmer + gloss + aura) */
 .class-ur::after {
   animation: tierGlossSweep 3.4s linear infinite;
 }
 
 .class-ur {
-  background: linear-gradient(120deg, #b87300 0%, #f5c542 32%, #fff3b0 52%, #e6a817 75%, #c98600 100%);
+  background: linear-gradient(120deg, #7f131b 0%, #c81e2b 32%, #ff5a36 52%, #dc2626 74%, #7f131b 100%);
   background-size: 200% 200%;
   animation: preciousShimmer 3.6s ease-in-out infinite, auraPulseUR 2.8s ease-in-out infinite;
   color: #ffffff;
-  text-shadow: 0 1px 2px rgba(90, 50, 0, 0.72), 0 0 6px rgba(120, 68, 0, 0.45);
+  text-shadow: 0 1px 2px rgba(69, 10, 10, 0.72), 0 0 6px rgba(127, 29, 29, 0.45);
 }
 
-/* Legendary Rare LR-Class (9.6 - 10.0): Uses former S+-Class animation cadence with rainbow prism */
+/* Legendary Rare LR-Class (9.6 - 10.0): Challenger Gold-Cyan-Blue (Tier #1, fastest shimmer + bright gloss + dual aura) */
 .class-lr::after {
   width: 44%;
   background: linear-gradient(
@@ -1438,17 +1450,16 @@ html[data-theme="light"] .theme-icon-sun {
     rgba(255, 255, 255, 0.48) 50%,
     rgba(255, 255, 255, 0) 100%
   );
-  animation: tierGlossSweep 2.6s linear infinite;
+  animation: tierGlossSweep 2.4s linear infinite;
 }
 
 .class-lr {
-  background: linear-gradient(120deg, #ff2a6d 0%, #ff9a1f 22%, #f5e642 44%, #39e55c 66%, #24c8ff 84%, #b54cff 100%);
+  background: linear-gradient(120deg, #b87a14 0%, #f5cc54 26%, #fef08a 42%, #38bdf8 66%, #2563eb 86%, #d99b26 100%);
   background-size: 200% 200%;
-  animation: preciousShimmer 2.8s ease-in-out infinite, auraPulseLR 2.2s ease-in-out infinite;
+  animation: preciousShimmer 2.6s ease-in-out infinite, auraPulseLR 2.2s ease-in-out infinite;
   color: #ffffff;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.38);
+  text-shadow: 0 1px 3px rgba(15, 23, 42, 0.72), 0 0 6px rgba(15, 23, 42, 0.42);
 }
-
 .drivetrain-badge {
   display: inline-flex;
   align-items: center;
@@ -1694,7 +1705,7 @@ html[data-theme="light"] .stat-name {
 }
 
 .pillar-sub-tag:not(:last-child)::after {
-  content: 'â€¢';
+  content: '\2022';
   margin-left: 5px;
   opacity: 0.7;
 }
@@ -1714,7 +1725,7 @@ html[data-theme="light"] .stat-name {
   color: var(--text-main);
 }
 
-/* LR-Class (9.6 - 10.0) Prismatic Rainbow Animated Score Pill (former S+ cadence) */
+/* LR-Class (9.6 - 10.0): Challenger Gold-Cyan-Blue Animated Score Pill */
 .score-lr {
   position: relative;
   overflow: hidden;
@@ -1722,11 +1733,11 @@ html[data-theme="light"] .stat-name {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  background: linear-gradient(120deg, #ff2a6d 0%, #ff9a1f 22%, #f5e642 44%, #39e55c 66%, #24c8ff 84%, #b54cff 100%);
+  background: linear-gradient(120deg, #b87a14 0%, #f5cc54 26%, #fef08a 42%, #38bdf8 66%, #2563eb 86%, #d99b26 100%);
   background-size: 200% 200%;
-  animation: preciousShimmer 2.8s ease-in-out infinite, auraPulseLR 2.2s ease-in-out infinite;
+  animation: preciousShimmer 2.6s ease-in-out infinite, auraPulseLR 2.2s ease-in-out infinite;
   color: #ffffff !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.38);
+  text-shadow: 0 1px 3px rgba(15, 23, 42, 0.72), 0 0 6px rgba(15, 23, 42, 0.42);
   padding: 0px 6px;
   border-radius: 2px;
   font-weight: 800;
@@ -1746,12 +1757,12 @@ html[data-theme="light"] .stat-name {
     rgba(255, 255, 255, 0.48) 50%,
     rgba(255, 255, 255, 0) 100%
   );
-  animation: tierGlossSweep 2.6s linear infinite;
+  animation: tierGlossSweep 2.4s linear infinite;
   pointer-events: none;
   z-index: 1;
 }
 
-/* UR-Class (9.1 - 9.5) Molten Prestige Gold Animated Score Pill */
+/* UR-Class (9.1 - 9.5): Grandmaster Crimson-Ember Animated Score Pill */
 .score-ur {
   position: relative;
   overflow: hidden;
@@ -1759,11 +1770,11 @@ html[data-theme="light"] .stat-name {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  background: linear-gradient(120deg, #b87300 0%, #f5c542 32%, #fff3b0 52%, #e6a817 75%, #c98600 100%);
+  background: linear-gradient(120deg, #7f131b 0%, #c81e2b 32%, #ff5a36 52%, #dc2626 74%, #7f131b 100%);
   background-size: 200% 200%;
   animation: preciousShimmer 3.6s ease-in-out infinite, auraPulseUR 2.8s ease-in-out infinite;
   color: #ffffff !important;
-  text-shadow: 0 1px 2px rgba(90, 50, 0, 0.72), 0 0 6px rgba(120, 68, 0, 0.45);
+  text-shadow: 0 1px 2px rgba(69, 10, 10, 0.72), 0 0 6px rgba(127, 29, 29, 0.45);
   padding: 0px 6px;
   border-radius: 2px;
   font-weight: 800;
@@ -1788,7 +1799,7 @@ html[data-theme="light"] .stat-name {
   z-index: 1;
 }
 
-/* S+-Class (8.6 - 9.0) Forza X Green Animated Score Pill & Progress Bar */
+/* S+-Class (8.6 - 9.0): Master Purple Animated Score Pill (subtle shimmer + soft gloss sweep) */
 .score-s-plus {
   position: relative;
   overflow: hidden;
@@ -1796,11 +1807,11 @@ html[data-theme="light"] .stat-name {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  background: linear-gradient(120deg, #2fa317 0%, #4cd62b 32%, #8eff59 52%, #3db821 76%, #2fa317 100%);
+  background: linear-gradient(120deg, #6b1d99 0%, #9b2ee0 35%, #d96bff 55%, #8a2be2 78%, #6b1d99 100%);
   background-size: 200% 200%;
-  animation: preciousShimmer 2.8s linear infinite, auraPulseSPlus 2.2s ease-in-out infinite;
+  animation: preciousShimmer 4.8s ease-in-out infinite;
   color: #ffffff !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.38);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   padding: 0px 6px;
   border-radius: 2px;
   font-weight: 800;
@@ -1813,55 +1824,31 @@ html[data-theme="light"] .stat-name {
   top: -20%;
   bottom: -20%;
   left: 0;
-  width: 44%;
+  width: 32%;
   background: linear-gradient(
     90deg,
     rgba(255, 255, 255, 0) 0%,
-    rgba(255, 255, 255, 0.48) 50%,
+    rgba(255, 255, 255, 0.26) 50%,
     rgba(255, 255, 255, 0) 100%
   );
-  animation: tierGlossSweep 2.6s linear infinite;
+  animation: tierGlossSweep 4.4s linear infinite;
   pointer-events: none;
   z-index: 1;
 }
 
-/* S-Class (9.0 - 9.5) Forza Blue Animated Score Pill */
+/* S-Class (8.1 - 8.5): Static Diamond Blue Score Pill */
 .score-s {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  background: linear-gradient(120deg, #324fa3 0%, #4b74e0 34%, #6ea0ff 52%, #3b5bb5 76%, #324fa3 100%);
-  background-size: 200% 200%;
-  animation: preciousShimmer 3.6s linear infinite, auraPulseS 2.8s ease-in-out infinite;
+  background: linear-gradient(135deg, #2a46a8 0%, #4b73e8 58%, #6ea8ff 100%);
   color: #ffffff !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
   padding: 0px 6px;
   border-radius: 2px;
   font-weight: 800;
   line-height: 1.2;
 }
-
-.score-s::after {
-  content: '';
-  position: absolute;
-  top: -20%;
-  bottom: -20%;
-  left: 0;
-  width: 38%;
-  background: linear-gradient(
-    90deg,
-    rgba(255, 255, 255, 0) 0%,
-    rgba(255, 255, 255, 0.36) 50%,
-    rgba(255, 255, 255, 0) 100%
-  );
-  animation: tierGlossSweep 3.4s linear infinite;
-  pointer-events: none;
-  z-index: 1;
-}
-
 /* Score color states */
 .score-win {
   color: var(--win-green);

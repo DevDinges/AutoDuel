@@ -2244,7 +2244,7 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€20,825 New', de: '20.825 € Neu', ru: '€20 825 новый' },
         estUsedPrice: '€7,800',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.5 L/100km real-world economy', 'Strong 230 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,5 L/100km Praxisverbrauch', 'Kräftige 230 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,5 л/100 км', 'Тяга 230 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
+        remarkablePositives: { en: ['4.5 L/100km-world economy', 'Strong 230 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,5 L/100km Praxisverbrauch', 'Kräftige 230 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,5 л/100 км', 'Тяга 230 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
         notableNegatives: { en: ['Modest motorway acceleration', '5-speed manual revs higher at 130 km/h', 'Thermostat / water pump can seep around 110k km'], de: ['Zurückhaltende Autobahn-Beschleunigung', '5-Gang dreht bei 130 km/h höher', 'Wasserpumpenmodul ab ca. 110 Tkm prüfen'], ru: ['Спокойная динамика на трассе', '5-ступ. МКПП держит выше обороты на 130 км/ч', 'Осмотрите корпус помпы к 110 тыс. км'] },
         specOverrides: {
           engineName: { en: '1.6 TDI (90) I4 Turbo-Diesel', de: '1.6 TDI (90) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (90) R4 Турбодизель' },
@@ -2409,7 +2409,7 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€21,825 New', de: '21.825 € Neu', ru: '€21 825 новый' },
         estUsedPrice: '€8,300',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.6 L/100km real-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,6 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,6 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
+        remarkablePositives: { en: ['4.6 L/100km-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,6 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,6 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
         notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
         specOverrides: {
           engineName: { en: '1.6 TDI (105) I4 Turbo-Diesel', de: '1.6 TDI (105) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (105) R4 Турбодизель' },
@@ -2509,7 +2509,7 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€22,600 New', de: '22.600 € Neu', ru: '€22 600 новый' },
         estUsedPrice: '€9,200',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.5 L/100km real-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,5 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,5 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
+        remarkablePositives: { en: ['4.5 L/100km-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,5 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,5 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
         notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
         specOverrides: {
           engineName: { en: '1.6 TDI (110) I4 Turbo-Diesel', de: '1.6 TDI (110) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (110) R4 Турбодизель' },
@@ -2595,7 +2595,7 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€24,300 New', de: '24.300 € Neu', ru: '€24 300 новый' },
         estUsedPrice: '€11,500',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.6 L/100km real-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,6 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,6 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
+        remarkablePositives: { en: ['4.6 L/100km-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,6 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,6 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
         notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
         specOverrides: {
           engineName: { en: '1.6 TDI (115) I4 Turbo-Diesel', de: '1.6 TDI (115) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (115) R4 Турбодизель' },
@@ -2695,7 +2695,7 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€26,900 New', de: '26.900 € Neu', ru: '€26 900 новый' },
         estUsedPrice: '€12,800',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['5.1 L/100km real-world economy', 'Strong 340 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['5,1 L/100km Praxisverbrauch', 'Kräftige 340 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 5,1 л/100 км', 'Тяга 340 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
+        remarkablePositives: { en: ['5.1 L/100km-world economy', 'Strong 340 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['5,1 L/100km Praxisverbrauch', 'Kräftige 340 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 5,1 л/100 км', 'Тяга 340 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
         notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
         specOverrides: {
           engineName: { en: '2.0 TDI (150) I4 Turbo-Diesel', de: '2.0 TDI (150) Reihenvierzylinder Turbodiesel', ru: '2.0 TDI (150) R4 Турбодизель' },
@@ -3044,7 +3044,7 @@ registerAutoDuelVehicle({
           ru: ['Проверьте заполнение сажевого фильтра DPF и ровность работы форсунок под нагрузкой.']
         },
         savingsNote: {
-          en: '4.5 L/100km real-world consumption makes 1.6 TDI ideal for 25,000+ km/year commuters.',
+          en: '4.5 L/100km-world consumption makes 1.6 TDI ideal for 25,000+ km/year commuters.',
           de: '4,5 L/100km Praxisverbrauch lohnen sich besonders ab ca. 20.000–25.000 km pro Jahr.',
           ru: 'Реальный расход ~4,5 л/100 км окупает дизель при пробегах от 20–25 тыс. км в год.'
         },

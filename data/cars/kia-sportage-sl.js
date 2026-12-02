@@ -71,7 +71,7 @@ registerAutoDuelVehicle({
           ru: 'Ты любишь быстрые обгоны или тяжёлые прицепы: 115 л.с. на переднем приводе едут спокойно, а на авто 2010–2013 гг. проверьте сальник КПП.'
         },
         sportage20PetrolThirst: {
-          en: 'You want low fuel bills with effortless low-rev pull: Expect 8.5–9.5 L/100km real consumption and higher revs on steep motorway climbs.',
+          en: 'You want low fuel bills with effortless low-rev pull: Expect 8.5–9.5 L/100km consumption and higher revs on steep motorway climbs.',
           de: 'Du erwartest niedrigen Verbrauch und mühelosen Durchzug: Rechne mit 8,5–9,5 L/100km und mehr Drehzahl an Autobahnsteigungen.',
           ru: 'Ты ждёшь низкого расхода и лёгкой тяги с низов: Реальный расход составляет 8,5–9,5 л/100 км, а на подъёмах мотор нужно крутить.'
         },

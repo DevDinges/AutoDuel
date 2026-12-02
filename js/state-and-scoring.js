@@ -497,12 +497,24 @@ function getCarById(id, engineId, gearboxId = null) {
     if (gbObj.repairGuideExtra && cloned.maintenanceRepairCosts && cloned.maintenanceRepairCosts.repairGuide) {
       const prevGuide = cloned.maintenanceRepairCosts.repairGuide;
       const extra = gbObj.repairGuideExtra;
+      const mergeUniqueGuideRows = (baseRows = [], extraRows = []) => {
+        const seen = new Set(
+          baseRows.map((r) => String((r && r.action && r.action.en) || '').trim().toLowerCase()).filter(Boolean)
+        );
+        const filteredExtra = extraRows.filter((r) => {
+          const key = String((r && r.action && r.action.en) || '').trim().toLowerCase();
+          if (!key || seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        });
+        return [...baseRows, ...filteredExtra];
+      };
       cloned.maintenanceRepairCosts = {
         ...cloned.maintenanceRepairCosts,
         repairGuide: {
           ...prevGuide,
-          routine: extra.routine ? [...(prevGuide.routine || []), ...extra.routine] : prevGuide.routine,
-          critical: extra.critical ? [...(prevGuide.critical || []), ...extra.critical] : prevGuide.critical
+          routine: extra.routine ? mergeUniqueGuideRows(prevGuide.routine || [], extra.routine) : prevGuide.routine,
+          critical: extra.critical ? mergeUniqueGuideRows(prevGuide.critical || [], extra.critical) : prevGuide.critical
         }
       };
     }

@@ -3140,7 +3140,7 @@ registerAutoDuelVehicle({
                 headline: 'Late-Facelift M274 Direct-Injection Turbo— Solves the Earlier M271 Timing Chain Woes',
                 strengths: [
                   'The 2012+ M274 replaced the M271, dropping the notorious cam-gear & timing chain failure rates dramatically.',
-                  'Broad Torque Plateau: Hits 250 Nm at just 1,250 rpm for effortless overtaking with 7.0 L/100km real-world consumption.',
+                  'Broad Torque Plateau: Hits 250 Nm at just 1,250 rpm for effortless overtaking with 7.0 L/100km-world consumption.',
                   'Capable of 240,000–280,000+ km with timely 10,000–15,000 km oil changes.'
                 ],
                 watchouts: [
@@ -11723,7 +11723,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: '7.0–8.2 L/100 km real fuel burn and Euro 5/6 compliance keep annual petrol bills ~€200–€350 below older Kompressors or V6 models.',
+          en: '7.0–8.2 L/100 km fuel burn and Euro 5/6 compliance keep annual petrol bills ~€200–€350 below older Kompressors or V6 models.',
           de: '7,0–8,2 L/100 km Realverbrauch und Euro 5/6 halten die jährlichen Kraftstoffkosten rund 200–350 € unter Kompressor und V6.',
           ru: 'Расход 7,0–8,2 л/100 км и класс Euro 5/6 экономят около €200–350 в год по топливу по сравнению с Kompressor и V6.'
         },
@@ -11873,7 +11873,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: '5.3–6.3 L/100 km real diesel economy saves €400–€650/yr in fuel on 15k+ km commutes, though higher diesel road tax eats part of the gap under 12k km/yr.',
+          en: '5.3–6.3 L/100 km diesel economy saves €400–€650/yr in fuel on 15k+ km commutes, though higher diesel road tax eats part of the gap under 12k km/yr.',
           de: '5,3–6,3 L/100 km Realverbrauch sparen ab 15.000 km/Jahr rund 400–650 € Spritkosten; bei Wenigfahrern frisst die höhere Diesel-Steuer den Vorteil auf.',
           ru: 'Расход 5,3–6,3 л/100 км экономит €400–650 в год на топливе при пробегах от 15 тыс. км, но при малых пробегах экономию съедает более высокий налог.'
         },

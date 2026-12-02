@@ -1584,34 +1584,38 @@ html[data-theme="light"] .v-pillar-header-score {
   gap: 10px;
 }
 
-.v-total-score-card[data-tier="class-lr"] { --tier-accent: #ff79c6; }
-.v-total-score-card[data-tier="class-ur"] { --tier-accent: #f5c542; }
-.v-total-score-card[data-tier="class-s-plus"] { --tier-accent: #4cd62b; }
-.v-total-score-card[data-tier="class-s"] { --tier-accent: #4b74e0; }
-.v-total-score-card[data-tier="class-a"] { --tier-accent: #a560c9; }
-.v-total-score-card[data-tier="class-b"] { --tier-accent: #ea334a; }
-.v-total-score-card[data-tier="class-c"] { --tier-accent: #f06b1a; }
-.v-total-score-card[data-tier="class-d"] { --tier-accent: #f5be2e; }
-.v-total-score-card[data-tier="class-e"] { --tier-accent: #68d391; }
-.v-total-score-card[data-tier="class-f"] { --tier-accent: #63c4e5; }
+.v-total-score-card[data-tier="class-lr"] { --tier-accent: #f5cc54; }
+.v-total-score-card[data-tier="class-ur"] { --tier-accent: #f2554c; }
+.v-total-score-card[data-tier="class-s-plus"] { --tier-accent: #c864ff; }
+.v-total-score-card[data-tier="class-s"] { --tier-accent: #5d8bf5; }
+.v-total-score-card[data-tier="class-a"] { --tier-accent: #10b965; }
+.v-total-score-card[data-tier="class-b"] { --tier-accent: #32b4c7; }
+.v-total-score-card[data-tier="class-c"] { --tier-accent: #e8b84b; }
+.v-total-score-card[data-tier="class-d"] { --tier-accent: #b8c7d9; }
+.v-total-score-card[data-tier="class-e"] { --tier-accent: #c4744e; }
+.v-total-score-card[data-tier="class-f"] { --tier-accent: #7a726f; }
 
-html[data-theme="light"] .v-total-score-card[data-tier="class-lr"] { --tier-text: #b82266; }
-html[data-theme="light"] .v-total-score-card[data-tier="class-ur"] { --tier-text: #a16207; }
-html[data-theme="light"] .v-total-score-card[data-tier="class-s-plus"] { --tier-text: #278814; }
-html[data-theme="light"] .v-total-score-card[data-tier="class-d"] { --tier-text: #b88200; }
-html[data-theme="light"] .v-total-score-card[data-tier="class-e"] { --tier-text: #22864b; }
-html[data-theme="light"] .v-total-score-card[data-tier="class-f"] { --tier-text: #1c8ab0; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-lr"] { --tier-text: #b45309; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-ur"] { --tier-text: #b91c1c; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-s-plus"] { --tier-text: #7e22ce; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-s"] { --tier-text: #2546b8; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-a"] { --tier-text: #067841; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-b"] { --tier-text: #0f6b7a; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-c"] { --tier-text: #a3740c; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-d"] { --tier-text: #526173; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-e"] { --tier-text: #8c4829; }
+html[data-theme="light"] .v-total-score-card[data-tier="class-f"] { --tier-text: #4a4442; }
 
 .v-total-score-card[data-tier="class-lr"] .v-pip-fill.is-tier {
-  background: linear-gradient(90deg, #ff2a6d 0%, #ff9a1f 25%, #f5e642 50%, #39e55c 75%, #24c8ff 100%);
+  background: linear-gradient(90deg, #b87a14 0%, #f5cc54 32%, #fef08a 48%, #38bdf8 74%, #2563eb 100%);
 }
 
 .v-total-score-card[data-tier="class-ur"] .v-pip-fill.is-tier {
-  background: linear-gradient(90deg, #b87300 0%, #f5c542 45%, #fff3b0 75%, #e6a817 100%);
+  background: linear-gradient(90deg, #7f131b 0%, #c81e2b 38%, #ff5a36 72%, #dc2626 100%);
 }
 
 .v-total-score-card[data-tier="class-s-plus"] .v-pip-fill.is-tier {
-  background: linear-gradient(90deg, #2fa317 0%, #4cd62b 55%, #7ff252 100%);
+  background: linear-gradient(90deg, #6b1d99 0%, #9b2ee0 50%, #d96bff 100%);
 }
 
 .v-total-score-top {

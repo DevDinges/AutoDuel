@@ -5514,7 +5514,7 @@ registerAutoDuelVehicle({
               en: {
                 headline: 'Ultra-thrifty commuter diesel— check injector smoothness and EGR cooler history.',
                 strengths: [
-                  'Sub-5 L/100km real economy.',
+                  'Sub-5 L/100km economy.',
                   '210,000 km timing belt interval.',
                   'Reaches 200,000–250,000 km when oil, cooling, and timing care stay strictly on schedule.'
                 ],
@@ -5929,7 +5929,7 @@ registerAutoDuelVehicle({
         remarkablePositives: {
           en: [
             '250 Nm gives solid everyday pull',
-            '4.4–4.9 L/100km real-world economy',
+            '4.4–4.9 L/100km-world economy',
             'Refined Euro 5 common-rail'
           ],
           de: [
@@ -6870,7 +6870,7 @@ registerAutoDuelVehicle({
           en: [
             'Strong 320 Nm mid-range punch',
             '6-speed manual & wet 6-DSG available',
-            '5.5 L/100km real economy'
+            '5.5 L/100km economy'
           ],
           de: [
             'Kräftige 320 Nm Durchzugskraft',
@@ -8299,7 +8299,7 @@ registerAutoDuelVehicle({
           en: [
             'Fixes PD injector issues with smooth Common Rail',
             '350 Nm + 8.2 s 0–100 km/h pace',
-            '5.5 L/100km real economy even at Autobahn speed'
+            '5.5 L/100km economy even at Autobahn speed'
           ],
           de: [
             'Behebt PD-Probleme dank Common-Rail',
@@ -9016,7 +9016,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: '4.6–5.7 L/100 km real diesel economy combined with durable 2.0 TDI CR mechanics yields the best balance of pace, thrift, and repair predictability in the 8P range.',
+          en: '4.6–5.7 L/100 km diesel economy combined with durable 2.0 TDI CR mechanics yields the best balance of pace, thrift, and repair predictability in the 8P range.',
           de: '4,6–5,7 L/100 km Realverbrauch und die ausgereifte 2.0-TDI-CR-Technik bieten das beste Verhältnis aus Durchzug, Sparsamkeit und Kalkulierbarkeit im 8P.',
           ru: 'Реальный расход 4,6–5,7 л/100 км и выносливая конструкция 2.0 TDI CR дают лучший баланс тяги, экономичности и предсказуемости в семействе 8P.'
         },

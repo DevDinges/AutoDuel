@@ -4987,7 +4987,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: 'Zero clutch, starter, alternator, or timing belt bills plus ~4.8 L/100 km real fuel use typically save €450–€750/yr vs. conventional petrol rivals.',
+          en: 'Zero clutch, starter, alternator, or timing belt bills plus ~4.8 L/100 km fuel use typically save €450–€750/yr vs. conventional petrol rivals.',
           de: 'Keine Kosten für Kupplung, Anlasser, Lichtmaschine oder Zahnriemen sowie ca. 4,8 L/100 km sparen oft 450–750 €/Jahr gegenüber klassischen Benzinern.',
           ru: 'Отсутствие сцепления, стартера, генератора и ремня ГРМ при расходе ~4,8 л/100 км экономит около €450–750 в год по сравнению с обычными бензиновыми конкурентами.'
         },
@@ -5137,7 +5137,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: 'Low Euro 6 road tax (€88/yr) and ~6.2 L/100 km real fuel use keep annual running costs ~€200–€350 below older 1.6–2.0 NA petrol rivals.',
+          en: 'Low Euro 6 road tax (€88/yr) and ~6.2 L/100 km fuel use keep annual running costs ~€200–€350 below older 1.6–2.0 NA petrol rivals.',
           de: 'Niedrige Euro-6-Steuer (ca. 88 €/J.) und rund 6,2 L/100 km sparen etwa 200–350 €/Jahr gegenüber älteren Saugmotoren.',
           ru: 'Низкий налог Euro 6 и расход около 6,2 л/100 км экономят примерно €200–350 в год по сравнению со старыми 1.6–2.0 атмосферниками.'
         },

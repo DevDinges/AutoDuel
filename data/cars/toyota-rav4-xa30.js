@@ -46,7 +46,7 @@ registerAutoDuelVehicle({
           ru: 'Тебе нужен мягкий премиальный салон: Утилитарный жёсткий пластик рассчитан на практичность, а не на лоск.'
         },
         rav4PetrolThirst: {
-          en: 'You want sub-7 L/100km fuel bills: Pushing an AWD SUV at motorway speeds brings 8.5–10 L/100km real consumption.',
+          en: 'You want sub-7 L/100km fuel bills: Pushing an AWD SUV at motorway speeds brings 8.5–10 L/100km consumption.',
           de: 'Du erwartest unter 7 L/100km Verbrauch: Allrad und SUV-Stirnfläche sorgen bei Autobahntempo für 8,5–10 L/100km.',
           ru: 'Ты ждёшь низкого расхода топлива: Полный привод и высокий кузов дают 8,5–10 л/100 км в реальной езде.'
         },

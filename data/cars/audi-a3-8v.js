@@ -1863,7 +1863,8 @@ registerAutoDuelVehicle({
           ]
         }
       }
-    },    engines: [
+    },
+    engines: [
       {
         id: '1.4-g-tron',
         engineRef: 'vag-1.4-tgi-110',
@@ -2035,7 +2036,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -2043,7 +2044,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -2051,7 +2052,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 5.3,
+            score: 5.6,
             badges: {
               en: ['0–100 km/h: 10.8 s • 197 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 10.8 s • 197 km/h', 'Spritziger Turbo'],
@@ -2091,7 +2092,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 7.3,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 4 yrs (Mandatory)', de: 'Alle 4 Jahre (Pflicht)', ru: 'Каждые 4 года (Обязательно)' }, action: { en: 'Mandatory CNG composite tank visual/safety inspection + spark plugs every 60k', de: 'Vorgeschriebene CNG-Gastank-Prüfung (GAP) + Zündkerzen alle 60.000 km', ru: 'Обязательная поверка газовых баллонов CNG + свечи каждые 60 000 км' }, cost: '€220–360' },
@@ -2108,7 +2109,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -2284,7 +2285,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -2292,7 +2293,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -2300,7 +2301,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 6,
+            score: 6.2,
             badges: {
               en: ['0–100 km/h: 9.9 s • 206 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 9.9 s • 206 km/h', 'Spritziger Turbo'],
@@ -2340,7 +2341,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 8.1,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT gearbox oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€170–260' },
@@ -2358,7 +2359,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -2542,7 +2543,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -2550,7 +2551,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -2558,7 +2559,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 5.6,
+            score: 5.8,
             badges: {
               en: ['0–100 km/h: 10.3 s • 193 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 10.3 s • 193 km/h', 'Spritziger Turbo'],
@@ -2598,7 +2599,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 8.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT gearbox oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€170–260' },
@@ -2616,7 +2617,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -2800,7 +2801,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -2808,7 +2809,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -2816,7 +2817,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 5.9,
+            score: 6.1,
             badges: {
               en: ['0–100 km/h: 9.9 s • 198 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 9.9 s • 198 km/h', 'Spritziger Turbo'],
@@ -2856,7 +2857,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 8.1,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT gearbox oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€170–260' },
@@ -2874,7 +2875,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -3050,7 +3051,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -3066,7 +3067,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 6.5,
+            score: 6.6,
             badges: {
               en: ['0–100 km/h: 9.3 s • 206 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 9.3 s • 206 km/h', 'Spritziger Turbo'],
@@ -3106,7 +3107,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 8.2,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT gearbox oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€170–260' },
@@ -3124,7 +3125,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -3300,7 +3301,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -3308,7 +3309,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -3316,7 +3317,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 7.2,
+            score: 7.3,
             badges: {
               en: ['0–100 km/h: 8.4 s • 213 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 8.4 s • 213 km/h', 'Spritziger Turbo'],
@@ -3374,7 +3375,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -3550,7 +3551,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -3558,7 +3559,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -3566,7 +3567,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 7.4,
+            score: 7.5,
             badges: {
               en: ['0–100 km/h: 8.2 s • 220 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 8.2 s • 220 km/h', 'Spritziger Turbo'],
@@ -3606,7 +3607,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 7.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT gearbox oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€170–260' },
@@ -3624,7 +3625,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -3800,7 +3801,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -3808,7 +3809,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -3816,7 +3817,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 7.4,
+            score: 7.5,
             badges: {
               en: ['0–100 km/h: 8.2 s • 220 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 8.2 s • 220 km/h', 'Spritziger Turbo'],
@@ -3874,7 +3875,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -3885,6 +3886,7 @@ registerAutoDuelVehicle({
       },
       {
         id: 'e-tron',
+        engineRef: 'vag-1.4-tsi-phev-204',
         defaultGearboxId: 'dq400e-6-wet',
         gearboxes: [{ id: 'dq400e-6-wet', isDefault: true }],
         buyerFitGroup: 'phev',
@@ -3953,222 +3955,11 @@ registerAutoDuelVehicle({
         },
         specOverrides: {
           engineName: { en: '1.4L PHEV e-tron (204 HP)', de: '1.4L Plug-in-Hybrid e-tron (204 PS)', ru: '1.4L PHEV e-tron (204 л.с.)' },
-          forcedInduction: '@hybridEMotor', injection: '@direct', timingDrive: '@belt',
           gearbox: '@dsg6Wet', clutchDmf: '@dsg6Wet', towingBraked: '1,400 kg',
-          sprint0100: '7.6 s', topSpeed: '222 km/h', peakTorque: '350 Nm Combined',
-          passingPunch: { en: 'Instant Electric Launch', de: 'Sofortiger E-Boost (350 Nm)', ru: 'Мгновенный электроподхват' },
+          sprint0100: '7.6 s', topSpeed: '222 km/h',
           realWorldFuel: '2.5–4.5 L/100km (Chg)', tankRange: '40 L + 8.8 kWh (~30–40 km EV)', euroNorm: 'Euro 6 (PHEV)', taxInsurance: '@tierVeryLow', serviceWear: '@tierModHigh'
         },
         subStats: {
-          powertrainDurability: {
-            score: 7.6,
-            badges: {
-              en: ['Solid 1.4 EA211 + Electric', 'Watch HV Coolant Valve & Seals'],
-              de: ['Solider 1.4 EA211 + E-Antrieb', 'HV-Kühlventil & Dichtungen prüfen'],
-              ru: ['Надёжный 1.4 EA211 + электромотор', 'Проверить клапаны охлаждения HV']
-            },
-            specBreakdown: {
-              engineName: { specs: [{ k: 'engineCode', v: 'CUKB + 75 kW E-Motor · 1,395 cc' }, { k: 'architecture', v: { en: '1.4 TFSI + Electric Motor · Wet 6-DSG (DQ400E) PHEV', de: '1.4 TFSI + E-Motor · Nasses 6-DSG (DQ400E) Plug-in-Hybrid', ru: '1.4 TFSI + электромотор · Мокрый 6-DSG (DQ400E) PHEV' } }], note: { en: '350 Nm instant punch and silent 30–40 km electric commuting if you can charge at home; without home charging, the smaller boot and extra weight make less sense.', de: '350 Nm Sofortschub und 30–40 km rein elektrisch mit Heim-Lademöglichkeit; ohne Wallbox schmälert das Gewicht den Vorteil.', ru: 'Мгновенные 350 Н·м и 30–40 км на электротяге при наличии домашней розетки; без зарядки лишний вес и меньший багажник теряют смысл.' } },
-              forcedInduction: '@hybridEMotor', injection: '@directInjPetrol', timingDrive: '@timingDynamic'
-            },
-            dossier: {
-              en: {
-                headline: 'Clever 204 hp plug-in hybrid— shines if you charge daily, check HV battery health.',
-                strengths: [
-                  'Silent EV commuting + 350 Nm combined highway punch.',
-                  'Reaches 200,000–250,000 km when oil, cooling, and timing care stay strictly on schedule.'
-                ],
-                watchouts: [
-                  '8.8 kWh HV battery degradation on 2014–2016 cars.',
-                  'HV coolant valve / charging flap actuator faults.'
-                ],
-                beforeYouBuy: [
-                  'Test full EV range from 100% charge (should show ~35–42 km).',
-                  'Verify AC charging works without fault lights.',
-                  'Inspect rear brake discs for rust from regen braking.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–50,000 km / 4 yrs',
-                    action: 'Annual oil/filter service (15,000 km max) & cabin/air filters',
-                    cost: '€130–€200',
-                    ifIgnored: 'Sludge buildup and premature cam lobe wear',
-                    damageCost: '€800–€1,400'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '60,000–90,000 km / 5–7 yrs',
-                    action: 'Replace spark plugs, ignition coils & age-hardened coolant hoses',
-                    cost: '€220–€380',
-                    ifIgnored: 'Misfires damage catalytic converter; old hoses split',
-                    damageCost: '€900–€1,500'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '160,000–180,000 km / 6–8 yrs',
-                    action: 'Timing belt, water pump & thermostat housing replacement',
-                    cost: '€520–€820',
-                    ifIgnored: 'Aged rubber belt snaps and bends valves',
-                    damageCost: '€2,500–€4,000'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130,000–170,000 km / 8–10 yrs',
-                    action: 'Clutch kit / dry-DSG clutch pack & crankcase breather valve service',
-                    cost: '€650–€1,300',
-                    ifIgnored: 'Slipping clutch or vacuum leaks cause rough idle',
-                    damageCost: '€1,400–€2,200'
-                  },
-                  {
-                    tier: 'red',
-                    km: '160,000–210,000 km / 10+ yrs',
-                    action: 'HV battery capacity test, coolant 3-way valve & charging port seal check',
-                    cost: '€500–€1,400',
-                    ifIgnored: 'Moisture ingress or stuck valve disables EV drive',
-                    damageCost: '€2,800–€6,000'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210,000–250,000 km / 12+ yrs',
-                    action: 'Overhaul front wishbone bushings, dampers & engine mounts',
-                    cost: '€750–€1,300',
-                    ifIgnored: 'Vague steering and tire wear',
-                    damageCost: '€1,300–€2,000'
-                  }
-                ]
-              },
-              de: {
-                headline: 'Starker 204-PS-Plug-in— ideal für Heim-Lader, HV-Akku-Zustand prüfen.',
-                strengths: [
-                  'Leises E-Pendeln + 350 Nm Systemleistung.',
-                  'Hält 200.000–250.000 km bei strikter Öl-, Kühlungs- und Steuerzeiten-Pflege.'
-                ],
-                watchouts: ['Akku-Alterung bei frühen 2014–2016 Modellen.', 'Kühlventil & Ladeklappen-Stellmotor.'],
-                beforeYouBuy: [
-                  'Volle E-Reichweite testen (ca. 35–42 km).',
-                  'Ladevorgang ohne Fehlermeldung prüfen.',
-                  'Bremsscheiben auf Rekuperations-Rost prüfen.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–50.000 km / 4 J.',
-                    action: 'Jährlicher Öl- & Filterservice (max. 15.000 km)',
-                    cost: '130–200 €',
-                    ifIgnored: 'Ölschlamm und erhöhter Nockenwellen-Verschleiß',
-                    damageCost: '800–1.400 €'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '60.000–90.000 km / 5–7 J.',
-                    action: 'Zündkerzen, Zündspulen & gealterte Kühlerschläuche ersetzen',
-                    cost: '220–380 €',
-                    ifIgnored: 'Zündaussetzer schädigen Katalysator; spröde Schläuche platzen',
-                    damageCost: '900–1.500 €'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '160.000–180.000 km / 6–8 J.',
-                    action: 'Zahnriemen-Wechsel inkl. Wasserpumpe & Thermostatgehäuse',
-                    cost: '520–820 €',
-                    ifIgnored: 'Alternder Zahnriemen reißt und verursacht Motorschaden',
-                    damageCost: '2.500–4.000 €'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130.000–170.000 km / 8–10 J.',
-                    action: 'Kupplungssatz / Trocken-DSG-Kupplung & Entlüftungsventil erneuern',
-                    cost: '650–1.300 €',
-                    ifIgnored: 'Rutschende Kupplung oder unrunder Leerlauf',
-                    damageCost: '1.400–2.200 €'
-                  },
-                  {
-                    tier: 'red',
-                    km: '160.000–210.000 km / 10+ J.',
-                    action: 'HV-Akku-Diagnose, 3-Wege-Kühlventil & Ladebuchsen-Dichtung prüfen',
-                    cost: '500–1.400 €',
-                    ifIgnored: 'Feuchtigkeit oder defektes Ventil legt E-Antrieb lahm',
-                    damageCost: '2.800–6.000 €'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210.000–250.000 km / 12+ J.',
-                    action: 'Querlenkerbuchsen, Stoßdämpfer & Motorlager überholen',
-                    cost: '750–1.300 €',
-                    ifIgnored: 'Schwammiges Fahrverhalten & Reifenverschleiß',
-                    damageCost: '1.300–2.000 €'
-                  }
-                ]
-              },
-              ru: {
-                headline: 'Быстрый гибрид 204 л.с.— идеален при ежедневной зарядке, проверяйте батарею.',
-                strengths: [
-                  'Тихие поездки на токе + 350 Н·м на трассе.',
-                  'Проходит 200 000–250 000 км при строгом контроле масла, охлаждения и ГРМ.'
-                ],
-                watchouts: [
-                  'Деградация батареи 8,8 кВт·ч на ранних авто.',
-                  'Клапан охлаждения HV и привод лючка зарядки.'
-                ],
-                beforeYouBuy: [
-                  'Проверить запас хода на 100% заряде (~35–42 км).',
-                  'Проверить зарядку от сети без ошибок.',
-                  'Осмотреть диски на коррозию от рекуперации.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–50 000 км / 4 года',
-                    action: 'Ежегодная замена масла (раз в 10–15 тыс. км) и фильтров',
-                    cost: '€130–€200',
-                    ifIgnored: 'Нагар и ускоренный износ распредвалов',
-                    damageCost: '€800–€1 400'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '60 000–90 000 км / 5–7 лет',
-                    action: 'Замена свечей, катушек зажигания и стареющих патрубков охлаждения',
-                    cost: '€220–€380',
-                    ifIgnored: 'Пропуски сжигают катализатор; старые шланги лопаются',
-                    damageCost: '€900–€1 500'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '160 000–180 000 km / 6–8 лет',
-                    action: 'Замена ремня ГРМ, водяной помпы и корпуса термостата',
-                    cost: '€520–€820',
-                    ifIgnored: 'Обрыв ремня от возраста или пробега гнёт клапаны',
-                    damageCost: '€2 500–€4 000'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130 000–170 000 км / 8–10 лет',
-                    action: 'Замена сцепления / фрикционов сухой DSG и клапана ВКГ',
-                    cost: '€650–€1 300',
-                    ifIgnored: 'Пробуксовка сцепления и подсос воздуха',
-                    damageCost: '€1 400–€2 200'
-                  },
-                  {
-                    tier: 'red',
-                    km: '160 000–210 000 км / 10+ лет',
-                    action: 'Диагностика тяговой батареи, клапана контура и уплотнителей зарядки',
-                    cost: '€500–€1 400',
-                    ifIgnored: 'Попадание влаги или клин клапана отключает гибрид',
-                    damageCost: '€2 800–€6 000'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210 000–250 000 км / 12+ лет',
-                    action: 'Переборка сайлентблоков рычагов, амортизаторов и опор',
-                    cost: '€750–€1 300',
-                    ifIgnored: 'Разболтанная подвеска и износ шин',
-                    damageCost: '€1 300–€2 000'
-                  }
-                ]
-              }
-            }
-          },
           transmissionDriveline: {
             score: 8.0,
             badges: {
@@ -4237,7 +4028,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -4260,14 +4051,6 @@ registerAutoDuelVehicle({
               ru: ['0–100 км/ч: 7,6 с • 222 км/ч', 'Мгновенный старт на электротяге']
             }
           },
-          midRangeTorquePassing: {
-            score: 8.5,
-            badges: {
-              en: ['350 Nm Combined Torque', 'Effortless Passing Punch'],
-              de: ['350 Nm Systemdrehmoment', 'Kräftiger Zwischenspurt'],
-              ru: ['350 Н·м суммарной тяги', 'Мощный подхват']
-            }
-          },
           handlingAgility: {
             score: 8.1,
             badges: {
@@ -4285,7 +4068,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 9.1,
+            score: 9.6,
             badges: {
               en: ['2.0–4.5 L/100km (Charged)', '6.5 L/100km Battery Empty'],
               de: ['2,0–4,5 L/100km (geladen)', '6,5 L/100km bei leerem Akku'],
@@ -4301,7 +4084,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.0,
+            score: 6.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change wet 6-DSG hybrid oil (DQ400E) & replace spark plugs', de: 'Nasses 6-DSG-Hybridöl (DQ400E) wechseln & Zündkerzen erneuern', ru: 'Замена масла в гибридном мокром 6-DSG (DQ400E) и свечей' }, cost: '€320–480' },
@@ -4318,7 +4101,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -4711,7 +4494,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -4719,7 +4502,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.9,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -4735,7 +4518,7 @@ registerAutoDuelVehicle({
             }
           },
           midRangeTorquePassing: {
-            score: 7.6,
+            score: 6.7,
             badges: {
               en: ['250 Nm Turbo Torque', 'Clean Mid-Range Passing'],
               de: ['250 Nm Drehmoment', 'Sauberer Durchzug'],
@@ -4775,7 +4558,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.2,
+            score: 7.5,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change wet DSG (DQ250/DQ381) oil + Haldex Quattro oil (if AWD) & spark plugs', de: 'Nasses DSG-Öl (DQ250/DQ381) + Haldex-Öl (falls Quattro) & Zündkerzen wechseln', ru: 'Замена масла в мокром DSG + масло муфты Haldex (если Quattro) и свечи' }, cost: '€320–490' },
@@ -4793,7 +4576,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -5186,7 +4969,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -5194,7 +4977,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.9,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -5202,7 +4985,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 8.7,
+            score: 8.8,
             badges: {
               en: ['0–100 km/h: 6.7 s • 244 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 6.7 s • 244 km/h', 'Spritziger Turbo'],
@@ -5210,7 +4993,7 @@ registerAutoDuelVehicle({
             }
           },
           midRangeTorquePassing: {
-            score: 8.4,
+            score: 7.9,
             badges: {
               en: ['320 Nm Turbo Torque', 'Clean Mid-Range Passing'],
               de: ['320 Nm Drehmoment', 'Sauberer Durchzug'],
@@ -5250,7 +5033,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.2,
+            score: 7.5,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change wet DSG (DQ250/DQ381) oil + Haldex Quattro oil (if AWD) & spark plugs', de: 'Nasses DSG-Öl (DQ250/DQ381) + Haldex-Öl (falls Quattro) & Zündkerzen wechseln', ru: 'Замена масла в мокром DSG + масло муфты Haldex (если Quattro) и свечи' }, cost: '€320–490' },
@@ -5268,7 +5051,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -5338,7 +5121,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '4.5 L/100km real-world highway economy',
+            '4.5 L/100km-world highway economy',
             'Strong 250 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -5452,7 +5235,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -5460,7 +5243,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -5468,7 +5251,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 5.4,
+            score: 5.6,
             badges: {
               en: ['0–100 km/h: 10.7 s • 195 km/h', 'Effortless Speed'],
               de: ['0–100 km/h: 10.7 s • 195 km/h', 'Souveräner Vortrieb'],
@@ -5508,7 +5291,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.4,
+            score: 7.6,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -5526,7 +5309,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -5596,7 +5379,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '4.4 L/100km real-world highway economy',
+            '4.4 L/100km-world highway economy',
             'Strong 250 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -5710,7 +5493,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -5718,7 +5501,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -5726,7 +5509,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 5.5,
+            score: 5.9,
             badges: {
               en: ['0–100 km/h: 10.5 s • 200 km/h', 'Effortless Speed'],
               de: ['0–100 km/h: 10.5 s • 200 km/h', 'Souveräner Vortrieb'],
@@ -5766,7 +5549,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.4,
+            score: 7.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -5784,7 +5567,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -5854,7 +5637,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '4.5 L/100km real-world highway economy',
+            '4.5 L/100km-world highway economy',
             'Strong 250 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -5968,7 +5751,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -5976,7 +5759,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -5984,7 +5767,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 5.7,
+            score: 6.0,
             badges: {
               en: ['0–100 km/h: 10.2 s • 202 km/h', 'Effortless Speed'],
               de: ['0–100 km/h: 10.2 s • 202 km/h', 'Souveräner Vortrieb'],
@@ -6024,7 +5807,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.4,
+            score: 7.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -6042,7 +5825,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -6112,7 +5895,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '4.9 L/100km real-world highway economy',
+            '4.9 L/100km-world highway economy',
             'Strong 340 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -6226,7 +6009,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -6234,7 +6017,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.9,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -6242,7 +6025,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 7,
+            score: 7.2,
             badges: {
               en: ['0–100 km/h: 8.6 s • 218 km/h', 'Effortless Speed'],
               de: ['0–100 km/h: 8.6 s • 218 km/h', 'Souveräner Vortrieb'],
@@ -6282,7 +6065,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.9,
+            score: 8.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -6300,7 +6083,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -6311,6 +6094,7 @@ registerAutoDuelVehicle({
       },
       {
         id: '2.0-tdi-184',
+        engineRef: 'vag-2.0-tdi-184',
         defaultGearboxId: 'mq350-6mt-dmf',
         gearboxes: [
           { id: 'mq350-6mt-dmf', isDefault: true },
@@ -6369,7 +6153,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '5.4 L/100km real-world highway economy',
+            '5.4 L/100km-world highway economy',
             'Strong 380 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -6403,228 +6187,11 @@ registerAutoDuelVehicle({
         },
         specOverrides: {
           engineName: { en: '2.0L I4 TDI 184 (EA288 Belt)', de: '2.0L Reihenvierzylinder 184 TDI', ru: '2.0L R4 TDI 184 (EA288 Ремень)' },
-          forcedInduction: '@turbo', injection: '@commonRail', timingDrive: '@belt',
           gearbox: '@manual6', clutchDmf: '@clutchDmf', towingBraked: '1,800 kg',
-          sprint0100: '7.3 s', topSpeed: '234 km/h', peakTorque: '380 Nm @ 1,750 rpm',
-          passingPunch: { en: 'Rapid 380 Nm Diesel GTD', de: 'Kräftige 380 Nm (GTD-Niveau)', ru: 'Мощный 380-Н·м дизель' },
+          sprint0100: '7.3 s', topSpeed: '234 km/h',
           realWorldFuel: '5.0–5.8 L/100km', tankRange: '50 L (~925 km)', euroNorm: 'Euro 6 (Diesel)', taxInsurance: '@tierModHigh', serviceWear: '@tierMod'
         },
         subStats: {
-          powertrainDurability: {
-            score: 8.4,
-            badges: {
-              en: ['Proven EA288 Common-Rail', '210k Belt • Watch Water Pump'],
-              de: ['Bewährter EA288 Common-Rail', '210 Tkm Riemen • Wasserpumpe prüfen'],
-              ru: ['Надёжный EA288 Common-Rail', 'Ремень 210 тыс. • Контроль помпы']
-            },
-            specBreakdown: {
-              engineName: { specs: [{ k: 'engineCode', v: 'CUNA (EA288 184 HP) · 1,968 cc' }, { k: 'architecture', v: { en: 'Inline-4 High-Output Diesel · 380 Nm + Opt. Quattro', de: 'Reihenvierzylinder Top-Diesel · 380 Nm + Opt. Quattro', ru: 'Рядный 4-цил. форсированный дизель · 380 Н·м + опц. Quattro' } }], note: { en: 'Blistering 7.3 s / 234 km/h diesel express with 1,800 kg towing; check oil consumption on pre-2016 CUNA units past 150,000 km.', de: 'Schneller 7,3-s-Diesel-Express (234 km/h) mit 1.800 kg Anhängelast; bei frühen CUNA ab 150.000 km Ölverbrauch prüfen.', ru: 'Быстрый дизель (7,3 с, 234 км/ч) и 1 800 кг на фаркопе; на ранних CUNA после 150 тыс. км проверяйте расход масла.' } },
-              forcedInduction: '@turboDiesel', injection: '@commonRailDi', timingDrive: '@timingDynamic'
-            },
-            dossier: {
-              en: {
-                headline: 'Refined EA288 2.0 TDI (184)— built for high-mileage highway cruising with minimal drama.',
-                strengths: [
-                  '210,000 km timing belt interval and strong 300k+ km block.',
-                  'Real 4.5–5.3 L/100km highway fuel economy.',
-                  'Capable of 240,000–280,000+ km with timely 10,000–15,000 km oil changes.'
-                ],
-                watchouts: [
-                  'Switchable water-pump sleeve sticking / weeping.',
-                  'DPF / AdBlue / EGR issues if driven only in city traffic.'
-                ],
-                beforeYouBuy: [
-                  'Check coolant level and ask if water pump was replaced.',
-                  'Verify highway use & DPF/AdBlue warning-free dash.',
-                  'Start the engine cold and verify smooth idle with no injector knock or blue-grey smoke.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–60,000 km / 4 yrs',
-                    action: 'Annual 15,000 km oil & filter service plus brake fluid every 2 yrs',
-                    cost: '€160–€240',
-                    ifIgnored: 'Long-life 30,000 km intervals carbonize turbo oil feed lines',
-                    damageCost: '€1,100–€1,800'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '80,000–120,000 km / 6–8 yrs',
-                    action: 'Replace coolant thermostat, glow plugs & inspect rubber boost hoses',
-                    cost: '€250–€450',
-                    ifIgnored: 'Cracked hoses or stuck thermostat block DPF regeneration',
-                    damageCost: '€900–€1,600'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130,000–170,000 km / 8–10 yrs',
-                    action: 'Dual-mass flywheel, clutch & EGR cooler / valve clean or replace',
-                    cost: '€950–€1,550',
-                    ifIgnored: 'Failing flywheel damages gearbox input bearing; clogged EGR stalls car',
-                    damageCost: '€2,000–€3,000'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '210,000 km / 7–10 yrs',
-                    action: 'Full timing belt, water pump & auxiliary belt kit replacement',
-                    cost: '€650–€950',
-                    ifIgnored: 'Belt snap bends valves and destroys cylinder head',
-                    damageCost: '€3,000–€5,000'
-                  },
-                  {
-                    tier: 'red',
-                    km: '190,000–240,000 km / 10+ yrs',
-                    action: 'Professional DPF cleaning/replacement & injector seal / high-pressure pump check',
-                    cost: '€600–€1,400',
-                    ifIgnored: 'Fuel dilution in oil ruins turbocharger and main bearings',
-                    damageCost: '€2,500–€4,500'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210,000–250,000 km / 12+ yrs',
-                    action: 'Overhaul front/rear suspension bushings, dampers & engine mounts',
-                    cost: '€850–€1,450',
-                    ifIgnored: 'Worn bushings ruin tires and cause MOT failure',
-                    damageCost: '€1,500–€2,400'
-                  }
-                ]
-              },
-              de: {
-                headline: 'Kultivierter EA288 2.0 TDI (184)— gemacht für entspannte Langstrecken bei niedrigem Verbrauch.',
-                strengths: [
-                  '210.000 km Zahnriemenintervall und extrem haltbarer Block.',
-                  'Nur 4,5–Sparsam (5,3 L/100km).',
-                  'Erreicht bei Ölwechseln alle 10.000–15.000 km rund 240.000–280.000+ km.'
-                ],
-                watchouts: [
-                  'Undichte/klemmende schaltbare Wasserpumpe.',
-                  'DPF / AdBlue / AGR bei reiner Kurzstrecke.'
-                ],
-                beforeYouBuy: [
-                  'Kühlmittelstand & Wasserpumpen-Tausch prüfen.',
-                  'Langstrecken-Historie & AdBlue-System checken.',
-                  'Kalten Motor starten und auf ruhigen Leerlauf ohne Injektor-Nageln oder blauen Rauch achten.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–60.000 km / 4 J.',
-                    action: 'Jährlicher Öl- & Filterwechsel (max. 15.000 km) + Bremsflüssigkeit alle 2 J.',
-                    cost: '160–240 €',
-                    ifIgnored: 'Longlife-30.000-km-Intervalle verkoken Turbo-Ölleitungen',
-                    damageCost: '1.100–1.800 €'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '80.000–120.000 km / 6–8 J.',
-                    action: 'Thermostat, Glühkerzen & alternde Ladedruckschläuche prüfen/tauschen',
-                    cost: '250–450 €',
-                    ifIgnored: 'Offenes Thermostat verhindert DPF-Regeneration',
-                    damageCost: '900–1.600 €'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130.000–170.000 km / 8–10 J.',
-                    action: 'Zweimassenschwungrad, Kupplung sowie AGR-Ventil/Kühler erneuern',
-                    cost: '950–1.550 €',
-                    ifIgnored: 'Defektes ZMS schädigt Getriebelager; verstopftes AGR legt Motor lahm',
-                    damageCost: '2.000–3.000 €'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '210.000 km / 7–10 J.',
-                    action: 'Zahnriemen-Satz inkl. Wasserpumpe & Keilrippenriemen wechseln',
-                    cost: '650–950 €',
-                    ifIgnored: 'Riemenriss führt zum kapitalen Motorschaden',
-                    damageCost: '3.000–5.000 €'
-                  },
-                  {
-                    tier: 'red',
-                    km: '190.000–240.000 km / 10+ J.',
-                    action: 'DPF-Reinigung/-Tausch, Injektor-Dichtungen & Hochdruckpumpe prüfen',
-                    cost: '600–1.400 €',
-                    ifIgnored: 'Ölverdünnung zerstört Turbolader und Kurbelwellenlager',
-                    damageCost: '2.500–4.500 €'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210.000–250.000 km / 12+ J.',
-                    action: 'Fahrwerkslager, Stoßdämpfer & Motorlager komplett überholen',
-                    cost: '850–1.450 €',
-                    ifIgnored: 'Ausgeschlagene Achsen, ungleicher Reifenabrieb & TÜV-Mängel',
-                    damageCost: '1.500–2.400 €'
-                  }
-                ]
-              },
-              ru: {
-                headline: 'Тихий и ресурсный дизель EA288 2.0 TDI (184)— создан для уверенных поездок по трассе.',
-                strengths: [
-                  'Ресурсный блок и ремень на 210 тыс. км.',
-                  'Реальный расход 4,5–5,3 л/100 км.',
-                  'Способен пройти 240 000–280 000+ км при замене масла каждые 10 000–15 000 км.'
-                ],
-                watchouts: [
-                  'Подтекание или клин регулируемой помпы.',
-                  'Загрязнение DPF/EGR при езде только по городу.'
-                ],
-                beforeYouBuy: [
-                  'Проверить уровень антифриза и замену помпы.',
-                  'Уточнить историю трассовых пробегов и AdBlue.',
-                  'Запустить дизель на холодную— работа должна быть ровной без стука форсунок и дыма.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–60 000 км / 4 года',
-                    action: 'Ежегодная замена масла (раз в 10–15 тыс. км) и тормозной жидкости раз в 2 года',
-                    cost: '€160–€240',
-                    ifIgnored: 'Интервалы 30 тыс. км закоксовывают маслоподачу турбины',
-                    damageCost: '€1 100–€1 800'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '80 000–120 000 км / 6–8 лет',
-                    action: 'Замена термостата, свечей накала и проверка резиновых патрубков наддува',
-                    cost: '€250–€450',
-                    ifIgnored: 'Недогрев двигателя срывает прожиг сажевого фильтра',
-                    damageCost: '€900–€1 600'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130 000–170 000 км / 8–10 лет',
-                    action: 'Замена двухмассового маховика, сцепления и чистка/замена клапана EGR',
-                    cost: '€950–€1 550',
-                    ifIgnored: 'Разбитый маховик губит подшипник КПП; клин EGR душит мотор',
-                    damageCost: '€2 000–€3 000'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '210 000 km / 7–10 лет',
-                    action: 'Замена комплекта ремня ГРМ, помпы и приводного ремня',
-                    cost: '€650–€950',
-                    ifIgnored: 'Обрыв ремня загибает клапаны и ломает ГБЦ',
-                    damageCost: '€3 000–€5 000'
-                  },
-                  {
-                    tier: 'red',
-                    km: '190 000–240 000 km / 10+ лет',
-                    action: 'Промывка/замена DPF, проверка форсунок и ТНВД на стружку',
-                    cost: '€600–€1 400',
-                    ifIgnored: 'Разжижение масла топливом или стружка убивают мотор',
-                    damageCost: '€2 500–€4 500'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210 000–250 000 км / 12+ лет',
-                    action: 'Переборка сайлентблоков подвески, амортизаторов и опор двигателя',
-                    cost: '€850–€1 450',
-                    ifIgnored: 'Люфты в шасси, жор резины и непрохождение ТО',
-                    damageCost: '€1 500–€2 400'
-                  }
-                ]
-              }
-            }
-          },
           transmissionDriveline: {
             score: 8.4,
             badges: {
@@ -6693,7 +6260,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -6701,7 +6268,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 8.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -6709,19 +6276,11 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 8.2,
+            score: 8.3,
             badges: {
               en: ['0–100 km/h: 7.3 s • 234 km/h', 'Effortless Speed'],
               de: ['0–100 km/h: 7.3 s • 234 km/h', 'Souveräner Vortrieb'],
               ru: ['0–100 км/ч: 7.3 с • 234 км/ч', 'Уверенный разгон']
-            }
-          },
-          midRangeTorquePassing: {
-            score: 8.5,
-            badges: {
-              en: ['380 Nm Common-Rail Torque', 'Strong Highway Overtaking'],
-              de: ['380 Nm Drehmoment', 'Souveräner Durchzug'],
-              ru: ['380 Н·м крутящего момента', 'Лёгкие обгоны на трассе']
             }
           },
           handlingAgility: {
@@ -6757,7 +6316,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.4,
+            score: 7.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -6775,7 +6334,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -7160,7 +6719,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -7168,7 +6727,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -7176,7 +6735,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 6,
+            score: 6.2,
             badges: {
               en: ['0–100 km/h: 9.9 s • 206 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 9.9 s • 206 km/h', 'Spritziger Turbo'],
@@ -7184,7 +6743,7 @@ registerAutoDuelVehicle({
             }
           },
           midRangeTorquePassing: {
-            score: 7.0,
+            score: 5.9,
             badges: {
               en: ['200 Nm Turbo Torque', 'Clean Mid-Range Passing'],
               de: ['200 Nm Drehmoment', 'Sauberer Durchzug'],
@@ -7224,7 +6783,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 8.1,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Replace spark plugs, inspect ignition coils & refresh 6-MT gearbox oil', de: 'Zündkerzen wechseln, Zündspulen & 6-Gang-Getriebeöl prüfen', ru: 'Замена свечей, проверка катушек и масла в 6-МКПП' }, cost: '€170–260' },
@@ -7242,7 +6801,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -7422,7 +6981,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -7430,7 +6989,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -7438,7 +6997,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 6.4,
+            score: 6.7,
             badges: {
               en: ['0–100 km/h: 9.4 s • 211 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 9.4 s • 211 km/h', 'Spritziger Turbo'],
@@ -7478,7 +7037,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.7,
+            score: 7.3,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 4 yrs (Mandatory)', de: 'Alle 4 Jahre (Pflicht)', ru: 'Каждые 4 года (Обязательно)' }, action: { en: 'Mandatory CNG composite tank visual/safety inspection + spark plugs every 60k', de: 'Vorgeschriebene CNG-Gastank-Prüfung (GAP) + Zündkerzen alle 60.000 km', ru: 'Обязательная поверка газовых баллонов CNG + свечи каждые 60 000 км' }, cost: '€220–360' },
@@ -7495,7 +7054,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -7671,7 +7230,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -7679,7 +7238,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -7687,7 +7246,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 7.4,
+            score: 7.5,
             badges: {
               en: ['0–100 km/h: 8.2 s • 220 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 8.2 s • 220 km/h', 'Spritziger Turbo'],
@@ -7745,7 +7304,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -8114,7 +7673,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -8122,7 +7681,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.9,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -8130,7 +7689,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 8.6,
+            score: 8.7,
             badges: {
               en: ['0–100 km/h: 6.8 s • 242 km/h', 'Lively Turbo Response'],
               de: ['0–100 km/h: 6.8 s • 242 km/h', 'Spritziger Turbo'],
@@ -8138,7 +7697,7 @@ registerAutoDuelVehicle({
             }
           },
           midRangeTorquePassing: {
-            score: 8.4,
+            score: 7.9,
             badges: {
               en: ['320 Nm Turbo Torque', 'Clean Mid-Range Passing'],
               de: ['320 Nm Drehmoment', 'Sauberer Durchzug'],
@@ -8162,7 +7721,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 7.1,
+            score: 6.2,
             badges: {
               en: ['7.4 L/100km', 'Low Running Costs'],
               de: ['7.4 L/100km', 'Günstig im Alltag'],
@@ -8178,7 +7737,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.2,
+            score: 7.5,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change wet DSG (DQ250/DQ381) oil + Haldex Quattro oil (if AWD) & spark plugs', de: 'Nasses DSG-Öl (DQ250/DQ381) + Haldex-Öl (falls Quattro) & Zündkerzen wechseln', ru: 'Замена масла в мокром DSG + масло муфты Haldex (если Quattro) и свечи' }, cost: '€320–490' },
@@ -8196,7 +7755,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -8207,6 +7766,7 @@ registerAutoDuelVehicle({
       },
       {
         id: '40-e-tron',
+        engineRef: 'vag-1.4-tsi-phev-204',
         defaultGearboxId: 'dq400e-6-wet',
         gearboxes: [{ id: 'dq400e-6-wet', isDefault: true }],
         buyerFitGroup: 'phev',
@@ -8275,222 +7835,11 @@ registerAutoDuelVehicle({
         },
         specOverrides: {
           engineName: { en: '1.4L PHEV 40 e-tron (204 HP)', de: '1.4L Plug-in-Hybrid 40 e-tron', ru: '1.4L PHEV 40 e-tron (204 л.с.)' },
-          forcedInduction: '@hybridEMotor', injection: '@direct', timingDrive: '@belt',
           gearbox: '@dsg6Wet', clutchDmf: '@dsg6Wet', towingBraked: '1,400 kg',
-          sprint0100: '7.6 s', topSpeed: '222 km/h', peakTorque: '350 Nm Combined',
-          passingPunch: { en: 'Silent EV + 350 Nm Boost', de: 'Lautlos elektrisch + 350 Nm', ru: 'Тихий EV + 350 Н·м рывок' },
+          sprint0100: '7.6 s', topSpeed: '222 km/h',
           realWorldFuel: '2.5–4.5 L/100km (Chg)', tankRange: '40 L + 8.8 kWh (~35–42 km EV)', euroNorm: 'Euro 6d-TEMP (PHEV)', taxInsurance: '@tierVeryLow', serviceWear: '@tierModHigh'
         },
         subStats: {
-          powertrainDurability: {
-            score: 7.6,
-            badges: {
-              en: ['Solid 1.4 EA211 + Electric', 'Watch HV Coolant Valve & Seals'],
-              de: ['Solider 1.4 EA211 + E-Antrieb', 'HV-Kühlventil & Dichtungen prüfen'],
-              ru: ['Надёжный 1.4 EA211 + электромотор', 'Проверить клапаны охлаждения HV']
-            },
-            specBreakdown: {
-              engineName: { specs: [{ k: 'engineCode', v: 'DGEA + 75 kW E-Motor · 1,395 cc' }, { k: 'architecture', v: { en: '1.4 TFSI + Electric Motor · Wet 6-DSG (DQ400E) Late PHEV', de: '1.4 TFSI + E-Motor · Nasses 6-DSG (DQ400E) spätes Facelift', ru: '1.4 TFSI + электромотор · Мокрый 6-DSG (DQ400E) поздний PHEV' } }], note: { en: 'Final-run plug-in hybrid A3 8V with strong 350 Nm punch and low urban emissions when charged daily at home.', de: 'Späte Facelift-Ausgabe des Plug-in-Hybrids mit 350 Nm Systemdrehmoment — ideal für tägliche Heim-Lader.', ru: 'Поздняя рестайлинговая версия PHEV с 350 Н·м — отлична при регулярной домашней зарядке.' } },
-              forcedInduction: '@hybridEMotor', injection: '@directInjPetrol', timingDrive: '@timingDynamic'
-            },
-            dossier: {
-              en: {
-                headline: 'Clever 204 hp plug-in hybrid— shines if you charge daily, check HV battery health.',
-                strengths: [
-                  'Silent EV commuting + 350 Nm combined highway punch.',
-                  'Reaches 200,000–250,000 km when oil, cooling, and timing care stay strictly on schedule.'
-                ],
-                watchouts: [
-                  '8.8 kWh HV battery degradation on 2014–2016 cars.',
-                  'HV coolant valve / charging flap actuator faults.'
-                ],
-                beforeYouBuy: [
-                  'Test full EV range from 100% charge (should show ~35–42 km).',
-                  'Verify AC charging works without fault lights.',
-                  'Inspect rear brake discs for rust from regen braking.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–50,000 km / 4 yrs',
-                    action: 'Annual oil/filter service (15,000 km max) & cabin/air filters',
-                    cost: '€130–€200',
-                    ifIgnored: 'Sludge buildup and premature cam lobe wear',
-                    damageCost: '€800–€1,400'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '60,000–90,000 km / 5–7 yrs',
-                    action: 'Replace spark plugs, ignition coils & age-hardened coolant hoses',
-                    cost: '€220–€380',
-                    ifIgnored: 'Misfires damage catalytic converter; old hoses split',
-                    damageCost: '€900–€1,500'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '160,000–180,000 km / 6–8 yrs',
-                    action: 'Timing belt, water pump & thermostat housing replacement',
-                    cost: '€520–€820',
-                    ifIgnored: 'Aged rubber belt snaps and bends valves',
-                    damageCost: '€2,500–€4,000'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130,000–170,000 km / 8–10 yrs',
-                    action: 'Clutch kit / dry-DSG clutch pack & crankcase breather valve service',
-                    cost: '€650–€1,300',
-                    ifIgnored: 'Slipping clutch or vacuum leaks cause rough idle',
-                    damageCost: '€1,400–€2,200'
-                  },
-                  {
-                    tier: 'red',
-                    km: '160,000–210,000 km / 10+ yrs',
-                    action: 'HV battery capacity test, coolant 3-way valve & charging port seal check',
-                    cost: '€500–€1,400',
-                    ifIgnored: 'Moisture ingress or stuck valve disables EV drive',
-                    damageCost: '€2,800–€6,000'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210,000–250,000 km / 12+ yrs',
-                    action: 'Overhaul front wishbone bushings, dampers & engine mounts',
-                    cost: '€750–€1,300',
-                    ifIgnored: 'Vague steering and tire wear',
-                    damageCost: '€1,300–€2,000'
-                  }
-                ]
-              },
-              de: {
-                headline: 'Starker 204-PS-Plug-in— ideal für Heim-Lader, HV-Akku-Zustand prüfen.',
-                strengths: [
-                  'Leises E-Pendeln + 350 Nm Systemleistung.',
-                  'Hält 200.000–250.000 km bei strikter Öl-, Kühlungs- und Steuerzeiten-Pflege.'
-                ],
-                watchouts: ['Akku-Alterung bei frühen 2014–2016 Modellen.', 'Kühlventil & Ladeklappen-Stellmotor.'],
-                beforeYouBuy: [
-                  'Volle E-Reichweite testen (ca. 35–42 km).',
-                  'Ladevorgang ohne Fehlermeldung prüfen.',
-                  'Bremsscheiben auf Rekuperations-Rost prüfen.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–50.000 km / 4 J.',
-                    action: 'Jährlicher Öl- & Filterservice (max. 15.000 km)',
-                    cost: '130–200 €',
-                    ifIgnored: 'Ölschlamm und erhöhter Nockenwellen-Verschleiß',
-                    damageCost: '800–1.400 €'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '60.000–90.000 km / 5–7 J.',
-                    action: 'Zündkerzen, Zündspulen & gealterte Kühlerschläuche ersetzen',
-                    cost: '220–380 €',
-                    ifIgnored: 'Zündaussetzer schädigen Katalysator; spröde Schläuche platzen',
-                    damageCost: '900–1.500 €'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '160.000–180.000 km / 6–8 J.',
-                    action: 'Zahnriemen-Wechsel inkl. Wasserpumpe & Thermostatgehäuse',
-                    cost: '520–820 €',
-                    ifIgnored: 'Alternder Zahnriemen reißt und verursacht Motorschaden',
-                    damageCost: '2.500–4.000 €'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130.000–170.000 km / 8–10 J.',
-                    action: 'Kupplungssatz / Trocken-DSG-Kupplung & Entlüftungsventil erneuern',
-                    cost: '650–1.300 €',
-                    ifIgnored: 'Rutschende Kupplung oder unrunder Leerlauf',
-                    damageCost: '1.400–2.200 €'
-                  },
-                  {
-                    tier: 'red',
-                    km: '160.000–210.000 km / 10+ J.',
-                    action: 'HV-Akku-Diagnose, 3-Wege-Kühlventil & Ladebuchsen-Dichtung prüfen',
-                    cost: '500–1.400 €',
-                    ifIgnored: 'Feuchtigkeit oder defektes Ventil legt E-Antrieb lahm',
-                    damageCost: '2.800–6.000 €'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210.000–250.000 km / 12+ J.',
-                    action: 'Querlenkerbuchsen, Stoßdämpfer & Motorlager überholen',
-                    cost: '750–1.300 €',
-                    ifIgnored: 'Schwammiges Fahrverhalten & Reifenverschleiß',
-                    damageCost: '1.300–2.000 €'
-                  }
-                ]
-              },
-              ru: {
-                headline: 'Быстрый гибрид 204 л.с.— идеален при ежедневной зарядке, проверяйте батарею.',
-                strengths: [
-                  'Тихие поездки на токе + 350 Н·м на трассе.',
-                  'Проходит 200 000–250 000 км при строгом контроле масла, охлаждения и ГРМ.'
-                ],
-                watchouts: [
-                  'Деградация батареи 8,8 кВт·ч на ранних авто.',
-                  'Клапан охлаждения HV и привод лючка зарядки.'
-                ],
-                beforeYouBuy: [
-                  'Проверить запас хода на 100% заряде (~35–42 км).',
-                  'Проверить зарядку от сети без ошибок.',
-                  'Осмотреть диски на коррозию от рекуперации.'
-                ],
-                highMileage: [
-                  {
-                    tier: 'yellow',
-                    km: '0–50 000 км / 4 года',
-                    action: 'Ежегодная замена масла (раз в 10–15 тыс. км) и фильтров',
-                    cost: '€130–€200',
-                    ifIgnored: 'Нагар и ускоренный износ распредвалов',
-                    damageCost: '€800–€1 400'
-                  },
-                  {
-                    tier: 'yellow',
-                    km: '60 000–90 000 км / 5–7 лет',
-                    action: 'Замена свечей, катушек зажигания и стареющих патрубков охлаждения',
-                    cost: '€220–€380',
-                    ifIgnored: 'Пропуски сжигают катализатор; старые шланги лопаются',
-                    damageCost: '€900–€1 500'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '160 000–180 000 km / 6–8 лет',
-                    action: 'Замена ремня ГРМ, водяной помпы и корпуса термостата',
-                    cost: '€520–€820',
-                    ifIgnored: 'Обрыв ремня от возраста или пробега гнёт клапаны',
-                    damageCost: '€2 500–€4 000'
-                  },
-                  {
-                    tier: 'orange',
-                    km: '130 000–170 000 км / 8–10 лет',
-                    action: 'Замена сцепления / фрикционов сухой DSG и клапана ВКГ',
-                    cost: '€650–€1 300',
-                    ifIgnored: 'Пробуксовка сцепления и подсос воздуха',
-                    damageCost: '€1 400–€2 200'
-                  },
-                  {
-                    tier: 'red',
-                    km: '160 000–210 000 км / 10+ лет',
-                    action: 'Диагностика тяговой батареи, клапана контура и уплотнителей зарядки',
-                    cost: '€500–€1 400',
-                    ifIgnored: 'Попадание влаги или клин клапана отключает гибрид',
-                    damageCost: '€2 800–€6 000'
-                  },
-                  {
-                    tier: 'red',
-                    km: '210 000–250 000 км / 12+ лет',
-                    action: 'Переборка сайлентблоков рычагов, амортизаторов и опор',
-                    cost: '€750–€1 300',
-                    ifIgnored: 'Разболтанная подвеска и износ шин',
-                    damageCost: '€1 300–€2 000'
-                  }
-                ]
-              }
-            }
-          },
           transmissionDriveline: {
             score: 8.0,
             badges: {
@@ -8559,7 +7908,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -8582,14 +7931,6 @@ registerAutoDuelVehicle({
               ru: ['0–100 км/ч: 7,6 с • 222 км/ч', 'Мгновенный старт на электротяге']
             }
           },
-          midRangeTorquePassing: {
-            score: 8.5,
-            badges: {
-              en: ['350 Nm Combined Torque', 'Effortless Passing Punch'],
-              de: ['350 Nm Systemdrehmoment', 'Kräftiger Zwischenspurt'],
-              ru: ['350 Н·м суммарной тяги', 'Мощный подхват']
-            }
-          },
           handlingAgility: {
             score: 8.1,
             badges: {
@@ -8607,7 +7948,7 @@ registerAutoDuelVehicle({
             }
           },
           efficiencyFuel: {
-            score: 9.1,
+            score: 9.6,
             badges: {
               en: ['2.0–4.5 L/100km (Charged)', '6.5 L/100km Battery Empty'],
               de: ['2,0–4,5 L/100km (geladen)', '6,5 L/100km bei leerem Akku'],
@@ -8623,7 +7964,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.0,
+            score: 6.9,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 60,000 km', de: 'Alle 60.000 km', ru: 'Каждые 60 000 км' }, action: { en: 'Change wet 6-DSG hybrid oil (DQ400E) & replace spark plugs', de: 'Nasses 6-DSG-Hybridöl (DQ400E) wechseln & Zündkerzen erneuern', ru: 'Замена масла в гибридном мокром 6-DSG (DQ400E) и свечей' }, cost: '€320–480' },
@@ -8640,7 +7981,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -8709,7 +8050,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '4.6 L/100km real-world highway economy',
+            '4.6 L/100km-world highway economy',
             'Strong 250 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -9033,7 +8374,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -9041,7 +8382,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.7,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -9049,7 +8390,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 5.6,
+            score: 5.9,
             badges: {
               en: ['0–100 km/h: 10.4 s • 202 km/h', 'Effortless Speed'],
               de: ['0–100 km/h: 10.4 s • 202 km/h', 'Souveräner Vortrieb'],
@@ -9057,7 +8398,7 @@ registerAutoDuelVehicle({
             }
           },
           midRangeTorquePassing: {
-            score: 7.2,
+            score: 6.7,
             badges: {
               en: ['250 Nm Common-Rail Torque', 'Strong Highway Overtaking'],
               de: ['250 Nm Drehmoment', 'Souveräner Durchzug'],
@@ -9097,7 +8438,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.4,
+            score: 7.7,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -9115,7 +8456,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -9185,7 +8526,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '5.0 L/100km real-world highway economy',
+            '5.0 L/100km-world highway economy',
             'Strong 340 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -9299,7 +8640,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -9307,7 +8648,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 7.9,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -9315,7 +8656,7 @@ registerAutoDuelVehicle({
             }
           },
           accelerationOvertaking: {
-            score: 7.5,
+            score: 7.6,
             badges: {
               en: ['0–100 km/h: 8.1 s • 218 km/h', 'Effortless Speed'],
               de: ['0–100 km/h: 8.1 s • 218 km/h', 'Souveräner Vortrieb'],
@@ -9355,7 +8696,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.9,
+            score: 8.0,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -9373,7 +8714,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -9418,7 +8759,7 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '5.5 L/100km real-world highway economy',
+            '5.5 L/100km-world highway economy',
             'Strong 380 Nm torque & quiet MQB isolation',
             '210,000 km timing belt interval'
           ],
@@ -9742,7 +9083,7 @@ registerAutoDuelVehicle({
             }
           },
           interiorBootSpace: {
-            score: 7.4,
+            score: 6.5,
             badges: {
               en: ['380 L Boot (1,220 L Folded)', 'e-tron/g-tron/Quattro Drop to 280–340 L'],
               de: ['380 L Kofferraum (1.220 L umgeklappt)', 'e-tron/g-tron/Quattro: 280–340 L'],
@@ -9750,7 +9091,7 @@ registerAutoDuelVehicle({
             }
           },
           payloadTowing: {
-            score: 7.5,
+            score: 8.3,
             badges: {
               en: ['510–560 kg Payload • 75 kg Roof', '1,300–1,800 kg Braked Towing'],
               de: ['510–560 kg Zuladung • 75 kg Dachlast', '1.300–1.800 kg Anhängelast gebremst'],
@@ -9766,7 +9107,7 @@ registerAutoDuelVehicle({
             }
           },
           midRangeTorquePassing: {
-            score: 8.5,
+            score: 8.9,
             badges: {
               en: ['380 Nm Common-Rail Torque', 'Strong Highway Overtaking'],
               de: ['380 Nm Drehmoment', 'Souveräner Durchzug'],
@@ -9806,7 +9147,7 @@ registerAutoDuelVehicle({
             }
           },
           maintenanceRepairCosts: {
-            score: 7.4,
+            score: 7.8,
             repairGuide: {
               routine: [
                 { when: { en: 'Every 210,000 km / 10 yrs', de: 'Alle 210.000 km / 10 J.', ru: 'Каждые 210 000 км / 10 лет' }, action: { en: 'Replace EA288 timing belt kit, rollers & switchable water pump', de: 'EA288-Zahnriemensatz, Rollen & schaltbare Wasserpumpe erneuern', ru: 'Замена комплекта ремня ГРМ EA288, роликов и управляемой помпы' }, cost: '€620–890' },
@@ -9824,7 +9165,7 @@ registerAutoDuelVehicle({
             }
           },
           depreciationResale: {
-            score: 8.3,
+            score: 9.4,
             badges: {
               en: ['Strongest Residual Value in Class', 'High Demand for Facelift Sportback'],
               de: ['Sehr wertstabil im Kompakt-Segment', 'Gefragter Sportback ab Facelift'],
@@ -9926,7 +9267,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: '5.6–6.1 L/100 km real petrol consumption and very low Euro 6 road tax (€48–€96/yr) keep annual running costs close to mainstream rivals.',
+          en: '5.6–6.1 L/100 km petrol consumption and very low Euro 6 road tax (€48–€96/yr) keep annual running costs close to mainstream rivals.',
           de: '5,6–6,1 L/100 km Realverbrauch und niedrige Euro-6-Steuer (48–96 €/J.) halten die laufenden Kosten erstaunlich dicht an Golf-Niveau.',
           ru: 'Расход 5,6–6,1 л/100 км и минимальный налог Euro 6 делают содержание сопоставимым с обычными массовыми хэтчбеками.'
         },
@@ -10076,7 +9417,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: '4.4–5.5 L/100 km real diesel economy and 210,000 km timing belts save €350–€550/yr in fuel above 18,000 km/yr vs. comparable petrol models.',
+          en: '4.4–5.5 L/100 km diesel economy and 210,000 km timing belts save €350–€550/yr in fuel above 18,000 km/yr vs. comparable petrol models.',
           de: '4,4–5,5 L/100 km Realverbrauch und 210.000-km-Zahnriemenintervall sparen ab 18.000 km/Jahr ca. 350–550 € gegenüber Benzinern.',
           ru: 'Расход 4,4–5,5 л/100 км и интервал ремня ГРМ 210 000 км экономят €350–550 в год на топливе при пробегах от 18 тыс. км/год.'
         },

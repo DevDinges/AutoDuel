@@ -660,12 +660,12 @@ html[data-theme="light"] .home-bg-marquee {
 }
 
 .home-upcoming-card.is-suggestion {
-  border-top-color: #5a6270;
-  background: linear-gradient(180deg, rgba(90, 98, 112, 0.16) 0%, transparent 48%), var(--stats-card-bg);
+  border-top-color: #2563eb;
+  background: linear-gradient(180deg, rgba(37, 99, 235, 0.16) 0%, transparent 48%), var(--stats-card-bg);
 }
 
 .home-upcoming-card.is-suggestion .home-upcoming-icon {
-  color: #b5bcc6;
+  color: #3b82f6;
 }
 
 html[data-theme="light"] .home-upcoming-card.is-enthusiast .home-upcoming-icon {
@@ -677,11 +677,11 @@ html[data-theme="light"] .home-upcoming-card.is-ranking .home-upcoming-icon {
 }
 
 html[data-theme="light"] .home-upcoming-card.is-suggestion {
-  border-top-color: #334155;
+  border-top-color: #2563eb;
 }
 
 html[data-theme="light"] .home-upcoming-card.is-suggestion .home-upcoming-icon {
-  color: #334155;
+  color: #1d4ed8;
 }
 
 @media (max-width: 720px) {
@@ -1514,16 +1514,97 @@ html[data-theme="light"] .forza-index-block .fib-score {
   opacity: 0.65;
 }
 
-.forza-index-block[data-tier="class-lr"] .fib-class { background: linear-gradient(120deg, #ff2a6d, #f5e642, #24c8ff, #b54cff); color: #ffffff; }
-.forza-index-block[data-tier="class-ur"] .fib-class { background: linear-gradient(120deg, #b87300, #f5c542, #fff3b0, #e6a817); color: #ffffff; text-shadow: 0 1px 2px rgba(90, 50, 0, 0.7); }
-.forza-index-block[data-tier="class-s-plus"] .fib-class { background: linear-gradient(135deg, #2fa317, #4cd62b); color: #ffffff; }
-.forza-index-block[data-tier="class-s"] .fib-class { background: #3b5bb5; color: #ffffff; }
-.forza-index-block[data-tier="class-a"] .fib-class { background: #a560c9; color: #ffffff; }
-.forza-index-block[data-tier="class-b"] .fib-class { background: #ea334a; color: #ffffff; }
-.forza-index-block[data-tier="class-c"] .fib-class { background: #f06b1a; color: #ffffff; }
-.forza-index-block[data-tier="class-d"] .fib-class { background: #f5be2e; color: #ffffff; }
-.forza-index-block[data-tier="class-e"] .fib-class { background: #68d391; color: #ffffff; }
-.forza-index-block[data-tier="class-f"] .fib-class { background: #63c4e5; color: #ffffff; }
+.forza-index-block[data-tier="class-lr"] .fib-class {
+  background: linear-gradient(120deg, #b87a14 0%, #f5cc54 26%, #fef08a 42%, #38bdf8 66%, #2563eb 86%, #d99b26 100%);
+  background-size: 200% 200%;
+  animation: preciousShimmer 2.6s ease-in-out infinite;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(15, 23, 42, 0.72), 0 0 6px rgba(15, 23, 42, 0.42);
+}
+.forza-index-block[data-tier="class-ur"] .fib-class {
+  background: linear-gradient(120deg, #7f131b 0%, #c81e2b 32%, #ff5a36 52%, #dc2626 74%, #7f131b 100%);
+  background-size: 200% 200%;
+  animation: preciousShimmer 3.6s ease-in-out infinite;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(69, 10, 10, 0.72), 0 0 6px rgba(127, 29, 29, 0.45);
+}
+.forza-index-block[data-tier="class-s-plus"] .fib-class {
+  background: linear-gradient(120deg, #6b1d99 0%, #9b2ee0 35%, #d96bff 55%, #8a2be2 78%, #6b1d99 100%);
+  background-size: 200% 200%;
+  animation: preciousShimmer 4.8s ease-in-out infinite;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.forza-index-block[data-tier="class-s"] .fib-class { background: linear-gradient(135deg, #2a46a8 0%, #4b73e8 58%, #6ea8ff 100%); color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32); }
+.forza-index-block[data-tier="class-a"] .fib-class { background: #0e9a56; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32); }
+.forza-index-block[data-tier="class-b"] .fib-class { background: #1b8a9c; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32); }
+.forza-index-block[data-tier="class-c"] .fib-class { background: #c89422; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.38); }
+.forza-index-block[data-tier="class-d"] .fib-class { background: #7e8fa3; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.42); }
+.forza-index-block[data-tier="class-e"] .fib-class { background: #9e5736; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); }
+.forza-index-block[data-tier="class-f"] .fib-class { background: #5c5552; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); }
+
+.forza-index-block[data-tier="class-lr"] .fib-class,
+.forza-index-block[data-tier="class-ur"] .fib-class,
+.forza-index-block[data-tier="class-s-plus"] .fib-class {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.forza-index-block[data-tier="class-lr"] .fib-class::after,
+.forza-index-block[data-tier="class-ur"] .fib-class::after,
+.forza-index-block[data-tier="class-s-plus"] .fib-class::after {
+  content: '';
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 38%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.36) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.forza-index-block[data-tier="class-lr"] .fib-class::after {
+  width: 44%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.48) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: tierGlossSweep 2.4s linear infinite;
+}
+
+.forza-index-block[data-tier="class-ur"] .fib-class::after {
+  animation: tierGlossSweep 3.4s linear infinite;
+}
+
+.forza-index-block[data-tier="class-s-plus"] .fib-class::after {
+  width: 32%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.26) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: tierGlossSweep 4.4s linear infinite;
+}
+
+.forza-index-block[data-tier="class-lr"] {
+  border-color: rgba(56, 189, 248, 0.62);
+  animation: auraPulseLR 2.2s ease-in-out infinite;
+}
+
+.forza-index-block[data-tier="class-ur"] {
+  border-color: rgba(248, 113, 113, 0.56);
+  animation: auraPulseUR 2.8s ease-in-out infinite;
+}
 
 /* Selected Contender Badges: Top-Center of Photo */
 .smash-car-badges {
