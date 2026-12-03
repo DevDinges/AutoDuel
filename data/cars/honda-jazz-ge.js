@@ -5,6 +5,7 @@ registerAutoDuelVehicle({
     number: '08',
     carType: 'subcompact',
     gridOrder: 8,
+    popularity: 14,
     gridLabel: 'Honda Jazz',
     yearMake: '2008-2015 HONDA',
     shortTitle: 'JAZZ (GE)',

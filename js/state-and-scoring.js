@@ -55,6 +55,7 @@ function resolveLocalizedSpecVal(val) {
 const MAX_TRAITS_PER_GROUP = 7;
 
 // Application State (Default: Homepage landing view, then Smash-style contender selection)
+let currentMode = 'everyday'; // 'everyday' | 'enthusiast'
 let isHomeView = true;
 let isVehicleView = false;
 let isRankingView = false;
@@ -65,6 +66,7 @@ let rankingGearboxFilter = 'all';
 let rankingMaxPrice = 0;
 let rankingPerModel = true;
 let rankingLimit = 10;
+let rankingStageMode = 'stock'; // 'stock' | 'tuned'
 let vehicleViewCarId = null;
 let vehicleViewEngineId = null;
 let vehicleViewGearboxId = null;
@@ -74,10 +76,46 @@ let vehicleActiveTab = 'overview';
 let vehicleExpandedPillars = new Set();
 let vehicleReliabilityDepth = 'simple';
 let vehicleAnnualKm = 15000;
+let vehicleShowNaStages = false;
 
+function isEnthusiastMode() {
+  return currentMode === 'enthusiast';
+}
+
+function getActivePillars() {
+  return isEnthusiastMode() && typeof ENTHUSIAST_STAT_PILLARS !== 'undefined'
+    ? ENTHUSIAST_STAT_PILLARS
+    : STAT_PILLARS;
+}
+
+function getActiveRoster() {
+  if (isEnthusiastMode()) {
+    return typeof ENTHUSIAST_ROSTER !== 'undefined' ? ENTHUSIAST_ROSTER : [];
+  }
+  return typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : [];
+}
+
+function getActiveSpecRows() {
+  return isEnthusiastMode() && typeof ENTHUSIAST_SPEC_ROWS !== 'undefined'
+    ? ENTHUSIAST_SPEC_ROWS
+    : SUB_STAT_SPEC_ROWS;
+}
+
+function getActiveCarTypeOrder() {
+  return isEnthusiastMode() && typeof ENTHUSIAST_CAR_TYPE_ORDER !== 'undefined'
+    ? ENTHUSIAST_CAR_TYPE_ORDER
+    : CAR_TYPE_ORDER;
+}
+
+
+const ENTHUSIAST_INDEPTH_DATA = {};
 
 function getCarInDepthEntry(car) {
-  return (typeof CAR_INDEPTH_DATA !== 'undefined' && car && CAR_INDEPTH_DATA[car.id]) || null;
+  if (!car) return null;
+  if (isEnthusiastMode()) {
+    return ENTHUSIAST_INDEPTH_DATA[car.id] || null;
+  }
+  return (typeof CAR_INDEPTH_DATA !== 'undefined' && CAR_INDEPTH_DATA[car.id]) || null;
 }
 
 function parseGearboxFuelL100(fuelVal) {
@@ -124,6 +162,8 @@ let selectedLeftEngineId = null;
 let selectedRightEngineId = null;
 let selectedLeftGearboxId = null;
 let selectedRightGearboxId = null;
+let selectedLeftStageId = 'stock';
+let selectedRightStageId = 'stock';
 let smashPickerForceOpen = false;
 let smashAlignmentTimer = null;
 let smashLockInTimer = null;
@@ -142,7 +182,7 @@ let currentTheme = 'dark'; // 'dark' | 'light'
 let catalogQuery = '';
 let catalogBrand = 'all';
 let catalogFilter = 'all';
-let catalogSort = 'curated';
+let catalogSort = 'popularity';
 const expandedPillars = new Set();
 let activeStatsScrollSide = 'left';
 
@@ -160,7 +200,8 @@ function getEngineDateSpan(carId, eng) {
   if (m) return m[1].replace(/\s*-\s*/, '–');
   const fallback = typeof ENGINE_DATE_FALLBACKS !== 'undefined' && ENGINE_DATE_FALLBACKS[`${carId}:${eng.id}`];
   if (fallback) return fallback;
-  const carObj = typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER.find((c) => c.id === carId) : null;
+  const roster = getActiveRoster();
+  const carObj = roster.find((c) => c.id === carId) || (typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER.find((c) => c.id === carId) : null);
   const ym = carObj && carObj.yearMake ? String(carObj.yearMake).match(/\d{4}\s*[–-]\s*\d{4}|\d{4}/) : null;
   return ym ? ym[0].replace(/\s*[–-]\s*/, '–') : '';
 }
@@ -221,6 +262,10 @@ function t() {
 const _vehicleLoadPromises = new Map();
 const _vehicleLoadFailed = new Set();
 
+function getVehicleLoadKey(id, mode = currentMode) {
+  return `${mode}:${id}`;
+}
+
 function normalizeCarId(id) {
   if (!id) return id;
   if (typeof LEGACY_CAR_ID_MAP !== 'undefined' && LEGACY_CAR_ID_MAP[id]) {
@@ -231,14 +276,15 @@ function normalizeCarId(id) {
 
 function isVehicleHydrated(id) {
   const normId = normalizeCarId(id);
-  if (!normId || typeof CAR_ROSTER === 'undefined') return false;
-  const entry = CAR_ROSTER.find((car) => car.id === normId);
+  const roster = getActiveRoster();
+  if (!normId || !roster.length) return false;
+  const entry = roster.find((car) => car.id === normId);
   return Boolean(entry && entry._hydrated !== false);
 }
 
 function needsVehicleHydration(id) {
   const normId = normalizeCarId(id);
-  return Boolean(normId) && !isVehicleHydrated(normId) && !_vehicleLoadFailed.has(normId);
+  return Boolean(normId) && !isVehicleHydrated(normId) && !_vehicleLoadFailed.has(getVehicleLoadKey(normId));
 }
 
 // Shared Engine Library (data/engines/<ref>.js): engine-owned data (durability dossier,
@@ -329,46 +375,89 @@ window.registerAutoDuelVehicle = function registerAutoDuelVehicle(def) {
   }
 };
 
+window.registerAutoDuelEnthusiastVehicle = function registerAutoDuelEnthusiastVehicle(def) {
+  if (!def || !def.roster || !def.roster.id) return;
+  const id = def.roster.id;
+  def.roster._hydrated = collectEngineRefs(def.roster).length === 0;
+
+  if (typeof ENTHUSIAST_ROSTER !== 'undefined') {
+    const idx = ENTHUSIAST_ROSTER.findIndex((car) => car.id === id);
+    if (idx >= 0) {
+      ENTHUSIAST_ROSTER[idx] = def.roster;
+    } else {
+      ENTHUSIAST_ROSTER.push(def.roster);
+    }
+  }
+  if (typeof CAR_AVAILABLE_ANGLES !== 'undefined' && def.angles) {
+    CAR_AVAILABLE_ANGLES[id] = def.angles;
+  }
+  if (typeof CAR_MIRRORED_ANGLES !== 'undefined' && def.mirroredAngles) {
+    CAR_MIRRORED_ANGLES[id] = def.mirroredAngles;
+  }
+  if (typeof CAR_FACTORY_PAINTS !== 'undefined' && Array.isArray(def.paints) && !CAR_FACTORY_PAINTS[id]) {
+    CAR_FACTORY_PAINTS[id] = def.paints;
+  }
+  if (typeof ENGINE_DATE_FALLBACKS !== 'undefined' && def.engineDates) {
+    Object.keys(def.engineDates).forEach((engId) => {
+      ENGINE_DATE_FALLBACKS[`${id}:${engId}`] = def.engineDates[engId];
+    });
+  }
+  if (def.inDepth) {
+    ENTHUSIAST_INDEPTH_DATA[id] = def.inDepth;
+  }
+};
+
 function ensureVehicleLoaded(id) {
   const normId = normalizeCarId(id);
-  if (!normId || isVehicleHydrated(normId) || _vehicleLoadFailed.has(normId)) return Promise.resolve();
-  if (_vehicleLoadPromises.has(normId)) return _vehicleLoadPromises.get(normId);
+  const modeAtCall = currentMode;
+  const loadKey = getVehicleLoadKey(normId, modeAtCall);
+  if (!normId || isVehicleHydrated(normId) || _vehicleLoadFailed.has(loadKey)) return Promise.resolve();
+  if (_vehicleLoadPromises.has(loadKey)) return _vehicleLoadPromises.get(loadKey);
+
+  const isEnth = modeAtCall === 'enthusiast';
+  const targetRoster = isEnth
+    ? (typeof ENTHUSIAST_ROSTER !== 'undefined' ? ENTHUSIAST_ROSTER : [])
+    : (typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : []);
+  const ver = isEnth
+    ? (typeof ENTHUSIAST_DATA_VERSION !== 'undefined' ? ENTHUSIAST_DATA_VERSION : '1')
+    : (typeof CAR_DATA_VERSION !== 'undefined' ? CAR_DATA_VERSION : '1');
+  const folder = isEnth ? 'data/enthusiast-cars' : 'data/cars';
 
   const p = new Promise((resolve) => {
     const script = document.createElement('script');
-    const ver = typeof CAR_DATA_VERSION !== 'undefined' ? CAR_DATA_VERSION : '1';
-    script.src = `data/cars/${encodeURIComponent(normId)}.js?v=${encodeURIComponent(ver)}`;
+    script.src = `${folder}/${encodeURIComponent(normId)}.js?v=${encodeURIComponent(ver)}`;
     script.async = true;
     script.onload = () => {
-      const entry = CAR_ROSTER.find((car) => car.id === normId);
+      const entry = targetRoster.find((car) => car.id === normId);
       const refs = entry ? collectEngineRefs(entry) : [];
       Promise.all(refs.map(ensureEngineLoaded)).then(() => {
         if (entry && entry._hydrated === false) {
           applyEngineRefs(entry);
           entry._hydrated = true;
         }
-        if (!isVehicleHydrated(normId)) {
-          _vehicleLoadFailed.add(normId);
-          _vehicleLoadPromises.delete(normId);
-          console.error('Failed to hydrate vehicle:', normId);
+        if (!entry || entry._hydrated === false) {
+          _vehicleLoadFailed.add(loadKey);
+          _vehicleLoadPromises.delete(loadKey);
+          console.error('Failed to hydrate vehicle:', loadKey);
         }
         resolve();
       });
     };
     script.onerror = () => {
-      _vehicleLoadFailed.add(normId);
-      _vehicleLoadPromises.delete(normId);
+      _vehicleLoadFailed.add(loadKey);
+      _vehicleLoadPromises.delete(loadKey);
       resolve();
     };
     document.head.appendChild(script);
   });
 
-  _vehicleLoadPromises.set(normId, p);
+  _vehicleLoadPromises.set(loadKey, p);
   return p;
 }
 
 function ensureAllVehiclesLoaded() {
-  return Promise.all((typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : []).map((car) => ensureVehicleLoaded(car.id)));
+  const roster = getActiveRoster();
+  return Promise.all(roster.map((car) => ensureVehicleLoaded(car.id)));
 }
 
 function ensureVehiclesLoaded(ids) {
@@ -377,10 +466,11 @@ function ensureVehiclesLoaded(ids) {
   return Promise.all(unique.map((id) => ensureVehicleLoaded(id)));
 }
 
-// Helper: Get raw base car entry from CAR_ROSTER
+// Helper: Get raw base car entry from active roster
 function getBaseCarById(id) {
   const normId = normalizeCarId(id);
-  return CAR_ROSTER.find((car) => car.id === normId) || CAR_ROSTER[0];
+  const roster = getActiveRoster();
+  return roster.find((car) => car.id === normId) || roster[0];
 }
 
 // Helper: Resolve a car's available gearboxes for a given engine (with graceful 1-option fallback)
@@ -441,9 +531,26 @@ function getEngineGearboxes(baseCar, engineObj) {
   ];
 }
 
-// Helper: Resolve a car object merged with a specific engine and gearbox configuration
-function getCarById(id, engineId, gearboxId = null) {
+function getEngineTuningStages(engineObj) {
+  if (!engineObj || !Array.isArray(engineObj.tuningStages)) return [];
+  return engineObj.tuningStages;
+}
+
+function computePowerToWeightStr(kerbWeightVal, hpNum) {
+  const kwStr = resolvePlainSpecText(kerbWeightVal);
+  const kgM = kwStr && kwStr.match(/(\d[\d,.]*)\s*kg/i);
+  const kg = kgM ? parseFloat(kgM[1].replace(/,/g, '')) : 0;
+  if (!(kg > 0) || !(hpNum > 0)) return null;
+  const ratio = (kg / hpNum).toFixed(2);
+  if (currentLang === 'de') return `${ratio.replace('.', ',')} kg/PS`;
+  if (currentLang === 'ru') return `${ratio} кг/л.с.`;
+  return `${ratio} kg/HP`;
+}
+
+// Helper: Resolve a car object merged with a specific engine, gearbox, and optional tuning stage configuration
+function getCarById(id, engineId, gearboxId = null, stageId = null) {
   const baseCar = getBaseCarById(id);
+  if (!baseCar) return null;
   const targetEngineId = engineId || baseCar.defaultEngineId;
   const engineObj =
     baseCar.engines.find((eng) => eng.id === targetEngineId) ||
@@ -453,6 +560,10 @@ function getCarById(id, engineId, gearboxId = null) {
   const gearboxes = getEngineGearboxes(baseCar, engineObj);
   const targetGbId = gearboxId || engineObj.defaultGearboxId || (gearboxes[0] && gearboxes[0].id);
   const gbObj = gearboxes.find((g) => g.id === targetGbId) || gearboxes[0] || null;
+
+  const stages = getEngineTuningStages(engineObj);
+  const targetStageId = stageId || 'stock';
+  const stageObj = stages.find((st) => st.id === targetStageId) || stages.find((st) => st.id === 'stock') || stages[0] || null;
 
   const resolvedSpecs =
     baseCar.sharedSpecs || engineObj.specOverrides || (gbObj && gbObj.specOverrides)
@@ -472,6 +583,19 @@ function getCarById(id, engineId, gearboxId = null) {
     resolvedSpecs.tankRange
   ) {
     resolvedSpecs.tankRange = computeTankRangeFromFuel(resolvedSpecs.tankRange, resolvedSpecs.realWorldFuel);
+  }
+
+  let effectiveHp = engineObj.hp;
+  if (resolvedSpecs && stageObj && stageObj.id !== 'stock') {
+    if (typeof stageObj.hp === 'number' && stageObj.hp > 0) effectiveHp = stageObj.hp;
+    if (typeof stageObj.nm === 'number' && stageObj.nm > 0) {
+      resolvedSpecs.peakTorque = `${stageObj.nm} Nm`;
+    }
+    if (stageObj.sprint0100) resolvedSpecs.sprint0100 = stageObj.sprint0100;
+    if (stageObj.sprint100200) resolvedSpecs.sprint100200 = stageObj.sprint100200;
+    if (stageObj.quarterMile) resolvedSpecs.quarterMile = stageObj.quarterMile;
+    const ptw = computePowerToWeightStr(resolvedSpecs.kerbWeight, effectiveHp);
+    if (ptw) resolvedSpecs.powerToWeight = ptw;
   }
 
   let resolvedSubStats = engineObj.subStats;
@@ -536,12 +660,17 @@ function getCarById(id, engineId, gearboxId = null) {
     ...baseCar,
     ...engineObj,
     id: baseCar.id,
+    hp: effectiveHp,
+    stockHp: engineObj.hp,
     shortTitle: baseCar.shortTitle || engineObj.shortTitle,
     fullName: baseCar.fullName || engineObj.fullName,
     selectedEngineId: engineObj.id,
     selectedGearboxId: gbObj ? gbObj.id : null,
     selectedGearbox: gbObj,
     availableGearboxes: gearboxes,
+    availableStages: stages,
+    selectedStageId: stageObj ? stageObj.id : 'stock',
+    selectedStage: stageObj,
     drivetrain: (gbObj && gbObj.drivetrain) || engineObj.drivetrain || baseCar.drivetrain,
     estUsedPrice: (gbObj && gbObj.estUsedPrice) || engineObj.estUsedPrice,
     specs: resolvedSpecs,
@@ -569,7 +698,7 @@ function getPillarScore(car, pillar) {
 // Helper: Pure unweighted sum of all 5 pillar scores (0.0 - 50.0) for objective rankings
 function getCarTotalPillarScore(car) {
   if (!car) return 0;
-  const total = STAT_PILLARS.reduce((acc, pillar) => acc + getPillarScore(car, pillar), 0);
+  const total = getActivePillars().reduce((acc, pillar) => acc + getPillarScore(car, pillar), 0);
   return Math.round(total * 10) / 10;
 }
 
@@ -589,13 +718,25 @@ const DEFAULT_PILLAR_WEIGHTS = {
   runningCostsTco: 3
 };
 
+const DEFAULT_ENTHUSIAST_PILLAR_WEIGHTS = {
+  enthPowertrain: 3,
+  enthChassisTrack: 3,
+  enthEngagement: 3,
+  enthTuning: 3,
+  enthOwnership: 3
+};
+
+function getActiveDefaultWeights() {
+  return isEnthusiastMode() ? DEFAULT_ENTHUSIAST_PILLAR_WEIGHTS : DEFAULT_PILLAR_WEIGHTS;
+}
+
 function loadPillarWeights() {
   try {
     localStorage.removeItem('autoduel_pillar_weights');
   } catch (e) {
     // ignore storage errors
   }
-  return { ...DEFAULT_PILLAR_WEIGHTS };
+  return { ...getActiveDefaultWeights() };
 }
 
 let pillarWeights = loadPillarWeights();
@@ -605,7 +746,8 @@ function savePillarWeights() {
 }
 
 function hasCustomPillarWeights() {
-  return Object.keys(DEFAULT_PILLAR_WEIGHTS).some((k) => pillarWeights[k] !== 3);
+  const defaults = getActiveDefaultWeights();
+  return Object.keys(defaults).some((k) => pillarWeights[k] !== 3);
 }
 
 /** Map a 0.0–10.0 numeric score to its Forza Index tier metadata. */
@@ -661,7 +803,7 @@ function calculateOverallIndex(car) {
   let weightedSum = 0;
   let totalWeight = 0;
 
-  STAT_PILLARS.forEach((p) => {
+  getActivePillars().forEach((p) => {
     const pScore = getPillarScore(car, p);
     const level = pillarWeights[p.id] || 3;
     const w = WEIGHT_LEVEL_MULTIPLIERS[level] || 1.0;
@@ -1137,4 +1279,198 @@ function buildForzaIndexBlock(idx, compact = true) {
     </div>
   `;
 }
+
+// Per-Mode Isolated State Snapshots & Mode Switcher
+const modeState = {
+  everyday: {
+    selectedLeftId: null,
+    selectedRightId: null,
+    selectedLeftEngineId: null,
+    selectedRightEngineId: null,
+    selectedLeftGearboxId: null,
+    selectedRightGearboxId: null,
+    selectedLeftStageId: 'stock',
+    selectedRightStageId: 'stock',
+    vehicleViewCarId: null,
+    vehicleViewEngineId: null,
+    vehicleViewGearboxId: null,
+    catalogQuery: '',
+    catalogBrand: 'all',
+    catalogFilter: 'all',
+    catalogSort: 'popularity',
+    rankingBoard: 'overall',
+    rankingStageMode: 'stock',
+    pillarWeights: { ...DEFAULT_PILLAR_WEIGHTS }
+  },
+  enthusiast: {
+    selectedLeftId: null,
+    selectedRightId: null,
+    selectedLeftEngineId: null,
+    selectedRightEngineId: null,
+    selectedLeftGearboxId: null,
+    selectedRightGearboxId: null,
+    selectedLeftStageId: 'stock',
+    selectedRightStageId: 'stock',
+    vehicleViewCarId: null,
+    vehicleViewEngineId: null,
+    vehicleViewGearboxId: null,
+    catalogQuery: '',
+    catalogBrand: 'all',
+    catalogFilter: 'all',
+    catalogSort: 'popularity',
+    rankingBoard: 'overall',
+    rankingStageMode: 'stock',
+    pillarWeights: { ...DEFAULT_ENTHUSIAST_PILLAR_WEIGHTS }
+  }
+};
+
+function saveCurrentModeSnapshot() {
+  modeState[currentMode] = {
+    selectedLeftId,
+    selectedRightId,
+    selectedLeftEngineId,
+    selectedRightEngineId,
+    selectedLeftGearboxId,
+    selectedRightGearboxId,
+    selectedLeftStageId,
+    selectedRightStageId,
+    vehicleViewCarId,
+    vehicleViewEngineId,
+    vehicleViewGearboxId,
+    catalogQuery,
+    catalogBrand,
+    catalogFilter,
+    catalogSort,
+    rankingBoard,
+    rankingStageMode,
+    pillarWeights: { ...pillarWeights }
+  };
+}
+
+function restoreModeSnapshot(targetMode) {
+  const snap = modeState[targetMode];
+  if (!snap) return;
+  selectedLeftId = snap.selectedLeftId;
+  selectedRightId = snap.selectedRightId;
+  selectedLeftEngineId = snap.selectedLeftEngineId;
+  selectedRightEngineId = snap.selectedRightEngineId;
+  selectedLeftGearboxId = snap.selectedLeftGearboxId;
+  selectedRightGearboxId = snap.selectedRightGearboxId;
+  selectedLeftStageId = snap.selectedLeftStageId || 'stock';
+  selectedRightStageId = snap.selectedRightStageId || 'stock';
+  vehicleViewCarId = snap.vehicleViewCarId;
+  vehicleViewEngineId = snap.vehicleViewEngineId;
+  vehicleViewGearboxId = snap.vehicleViewGearboxId;
+  catalogQuery = snap.catalogQuery || '';
+  catalogBrand = snap.catalogBrand || 'all';
+  catalogFilter = snap.catalogFilter || 'all';
+  catalogSort = snap.catalogSort || 'popularity';
+  rankingBoard = snap.rankingBoard || 'overall';
+  rankingStageMode = snap.rankingStageMode || 'stock';
+  pillarWeights = { ...(targetMode === 'enthusiast' ? DEFAULT_ENTHUSIAST_PILLAR_WEIGHTS : DEFAULT_PILLAR_WEIGHTS), ...(snap.pillarWeights || {}) };
+}
+
+function syncModeUrlParam(skipUrlUpdate = false) {
+  if (skipUrlUpdate || typeof window === 'undefined' || !window.history || !window.history.replaceState) return;
+  try {
+    const url = new URL(window.location.href);
+    if (isEnthusiastMode()) {
+      url.searchParams.set('mode', 'enthusiast');
+    } else {
+      url.searchParams.delete('mode');
+    }
+    window.history.replaceState(null, '', url.toString());
+  } catch {}
+}
+
+function applyModeBodyClass() {
+  if (typeof document !== 'undefined' && document.body) {
+    document.body.classList.toggle('is-enthusiast-mode', isEnthusiastMode());
+  }
+}
+
+function switchAppMode(nextMode, opts = {}) {
+  const target = nextMode === 'enthusiast' ? 'enthusiast' : 'everyday';
+  const wasVehicle = isVehicleView;
+  const wasDuel = !isHomeView && !isVehicleView && !isRankingView && !smashPickerForceOpen && Boolean(selectedLeftId && selectedRightId);
+  const carryVehicleId = wasVehicle ? vehicleViewCarId : null;
+  const carryLeftId = wasDuel ? selectedLeftId : null;
+  const carryRightId = wasDuel ? selectedRightId : null;
+
+  if (target !== currentMode) {
+    saveCurrentModeSnapshot();
+    currentMode = target;
+    restoreModeSnapshot(target);
+  }
+
+  applyModeBodyClass();
+  syncModeUrlParam(opts.skipUrlUpdate);
+
+  if (typeof closeAllMenusAndModals === 'function') closeAllMenusAndModals(true);
+  if (typeof expandedPillars !== 'undefined' && expandedPillars.clear) expandedPillars.clear();
+  if (typeof vehicleExpandedPillars !== 'undefined' && vehicleExpandedPillars.clear) vehicleExpandedPillars.clear();
+  if (typeof rankingBodyFilters !== 'undefined' && rankingBodyFilters.clear) rankingBodyFilters.clear();
+  if (typeof rankingFuelFilters !== 'undefined' && rankingFuelFilters.clear) rankingFuelFilters.clear();
+
+  const targetRoster = getActiveRoster();
+  const hasCar = (cid) => Boolean(cid && targetRoster.some((c) => c.id === cid));
+
+  if (opts.enterShowroom) {
+    isHomeView = false;
+    isVehicleView = false;
+    isRankingView = false;
+    smashPickerForceOpen = true;
+    const smashStage = document.getElementById('smash-picker-stage');
+    if (smashStage) smashStage.scrollTop = 0;
+  } else if (wasVehicle) {
+    if (hasCar(carryVehicleId)) {
+      vehicleViewCarId = carryVehicleId;
+      const base = getBaseCarById(carryVehicleId);
+      vehicleViewEngineId = base ? base.defaultEngineId : null;
+      vehicleViewGearboxId = null;
+      isHomeView = false;
+      isVehicleView = true;
+      isRankingView = false;
+      if (typeof ensureVehiclesLoaded === 'function') ensureVehiclesLoaded([carryVehicleId]);
+    } else {
+      isHomeView = false;
+      isVehicleView = false;
+      isRankingView = false;
+      smashPickerForceOpen = true;
+    }
+  } else if (wasDuel) {
+    if (hasCar(carryLeftId) && hasCar(carryRightId)) {
+      selectedLeftId = carryLeftId;
+      selectedRightId = carryRightId;
+      const bL = getBaseCarById(carryLeftId);
+      const bR = getBaseCarById(carryRightId);
+      selectedLeftEngineId = bL ? bL.defaultEngineId : null;
+      selectedRightEngineId = bR ? bR.defaultEngineId : null;
+      selectedLeftGearboxId = null;
+      selectedRightGearboxId = null;
+      selectedLeftStageId = 'stock';
+      selectedRightStageId = 'stock';
+      isHomeView = false;
+      isVehicleView = false;
+      isRankingView = false;
+      smashPickerForceOpen = false;
+      if (typeof ensureVehiclesLoaded === 'function') ensureVehiclesLoaded([carryLeftId, carryRightId]);
+    } else if (hasCar(selectedLeftId) && hasCar(selectedRightId)) {
+      isHomeView = false;
+      isVehicleView = false;
+      isRankingView = false;
+      smashPickerForceOpen = false;
+      if (typeof ensureVehiclesLoaded === 'function') ensureVehiclesLoaded([selectedLeftId, selectedRightId]);
+    } else {
+      isHomeView = false;
+      isVehicleView = false;
+      isRankingView = false;
+      smashPickerForceOpen = true;
+    }
+  }
+
+  if (typeof renderWeightEqualizer === 'function') renderWeightEqualizer();
+  if (typeof updateArena === 'function') updateArena();
+}
+
 

@@ -5,6 +5,7 @@ registerAutoDuelVehicle({
     number: '09',
     carType: 'sedan',
     gridOrder: 9,
+    popularity: 3,
     gridLabel: 'Mercedes C-Class',
     yearMake: '2007-2015 MERCEDES-BENZ',
     shortTitle: 'C-CLASS (W204)',

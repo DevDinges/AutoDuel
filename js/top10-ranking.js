@@ -61,6 +61,22 @@ const RANKING_BOARDS = [
   }
 ];
 
+const ENTHUSIAST_RANKING_BOARDS = [
+  { id: 'overall', labelKey: 'rankingBoardOverall', subKey: 'rankingBoardOverallSub', metricKey: 'rankingMetricOverall', usesWeights: true },
+  { id: 'driversCar', labelKey: 'rankingBoardDriversCar', subKey: 'rankingBoardDriversCarSub', metricKey: 'rankingMetricDrivers', usesWeights: false },
+  { id: 'bestTrack', labelKey: 'rankingBoardBestTrack', subKey: 'rankingBoardBestTrackSub', metricKey: 'rankingMetricTrack', usesWeights: false },
+  { id: 'bestTuning', labelKey: 'rankingBoardBestTuning', subKey: 'rankingBoardBestTuningSub', metricKey: 'rankingMetricTuning', usesWeights: false },
+  { id: 'fastestSprint', labelKey: 'rankingBoardFastestSprint', subKey: 'rankingBoardFastestSprintSub', metricKey: 'rankingMetricSprint', usesWeights: false, supportsStageToggle: true },
+  { id: 'fastestQuarterMile', labelKey: 'rankingBoardQuarterMile', subKey: 'rankingBoardQuarterMileSub', metricKey: 'rankingMetricQuarterMile', usesWeights: false, supportsStageToggle: true },
+  { id: 'bestPowerToWeight', labelKey: 'rankingBoardPowerToWeight', subKey: 'rankingBoardPowerToWeightSub', metricKey: 'rankingMetricPtw', usesWeights: false, supportsStageToggle: true },
+  { id: 'engineSound', labelKey: 'rankingBoardEngineSound', subKey: 'rankingBoardEngineSoundSub', metricKey: 'rankingMetricSound', usesWeights: false },
+  { id: 'under30k', labelKey: 'rankingBoardUnder30k', subKey: 'rankingBoardUnder30kSub', metricKey: 'rankingMetricOverall', usesWeights: true }
+];
+
+function getActiveRankingBoards() {
+  return isEnthusiastMode() ? ENTHUSIAST_RANKING_BOARDS : RANKING_BOARDS;
+}
+
 const RANKING_BUDGET_PRESETS = [5000, 10000, 15000, 20000, 25000, 30000, 50000, 100000];
 let rankingOpenDropdown = null;
 
@@ -69,7 +85,7 @@ function getRankingOverallIconSvg() {
 }
 
 function getRankingPriceCeiling() {
-  const roster = typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : [];
+  const roster = getActiveRoster();
   let maxEur = 0;
   roster.forEach((baseCar) => {
     const baseP = parseRankingPriceEur(baseCar.estUsedPrice);
@@ -152,24 +168,54 @@ function parseRankingPriceEur(str) {
   return digits ? parseInt(digits, 10) : 0;
 }
 
+function parseRankingQuarterMile(str) {
+  const raw = String(str || '');
+  const m = raw.match(/(\d+(?:[.,]\d+)?)\s*s\b/i);
+  if (!m) return null;
+  const sec = parseFloat(m[1].replace(',', '.'));
+  const trapM = raw.match(/@\s*(\d+(?:[.,]\d+)?)\s*km\/h/i);
+  const trap = trapM ? parseFloat(trapM[1].replace(',', '.')) : 0;
+  return { sec, trap, display: raw };
+}
+
+function parseRankingKerbKg(str) {
+  const m = String(str || '').match(/(\d[\d,.]*)\s*kg/i);
+  return m ? parseFloat(m[1].replace(/,/g, '')) : 0;
+}
+
 function formatRankingMetricDisplay(entry, boardId) {
+  const hpUnit = currentLang === 'de' ? 'PS' : currentLang === 'ru' ? 'л.с.' : 'HP';
   if (boardId === 'bestEngines') {
-    return {
-      primary: `${entry.engineScore.toFixed(1)}/10`,
-      secondary: `${entry.hp} ${currentLang === 'de' ? 'PS' : currentLang === 'ru' ? 'л.с.' : 'HP'}`
-    };
+    return { primary: `${entry.engineScore.toFixed(1)}/10`, secondary: `${entry.hp} ${hpUnit}` };
   }
   if (boardId === 'lowestFuel') {
-    return {
-      primary: entry.fuelDisplay,
-      secondary: `${entry.fuelScore.toFixed(1)}/10`
-    };
+    return { primary: entry.fuelDisplay, secondary: `${entry.fuelScore.toFixed(1)}/10` };
   }
   if (boardId === 'fastestSprint') {
-    return {
-      primary: `${entry.sprintSec.toFixed(1)} s`,
-      secondary: `${entry.hp} ${currentLang === 'de' ? 'PS' : currentLang === 'ru' ? 'л.с.' : 'HP'}`
-    };
+    const tag = entry.activeStageLabel ? ` · ${entry.activeStageLabel}` : '';
+    return { primary: `${entry.activeSprintSec.toFixed(1)} s`, secondary: `${entry.activeHp} ${hpUnit}${tag}` };
+  }
+  if (boardId === 'fastestQuarterMile') {
+    const tag = entry.activeStageLabel ? ` · ${entry.activeStageLabel}` : '';
+    const trapStr = entry.activeQmTrap ? ` @ ${entry.activeQmTrap} km/h` : '';
+    return { primary: `${entry.activeQmSec.toFixed(1)} s${trapStr}`, secondary: `${entry.activeHp} ${hpUnit}${tag}` };
+  }
+  if (boardId === 'bestPowerToWeight') {
+    const tag = entry.activeStageLabel ? ` · ${entry.activeStageLabel}` : '';
+    return { primary: `${entry.activePtw.toFixed(2)} kg/${hpUnit}`, secondary: `${entry.activeHp} ${hpUnit}${tag}` };
+  }
+  if (boardId === 'driversCar') {
+    return { primary: `${entry.driversScore.toFixed(1)}/10`, secondary: `${entry.hp} ${hpUnit}` };
+  }
+  if (boardId === 'bestTrack') {
+    return { primary: `${entry.trackScore.toFixed(1)}/10`, secondary: `${entry.hp} ${hpUnit}` };
+  }
+  if (boardId === 'bestTuning') {
+    const maxStr = entry.maxStageHp > entry.hp ? `Max ${entry.maxStageHp} ${hpUnit}` : `${entry.hp} ${hpUnit}`;
+    return { primary: `${entry.tuningScore.toFixed(1)}/10`, secondary: maxStr };
+  }
+  if (boardId === 'engineSound') {
+    return { primary: `${entry.soundScore.toFixed(1)}/10`, secondary: `${entry.hp} ${hpUnit}` };
   }
   if (boardId === 'biggestBoot') {
     return {
@@ -178,28 +224,16 @@ function formatRankingMetricDisplay(entry, boardId) {
     };
   }
   if (boardId === 'bestTowing') {
-    return {
-      primary: `${entry.towingKg.toLocaleString('en-US')} kg`,
-      secondary: `${entry.hp} ${currentLang === 'de' ? 'PS' : currentLang === 'ru' ? 'л.с.' : 'HP'}`
-    };
+    return { primary: `${entry.towingKg.toLocaleString('en-US')} kg`, secondary: `${entry.hp} ${hpUnit}` };
   }
   if (boardId === 'bestComfort') {
     const ui = t();
-    return {
-      primary: `${entry.comfortScore.toFixed(1)}/10`,
-      secondary: `${ui.rankingRidePrefix} ${entry.rideScore.toFixed(1)}/10`
-    };
+    return { primary: `${entry.comfortScore.toFixed(1)}/10`, secondary: `${ui.rankingRidePrefix} ${entry.rideScore.toFixed(1)}/10` };
   }
   if (boardId === 'highestPower') {
-    return {
-      primary: `${entry.hp} ${currentLang === 'de' ? 'PS' : currentLang === 'ru' ? 'л.с.' : 'HP'}`,
-      secondary: entry.torqueNm ? `${entry.torqueNm} Nm` : ''
-    };
+    return { primary: `${entry.hp} ${hpUnit}`, secondary: entry.torqueNm ? `${entry.torqueNm} Nm` : '' };
   }
-  return {
-    primary: `${entry.piScore}/10`,
-    secondary: entry.priceDisplay || ''
-  };
+  return { primary: `${entry.piScore}/10`, secondary: entry.priceDisplay || '' };
 }
 
 function formatRankingBudgetOptionLabel(amount, ui) {
@@ -220,7 +254,11 @@ function hasActiveRankingFilters() {
 
 function collectRankingEntries() {
   const entries = [];
-  const roster = typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : [];
+  const roster = getActiveRoster();
+  const pillars = getActivePillars();
+  const boards = getActiveRankingBoards();
+  const activeBoardObj = boards.find((b) => b.id === rankingBoard) || boards[0];
+  const useTuned = Boolean(isEnthusiastMode() && activeBoardObj && activeBoardObj.supportsStageToggle && rankingStageMode === 'tuned');
 
   roster.forEach((baseCar) => {
     if (!isVehicleHydrated(baseCar.id)) return;
@@ -253,14 +291,53 @@ function collectRankingEntries() {
           (car.subStats && car.subStats.powertrainDurability && car.subStats.powertrainDurability.score) || 0;
         const fuelScore =
           (car.subStats && car.subStats.efficiencyFuel && car.subStats.efficiencyFuel.score) || 0;
-        const comfortPillar = typeof STAT_PILLARS !== 'undefined' ? STAT_PILLARS.find((p) => p.id === 'comfortCabin') : null;
+        const comfortPillar = pillars.find((p) => p.id === 'comfortCabin');
         const comfortScore = comfortPillar ? getPillarScore(car, comfortPillar) : 0;
         const rideScore =
           (car.subStats && car.subStats.rideNoiseComfort && car.subStats.rideNoiseComfort.score) || 0;
         const torqueNm = parseRankingTorqueNm(resolvePlainSpecText(specs.peakTorque));
 
+        const chassisPillar = pillars.find((p) => p.id === 'enthChassisTrack');
+        const engagePillar = pillars.find((p) => p.id === 'enthEngagement');
+        const tuningPillar = pillars.find((p) => p.id === 'enthTuning');
+        const trackScore = chassisPillar ? getPillarScore(car, chassisPillar) : 0;
+        const engageScore = engagePillar ? getPillarScore(car, engagePillar) : 0;
+        const driversScore = Math.round(((trackScore + engageScore) / 2) * 10) / 10;
+        const tuningScore = tuningPillar ? getPillarScore(car, tuningPillar) : 0;
+        const thrScore = (car.subStats && car.subStats.throttlePowerband && car.subStats.throttlePowerband.score) || 0;
+        const exhScore = (car.subStats && car.subStats.exhaustSoundCharacter && car.subStats.exhaustSoundCharacter.score) || 0;
+        const soundScore = Math.round(((thrScore + exhScore) / 2) * 10) / 10;
+
+        const kerbKg = parseRankingKerbKg(resolvePlainSpecText(specs.kerbWeight));
+        const qmStock = parseRankingQuarterMile(resolvePlainSpecText(specs.quarterMile));
+        const stages = getEngineTuningStages(eng);
+        const topStage = stages.length ? stages[stages.length - 1] : null;
+        const maxStageHp = topStage && typeof topStage.hp === 'number' ? topStage.hp : Number(eng.hp) || 0;
+
+        let activeHp = Number(eng.hp) || 0;
+        let activeSprintSec = sprintSec;
+        let activeQmSec = qmStock ? qmStock.sec : null;
+        let activeQmTrap = qmStock ? qmStock.trap : 0;
+        let activeStageLabel = '';
+
+        if (useTuned && topStage && topStage.id !== 'stock') {
+          if (typeof topStage.hp === 'number' && topStage.hp > 0) activeHp = topStage.hp;
+          const tSprint = parseRankingSprint(topStage.sprint0100);
+          if (tSprint != null) activeSprintSec = tSprint;
+          const tQm = parseRankingQuarterMile(topStage.quarterMile);
+          if (tQm) {
+            activeQmSec = tQm.sec;
+            activeQmTrap = tQm.trap;
+          }
+          activeStageLabel = (topStage.label && (topStage.label[currentLang] || topStage.label.en)) || topStage.id;
+        }
+        const activePtw = kerbKg > 0 && activeHp > 0 ? kerbKg / activeHp : 99;
+
         if (rankingMaxPrice > 0 && (priceEur <= 0 || priceEur > rankingMaxPrice)) return;
-        if (rankingBoard === 'fastestSprint' && sprintSec == null) return;
+        if (rankingBoard === 'under30k' && (priceEur <= 0 || priceEur > 30000)) return;
+        if (rankingBoard === 'fastestSprint' && activeSprintSec == null) return;
+        if (rankingBoard === 'fastestQuarterMile' && activeQmSec == null) return;
+        if (rankingBoard === 'bestPowerToWeight' && !(kerbKg > 0 && activeHp > 0)) return;
         if (rankingBoard === 'biggestBoot' && boot.upL <= 0) return;
         if (rankingBoard === 'bestTowing' && towingKg <= 0) return;
 
@@ -281,6 +358,9 @@ function collectRankingEntries() {
           gbLabel,
           fuelCat,
           hp: Number(eng.hp) || 0,
+          activeHp,
+          maxStageHp,
+          activeStageLabel,
           piScore: idx.piScore,
           piNum: idx.piNum,
           piBadgeText: idx.piBadgeText,
@@ -289,10 +369,18 @@ function collectRankingEntries() {
           fuelScore,
           comfortScore,
           rideScore,
+          driversScore,
+          trackScore,
+          tuningScore,
+          soundScore,
           torqueNm,
           fuelDisplay,
           fuelMed: fuelMed != null ? fuelMed : 99,
           sprintSec,
+          activeSprintSec,
+          activeQmSec,
+          activeQmTrap,
+          activePtw,
           bootUpL: boot.upL,
           bootDownL: boot.downL,
           towingKg,
@@ -311,7 +399,25 @@ function collectRankingEntries() {
       return b.fuelScore - a.fuelScore || a.fuelMed - b.fuelMed || b.piNum - a.piNum;
     }
     if (rankingBoard === 'fastestSprint') {
-      return a.sprintSec - b.sprintSec || b.hp - a.hp || b.piNum - a.piNum;
+      return a.activeSprintSec - b.activeSprintSec || b.activeHp - a.activeHp || b.piNum - a.piNum;
+    }
+    if (rankingBoard === 'fastestQuarterMile') {
+      return a.activeQmSec - b.activeQmSec || b.activeQmTrap - a.activeQmTrap || b.piNum - a.piNum;
+    }
+    if (rankingBoard === 'bestPowerToWeight') {
+      return a.activePtw - b.activePtw || b.activeHp - a.activeHp || b.piNum - a.piNum;
+    }
+    if (rankingBoard === 'driversCar') {
+      return b.driversScore - a.driversScore || b.trackScore - a.trackScore || b.piNum - a.piNum;
+    }
+    if (rankingBoard === 'bestTrack') {
+      return b.trackScore - a.trackScore || b.piNum - a.piNum;
+    }
+    if (rankingBoard === 'bestTuning') {
+      return b.tuningScore - a.tuningScore || b.maxStageHp - a.maxStageHp || b.piNum - a.piNum;
+    }
+    if (rankingBoard === 'engineSound') {
+      return b.soundScore - a.soundScore || b.piNum - a.piNum;
     }
     if (rankingBoard === 'biggestBoot') {
       return b.bootUpL - a.bootUpL || b.bootDownL - a.bootDownL || b.piNum - a.piNum;
@@ -628,8 +734,9 @@ function renderTop10Ranking() {
   if (!RANKING_BOARDS.some((b) => b.id === rankingBoard)) {
     rankingBoard = 'overall';
   }
-  const activeBoard = RANKING_BOARDS.find((b) => b.id === rankingBoard) || RANKING_BOARDS[0];
-  const overallBoard = RANKING_BOARDS[0];
+  const boards = getActiveRankingBoards();
+  const activeBoard = boards.find((b) => b.id === rankingBoard) || boards[0];
+  const overallBoard = boards[0];
   const { top10, totalEligible } = collectRankingEntries();
   const customWeights = typeof hasCustomPillarWeights === 'function' && hasCustomPillarWeights();
   const filtersActive = hasActiveRankingFilters();
@@ -640,7 +747,7 @@ function renderTop10Ranking() {
     subtitleHtml = subtitleHtml.replace('{weights}', linkBtn);
   }
 
-  const boardTabsHtml = RANKING_BOARDS.slice(1)
+  const boardTabsHtml = boards.slice(1)
     .map((b) => {
       const isAct = b.id === activeBoard.id;
       return `
@@ -661,7 +768,7 @@ function renderTop10Ranking() {
     return `<button type="button" class="ranking-budget-preset ${isSel ? 'active' : ''}" data-ranking-budget-opt="${amt}">€${Math.round(amt / 1000)}k</button>`;
   }).join('');
 
-  const bodyTypes = typeof CAR_TYPE_ORDER !== 'undefined' ? CAR_TYPE_ORDER : [];
+  const bodyTypes = getActiveCarTypeOrder();
   const selectedBodyLabels = bodyTypes.filter((bt) => rankingBodyFilters.has(bt)).map((bt) => getCarTypeLabel(bt));
   const modelsTriggerLabel = formatRankingFilterTriggerLabel(ui.rankingFilterModels, selectedBodyLabels);
   const modelsOptsHtml = [
@@ -748,7 +855,28 @@ function renderTop10Ranking() {
           <h2 class="ranking-title">${ui.rankingTitle}</h2>
           <p class="ranking-subtitle">${subtitleHtml}</p>
         </div>
+        <button type="button" class="stage-weights-cta-btn ${customWeights ? 'has-custom-weights' : ''}" id="ranking-weights-cta-btn" data-open-weights-cta="true">
+          <svg class="stage-weights-cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line>
+            <line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line>
+            <line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line>
+          </svg>
+          <span class="stage-weights-cta-copy">
+            <span class="stage-weights-cta-title">${ui.stageWeightsTitle || 'PRIORITY WEIGHTS'}</span>
+            <span class="stage-weights-cta-sub">${customWeights ? (ui.stageWeightsSubActive || 'Custom active ✓') : (ui.stageWeightsSubDefault || 'Tailor scores to you')}</span>
+          </span>
+          <span class="stage-weights-cta-dot" aria-hidden="true"></span>
+        </button>
         <div class="ranking-header-right">
+          ${
+            isEnthusiastMode() && activeBoard.supportsStageToggle
+              ? `<div class="ranking-stage-toggle" role="group" aria-label="${escapeHtmlAttr(ui.tuningStageLabel)}">
+                  <button type="button" class="ranking-stage-btn ${rankingStageMode === 'stock' ? 'active' : ''}" data-ranking-stage-mode="stock">${ui.rankingStageStock}</button>
+                  <button type="button" class="ranking-stage-btn ${rankingStageMode === 'tuned' ? 'active' : ''}" data-ranking-stage-mode="tuned">${ui.rankingStageTuned}</button>
+                </div>`
+              : ''
+          }
           <div class="ranking-contenders-slot">${c1ChipHtml}${c2ChipHtml}</div>
           <div class="ranking-header-meta">
             ${weightsPillHtml}
@@ -764,11 +892,11 @@ function renderTop10Ranking() {
         </button>
         <span class="ranking-boards-divider" aria-hidden="true"></span>
         <div class="ranking-boards-slider">
-          <button type="button" class="ranking-boards-arrow" id="ranking-boards-prev" data-ranking-scroll="-1" aria-label="Scroll left">‹</button>
+          <button type="button" class="ranking-boards-arrow is-hidden" id="ranking-boards-prev" data-ranking-scroll="-1" aria-label="Scroll left" disabled>‹</button>
           <div class="ranking-boards-tabs" id="ranking-boards-tabs">
             ${boardTabsHtml}
           </div>
-          <button type="button" class="ranking-boards-arrow" id="ranking-boards-next" data-ranking-scroll="1" aria-label="Scroll right">›</button>
+          <button type="button" class="ranking-boards-arrow is-hidden" id="ranking-boards-next" data-ranking-scroll="1" aria-label="Scroll right" disabled>›</button>
         </div>
         <span class="ranking-boards-divider" aria-hidden="true"></span>
         <div class="ranking-budget-wrap ${rankingOpenDropdown === 'budget' ? 'open' : ''}" id="ranking-budget-wrap">
@@ -857,7 +985,7 @@ function renderTop10Ranking() {
   if (tabsEl) {
     if (prevScrollLeft > 0) tabsEl.scrollLeft = prevScrollLeft;
     tabsEl.addEventListener('scroll', syncRankingBoardsArrows, { passive: true });
-    requestAnimationFrame(syncRankingBoardsArrows);
+    syncRankingBoardsArrows();
   }
 }
 
@@ -960,10 +1088,18 @@ function bindTop10RankingEvents() {
       }
       return;
     }
+    const stageModeBtn = event.target.closest('[data-ranking-stage-mode]');
+    if (stageModeBtn) {
+      event.stopPropagation();
+      rankingStageMode = stageModeBtn.getAttribute('data-ranking-stage-mode') === 'tuned' ? 'tuned' : 'stock';
+      renderTop10Ranking();
+      return;
+    }
+
     const resetWeightsBtn = event.target.closest('[data-ranking-reset-weights]');
     if (resetWeightsBtn) {
       event.stopPropagation();
-      pillarWeights = { ...DEFAULT_PILLAR_WEIGHTS };
+      pillarWeights = { ...getActiveDefaultWeights() };
       savePillarWeights();
       if (typeof renderWeightEqualizer === 'function') renderWeightEqualizer();
       updateArena();

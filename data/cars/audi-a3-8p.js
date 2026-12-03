@@ -5,6 +5,7 @@ registerAutoDuelVehicle({
     number: '14',
     carType: 'hatchback',
     gridOrder: 14,
+    popularity: 5,
     gridLabel: 'Audi A3 (8P)',
     yearMake: '2003-2013 AUDI',
     shortTitle: 'A3 (8P)',

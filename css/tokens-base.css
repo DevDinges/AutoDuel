@@ -2322,3 +2322,212 @@ html[data-theme="light"] .sub-weight-tag {
   user-select: none;
 }
 
+
+/* ENTHUSIAST-CAR SHOWDOWN — Motorsport Crimson & Amber Palette + Mode Switcher */
+body.is-enthusiast-mode {
+  --body-bg:
+    radial-gradient(circle at 28% 30%, rgba(230, 46, 61, 0.14), transparent 50%),
+    radial-gradient(circle at 72% 35%, rgba(245, 158, 11, 0.11), transparent 50%),
+    linear-gradient(180deg, #211a1e 0%, #171419 100%);
+  --stage-bg:
+    radial-gradient(circle at 28% 22%, rgba(230, 46, 61, 0.11), transparent 48%),
+    radial-gradient(circle at 72% 22%, rgba(245, 158, 11, 0.08), transparent 48%),
+    linear-gradient(180deg, #241c21 0%, #1b161a 55%, #161317 100%);
+  --forza-lime: #ff4757;
+  --forza-lime-text: #ffffff;
+  --topbar-lime: #ff4757;
+  --topbar-lime-ink: #ffffff;
+  --topbar-lime-brand: #ff4757;
+  --p1-accent: #ff4757;
+  --p1-badge-text: #ffffff;
+  --p2-accent: #f59e0b;
+  --p2-badge-text: #1c1000;
+  --topbar-c1: #ff4757;
+  --topbar-c1-ink: #ffffff;
+  --paint-glow: rgba(230, 46, 61, 0.18);
+}
+
+html[data-theme="light"] body.is-enthusiast-mode {
+  --body-bg:
+    radial-gradient(circle at 28% 30%, rgba(220, 38, 38, 0.07), transparent 50%),
+    radial-gradient(circle at 72% 35%, rgba(217, 119, 6, 0.06), transparent 50%),
+    linear-gradient(180deg, #ffffff 0%, #fcf8f8 100%);
+  --stage-bg: var(--body-bg);
+  --forza-lime: #dc2626;
+  --forza-lime-text: #ffffff;
+  --topbar-lime: #dc2626;
+  --topbar-lime-ink: #ffffff;
+  --topbar-lime-brand: #dc2626;
+  --p1-accent: #dc2626;
+  --p1-badge-text: #ffffff;
+  --p2-accent: #d97706;
+  --p2-badge-text: #ffffff;
+  --topbar-c1: #dc2626;
+  --topbar-c1-ink: #ffffff;
+}
+
+.mode-switcher {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 999px;
+  background: var(--topbar-inset);
+  border: 1px solid var(--topbar-border-subtle);
+  flex-shrink: 0;
+}
+
+.mode-switch-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease;
+  white-space: nowrap;
+}
+
+.mode-switch-btn:hover {
+  color: var(--text-main);
+}
+
+.mode-switch-btn.active {
+  background: var(--topbar-lime);
+  color: var(--topbar-lime-ink);
+}
+
+body.is-enthusiast-mode .mode-switch-btn.active {
+  background: linear-gradient(135deg, #e62e3d 0%, #f59e0b 100%);
+  color: #ffffff;
+}
+
+.mode-switcher.is-wip-locked {
+  cursor: not-allowed;
+}
+
+.mode-switcher.is-wip-locked .mode-switch-btn:disabled,
+.mode-switch-btn:disabled {
+  cursor: not-allowed;
+}
+
+.mode-switcher.is-wip-locked .mode-switch-btn:not(.active):disabled {
+  opacity: 0.62;
+  color: var(--text-dim);
+}
+
+.mode-switcher.is-wip-locked .mode-switch-btn:not(.active):disabled:hover {
+  color: var(--text-dim);
+}
+
+@keyframes weightsActiveBreathe {
+  0%, 100% {
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--topbar-lime) 32%, transparent), 0 0 8px color-mix(in srgb, var(--topbar-lime) 24%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--topbar-lime) 48%, transparent), 0 0 16px color-mix(in srgb, var(--topbar-lime) 46%, transparent);
+  }
+}
+
+#weight-menu-toggle-btn.has-custom-weights {
+  animation: weightsActiveBreathe 2.4s ease-in-out infinite;
+}
+
+.stage-weights-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--topbar-lime) 42%, var(--panel-border));
+  background: color-mix(in srgb, var(--topbar-lime) 9%, var(--control-bg));
+  color: var(--text-main);
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.16s ease, box-shadow 0.18s ease;
+}
+
+.stage-weights-cta-btn:hover {
+  border-color: var(--topbar-lime);
+  background: color-mix(in srgb, var(--topbar-lime) 15%, var(--control-bg));
+  transform: translateY(-1px);
+}
+
+.stage-weights-cta-btn.has-custom-weights {
+  border-color: var(--topbar-lime);
+  background: color-mix(in srgb, var(--topbar-lime) 16%, var(--control-bg));
+  animation: weightsActiveBreathe 2.4s ease-in-out infinite;
+}
+
+.stage-weights-cta-icon {
+  width: 17px;
+  height: 17px;
+  color: var(--topbar-lime-brand);
+  flex-shrink: 0;
+}
+
+.stage-weights-cta-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  text-align: left;
+  line-height: 1.1;
+}
+
+.stage-weights-cta-title {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-main);
+}
+
+.stage-weights-cta-sub {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.stage-weights-cta-btn.has-custom-weights .stage-weights-cta-sub {
+  color: var(--topbar-lime-brand);
+}
+
+.stage-weights-cta-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--topbar-lime);
+  box-shadow: 0 0 8px var(--topbar-lime);
+  display: none;
+  flex-shrink: 0;
+}
+
+.stage-weights-cta-btn.has-custom-weights .stage-weights-cta-dot {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #weight-menu-toggle-btn.has-custom-weights,
+  .stage-weights-cta-btn.has-custom-weights {
+    animation: none;
+  }
+}
+
+body.is-home-view #tour-help-btn {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#tour-help-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  pointer-events: auto;
+}

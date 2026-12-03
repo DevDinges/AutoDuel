@@ -5,6 +5,7 @@ registerAutoDuelVehicle({
     number: '11',
     carType: 'suv',
     gridOrder: 11,
+    popularity: 9,
     gridLabel: 'Kia Sportage',
     yearMake: '2010-2015 KIA',
     shortTitle: 'SPORTAGE (SL)',

@@ -96,7 +96,20 @@ function applyStaticTranslations() {
   document.documentElement.lang = currentLang;
 
   const brandSubtitle = document.getElementById('brand-subtitle');
-  if (brandSubtitle) brandSubtitle.textContent = ui.brandSubtitle;
+  if (brandSubtitle) brandSubtitle.textContent = isEnthusiastMode() ? (ui.brandSubtitleEnthusiast || ui.brandSubtitle) : ui.brandSubtitle;
+
+  const modeSwitcher = document.getElementById('mode-switcher');
+  if (modeSwitcher) modeSwitcher.title = ui.modeSwitchTitle || '';
+  const modeEvBtn = document.getElementById('mode-everyday-btn');
+  const modeEnBtn = document.getElementById('mode-enthusiast-btn');
+  if (modeEvBtn) {
+    modeEvBtn.textContent = ui.modeEveryday || 'Everyday';
+    modeEvBtn.classList.toggle('active', !isEnthusiastMode());
+  }
+  if (modeEnBtn) {
+    modeEnBtn.textContent = ui.modeEnthusiast || 'Enthusiast';
+    modeEnBtn.classList.toggle('active', isEnthusiastMode());
+  }
 
   const navCatalogLabel = document.getElementById('nav-catalog-label');
   const navCatalogCount = document.getElementById('nav-catalog-count');
@@ -104,7 +117,7 @@ function applyStaticTranslations() {
   const navCompareLabel = document.getElementById('nav-compare-label');
   const navRankingLabel = document.getElementById('nav-ranking-label');
   if (navCatalogLabel) navCatalogLabel.textContent = ui.navShowroom;
-  if (navCatalogCount) navCatalogCount.textContent = String(Array.isArray(CAR_ROSTER) ? CAR_ROSTER.length : 0);
+  if (navCatalogCount) navCatalogCount.textContent = String(getActiveRoster().length);
   if (navShowroomLabel) {
     const activeVehicleId = getNavVehicleTargetId();
     const activeVehicleBase = activeVehicleId ? getBaseCarById(activeVehicleId) : null;
@@ -181,6 +194,7 @@ function applyStaticTranslations() {
   if (typeof renderSortDropdown === 'function') renderSortDropdown();
 
   if (typeof renderWeightEqualizer === 'function') renderWeightEqualizer();
+  if (typeof syncTourHelpButton === 'function') syncTourHelpButton();
   renderHomeLanding();
 }
 
@@ -434,6 +448,7 @@ function syncTopNavState() {
 }
 
 function updateArena() {
+  if (typeof syncTourHelpButton === 'function') syncTourHelpButton();
   const bothSelected = Boolean(selectedLeftId && selectedRightId);
   const showHome = Boolean(isHomeView);
   const showRanking = !showHome && Boolean(isRankingView);
@@ -491,7 +506,7 @@ function updateArena() {
     const statsCenter = document.getElementById('stats-center');
     if (statsCenter) statsCenter.innerHTML = '';
     bindTop10RankingEvents();
-    const pendingAll = (typeof CAR_ROSTER !== 'undefined' ? CAR_ROSTER : []).some((c) => !isVehicleHydrated(c.id));
+    const pendingAll = getActiveRoster().some((c) => !isVehicleHydrated(c.id));
     if (pendingAll) {
       renderTop10RankingLoading();
       ensureAllVehiclesLoaded().then(() => {
@@ -525,8 +540,8 @@ function updateArena() {
     return;
   }
 
-  const leftCar = getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId);
-  const rightCar = getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId);
+  const leftCar = getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId, isEnthusiastMode() ? selectedLeftStageId : null);
+  const rightCar = getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId, isEnthusiastMode() ? selectedRightStageId : null);
 
   // Render Left and Right Forza Stat Columns
   updateStatColumnsOnly();
@@ -544,11 +559,13 @@ function updateArena() {
   document.getElementById('watermark-left').textContent = `#${leftCar.number}`;
   document.getElementById('watermark-right').textContent = `#${rightCar.number}`;
 
-  // Render Interactive Engine & Gearbox Selector Buttons & Dropdown Menus
+  // Render Interactive Engine, Gearbox & Tuning Stage Selectors
   renderEngineSelector('left', leftCar);
   renderEngineSelector('right', rightCar);
   renderGearboxSelector('left', leftCar);
   renderGearboxSelector('right', rightCar);
+  renderStageSelector('left', leftCar);
+  renderStageSelector('right', rightCar);
 
   // Render Remarkable Positive & Negative Traits directly under each Car Picture
   renderCarTraitsTray(leftCar, 'traits-left');
@@ -785,11 +802,48 @@ function initClassIndexMenu() {
   });
 }
 
+const WEIGHT_EQ_PRESETS = [
+  { id: 'balanced', key: 'eqPresetBalanced', weights: { performanceDynamics: 3, reliabilityQuality: 3, runningCostsTco: 3, comfortCabin: 3, spacePracticality: 3 } },
+  { id: 'reliability', key: 'eqPresetReliability', weights: { performanceDynamics: 2, reliabilityQuality: 5, runningCostsTco: 4, comfortCabin: 3, spacePracticality: 3 } },
+  { id: 'budget', key: 'eqPresetBudget', weights: { performanceDynamics: 2, reliabilityQuality: 4, runningCostsTco: 5, comfortCabin: 2, spacePracticality: 3 } },
+  { id: 'driving', key: 'eqPresetDriving', weights: { performanceDynamics: 5, reliabilityQuality: 3, runningCostsTco: 2, comfortCabin: 3, spacePracticality: 2 } },
+  { id: 'family', key: 'eqPresetFamily', weights: { performanceDynamics: 2, reliabilityQuality: 4, runningCostsTco: 3, comfortCabin: 4, spacePracticality: 5 } }
+];
+
+function getNormalizedPillarShares() {
+  const pillars = getActivePillars();
+  const mults = pillars.map((p) => WEIGHT_LEVEL_MULTIPLIERS[pillarWeights[p.id] || 3] || 1.0);
+  const sum = mults.reduce((a, b) => a + b, 0) || 1;
+  const raw = mults.map((m) => (m / sum) * 100);
+  const rounded = raw.map((v) => Math.floor(v));
+  let remainder = 100 - rounded.reduce((a, b) => a + b, 0);
+  const order = raw
+    .map((v, i) => ({ i, frac: v - rounded[i] }))
+    .sort((a, b) => b.frac - a.frac);
+  for (let k = 0; k < order.length && remainder > 0; k++, remainder--) {
+    rounded[order[k].i] += 1;
+  }
+  const map = {};
+  pillars.forEach((p, i) => {
+    map[p.id] = rounded[i];
+  });
+  return map;
+}
+
+function getActiveEqPresetId() {
+  if (isEnthusiastMode()) return null;
+  const pillars = getActivePillars();
+  const match = WEIGHT_EQ_PRESETS.find((pr) =>
+    pillars.every((p) => (pillarWeights[p.id] || 3) === (pr.weights[p.id] || 3))
+  );
+  return match ? match.id : null;
+}
+
 function getEqCurveGeometry() {
   // 5 rows centered vertically at y = 16, 56, 96, 136, 176 in a 200x192 SVG viewBox
   const width = 200;
   const ys = [16, 56, 96, 136, 176];
-  const pts = STAT_PILLARS.map((p, idx) => {
+  const pts = getActivePillars().map((p, idx) => {
     const level = pillarWeights[p.id] || 3;
     const norm = (level - 1) / 4; // 0..1
     const x = norm * width;
@@ -824,6 +878,18 @@ function updateWeightEqualizerVisuals() {
   if (activeDot) {
     activeDot.hidden = !isCustom;
   }
+  const ui = t();
+  document.querySelectorAll('.stage-weights-cta-btn').forEach((ctaBtn) => {
+    ctaBtn.classList.toggle('has-custom-weights', isCustom);
+    const titleSpan = ctaBtn.querySelector('.stage-weights-cta-title');
+    const subSpan = ctaBtn.querySelector('.stage-weights-cta-sub');
+    if (titleSpan) titleSpan.textContent = ui.stageWeightsTitle || 'PRIORITY WEIGHTS';
+    if (subSpan) {
+      subSpan.textContent = isCustom
+        ? (ui.stageWeightsSubActive || 'Custom active ✓')
+        : (ui.stageWeightsSubDefault || 'Tailor scores to you');
+    }
+  });
   const resetBtn = document.getElementById('weight-reset-btn');
   if (resetBtn) {
     resetBtn.classList.toggle('has-custom-weights', isCustom);
@@ -835,7 +901,13 @@ function updateWeightEqualizerVisuals() {
     lineEl.setAttribute('d', linePath);
   }
 
-  STAT_PILLARS.forEach((p) => {
+  const shares = getNormalizedPillarShares();
+  const activePresetId = getActiveEqPresetId();
+  document.querySelectorAll('.eq-preset-btn[data-eq-preset]').forEach((btn) => {
+    btn.classList.toggle('active', btn.getAttribute('data-eq-preset') === activePresetId);
+  });
+
+  getActivePillars().forEach((p) => {
     const row = document.querySelector(`.eq-row[data-pillar-id="${p.id}"]`);
     if (!row) return;
     const level = pillarWeights[p.id] || 3;
@@ -846,6 +918,7 @@ function updateWeightEqualizerVisuals() {
     const fill = row.querySelector('.eq-h-fill');
     const dot = row.querySelector('.eq-h-thumb');
     const multEl = row.querySelector('.eq-row-mult');
+    const pctEl = row.querySelector('.eq-row-pct');
     const rangeEl = row.querySelector('.eq-h-range');
     if (fill) {
       fill.style.left = `${seg.left}%`;
@@ -854,6 +927,7 @@ function updateWeightEqualizerVisuals() {
     if (dot) dot.style.left = `${pct}%`;
     if (rangeEl) rangeEl.value = String(level);
     if (multEl) multEl.textContent = `${Number(mult.toFixed(2))}×`;
+    if (pctEl) pctEl.textContent = `${shares[p.id] ?? 20}%`;
     row.classList.toggle('is-boosted', level > 3);
     row.classList.toggle('is-reduced', level < 3);
   });
@@ -862,20 +936,28 @@ function updateWeightEqualizerVisuals() {
 function renderWeightEqualizer() {
   const board = document.getElementById('weight-eq-board');
   if (!board) return;
-  if (board.dataset.lang === currentLang && board.querySelector('.eq-rows-wrap')) {
+  if (board.dataset.lang === currentLang && board.dataset.mode === currentMode && board.querySelector('.eq-rows-wrap')) {
     updateWeightEqualizerVisuals();
     return;
   }
   board.dataset.lang = currentLang;
+  board.dataset.mode = currentMode;
   const ui = t();
   const { linePath } = getEqCurveGeometry();
+  const shares = getNormalizedPillarShares();
+  const activePresetId = getActiveEqPresetId();
 
-  const rowsHtml = STAT_PILLARS.map((p) => {
+  const presetsHtml = !isEnthusiastMode()
+    ? `<div class="eq-presets-bar">${WEIGHT_EQ_PRESETS.map((pr) => `<button type="button" class="eq-preset-btn ${pr.id === activePresetId ? 'active' : ''}" data-eq-preset="${pr.id}">${ui[pr.key] || pr.id}</button>`).join('')}</div>`
+    : '';
+
+  const rowsHtml = getActivePillars().map((p) => {
     const level = pillarWeights[p.id] || 3;
     const pct = ((level - 1) / 4) * 100;
     const seg = getEqFillSegment(level);
     const mult = WEIGHT_LEVEL_MULTIPLIERS[level] || 1.0;
     const multText = `${Number(mult.toFixed(2))}×`;
+    const shareText = `${shares[p.id] ?? 20}%`;
     const stateCls = level > 3 ? 'is-boosted' : level < 3 ? 'is-reduced' : '';
     const shortName = p.label[currentLang] || p.label.en;
     const iconSvg = PILLAR_ICONS[p.id] || '';
@@ -909,12 +991,16 @@ function renderWeightEqualizer() {
             aria-label="${shortName}"
           />
         </div>
-        <div class="eq-row-mult">${multText}</div>
+        <div class="eq-row-readout">
+          <span class="eq-row-mult">${multText}</span>
+          <span class="eq-row-pct">${shareText}</span>
+        </div>
       </div>
     `;
   }).join('');
 
   board.innerHTML = `
+    ${presetsHtml}
     <div class="eq-scale-header">
       <span></span>
       <div class="eq-scale-ticks" aria-hidden="true">
@@ -932,6 +1018,18 @@ function renderWeightEqualizer() {
     </div>
     <div class="eq-hint-bar">${ui.weightHint}</div>
   `;
+
+  board.querySelectorAll('.eq-preset-btn[data-eq-preset]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const preset = WEIGHT_EQ_PRESETS.find((pr) => pr.id === btn.getAttribute('data-eq-preset'));
+      if (!preset) return;
+      pillarWeights = { ...preset.weights };
+      savePillarWeights();
+      updateWeightEqualizerVisuals();
+      updateArena();
+    });
+  });
 
   board.querySelectorAll('.eq-h-track-wrap').forEach((trackWrap) => {
     const row = trackWrap.closest('.eq-row');
@@ -1048,7 +1146,7 @@ function initWeightEqualizerMenu() {
   if (resetBtn) {
     resetBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      pillarWeights = { ...DEFAULT_PILLAR_WEIGHTS };
+      pillarWeights = { ...getActiveDefaultWeights() };
       savePillarWeights();
       renderWeightEqualizer();
       updateArena();
@@ -1161,12 +1259,35 @@ function initAutoDuel() {
     });
   }
 
+  const tourHelpBtn = document.getElementById('tour-help-btn');
+  if (tourHelpBtn) {
+    tourHelpBtn.addEventListener('click', () => {
+      if (tourHelpBtn.disabled) return;
+      if (typeof openShowroomTour === 'function') openShowroomTour(true);
+    });
+  }
+
   const homeOpenRankingBtn = document.getElementById('home-open-ranking-btn');
   if (homeOpenRankingBtn) {
     homeOpenRankingBtn.addEventListener('click', () => {
       openRankingView();
     });
   }
+
+  const homeOpenEnthusiastBtn = document.getElementById('home-open-enthusiast-btn');
+  if (homeOpenEnthusiastBtn && homeOpenEnthusiastBtn.getAttribute('aria-disabled') !== 'true') {
+    homeOpenEnthusiastBtn.addEventListener('click', () => {
+      switchAppMode('enthusiast', { enterShowroom: true });
+    });
+  }
+
+  document.querySelectorAll('.mode-switch-btn[data-mode-choice]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (btn.disabled || btn.getAttribute('aria-disabled') === 'true') return;
+      const choice = btn.getAttribute('data-mode-choice') || 'everyday';
+      switchAppMode(choice);
+    });
+  });
 
   // Center AUTO DUEL brand logo -> Return to Homepage (and reset contender selection)
   const brandHomeBtn = document.getElementById('hud-brand-home-btn');
@@ -1201,6 +1322,13 @@ function initAutoDuel() {
 
   // Close open market price popovers and Vehicle dropdowns on outside click
   document.addEventListener('click', (e) => {
+    const weightsCta = e.target.closest('[data-open-weights-cta]');
+    if (weightsCta) {
+      e.stopPropagation();
+      const wBtn = document.getElementById('weight-menu-toggle-btn');
+      if (wBtn) wBtn.click();
+      return;
+    }
     if (!e.target.closest('.price-info-anchor')) {
       document.querySelectorAll('.price-info-anchor.is-open').forEach((el) => el.classList.remove('is-open'));
     }
@@ -1353,6 +1481,16 @@ function initAutoDuel() {
 
   initSpecHoverTooltip();
   initHomeDevBanner();
+  try {
+    const modeParam = new URLSearchParams(window.location.search).get('mode');
+    if (modeParam === 'enthusiast') {
+      currentMode = 'enthusiast';
+      restoreModeSnapshot('enthusiast');
+      applyModeBodyClass();
+      isHomeView = false;
+      smashPickerForceOpen = true;
+    }
+  } catch {}
   updateArena();
 }
 

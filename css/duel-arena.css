@@ -2618,3 +2618,82 @@ html[data-theme="light"] .fused-dep-card.is-c2 .fused-dep-readout.is-active {
   font-weight: 800;
   flex-shrink: 0;
 }
+
+/* Enthusiast Duel Stage Selector & Track/Tuning Notes */
+.duel-stage-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.duel-stage-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-right: 2px;
+}
+
+.duel-stage-pill {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 3px;
+  border: 1px solid var(--control-border);
+  background: var(--control-bg);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+
+.duel-stage-pill:hover {
+  color: var(--text-main);
+  border-color: var(--forza-lime);
+}
+
+.duel-stage-pill.active {
+  background: var(--forza-lime);
+  border-color: var(--forza-lime);
+  color: var(--forza-lime-text);
+}
+
+.duel-stage-active-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 2px;
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  color: #fbbf24;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.dossier-track-notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 8px;
+}
+
+.dossier-track-note-item {
+  padding: 7px 10px;
+  border-radius: 4px;
+  background: var(--sub-row-bg);
+  border: 1px solid var(--panel-border);
+  border-left: 3px solid var(--forza-lime);
+  font-size: 0.8rem;
+  line-height: 1.42;
+  color: var(--text-sub);
+}

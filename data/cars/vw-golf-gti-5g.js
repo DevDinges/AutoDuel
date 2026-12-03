@@ -5,6 +5,7 @@ registerAutoDuelVehicle({
     number: '17',
     carType: 'hot-hatch',
     gridOrder: 17,
+    popularity: 4,
     gridLabel: 'Golf VII GTI / R',
     yearMake: '2013-2020 VOLKSWAGEN',
     shortTitle: 'GOLF VII GTI / R',

@@ -113,14 +113,35 @@ const UI_TRANSLATIONS = {
     priceCurveHint: 'Hover points or rows to inspect',
     homeKicker: 'AUTOMOTIVE SHOWDOWN',
     homeTitle: 'HEAD-TO-HEAD CAR COMPARISON',
-    homeIntro: 'Pick two contenders, choose their engines, and put them head-to-head across {pillars} categories and {ratings} ratings. Adjust your priority weights to match what matters most and find the everyday car that suits you best.',
-    homeStartBtn: 'CHOOSE YOUR CONTENDERS',
-    homeRosterMeta: '{cars} Vehicles • {engines} Engine Variants • Custom Priority Weights',
+    homeIntro: 'Your comparison site. Check out vehicles in-depth or pit them against each other in a head-to-head duel. Compare the features that matter most to you and find the car that best suits you!',
+    homeStartBtn: 'OPEN SHOWROOM',
+    homeRosterMeta: 'HEAD-TO-HEAD DUELS • IN-DEPTH VIEW • CUSTOM PRIORITIES',
+    stageWeightsTitle: 'PRIORITY WEIGHTS',
+    stageWeightsSubDefault: 'Tailor scores to you',
+    stageWeightsSubActive: 'Custom active ✓',
+    eqPresetBalanced: 'Balanced',
+    eqPresetReliability: 'Reliability',
+    eqPresetBudget: 'Budget / TCO',
+    eqPresetDriving: 'Driving Fun',
+    eqPresetFamily: 'Family & Space',
+    tourStepLabel: 'STEP {n} OF 3',
+    tourStep1Title: 'Select a Car',
+    tourStep1Body: 'Click any vehicle card to lock in your first contender (C1).',
+    tourStep2Title: 'Select a Contender',
+    tourStep2Body: 'Select a Contender. The duel will begin shortly.',
+    tourStep3Title: 'Open In-Depth View',
+    tourStep3Body: 'You can also open the in-depth view here.',
+    tourNextBtn: 'Next →',
+    tourDoneBtn: 'Got it',
+    tourSkipTitle: 'Skip tutorial',
+    tourBackBtn: '← Back',
+    tourHelpOpen: 'Replay page tutorial',
+    tourHelpComingSoon: 'Tutorial coming soon for this view',
     homeUpcomingLabel: 'IN DEVELOPMENT',
-    homeUpcomingEnthusiast: 'ENTHUSIAST-CAR SHOWDOWN',
+    homeUpcomingEnthusiast: 'ENTHUSIAST-CAR SHOWDOWN (WIP)',
     homeUpcomingEnthusiastSub: 'Different categories and lots of fun',
     homeUpcomingRanking: 'TOP 10 RANKING',
-    homeUpcomingRankingSub: 'OVERALL SCORE • BEST ENGINES • AND MORE',
+    homeUpcomingRankingSub: 'OVERALL BEST • BEST ENGINES • BEST UNDER 10K€',
     homeUpcomingMystery: 'COMING SOON...',
     homeUpcomingMysterySub: 'Mobile optimization (V2.0) and...',
     navRanking: 'Top 10',
@@ -184,7 +205,7 @@ const UI_TRANSLATIONS = {
     homeUpcomingSuggestionSub: 'Easy way to find your ideal car!',
     homeBrandTooltip: 'Return to Homepage',
     homeDevBadge: 'DEV',
-    homeDevNotice: '(Under active development) Version 1.4 — new features roll out every other day.',
+    homeDevNotice: '(Under active development) Version 1.5 — new features roll out every other day.',
     homeDevLatestLabel: 'Last change',
     homeDevChangelog: 'View Changelog',
     homeDevClose: 'Dismiss notice',
@@ -197,6 +218,7 @@ const UI_TRANSLATIONS = {
     brandLabel: 'Brand',
     brandAll: 'All Brands',
     sortLabel: 'Sort',
+    sortPopularity: 'Popularity',
     sortCurated: 'Unsorted',
     sortScore: 'Highest Rated',
     sortPrice: 'Lowest Used Price',
@@ -230,13 +252,61 @@ const UI_TRANSLATIONS = {
     ariaPrevDossier: 'Previous rating dossier',
     ariaNextDossier: 'Next rating dossier',
     searchExTier: 'A-Class',
-    searchExCombo: 'Honda Diesel'
+    searchExCombo: 'Honda Diesel',
+    modeEveryday: 'Everyday',
+    modeEnthusiast: 'Enthusiast (WIP)',
+    modeSwitchTitle: 'Enthusiast Showdown is currently Work in Progress (WIP)',
+    brandSubtitleEnthusiast: 'MOTORSPORT SHOWDOWN',
+    homeEnthusiastTitle: 'ENTHUSIAST-CAR SHOWDOWN (WIP)',
+    homeEnthusiastSub: 'Driver-focused categories, 1/4 mile, track & tuning stages',
+    homeEnthusiastMeta: '{cars} Enthusiast Cars • {engines} Powertrains • Stock & Tuned',
+    carTypeRoadster: 'Roadster',
+    carTypeCoupe: 'Coupé',
+    carTypeSportsSedan: 'Sports Sedan',
+    tuningStageLabel: 'Tuning Stage',
+    tuningStageStock: 'Stock',
+    tuningStagesTab: 'Tuning Stages',
+    tuningStageShowNa: 'Show N/A stages',
+    tuningStageMods: 'Required Hardware & Mods',
+    tuningStageCost: 'Est. Build Cost',
+    tuningStageQuarterMile: '1/4 Mile (400m)',
+    tuningStage100200: '100–200 km/h',
+    tuningStagePowerToWeight: 'Power-to-Weight',
+    tuningStageRiskStock: 'Factory Spec',
+    tuningStageRiskSafe: 'Stock-Safe',
+    tuningStageRiskModerate: 'Supporting Mods',
+    tuningStageRiskBuilt: 'Built Internals',
+    tuningStageNotAvailable: 'Not commercially viable / unsupported on this engine.',
+    tuningStageNoData: 'No tuning stage ladder recorded for this powertrain.',
+    dossierTrackTuningTitle: 'Track, Cooling & Tuning Headroom',
+    rankingStageStock: 'Stock',
+    rankingStageTuned: 'Tuned',
+    rankingBoardDriversCar: "Best Driver's Car",
+    rankingBoardDriversCarSub: 'Highest combined Chassis, Track & Driver Engagement score',
+    rankingBoardBestTrack: 'Best Track',
+    rankingBoardBestTrackSub: 'Highest Chassis, Handling, Braking & Track Hardware score',
+    rankingBoardBestTuning: 'Best Tuning',
+    rankingBoardBestTuningSub: 'Highest Tuning & Mod Potential (Stage 1–4 gains & internals headroom)',
+    rankingBoardQuarterMile: 'Fastest 1/4 Mile',
+    rankingBoardQuarterMileSub: 'Quickest 400m elapsed time & trap speed',
+    rankingBoardPowerToWeight: 'Power-to-Weight',
+    rankingBoardPowerToWeightSub: 'Lowest kilograms per horsepower (kg/HP)',
+    rankingBoardEngineSound: 'Best Engine & Sound',
+    rankingBoardEngineSoundSub: 'Highest throttle character, powerband & exhaust soundtrack score',
+    rankingBoardUnder30k: 'Best Under €30k',
+    rankingBoardUnder30kSub: 'Highest Overall Enthusiast Score with estimated used price ≤ €30,000',
+    rankingMetricDrivers: "DRIVER'S",
+    rankingMetricTrack: 'TRACK',
+    rankingMetricTuning: 'TUNING',
+    rankingMetricQuarterMile: '1/4 MILE',
+    rankingMetricPtw: 'KG/HP',
+    rankingMetricSound: 'SOUND'
   },
   de: {
     code: 'DE',
     opponentP2: 'GEGNER',
     brandSubtitle: 'AUTOMOBIL-SHOWROOM',
-    navShowroom: 'Showroom',
+    navShowroom: 'Autohaus',
     navVehicle: 'Fahrzeug',
     navCompare: 'Vergleich',
     compareNeedTwoCars: 'Wähle zuerst zwei Fahrzeuge aus',
@@ -341,14 +411,35 @@ const UI_TRANSLATIONS = {
     priceCurveHint: 'Punkte oder Zeilen hovern',
     homeKicker: 'KOPF-AN-KOPF',
     homeTitle: 'WELCHES AUTO PASST ZU DIR?',
-    homeIntro: 'Schicke zwei Alltagsautos ins direkte Duell über {pillars} Kategorien und {ratings} Einzelwertungen. Gewichte, was für dich zählt, und finde deinen persönlichen Favoriten.',
-    homeStartBtn: 'MODELLE WÄHLEN',
-    homeRosterMeta: '{cars} FAHRZEUGE • {engines} MOTORISIERUNGEN • EIGENE GEWICHTUNG',
+    homeIntro: 'Dein Vergleichsportal. Schaue dir Fahrzeuge im Detail an oder lasse sie im direkten Duell gegenüber antreten. Vergleiche, was dir am wichtigsten ist und finde das Auto, was am besten zu dir passt!',
+    homeStartBtn: 'AUTOHAUS ÖFFNEN',
+    homeRosterMeta: 'DIREKTDUELLE • DETAILANSICHT • EIGENE PRIORITÄTEN',
+    stageWeightsTitle: 'GEWICHTUNG',
+    stageWeightsSubDefault: 'Wertungen anpassen',
+    stageWeightsSubActive: 'Eigene aktiv ✓',
+    eqPresetBalanced: 'Ausgewogen',
+    eqPresetReliability: 'Zuverlässigkeit',
+    eqPresetBudget: 'Sparsam / TCO',
+    eqPresetDriving: 'Fahrspaß',
+    eqPresetFamily: 'Familie & Platz',
+    tourStepLabel: 'SCHRITT {n} VON 3',
+    tourStep1Title: 'Fahrzeug wählen',
+    tourStep1Body: 'Klicke auf eine Fahrzeugkarte, um dein erstes Modell (C1) auszuwählen.',
+    tourStep2Title: 'Gegner wählen',
+    tourStep2Body: 'Wähle einen Gegner aus. Das Duell startet danach automatisch.',
+    tourStep3Title: 'Detailansicht öffnen',
+    tourStep3Body: 'Hier kannst du auch direkt die Detailansicht öffnen.',
+    tourNextBtn: 'Weiter →',
+    tourDoneBtn: 'Verstanden',
+    tourSkipTitle: 'Tutorial überspringen',
+    tourBackBtn: '← Zurück',
+    tourHelpOpen: 'Seiten-Tutorial öffnen',
+    tourHelpComingSoon: 'Tutorial für diese Ansicht folgt bald',
     homeUpcomingLabel: 'IN ENTWICKLUNG',
-    homeUpcomingEnthusiast: 'ENTHUSIASTEN-DUELL',
+    homeUpcomingEnthusiast: 'ENTHUSIASTEN-DUELL (WIP)',
     homeUpcomingEnthusiastSub: 'Verschiedene Kategorien und jede Menge Fahrspaß',
     homeUpcomingRanking: 'TOP-10-RANKING',
-    homeUpcomingRankingSub: 'GESAMTWERTUNG • BESTE MOTOREN • UND MEHR',
+    homeUpcomingRankingSub: 'GESAMTSIEGER • BESTE MOTOREN • TOP UNTER 10K€',
     homeUpcomingMystery: 'DEMNÄCHST...',
     homeUpcomingMysterySub: 'Mobile-Optimierung (V2.0) und...',
     navRanking: 'Top 10',
@@ -371,7 +462,7 @@ const UI_TRANSLATIONS = {
     rankingBoardBestTowing: 'Beste Anhängelast',
     rankingBoardBestTowingSub: 'Höchste gebremste Anhängelast ab Werk (kg)',
     rankingBoardBestComfort: 'Bester Komfort',
-    rankingBoardBestComfortSub: 'Höchste Komfort-, Innenraum- & Sicherheitswertung (Fahrwerk, Ruhe & Ausstattung)',
+    rankingBoardBestComfortSub: 'Höchste Komfort-, Innenraum- & Sicherheitswertung',
     rankingBoardHighestPower: 'Meiste Leistung',
     rankingBoardHighestPowerSub: 'Höchste Serienleistung (PS) & Drehmoment (Nm)',
     rankingBoardBestUnder10k: 'Beste unter 10.000 €',
@@ -412,7 +503,7 @@ const UI_TRANSLATIONS = {
     homeUpcomingSuggestionSub: 'Einfach dein ideales Auto finden!',
     homeBrandTooltip: 'Zurück zur Startseite',
     homeDevBadge: 'DEV',
-    homeDevNotice: '(In aktiver Entwicklung) Version 1.4 — alle paar Tage erscheinen neue Funktionen.',
+    homeDevNotice: '(In aktiver Entwicklung) Version 1.5 — alle paar Tage erscheinen neue Funktionen.',
     homeDevLatestLabel: 'Letzte Änderung',
     homeDevChangelog: 'Changelog ansehen',
     homeDevClose: 'Hinweis schließen',
@@ -425,6 +516,7 @@ const UI_TRANSLATIONS = {
     brandLabel: 'Marke',
     brandAll: 'Alle Marken',
     sortLabel: 'Sortieren',
+    sortPopularity: 'Beliebtheit',
     sortCurated: 'Unsortiert',
     sortScore: 'Beste Wertung',
     sortPrice: 'Günstigster Gebrauchtpreis',
@@ -458,7 +550,55 @@ const UI_TRANSLATIONS = {
     ariaPrevDossier: 'Vorheriges Wertungs-Dossier',
     ariaNextDossier: 'Nächstes Wertungs-Dossier',
     searchExTier: 'A-Klasse',
-    searchExCombo: 'Honda Diesel'
+    searchExCombo: 'Honda Diesel',
+    modeEveryday: 'Alltag',
+    modeEnthusiast: 'Enthusiast (WIP)',
+    modeSwitchTitle: 'Enthusiasten-Duell ist aktuell in Arbeit (WIP)',
+    brandSubtitleEnthusiast: 'ENTHUSIASTEN-SHOWDOWN',
+    homeEnthusiastTitle: 'ENTHUSIASTEN-DUELL (WIP)',
+    homeEnthusiastSub: 'Fahrspaß-Kategorien, Viertelmeile, Rennstrecke & Tuning-Stages',
+    homeEnthusiastMeta: '{cars} Enthusiasten-Autos • {engines} Antriebe • Serie & Getunt',
+    carTypeRoadster: 'Roadster',
+    carTypeCoupe: 'Coupé',
+    carTypeSportsSedan: 'Sportlimousine',
+    tuningStageLabel: 'Tuning-Stage',
+    tuningStageStock: 'Serie',
+    tuningStagesTab: 'Tuning-Stages',
+    tuningStageShowNa: 'N/V-Stages anzeigen',
+    tuningStageMods: 'Benötigte Hardware & Umbauten',
+    tuningStageCost: 'Geschätzte Umbaukosten',
+    tuningStageQuarterMile: '1/4 Meile (400 m)',
+    tuningStage100200: '100–200 km/h',
+    tuningStagePowerToWeight: 'Leistungsgewicht',
+    tuningStageRiskStock: 'Werkszustand',
+    tuningStageRiskSafe: 'Serienfest',
+    tuningStageRiskModerate: 'Mit Hardware-Upgrades',
+    tuningStageRiskBuilt: 'Verstärkte Innereien',
+    tuningStageNotAvailable: 'Für diesen Motor nicht sinnvoll bzw. nicht verfügbar.',
+    tuningStageNoData: 'Für diesen Antrieb sind keine Tuning-Stages hinterlegt.',
+    dossierTrackTuningTitle: 'Rennstrecken-, Kühlungs- & Tuning-Reserven',
+    rankingStageStock: 'Serie',
+    rankingStageTuned: 'Getunt',
+    rankingBoardDriversCar: 'Bestes Fahrerauto',
+    rankingBoardDriversCarSub: 'Höchste Gesamtwertung aus Fahrwerk, Rennstrecke & Fahrer-Emotion',
+    rankingBoardBestTrack: 'Beste Rennstrecke',
+    rankingBoardBestTrackSub: 'Höchste Wertung bei Kurvenlage, Lenkung, Bremse & Kühlung',
+    rankingBoardBestTuning: 'Bestes Tuning',
+    rankingBoardBestTuningSub: 'Größtes Tuning-Potenzial (Stage 1–4 Leistungsplus & Motorreserven)',
+    rankingBoardQuarterMile: 'Schnellste 1/4 Meile',
+    rankingBoardQuarterMileSub: 'Schnellste 400-m-Zeit und Zielgeschwindigkeit',
+    rankingBoardPowerToWeight: 'Leistungsgewicht',
+    rankingBoardPowerToWeightSub: 'Niedrigstes Gewicht pro PS (kg/PS)',
+    rankingBoardEngineSound: 'Bester Motor & Sound',
+    rankingBoardEngineSoundSub: 'Höchste Wertung für Ansprechverhalten, Drehfreude & Klangbild',
+    rankingBoardUnder30k: 'Beste unter 30.000 €',
+    rankingBoardUnder30kSub: 'Höchster Enthusiasten-Score bis 30.000 € Gebrauchtpreis',
+    rankingMetricDrivers: 'FAHRER',
+    rankingMetricTrack: 'RENNSTRECKE',
+    rankingMetricTuning: 'TUNING',
+    rankingMetricQuarterMile: '1/4 MEILE',
+    rankingMetricPtw: 'KG/PS',
+    rankingMetricSound: 'SOUND'
   },
   ru: {
     code: 'RU',
@@ -569,14 +709,35 @@ const UI_TRANSLATIONS = {
     priceCurveHint: 'Наведите на точки или строки',
     homeKicker: 'АВТОМОБИЛЬНАЯ ДУЭЛЬ',
     homeTitle: 'ПРЯМАЯ ДУЭЛЬ АВТОМОБИЛЕЙ',
-    homeIntro: 'Выберите двух претендентов, укажите их двигатели и сравните их лицом к лицу по {pillars} категориям и {ratings} оценкам. Настройте приоритеты под то, что для вас важнее всего, и найдите повседневный автомобиль, который подходит именно вам.',
-    homeStartBtn: 'ВЫБЕРИТЕ АВТОМОБИЛИ',
-    homeRosterMeta: '{cars} автомобилей • {engines} двигателей • Настройка приоритетов',
+    homeIntro: 'Ваш портал для сравнения авто. Изучайте модели в деталях или сталкивайте их лицом к лицу в прямой дуэли. Сравнивайте то, что важно именно вам, и найдите автомобиль, который идеально вам подходит!',
+    homeStartBtn: 'ОТКРЫТЬ ШОУРУМ',
+    homeRosterMeta: 'ПРЯМЫЕ ДУЭЛИ • ДЕТАЛЬНЫЙ ОБЗОР • СВОИ ПРИОРИТЕТЫ',
+    stageWeightsTitle: 'ПРИОРИТЕТЫ',
+    stageWeightsSubDefault: 'Настройте под себя',
+    stageWeightsSubActive: 'Свои активны ✓',
+    eqPresetBalanced: 'Баланс',
+    eqPresetReliability: 'Надёжность',
+    eqPresetBudget: 'Бюджет / TCO',
+    eqPresetDriving: 'Драйв',
+    eqPresetFamily: 'Семья и место',
+    tourStepLabel: 'ШАГ {n} ИЗ 3',
+    tourStep1Title: 'Выберите автомобиль',
+    tourStep1Body: 'Нажмите на любую карточку, чтобы выбрать первого претендента (C1).',
+    tourStep2Title: 'Выберите соперника',
+    tourStep2Body: 'Выберите соперника. Дуэль начнётся сразу после этого.',
+    tourStep3Title: 'Детальный обзор',
+    tourStep3Body: 'Здесь также можно сразу открыть подробный обзор модели.',
+    tourNextBtn: 'Далее →',
+    tourDoneBtn: 'Понятно',
+    tourSkipTitle: 'Пропустить обучение',
+    tourBackBtn: '← Назад',
+    tourHelpOpen: 'Открыть обучение',
+    tourHelpComingSoon: 'Обучение для этого раздела скоро появится',
     homeUpcomingLabel: 'В РАЗРАБОТКЕ',
-    homeUpcomingEnthusiast: 'ДУЭЛЬ ЭНТУЗИАСТОВ',
+    homeUpcomingEnthusiast: 'ДУЭЛЬ ЭНТУЗИАСТОВ (WIP)',
     homeUpcomingEnthusiastSub: 'Разные категории и максимум удовольствия',
     homeUpcomingRanking: 'ТОП-10 РЕЙТИНГ',
-    homeUpcomingRankingSub: 'ОБЩИЙ РЕЙТИНГ • ЛУЧШИЕ МОТОРЫ • И ДРУГОЕ',
+    homeUpcomingRankingSub: 'ЛУЧШИЕ В ЦЕЛОМ • ЛУЧШИЕ МОТОРЫ • ЛУЧШИЕ ДО 10K€',
     homeUpcomingMystery: 'СКОРО...',
     homeUpcomingMysterySub: 'Мобильная версия (V2.0) и...',
     navRanking: 'Топ-10',
@@ -640,7 +801,7 @@ const UI_TRANSLATIONS = {
     homeUpcomingSuggestionSub: 'Простой способ найти идеальное авто!',
     homeBrandTooltip: 'Вернуться на главную',
     homeDevBadge: 'DEV',
-    homeDevNotice: '(В активной разработке) Версия 1.4 — новые функции выходят каждые пару дней.',
+    homeDevNotice: '(В активной разработке) Версия 1.5 — новые функции выходят каждые пару дней.',
     homeDevLatestLabel: 'Последнее изменение',
     homeDevChangelog: 'История изменений',
     homeDevClose: 'Скрыть уведомление',
@@ -653,6 +814,7 @@ const UI_TRANSLATIONS = {
     brandLabel: 'Марка',
     brandAll: 'Все марки',
     sortLabel: 'Сортировка',
+    sortPopularity: 'Популярность',
     sortCurated: 'Без сортировки',
     sortScore: 'Лучший рейтинг',
     sortPrice: 'Ниже цена б/у',
@@ -687,7 +849,55 @@ const UI_TRANSLATIONS = {
     ariaScrollPaintsLeft: 'Прокрутить цвета влево',
     ariaScrollPaintsRight: 'Прокрутить цвета вправо',
     ariaPrevDossier: 'Предыдущее досье оценки',
-    ariaNextDossier: 'Следующее досье оценки'
+    ariaNextDossier: 'Следующее досье оценки',
+    modeEveryday: 'Повседнев',
+    modeEnthusiast: 'Энтузиаст (WIP)',
+    modeSwitchTitle: 'Шоурум энтузиастов в разработке (WIP)',
+    brandSubtitleEnthusiast: 'ШОУРУМ ЭНТУЗИАСТОВ',
+    homeEnthusiastTitle: 'ШОУРУМ ЭНТУЗИАСТОВ (WIP)',
+    homeEnthusiastSub: 'Драйверские категории, квотер, трек и стадии тюнинга',
+    homeEnthusiastMeta: '{cars} спорткаров • {engines} моторов • Сток и Тюнинг',
+    carTypeRoadster: 'Родстер',
+    carTypeCoupe: 'Купе',
+    carTypeSportsSedan: 'Спорт-седан',
+    tuningStageLabel: 'Стадия тюнинга',
+    tuningStageStock: 'Сток',
+    tuningStagesTab: 'Стадии тюнинга',
+    tuningStageShowNa: 'Показать недоступные',
+    tuningStageMods: 'Необходимые доработки',
+    tuningStageCost: 'Ориент. бюджет',
+    tuningStageQuarterMile: '1/4 мили (400 м)',
+    tuningStage100200: '100–200 км/ч',
+    tuningStagePowerToWeight: 'Удельная масса',
+    tuningStageRiskStock: 'Заводской сток',
+    tuningStageRiskSafe: 'Безопасно для стока',
+    tuningStageRiskModerate: 'Нужны доработки',
+    tuningStageRiskBuilt: 'Ковка / усиление',
+    tuningStageNotAvailable: 'Нецелесообразно или недоступно для этого двигателя.',
+    tuningStageNoData: 'Стадии тюнинга для этого мотора не заданы.',
+    dossierTrackTuningTitle: 'Трек, охлаждение и запас под тюнинг',
+    rankingStageStock: 'Сток',
+    rankingStageTuned: 'Тюнинг',
+    rankingBoardDriversCar: 'Лучший драйверс-кар',
+    rankingBoardDriversCarSub: 'Максимальная сумма за шасси, трек и водительские эмоции',
+    rankingBoardBestTrack: 'Лучший для трека',
+    rankingBoardBestTrackSub: 'Высший балл за зацеп, рулёжку, тормоза и охлаждение',
+    rankingBoardBestTuning: 'Лучший под тюнинг',
+    rankingBoardBestTuningSub: 'Наибольший потенциал Stage 1–4 и запас прочности узлов',
+    rankingBoardQuarterMile: 'Быстрейший квотер',
+    rankingBoardQuarterMileSub: 'Лучшее время на 1/4 мили (400 м) и скорость на выходе',
+    rankingBoardPowerToWeight: 'Удельная мощность',
+    rankingBoardPowerToWeightSub: 'Наименьшая масса на одну л.с. (кг/л.с.)',
+    rankingBoardEngineSound: 'Мотор и звук',
+    rankingBoardEngineSoundSub: 'Лучший отклик на газ, характер тяги и звучание выхлопа',
+    rankingBoardUnder30k: 'Лучший до €30k',
+    rankingBoardUnder30kSub: 'Высший рейтинг энтузиаста при цене б/у до €30 000',
+    rankingMetricDrivers: 'ДРАЙВ',
+    rankingMetricTrack: 'ТРЕК',
+    rankingMetricTuning: 'ТЮНИНГ',
+    rankingMetricQuarterMile: '1/4 МИЛИ',
+    rankingMetricPtw: 'КГ/Л.С.',
+    rankingMetricSound: 'ЗВУК'
   }
 };
 
@@ -696,7 +906,12 @@ const PILLAR_ICONS = {
   comfortCabin: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="3.5" width="2.4" height="3" rx="1"/><path d="M2.6 8l1.7 9.2c.2.9 1 1.5 1.9 1.5h6.3"/><circle cx="10.2" cy="5.2" r="2.1" fill="currentColor" stroke="none"/><path d="M8.8 9.2l1.4 5.4h4.4l2.9 4.2" stroke-width="2.4"/><path d="M9.5 10.6l3.3 1.5 3.2-1.2" stroke-width="2"/><path d="M18.6 7.8l-1.3 5.2M18 10.4l2.8.7" stroke-width="1.8"/></svg>`,
   spacePracticality: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 4.6h3.2c2.1 0 3.7 1.1 4.8 3l1.4 2.3 4.8.7c1.4.2 2.4 1.2 2.4 2.6v2.2c0 .8-.5 1.3-1.3 1.3h-3.6"/><path d="M2.2 16.7h4.3"/><circle cx="10.2" cy="16.7" r="3.3"/><path d="M11.6 9.9c1.5-1.5 3.3-2.3 5.5-2.3"/><path d="M18.8 15.2h2.2a1.2 1.2 0 001.2-1.2v-1"/></svg>`,
   performanceDynamics: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.2 17.5a9 9 0 1115.6 0"/><path d="M12 4.5v2M5.6 7.6l1.4 1.4M18.4 7.6l-1.4 1.4M3.8 13.5h2M18.2 13.5h2"/><circle cx="12" cy="14.5" r="1.8"/><path d="M13.3 13.2L17 9.5"/></svg>`,
-  runningCostsTco: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9.2" cy="6.2" rx="6.2" ry="2.4"/><path d="M3 6.2v9.6M15.4 6.2v2.4"/><path d="M3 9.4a6.2 2.4 0 008.2 1.8M3 12.6a6.2 2.4 0 006.8 1.9M3 15.8a6.2 2.4 0 007.4 1.9"/><circle cx="15.2" cy="14.8" r="6.2"/><path d="M17.3 12.4a3.1 3.1 0 100 4.8M12.4 14h3.6M12.4 15.6h3.2"/></svg>`
+  runningCostsTco: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9.2" cy="6.2" rx="6.2" ry="2.4"/><path d="M3 6.2v9.6M15.4 6.2v2.4"/><path d="M3 9.4a6.2 2.4 0 008.2 1.8M3 12.6a6.2 2.4 0 006.8 1.9M3 15.8a6.2 2.4 0 007.4 1.9"/><circle cx="15.2" cy="14.8" r="6.2"/><path d="M17.3 12.4a3.1 3.1 0 100 4.8M12.4 14h3.6M12.4 15.6h3.2"/></svg>`,
+  enthPowertrain: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.2 17.5a9 9 0 1115.6 0"/><path d="M12 4.5v2M5.6 7.6l1.4 1.4M18.4 7.6l-1.4 1.4M3.8 13.5h2M18.2 13.5h2"/><circle cx="12" cy="14.5" r="1.8"/><path d="M13.3 13.2L17 9.5"/></svg>`,
+  enthChassisTrack: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18c2-7 5-12 8-12s6 5 8 12"/><circle cx="12" cy="12" r="2.2"/><path d="M3 18h18"/></svg>`,
+  enthEngagement: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><path d="M3.6 10h16.8M12 14.2V21"/></svg>`,
+  enthTuning: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 005.4-5.4l-2.5 2.5-2.2-2.2 2.7-3.3z"/></svg>`,
+  enthOwnership: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3.5v5c0 4.8-3.4 8.5-8 9.5-4.6-1-8-4.7-8-9.5v-5L12 3z"/><path d="M9.5 12.2l1.8 1.8 3.4-3.6"/></svg>`
 };
 
 const STAT_PILLARS = [
@@ -1154,6 +1369,448 @@ const SUB_STAT_SPEC_ROWS = {
   ]
 };
 
+const ENTHUSIAST_STAT_PILLARS = [
+  {
+    id: 'enthPowertrain',
+    number: '1',
+    label: {
+      en: 'Powertrain & Character',
+      de: 'Antrieb & Charakter',
+      ru: 'Мотор и характер'
+    },
+    subtitle: {
+      en: 'Speed, 1/4 Mile, Gearbox, Sound',
+      de: 'Sprint, 1/4 Meile, Schaltung, Sound',
+      ru: 'Разгон, квотер, КПП, звук'
+    },
+    unitHint: {
+      en: 'Scores straight-line pace & 1/4 mile (30%), throttle response & powerband (25%), gearbox engagement (25%), and exhaust character (20%) — calibrated to €10k–€80k enthusiast cars.',
+      de: 'Bewertet Längsdynamik & 1/4 Meile (30 %), Ansprechverhalten & Drehfreude (25 %), Schaltgefühl (25 %) und Klangbild (20 %) — kalibriert auf Enthusiasten-Autos (10k–80k €).',
+      ru: 'Оценивает разгон и квотер (30%), отклик на газ и характер полки (25%), чёткость КПП (25%) и звучание выхлопа (20%) — по шкале спорткаров €10k–€80k.'
+    },
+    subRatings: [
+      {
+        key: 'accelerationSpeed',
+        weight: 0.30,
+        label: {
+          en: 'Acceleration, 1/4 Mile & Top Speed',
+          de: 'Sprint, 1/4 Meile & Vmax',
+          ru: 'Разгон, 1/4 мили и максималка'
+        },
+        unitHint: {
+          en: '0–100 km/h, 1/4 mile (400m) ET & trap speed, 100–200 km/h & top speed',
+          de: '0–100 km/h, 1/4 Meile (400 m) & Zieltempo, 100–200 km/h & Höchstgeschwindigkeit',
+          ru: 'Разгон 0–100, время на 1/4 мили (400 м) и скорость на выходе, 100–200 км/ч и макс. скорость'
+        }
+      },
+      {
+        key: 'throttlePowerband',
+        weight: 0.25,
+        label: {
+          en: 'Throttle Response & Powerband',
+          de: 'Ansprechverhalten & Drehfreude',
+          ru: 'Отклик на газ и полка тяги'
+        },
+        unitHint: {
+          en: 'Boost lag vs. instantaneous NA/twin-scroll response, redline eagerness & top-end pull',
+          de: 'Turboloch vs. spontanes Ansprechen, Drehfreude bis zum Begrenzer & Leistungsentfaltung',
+          ru: 'Отсутствие турбоямы, линейность отклика, крутильность до отсечки и тяга на верхах'
+        }
+      },
+      {
+        key: 'gearboxEngagement',
+        weight: 0.25,
+        label: {
+          en: 'Gearbox Feel & Ratio Spacing',
+          de: 'Schaltgefühl & Übersetzung',
+          ru: 'Чёткость КПП и передаточные числа'
+        },
+        unitHint: {
+          en: 'Mechanical gate precision, rev-match / paddle speed & short enthusiast gear ratios',
+          de: 'Mechanische Schaltpräzision, Schaltwege, Zwischengas/Paddles & sportliche Übersetzung',
+          ru: 'Механическая чёткость кулисы, скорость переключений и удачность подбора передач'
+        }
+      },
+      {
+        key: 'exhaustSoundCharacter',
+        weight: 0.20,
+        label: {
+          en: 'Engine & Exhaust Soundtrack',
+          de: 'Motor- & Auspuffklang',
+          ru: 'Звук двигателя и выхлопа'
+        },
+        unitHint: {
+          en: 'Authentic induction roar, exhaust tone, overrun character & zero fake cabin sound',
+          de: 'Echter Ansaug- und Abgasklang, Charakter beim Gaswegnehmen & authentische Akustik',
+          ru: 'Натуральный звук впуска и выхлопа, тембр на оборотах и отсутствие синтетики в салоне'
+        }
+      }
+    ]
+  },
+  {
+    id: 'enthChassisTrack',
+    number: '2',
+    label: {
+      en: 'Chassis, Handling & Track',
+      de: 'Fahrwerk, Kurve & Rennstrecke',
+      ru: 'Шасси, рулёжка и трек'
+    },
+    subtitle: {
+      en: 'Grip, Steering, Brakes, LSD & Cooling',
+      de: 'Grip, Lenkung, Bremse, Sperre & Kühlung',
+      ru: 'Зацеп, руль, тормоза, блокировка'
+    },
+    unitHint: {
+      en: 'Evaluates cornering balance & grip (30%), steering feedback (25%), braking & fade resistance (25%), and track hardware & cooling (20%) — 100% total.',
+      de: 'Bewertet Kurvenbalance & Grip (30 %), Lenkfeedback (25 %), Bremskraft & Standfestigkeit (25 %) sowie Rennstrecken-Hardware & Kühlung (20 %) — 100 % gesamt.',
+      ru: 'Оценивает баланс и зацеп в поворотах (30%), обратную связь руля (25%), тормоза и стойкость к перегреву (25%) и трековую технику/охлаждение (20%).'
+    },
+    subRatings: [
+      {
+        key: 'corneringBalanceGrip',
+        weight: 0.30,
+        label: {
+          en: 'Cornering Balance & Turn-In Grip',
+          de: 'Kurvenbalance & Einlenk-Grip',
+          ru: 'Баланс в поворотах и зацеп'
+        },
+        unitHint: {
+          en: 'Front-end bite, mid-corner poise, body roll control & throttle-adjustable balance',
+          de: 'Einlenkpräzision, Seitenneigung, Traktion am Kurvenausgang & kontrollierbare Balance',
+          ru: 'Острота входа в поворот, собранность на дуге, минимум кренов и управляемость тягой'
+        }
+      },
+      {
+        key: 'steeringFeedback',
+        weight: 0.25,
+        label: {
+          en: 'Steering Feel & Chassis Feedback',
+          de: 'Lenkgefühl & Rückmeldung',
+          ru: 'Информативность руля и шасси'
+        },
+        unitHint: {
+          en: 'Road-surface communication, rack speed, weighting progression & mid-corner load feel',
+          de: 'Rückmeldung von Vorderachse & Asphalt, Lenkübersetzung und progressive Rückstellkraft',
+          ru: 'Прозрачность связи с передними колёсами, точность рейки и понимание предела зацепа'
+        }
+      },
+      {
+        key: 'brakingTrackFade',
+        weight: 0.25,
+        label: {
+          en: 'Braking Bite & Fade Resistance',
+          de: 'Bremskraft & Standfestigkeit',
+          ru: 'Тормозная динамика и выносливость'
+        },
+        unitHint: {
+          en: '100–0 km/h stopping power, heel-toe pedal feel & thermal stamina over repeated laps',
+          de: '100–0 km/h Verzögerung, Pedaldosierbarkeit (Spitze-Hacke) & Hitzebeständigkeit auf Runden',
+          ru: 'Остановка 100–0 км/ч, информативность педали и стойкость к перегреву на серии кругов'
+        }
+      },
+      {
+        key: 'trackHardwareCooling',
+        weight: 0.20,
+        label: {
+          en: 'LSD, Aero & Track Cooling',
+          de: 'Sperre, Aero & Rennstrecken-Kühlung',
+          ru: 'Блокировка, аэро и охлаждение'
+        },
+        unitHint: {
+          en: 'Mechanical LSD / diff lock, oil & coolant thermal headroom, brake ducts & curb weight',
+          de: 'Mechanisches Sperrdifferenzial, Öl-/Wassertemperatur-Reserven, Bremsenkühlung & Gewicht',
+          ru: 'Механическая блокировка дифференциала, запас охлаждения масла/ОЖ и обдув тормозов'
+        }
+      }
+    ]
+  },
+  {
+    id: 'enthEngagement',
+    number: '3',
+    label: {
+      en: 'Driver Engagement & Emotion',
+      de: 'Fahrerlebnis & Emotion',
+      ru: 'Драйв и эмоции'
+    },
+    subtitle: {
+      en: 'Rawness, Cockpit, Specialness',
+      de: 'Purismus, Cockpit, Besonderheit',
+      ru: 'Аналоговость, посадка, харизма'
+    },
+    unitHint: {
+      en: 'Measures analog rawness (40%), driving position & cockpit focus (30%), and sense of occasion (30%) — 100% total.',
+      de: 'Bewertet puristisches Fahrgefühl (40 %), Sitzposition & Cockpit-Fokus (30 %) sowie Charakter & Besonderheit (30 %) — 100 % gesamt.',
+      ru: 'Оценивает честность и аналоговость ощущений (40%), посадку и кокпит (30%), а также харизму и ощущение особенного авто (30%).'
+    },
+    subRatings: [
+      {
+        key: 'rawnessAnalogFeel',
+        weight: 0.40,
+        label: {
+          en: 'Rawness & Analog Connection',
+          de: 'Purismus & ungefiltertes Gefühl',
+          ru: 'Честность и аналоговость'
+        },
+        unitHint: {
+          en: 'How connected and unfiltered the car feels without electronic nannies dulling the drive',
+          de: 'Wie direkt und ungefiltert das Auto fährt, ohne dass Elektronik alles glattbügelt',
+          ru: 'Насколько живым и нефильтрованным ощущается автомобиль без вмешательства электроники'
+        }
+      },
+      {
+        key: 'drivingPositionCockpit',
+        weight: 0.30,
+        label: {
+          en: 'Driving Position & Cockpit Focus',
+          de: 'Sitzposition & Cockpit-Ergonomie',
+          ru: 'Посадка и эргономика кокпита'
+        },
+        unitHint: {
+          en: 'Low hip point, bucket seat bolstering, wheel-to-shifter reach & pedal placement',
+          de: 'Tiefe Sitzposition, Seitenhalt der Schalen, Abstand Lenkrad–Schalthebel & Pedalerie',
+          ru: 'Низкая посадка, боковая поддержка ковшей, близость руля к рычагу КПП и педальный узел'
+        }
+      },
+      {
+        key: 'presenceSpecialness',
+        weight: 0.30,
+        label: {
+          en: 'Visual Presence & Sense of Occasion',
+          de: 'Präsenz & Besonderheitsfaktor',
+          ru: 'Харизма и ощущение события'
+        },
+        unitHint: {
+          en: 'Wide arches, bespoke hardware, rarity & how special every drive feels',
+          de: 'Breite Kotflügel, eigenständige Technik, Seltenheit & wie besonders sich jede Fahrt anfühlt',
+          ru: 'Уникальность облика, редкая техника и чувство праздника от каждой поездки'
+        }
+      }
+    ]
+  },
+  {
+    id: 'enthTuning',
+    number: '4',
+    label: {
+      en: 'Tuning & Mod Potential',
+      de: 'Tuning & Umbau-Potenzial',
+      ru: 'Тюнинг и потенциал'
+    },
+    subtitle: {
+      en: 'Power Ceiling, Internals, Aftermarket',
+      de: 'Leistungsplus, Reserven, Teilemarkt',
+      ru: 'Потенциал Stage, запас, тюнинг-рынок'
+    },
+    unitHint: {
+      en: 'Scores Stage 1–4 power gains ceiling (40%), stock internals & drivetrain headroom (35%), and aftermarket parts support & cost-per-HP (25%) — 100% total.',
+      de: 'Bewertet Leistungsplus Stage 1–4 (40 %), Reserven von Block, Kupplung & Getriebe (35 %) sowie Teileangebot & Preis pro PS (25 %) — 100 % gesamt.',
+      ru: 'Оценивает потолок мощности Stage 1–4 (40%), запас прочности блока/КПП/сцепления (35%) и развитость тюнинг-рынка с ценой за л.с. (25%).'
+    },
+    subRatings: [
+      {
+        key: 'powerGainsPotential',
+        weight: 0.40,
+        label: {
+          en: 'Power Gains Ceiling (Stage 1–4)',
+          de: 'Leistungspotenzial (Stage 1–4)',
+          ru: 'Потенциал роста мощности (Stage 1–4)'
+        },
+        unitHint: {
+          en: 'Realistic HP/Nm gains from ECU remap, bolt-ons (Stage 2) & hybrid/big-turbo builds (Stage 3–4)',
+          de: 'Realer Leistungszuwachs per Software (Stage 1), Hardware (Stage 2) & Upgrade-Lader (Stage 3–4)',
+          ru: 'Реальный прирост л.с./Н·м от прошивки Stage 1, впуска/выпуска Stage 2 и гибридных/больших турбин Stage 3–4'
+        }
+      },
+      {
+        key: 'internalsHeadroom',
+        weight: 0.35,
+        label: {
+          en: 'Stock Internals & Gearbox Limits',
+          de: 'Block-, Kupplungs- & Getriebereserven',
+          ru: 'Запас прочности поршневой и КПП'
+        },
+        unitHint: {
+          en: 'How much torque/HP stock rods, pistons, head gasket, clutch & gearbox handle before upgrades',
+          de: 'Wie viel Drehmoment/PS Serien-Pleuel, Kolben, Kupplung & Getriebe sicher verkraften',
+          ru: 'Сколько момента и сил выдерживают заводские шатуны, поршни, сцепление и КПП до доработок'
+        }
+      },
+      {
+        key: 'aftermarketEcosystem',
+        weight: 0.25,
+        label: {
+          en: 'Aftermarket Support & Cost-per-HP',
+          de: 'Teilemarkt & Preis pro PS',
+          ru: 'Тюнинг-рынок и цена за л.с.'
+        },
+        unitHint: {
+          en: 'Availability of proven off-the-shelf maps, coilovers, BBKs & Euro-per-HP value',
+          de: 'Verfügbarkeit fertiger Software-Maps, Gewindefahrwerke, Bremskits & Kosten pro Mehr-PS',
+          ru: 'Доступность готовых прошивок, винтовых подвесок, тормозных китов и цена одной добавленной л.с.'
+        }
+      }
+    ]
+  },
+  {
+    id: 'enthOwnership',
+    number: '5',
+    label: {
+      en: 'Enthusiast Ownership & Value',
+      de: 'Haltung, Substanz & Werterhalt',
+      ru: 'Владение, надёжность и цена'
+    },
+    subtitle: {
+      en: 'Reliability, Consumables, Resale, Usability',
+      de: 'Substanz, Verschleiß, Wert, Alltag',
+      ru: 'Надёжность, расходники, ликвидность'
+    },
+    unitHint: {
+      en: 'Tracks mechanical durability under spirited use (35%), track consumables & parts cost (25%), collector resale retention (20%), and weekend/daily usability (20%).',
+      de: 'Bewertet Haltbarkeit bei sportlicher Nutzung (35 %), Verschleißteile-Kosten (25 %), Sammler-Werterhalt (20 %) & Wochenend-Alltagstauglichkeit (20 %).',
+      ru: 'Оценивает надёжность при активной езде (35%), стоимость спортивных расходников (25%), коллекционную ликвидность (20%) и удобство выходного дня (20%).'
+    },
+    subRatings: [
+      {
+        key: 'enthusiastReliability',
+        weight: 0.35,
+        label: {
+          en: 'Hard-Use Mechanical Reliability',
+          de: 'Haltbarkeit bei sportlicher Nutzung',
+          ru: 'Надёжность при активной езде'
+        },
+        unitHint: {
+          en: 'Engine, gearbox & cooling dependability when driven hard on B-roads or circuits',
+          de: 'Standfestigkeit von Motor, Getriebe & Kühlung auf Landstraße und Rundstrecke',
+          ru: 'Выносливость мотора, КПП и охлаждения при быстрой езде по серпантинам и треку'
+        }
+      },
+      {
+        key: 'consumablesPartsCost',
+        weight: 0.25,
+        label: {
+          en: 'Consumables & Specialist Parts Cost',
+          de: 'Verschleiß- & Ersatzteilkosten',
+          ru: 'Стоимость расходников и запчастей'
+        },
+        unitHint: {
+          en: 'Cost of performance tyres, two-piece brake discs, pads, clutches & specialist servicing',
+          de: 'Kosten für Sportreifen, Bremsscheiben/Beläge, Kupplung & Fachwerkstatt-Wartung',
+          ru: 'Цена спортивной резины, составных тормозных дисков, колодок, сцепления и сервиса'
+        }
+      },
+      {
+        key: 'collectorResaleValue',
+        weight: 0.20,
+        label: {
+          en: 'Collector Demand & Resale Curve',
+          de: 'Sammler-Nachfrage & Werterhalt',
+          ru: 'Коллекционный спрос и ликвидность'
+        },
+        unitHint: {
+          en: 'Enthusiast desirability, limited-run appeal & long-term value stability',
+          de: 'Begehrlichkeit unter Enthusiasten, Limitierungs-Bonus & langfristige Wertstabilität',
+          ru: 'Спрос среди энтузиастов, редкость версии и долгосрочное сохранение цены'
+        }
+      },
+      {
+        key: 'weekendDailyUsability',
+        weight: 0.20,
+        label: {
+          en: 'Weekend & Daily Usability',
+          de: 'Wochenend- & Alltagstauglichkeit',
+          ru: 'Удобство в поездках и на каждый день'
+        },
+        unitHint: {
+          en: 'Boot space for weekend bags/track tyres, adaptive damper comfort & cruising civility',
+          de: 'Kofferraum für Wochenend-Gepäck, adaptive Dämpfer-Spreizung & Reisetauglichkeit',
+          ru: 'Багажник для поездок на трек/выходные, адекватность подвески и комфорт на трассе'
+        }
+      }
+    ]
+  }
+];
+
+const ENTHUSIAST_SPEC_ROWS = {
+  accelerationSpeed: [
+    { key: 'sprint0100', label: { en: '0–100 km/h', de: '0–100 km/h', ru: '0–100 км/ч' } },
+    { key: 'quarterMile', label: { en: '1/4 Mile (400m)', de: '1/4 Meile (400 m)', ru: '1/4 мили (400 м)' } },
+    { key: 'sprint100200', label: { en: '100–200 km/h', de: '100–200 km/h', ru: '100–200 км/ч' } },
+    { key: 'topSpeed', label: { en: 'Top Speed', de: 'Vmax', ru: 'Макс. скорость' } }
+  ],
+  throttlePowerband: [
+    { key: 'peakTorque', label: { en: 'Peak Torque', de: 'Drehmoment', ru: 'Момент' } },
+    { key: 'redlineRpm', label: { en: 'Redline / Forced Ind.', de: 'Drehzahllimit / Aufladung', ru: 'Отсечка / Наддув' } }
+  ],
+  gearboxEngagement: [
+    { key: 'gearbox', label: { en: 'Gearbox', de: 'Getriebe', ru: 'КПП' } },
+    { key: 'shiftFeel', label: { en: 'Shift Feel / Ratios', de: 'Schaltgefühl / Übersetzung', ru: 'Чёткость / Ряд' } }
+  ],
+  exhaustSoundCharacter: [
+    { key: 'exhaustNote', label: { en: 'Exhaust & Sound', de: 'Klang & Abgasanlage', ru: 'Звук и выхлоп' } }
+  ],
+  corneringBalanceGrip: [
+    { key: 'kerbWeight', label: { en: 'Curb Weight', de: 'Leergewicht', ru: 'Масса' } },
+    { key: 'powerToWeight', label: { en: 'Power-to-Weight', de: 'Leistungsgewicht', ru: 'Удельная масса' } }
+  ],
+  steeringFeedback: [
+    { key: 'chassisFeel', label: { en: 'Chassis & Steering', de: 'Fahrwerk & Lenkung', ru: 'Шасси и руль' } },
+    { key: 'steeringRack', label: { en: 'Steering Rack', de: 'Lenksystem', ru: 'Рулевая рейка' } }
+  ],
+  brakingTrackFade: [
+    { key: 'braking1000', label: { en: '100–0 km/h', de: '100–0 km/h', ru: '100–0 км/ч' } },
+    { key: 'brakeSetup', label: { en: 'Brake Hardware', de: 'Bremsanlage', ru: 'Тормоза' } }
+  ],
+  trackHardwareCooling: [
+    { key: 'tractionDiff', label: { en: 'Differential / AWD', de: 'Sperre / Antrieb', ru: 'Дифференциал / Привод' } },
+    { key: 'trackCooling', label: { en: 'Cooling & Aero', de: 'Kühlung & Aero', ru: 'Охлаждение и аэро' } }
+  ],
+  rawnessAnalogFeel: [
+    { key: 'driverAidsOff', label: { en: 'ESC / Driver Aids', de: 'ESP / Eingriffe', ru: 'ESP / Электроника' } }
+  ],
+  drivingPositionCockpit: [
+    { key: 'cabinMaterials', label: { en: 'Seats & Cockpit', de: 'Sitze & Cockpit', ru: 'Ковши и кокпит' } }
+  ],
+  presenceSpecialness: [
+    { key: 'bespokeHardware', label: { en: 'Special Hardware', de: 'Besondere Technik', ru: 'Уникальная техника' } }
+  ],
+  powerGainsPotential: [
+    { key: 'stage1Gain', label: { en: 'Stage 1 Output', de: 'Stage 1 Leistung', ru: 'Выход Stage 1' } },
+    { key: 'maxStageHp', label: { en: 'Max Stage Ceiling', de: 'Max. Stage-Potenzial', ru: 'Потолок Stage' } }
+  ],
+  internalsHeadroom: [
+    { key: 'internalsLimit', label: { en: 'Stock Internals Limit', de: 'Serienblock-Limit', ru: 'Запас сток-мотора' } }
+  ],
+  aftermarketEcosystem: [
+    { key: 'aftermarketSupport', label: { en: 'Aftermarket Support', de: 'Teilemarkt', ru: 'Тюнинг-рынок' } }
+  ],
+  enthusiastReliability: [
+    { key: 'engineName', label: { en: 'Engine Code', de: 'Motorcode', ru: 'Код мотора' } },
+    { key: 'knownWeakPoints', label: { en: 'Key Watch-Out', de: 'Haupt-Schwachstelle', ru: 'Главный риск' } }
+  ],
+  consumablesPartsCost: [
+    { key: 'trackConsumables', label: { en: 'Tyres & Brakes', de: 'Reifen & Bremsen', ru: 'Шины и тормоза' } },
+    { key: 'partsCostTier', label: { en: 'Parts Cost Tier', de: 'Teilepreis-Niveau', ru: 'Цена запчастей' } }
+  ],
+  collectorResaleValue: [
+    { key: 'valueRetention', label: { en: 'Value Retention', de: 'Werterhalt', ru: 'Сохр. цены' } },
+    { key: 'resaleDemand', label: { en: 'Collector Demand', de: 'Sammler-Nachfrage', ru: 'Спрос' } }
+  ],
+  weekendDailyUsability: [
+    { key: 'rideTuning', label: { en: 'Damper Spread', de: 'Fahrwerks-Spreizung', ru: 'Жёсткость' } },
+    { key: 'bootVolume', label: { en: 'Boot Volume', de: 'Kofferraum', ru: 'Багажник' } }
+  ]
+};
+
+const TUNING_STAGE_ORDER = [
+  { id: 'stock', label: { en: 'Stock', de: 'Serie', ru: 'Сток' } },
+  { id: 'stage1', label: { en: 'Stage 1', de: 'Stage 1', ru: 'Stage 1' } },
+  { id: 'stage1Plus', label: { en: 'Stage 1+', de: 'Stage 1+', ru: 'Stage 1+' } },
+  { id: 'stage2', label: { en: 'Stage 2', de: 'Stage 2', ru: 'Stage 2' } },
+  { id: 'stage2Plus', label: { en: 'Stage 2+', de: 'Stage 2+', ru: 'Stage 2+' } },
+  { id: 'stage3', label: { en: 'Stage 3', de: 'Stage 3', ru: 'Stage 3' } },
+  { id: 'stage3Plus', label: { en: 'Stage 3+', de: 'Stage 3+', ru: 'Stage 3+' } },
+  { id: 'stage4', label: { en: 'Stage 4', de: 'Stage 4', ru: 'Stage 4' } }
+];
+
 // Reusable Trilingual Spec Tokens (@token) for DRY cars-data.js entries
 const SPEC_TOKENS = {
   // Forced Induction / E-Assist
@@ -1363,7 +2020,16 @@ const DOSSIER_TECH_LABELS = {
   retainedVal: { en: 'Value Retained', de: 'Restwert-Anteil', ru: 'Остаточная стоимость' },
   annualLossVal: { en: 'Avg. Loss / Year', de: 'Wertverlust / Jahr', ru: 'Потеря цены / год' },
   marketLiquidity: { en: 'Market Demand', de: 'Marktnachfrage', ru: 'Спрос на рынке' },
-  resaleOutlook: { en: 'Value Expectation', de: 'Wertentwicklung', ru: 'Прогноз цены' }
+  resaleOutlook: { en: 'Value Expectation', de: 'Wertentwicklung', ru: 'Прогноз цены' },
+  // Enthusiast & Tuning Tech Labels
+  quarterMileVal: { en: '1/4 Mile (400m)', de: '1/4 Meile (400 m)', ru: '1/4 мили (400 м)' },
+  sprint100200Val: { en: '100–200 km/h', de: '100–200 km/h', ru: '100–200 км/ч' },
+  redlineVal: { en: 'Redline / Limiter', de: 'Drehzahllimit', ru: 'Отсечка' },
+  powerToWeightVal: { en: 'Power-to-Weight', de: 'Leistungsgewicht', ru: 'Удельная масса' },
+  lsdHardware: { en: 'Differential / Lock', de: 'Differenzial / Sperre', ru: 'Дифференциал' },
+  coolingHardware: { en: 'Track Cooling & Aero', de: 'Kühlung & Aero', ru: 'Охлаждение и аэро' },
+  stageCeiling: { en: 'Stage 1–4 Ceiling', de: 'Stage 1–4 Potenzial', ru: 'Потолок Stage 1–4' },
+  internalsLimitVal: { en: 'Stock Block / Clutch Limit', de: 'Serienblock- / Kupplungslimit', ru: 'Предел сток-железа' }
 };
 
 // Reusable Trilingual Technical Datasheet Presets (DRY Hardware Blocks)
@@ -2234,6 +2900,96 @@ const SPEC_ROW_HINTS = {
     en: 'How quickly clean examples sell on the used market when you eventually decide to move on to your next car.',
     de: 'Wie schnell gepflegte Exemplare auf dem Gebrauchtwagenmarkt wieder einen Käufer finden, wenn du das Auto weiterverkaufst.',
     ru: 'Насколько быстро ухоженный экземпляр продаётся на вторичном рынке, когда вы решите сменить автомобиль.'
+  },
+  quarterMile: {
+    en: '400m standing-start elapsed time and trap speed — measures real launch traction plus high-rpm power delivery.',
+    de: 'Zeit und Zielgeschwindigkeit über 400 m aus dem Stand — zeigt sowohl Traktion beim Start als auch Durchzug im oberen Drehzahlbereich.',
+    ru: 'Время прохождения 400 м с места и скорость на выходе — отражает зацеп на старте и тягу на высоких оборотах.'
+  },
+  sprint100200: {
+    en: '100–200 km/h rolling acceleration — isolates pure engine power and aerodynamic efficiency without launch-traction bias.',
+    de: 'Durchzug von 100 auf 200 km/h — zeigt reine Motorleistung und Aerodynamik ohne Einfluss der Starttraktion.',
+    ru: 'Разгон 100–200 км/ч с хода — показывает чистую мощность мотора и аэродинамику без влияния зацепа на старте.'
+  },
+  redlineRpm: {
+    en: 'Maximum rev limit and forced-induction character — determines how eagerly the engine pulls to the top of the tach.',
+    de: 'Maximaldrehzahl und Aufladungskonzept — bestimmt, wie drehfreudig der Motor bis zum Begrenzer durchzieht.',
+    ru: 'Максимальные обороты и тип наддува — определяют характер тяги и азарт раскрутки до отсечки.'
+  },
+  shiftFeel: {
+    en: 'Gate precision, throw length, clutch bite or paddle response, plus gear-ratio spacing for B-road and circuit pace.',
+    de: 'Schaltpräzision, Schaltwege, Kupplungsgefühl bzw. Paddles sowie sportliche Gangabstufung.',
+    ru: 'Чёткость ходов рычага, информативность сцепления или отклик лепестков и подбор передаточных чисел.'
+  },
+  exhaustNote: {
+    en: 'Authentic engine, intake, and exhaust soundtrack — including valves, overrun pops, and absence of fake cabin speakers.',
+    de: 'Echter Ansaug- und Abgasklang inklusive Klappensteuerung und Schubblubbern ohne künstlichen Soundgenerator.',
+    ru: 'Натуральный звук впуска и выхлопа, работа заслонок и отстрелы без искусственной подзвучки.'
+  },
+  kerbWeight: {
+    en: 'DIN/EU curb weight — lower mass improves braking distances, tyre wear, turn-in agility, and real-world pace.',
+    de: 'Leergewicht nach DIN/EU — weniger Masse verbessert Bremsweg, Reifenverschleiß, Einlenkverhalten und Agilität spürbar.',
+    ru: 'Снаряжённая масса — меньший вес напрямую улучшает торможение, износ шин, отзывчивость и управляемость.'
+  },
+  powerToWeight: {
+    en: 'Kilograms per horsepower (kg/HP) — the lower the figure, the sharper the car feels in every gear.',
+    de: 'Kilogramm pro PS (kg/PS) — je niedriger der Wert, desto spritziger und lebendiger fühlt sich das Auto an.',
+    ru: 'Килограммов на одну л.с. (кг/л.с.) — чем ниже показатель, тем острее динамика на любой передаче.'
+  },
+  steeringRack: {
+    en: 'Steering ratio, electric vs. hydraulic assist tuning, and how clearly front-axle grip loads up in corners.',
+    de: 'Lenkübersetzung, Abstimmung der Servo-Unterstützung und Rückmeldung über das Gripniveau der Vorderachse.',
+    ru: 'Передаточное отношение рейки, настройка усилителя и прозрачность обратной связи от передней оси.'
+  },
+  trackCooling: {
+    en: 'Factory oil cooler, intercooler sizing, brake air ducts, and functional aero to survive repeated hard laps.',
+    de: 'Ölkühler, Ladeluftkühler-Dimensionierung, Bremsenkühlung und funktionale Aero für konstante Rundenzeiten.',
+    ru: 'Запас масляного и воздушного охлаждения, обдув тормозов и рабочая аэродинамика для стабильной езды на треке.'
+  },
+  driverAidsOff: {
+    en: 'How cleanly stability control (ESC) can be set to Sport or fully disabled without cutting throttle mid-corner.',
+    de: 'Wie sauber sich das ESP in einen Sport-Modus schalten oder komplett deaktivieren lässt, ohne Leistung wegzuregeln.',
+    ru: 'Насколько корректно отключается система стабилизации (ESC) и есть ли спортивный режим без грубых вмешательств.'
+  },
+  bespokeHardware: {
+    en: 'Enthusiast-specific chassis, suspension, widebody, or forged hardware that separates this model from standard trims.',
+    de: 'Eigenständige Sport-Komponenten wie Sonderachsen, breite Kotflügel oder geschmiedete Bauteile gegenüber dem Basismodell.',
+    ru: 'Уникальные спортивные решения (особая подвеска, расширенный кузов, кованые узлы), отличающие модель от базы.'
+  },
+  stage1Gain: {
+    en: 'Expected horsepower and torque output from a safe ECU software remap alone (no major hardware changes).',
+    de: 'Erwartbare Leistung und Drehmoment allein durch eine saubere Kennfeldoptimierung (Stage 1) ohne Hardware-Umbau.',
+    ru: 'Ожидаемая мощность и момент только от безопасной прошивки ЭБУ (Stage 1) без замены железа.'
+  },
+  maxStageHp: {
+    en: 'Realistic upper power ceiling with bolt-ons, upgraded turbo/supercharger, or built internals.',
+    de: 'Reale Leistungsobergrenze mit Hardware-Upgrades, größerem Lader oder verstärkten Motorkomponenten.',
+    ru: 'Реальный потолок мощности при установке впуска/выпуска, гибридной или большой турбины и усилении мотора.'
+  },
+  internalsLimit: {
+    en: 'Maximum torque and horsepower the factory rods, pistons, head gasket, and clutch/gearbox reliably hold.',
+    de: 'Maximales Drehmoment und Leistung, die Serienpleuel, Kolben, Kupplung und Getriebe dauerhaft verkraften.',
+    ru: 'Предел момента и мощности, который надёжно держат заводские шатуны, поршни, сцепление и КПП.'
+  },
+  aftermarketSupport: {
+    en: 'Breadth of proven tuners, off-the-shelf ECU flashes, coilovers, and big-brake kits available for this platform.',
+    de: 'Angebot an erprobten Tunern, fertigen Software-Ständen, Gewindefahrwerken und Bremsanlagen für diese Plattform.',
+    ru: 'Доступность проверенных прошивок, тюнеров, винтовых подвесок и тормозных систем для данной платформы.'
+  },
+  knownWeakPoints: {
+    en: 'The primary mechanical or thermal weak spot to check before buying or pushing the car hard.',
+    de: 'Die wichtigste mechanische oder thermische Schwachstelle, die vor Kauf oder sportlicher Nutzung geprüft werden sollte.',
+    ru: 'Главное механическое или температурное слабое место, которое важно проверить до покупки и нагрузок.'
+  },
+  trackConsumables: {
+    en: 'Typical tyre and brake disc/pad dimensions and replacement cost class under spirited driving.',
+    de: 'Typische Dimensionen und Kostenklasse für Sportreifen, Bremsscheiben und Beläge bei flotter Fahrweise.',
+    ru: 'Размерность спортивных шин и тормозов и уровень затрат на их замену при активной езде.'
+  },
+  partsCostTier: {
+    en: 'Overall specialist maintenance, OEM sport-part pricing, and workshop labour cost level.',
+    de: 'Gesamtniveau bei Fachwerkstatt-Wartung und spezifischen Sport-Ersatzteilen.',
+    ru: 'Общий уровень цен на обслуживание и оригинальные спортивные запчасти.'
   }
 };
 
@@ -2563,6 +3319,7 @@ const VEHICLE_TABS_I18N = {
       overview: 'Overview & Verdict',
       ratings: '5-Pillar Rating',
       specs: 'Technical Specs',
+      tuning: 'Tuning Stages',
       trims: 'Trims & Interior',
       reliability: 'Reliability & Known Issues',
       costs: 'Running Costs',
@@ -2570,12 +3327,18 @@ const VEHICLE_TABS_I18N = {
     },
     strengthsTitle: 'Standout Strengths & Trade-Offs',
     missionTitle: 'Mission Profile',
+    enthMissionTitle: 'Driving Profile',
     bestRoleLabel: 'Best Role',
     missionCity: 'City Commute',
     missionHighway: 'Highway Cruise',
     missionFamily: 'Family & Cargo',
     missionFun: 'Driving Fun',
     missionBudget: 'Budget & Long-Term',
+    missionBroad: 'B-Road / Canyon',
+    missionTrack: 'Trackday',
+    missionAutobahn: 'Autobahn / GT',
+    missionWeekend: 'Weekend / Daily',
+    missionTuning: 'Tuning / Project',
     pillarsTitle: '5-Pillar Telemetry Overview',
     clickToExpandHint: 'Click any pillar to inspect its sub-ratings',
     buyerFitTitle: 'Buyer Fit — Who Is This For?',
@@ -2661,6 +3424,7 @@ const VEHICLE_TABS_I18N = {
       overview: 'Übersicht & Fazit',
       ratings: '5-Säulen-Wertung',
       specs: 'Technische Daten',
+      tuning: 'Tuning-Stages',
       trims: 'Ausstattung & Interieur',
       reliability: 'Zuverlässigkeit & Schwachstellen',
       costs: 'Unterhaltskosten',
@@ -2671,12 +3435,18 @@ const VEHICLE_TABS_I18N = {
     comingSoonText: 'Alle 7 Detail-Tabs, Kaufberatung, Kostenrechner und Marktprognose stehen aktuell beim Toyota Auris zur Verfügung, bis das Layout finalisiert ist.',
     strengthsTitle: 'Stärken & Kompromisse',
     missionTitle: 'Einsatzprofil',
+    enthMissionTitle: 'Fahrer-Profil',
     bestRoleLabel: 'Ideal für',
     missionCity: 'Stadt & Pendeln',
     missionHighway: 'Autobahn & Reise',
     missionFamily: 'Familie & Kofferraum',
     missionFun: 'Fahrspaß',
     missionBudget: 'Budget & Langzeit',
+    missionBroad: 'Landstraße & Kurven',
+    missionTrack: 'Rennstrecke',
+    missionAutobahn: 'Autobahn & GT',
+    missionWeekend: 'Wochenende & Alltag',
+    missionTuning: 'Tuning & Projekt',
     pillarsTitle: '5-Säulen-Übersicht',
     clickToExpandHint: 'Säule anklicken, um alle Teilwertungen anzuzeigen',
     buyerFitTitle: 'Kaufberatung — Für wen geeignet?',
@@ -2762,6 +3532,7 @@ const VEHICLE_TABS_I18N = {
       overview: 'Обзор и вердикт',
       ratings: 'Оценка (5 категорий)',
       specs: 'Характеристики',
+      tuning: 'Стадии тюнинга',
       trims: 'Комплектации и салон',
       reliability: 'Надёжность и болячки',
       costs: 'Расходы на содержание',
@@ -2772,12 +3543,18 @@ const VEHICLE_TABS_I18N = {
     comingSoonText: 'Полные 7 вкладок с характеристиками, гайдом покупателя, калькулятором расходов и прогнозом рынка сейчас доступны для Toyota Auris.',
     strengthsTitle: 'Главные плюсы и компромиссы',
     missionTitle: 'Профиль задач',
+    enthMissionTitle: 'Драйверский профиль',
     bestRoleLabel: 'Лучшая роль',
     missionCity: 'Город и пробки',
     missionHighway: 'Трасса и круиз',
     missionFamily: 'Семья и багажник',
     missionFun: 'Драйв и рулёжка',
     missionBudget: 'Экономия и ресурс',
+    missionBroad: 'Серпантин и драйв',
+    missionTrack: 'Трек-дни',
+    missionAutobahn: 'Автобан и GT',
+    missionWeekend: 'Выходные и город',
+    missionTuning: 'Тюнинг-проект',
     pillarsTitle: 'Обзор 5 категорий',
     clickToExpandHint: 'Нажмите на категорию, чтобы открыть детали оценки',
     buyerFitTitle: 'Кому подойдёт автомобиль?',
@@ -2901,4 +3678,5 @@ const SHARED_BUYER_FIT_CARDS = {
 
 
 const CAR_TYPE_ORDER = ['subcompact', 'hatchback', 'hot-hatch', 'sedan', 'suv'];
+const ENTHUSIAST_CAR_TYPE_ORDER = ['hot-hatch', 'roadster', 'coupe', 'sports-sedan'];
 

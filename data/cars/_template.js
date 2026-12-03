@@ -7,6 +7,7 @@ registerAutoDuelVehicle({
     number: '16',
     carType: 'hatchback', // 'subcompact' | 'hatchback' | 'hot-hatch' | 'sedan' | 'suv'
     gridOrder: 16,
+    popularity: 16,
     gridLabel: 'Brand Model',
     yearMake: '2015-2020 BRAND',
     shortTitle: 'MODEL (CHASSIS)',

@@ -21,10 +21,12 @@ Never read existing `data/cars/*.js` files just to find numbering or schema stru
 1. Run slot discovery:
    ```powershell
    powershell -ExecutionPolicy Bypass -File ./scripts/build-manifest.ps1 -NextSlot
+   # For Enthusiast-Car Showdown (--enthusiast):
+   powershell -ExecutionPolicy Bypass -File ./scripts/build-manifest.ps1 -NextSlot -Mode enthusiast
    ```
    Use the printed next zero-padded `number` and `gridOrder`.
-2. Read [data/cars/_template.js](../../data/cars/_template.js) as the canonical structural skeleton.
-3. Read only the shared constant tables (`STAT_PILLARS`, `SUB_STAT_SPEC_ROWS`, `SPEC_TOKENS`, `DOSSIER_TECH_LABELS`, `SPEC_DOSSIER_PRESETS`, `SHARED_BUYER_FIT_CARDS`) in [js/i18n-schema.js](../../js/i18n-schema.js) so every `@token`, `@preset`, tech key `k`, and Buyer Fit card key reuses the single source of truth.
+2. Read [data/cars/_template.js](../../data/cars/_template.js) (or [data/enthusiast-cars/_template.js](../../data/enthusiast-cars/_template.js) for `--enthusiast`) as the canonical structural skeleton.
+3. Read only the shared constant tables (`STAT_PILLARS` / `ENTHUSIAST_STAT_PILLARS`, `SUB_STAT_SPEC_ROWS` / `ENTHUSIAST_SPEC_ROWS`, `SPEC_TOKENS`, `DOSSIER_TECH_LABELS`, `SPEC_DOSSIER_PRESETS`, `SHARED_BUYER_FIT_CARDS`) in [js/i18n-schema.js](../../js/i18n-schema.js) so every `@token`, `@preset`, tech key `k`, and Buyer Fit card key reuses the single source of truth. For `--enthusiast`, author all 18 Enthusiast `subStats`, `tuningStages[]` (`stock` through realistic `stage4` with `hp`, `nm`, `sprint0100`, `sprint100200`, `quarterMile`, `estCost`, `riskTier`, `mods`, `notes`), `trackAndTuningNotes[]`, and `repairGuide` (no 0–250k km commuter roadmap).
 4. **List `data/engines/*.js` before authoring any engine.** If an engine you are adding (same engine code, output and tune) already exists there, do NOT write it again: set `engineRef: '<ref>'` on the engine entry and author only the car-owned values. If the engine is already used by another car file but is not yet in `data/engines/`, create the shared engine file first (see Step 4) and switch the existing car to `engineRef` too.
 
 ---

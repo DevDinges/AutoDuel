@@ -5,6 +5,7 @@ registerAutoDuelVehicle({
     number: '07',
     carType: 'sedan',
     gridOrder: 7,
+    popularity: 16,
     gridLabel: 'Honda Accord',
     yearMake: '2008-2015 HONDA',
     shortTitle: 'ACCORD (CU)',

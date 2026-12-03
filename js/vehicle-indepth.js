@@ -6,7 +6,8 @@
 // SINGLE-CAR VEHICLE STAGE (Hero-Only In-Depth Look + Same-Model Engine Duel)
 // ============================================================================
 function openVehicleView(carId, engineId = null, gearboxId = null) {
-  const targetId = normalizeCarId(carId || vehicleViewCarId || selectedLeftId || (CAR_ROSTER[0] && CAR_ROSTER[0].id));
+  const roster = getActiveRoster();
+  const targetId = normalizeCarId(carId || vehicleViewCarId || selectedLeftId || (roster[0] && roster[0].id));
   const base = getBaseCarById(targetId);
   if (!base) return;
   ensureVehiclesLoaded([base.id]);
@@ -254,7 +255,8 @@ function closeEnginePickerModal(skipHistory = false) {
 
 function renderVehicleView() {
   const ui = t();
-  const targetId = vehicleViewCarId || selectedLeftId || (CAR_ROSTER[0] && CAR_ROSTER[0].id);
+  const roster = getActiveRoster();
+  const targetId = vehicleViewCarId || selectedLeftId || (roster[0] && roster[0].id);
   const baseCar = getBaseCarById(targetId);
   if (!baseCar) return;
   vehicleViewCarId = baseCar.id;
@@ -283,7 +285,7 @@ function renderVehicleView() {
 
   const switcher = document.getElementById('vehicle-quick-switcher');
   if (switcher) {
-    const sortedRoster = CAR_ROSTER.slice().sort((a, b) => (a.gridOrder ?? Number(a.number)) - (b.gridOrder ?? Number(b.number)));
+    const sortedRoster = roster.slice().sort((a, b) => (a.gridOrder ?? Number(a.number)) - (b.gridOrder ?? Number(b.number)));
     switcher.innerHTML = `
       <div class="sort-custom-wrap vehicle-jump-wrap" id="vehicle-car-jump-wrap">
         <button type="button" class="sort-custom-trigger" id="vehicle-car-jump-trigger" aria-expanded="false">
@@ -604,6 +606,19 @@ function buildVehiclePipBar(score, { variant = 'lime', compact = false } = {}) {
 function computeVehicleMissionProfile(car, vt) {
   const sub = (k) => (car.subStats && car.subStats[k] ? Number(car.subStats[k].score) : 7.0);
   const clamp = (v) => Math.max(1.0, Math.min(9.9, Math.round(v * 10) / 10));
+
+  if (isEnthusiastMode()) {
+    const roles = [
+      { key: 'broad', label: vt.missionBroad || 'B-Road / Canyon', score: clamp(sub('corneringBalanceGrip') * 0.4 + sub('steeringFeedback') * 0.35 + sub('rawnessAnalogFeel') * 0.25) },
+      { key: 'track', label: vt.missionTrack || 'Trackday', score: clamp(sub('brakingTrackFade') * 0.35 + sub('trackHardwareCooling') * 0.35 + sub('corneringBalanceGrip') * 0.3) },
+      { key: 'autobahn', label: vt.missionAutobahn || 'Autobahn / GT', score: clamp(sub('accelerationSpeed') * 0.45 + sub('throttlePowerband') * 0.3 + sub('weekendDailyUsability') * 0.25) },
+      { key: 'weekend', label: vt.missionWeekend || 'Weekend / Daily', score: clamp(sub('weekendDailyUsability') * 0.45 + sub('enthusiastReliability') * 0.35 + sub('consumablesPartsCost') * 0.2) },
+      { key: 'tuning', label: vt.missionTuning || 'Tuning / Project', score: clamp(sub('powerGainsPotential') * 0.4 + sub('internalsHeadroom') * 0.35 + sub('aftermarketEcosystem') * 0.25) }
+    ];
+    const best = roles.reduce((a, b) => (b.score > a.score ? b : a), roles[0]);
+    return { roles, best };
+  }
+
   const fuel = getEngineCategory(car);
   const cityAdj = fuel === 'diesel' ? -1.6 : fuel === 'hybrid' ? 0.45 : 0;
   const hwyAdj = fuel === 'diesel' ? 0.45 : fuel === 'hybrid' ? -0.15 : 0;
@@ -666,7 +681,7 @@ function buildVehicleTabOverviewHtml(car, vt) {
   const missionHtml = `
     <div class="v-mission-box">
       <div class="v-mission-head">
-        <h3>${vt.missionTitle}</h3>
+        <h3>${isEnthusiastMode() ? (vt.enthMissionTitle || vt.missionTitle) : vt.missionTitle}</h3>
         <span class="v-mission-role-pill">${vt.bestRoleLabel}: ${best.label}</span>
       </div>
       <div class="v-mission-bars">
@@ -731,6 +746,34 @@ function buildVehicleTabOverviewHtml(car, vt) {
     `
     : '';
 
+  if (isEnthusiastMode() && !bf) {
+    const pos = (car.remarkablePositives && (car.remarkablePositives[currentLang] || car.remarkablePositives.en)) || [];
+    const neg = (car.notableNegatives && (car.notableNegatives[currentLang] || car.notableNegatives.en)) || [];
+    const strengthsCardHtml = (pos.length || neg.length)
+      ? `
+        <div class="v-enth-traits-box" style="margin-top:16px;">
+          <h3 class="v-sub-heading">${vt.strengthsTitle}</h3>
+          <div class="traits-group-row" style="margin-top:8px;">
+            ${pos.map((t) => `<span class="value-tag">${t}</span>`).join('')}
+          </div>
+          ${neg.length ? `<div class="traits-group-row" style="margin-top:6px;">${neg.map((t) => `<span class="value-tag-negative">− ${t}</span>`).join('')}</div>` : ''}
+        </div>
+      `
+      : '';
+
+    return `
+      <div class="v-overview-grid">
+        <div class="v-ed-card">
+          ${verdictHtml}
+        </div>
+        <div class="v-ed-card">
+          ${missionHtml}
+          ${strengthsCardHtml}
+        </div>
+      </div>
+    `;
+  }
+
   return `
     <div class="v-overview-grid">
       <div class="v-ed-card">
@@ -746,12 +789,14 @@ function buildVehicleTabOverviewHtml(car, vt) {
 
 function buildVehicleTabRatingsHtml(car, vt) {
   const ui = t();
-  const allExpanded = vehicleExpandedPillars.size === STAT_PILLARS.length;
+  const pillars = getActivePillars();
+  const activeSpecRows = getActiveSpecRows();
+  const allExpanded = vehicleExpandedPillars.size === pillars.length;
   const totalScore = getCarTotalPillarScore(car);
-  const totalAvg = totalScore / STAT_PILLARS.length;
+  const totalAvg = totalScore / pillars.length;
   const idx = calculateOverallIndex(car);
 
-  const pillarsHtml = STAT_PILLARS.map((pillar) => {
+  const pillarsHtml = pillars.map((pillar) => {
     const pScore = getPillarScore(car, pillar);
     const pNum = String(pillar.number).padStart(2, '0');
     const isExpanded = vehicleExpandedPillars.has(pillar.id);
@@ -768,7 +813,7 @@ function buildVehicleTabRatingsHtml(car, vt) {
         const sVal = Number(subObj.score || 0);
         const sVar = sVal >= 8.5 ? 'win' : sVal < 7.0 ? 'warn' : 'c1';
         const badges = (subObj.badges && (subObj.badges[currentLang] || subObj.badges.en)) || [];
-        const hasDossier = Boolean(getSubStatDossier(car, sub.key) || (car.specs && SUB_STAT_SPEC_ROWS[sub.key]));
+        const hasDossier = Boolean(getSubStatDossier(car, sub.key) || (car.specs && activeSpecRows[sub.key]));
         const sMeta = getScoreTierMeta(sVal, false);
         const weightPct = Math.round((typeof sub.weight === 'number' ? sub.weight : 1 / pillar.subRatings.length) * 100);
         return `
@@ -852,19 +897,28 @@ function buildVehicleTabSpecsHtml(car, vt) {
   const rowLabelMap = {
     transmissionType: { en: 'Transmission Type', de: 'Getriebeart', ru: 'Тип КПП' }
   };
-  Object.values(SUB_STAT_SPEC_ROWS).forEach((arr) => {
-    arr.forEach((r) => {
-      rowLabelMap[r.key] = r.label;
+  [SUB_STAT_SPEC_ROWS, typeof ENTHUSIAST_SPEC_ROWS !== 'undefined' ? ENTHUSIAST_SPEC_ROWS : {}].forEach((dict) => {
+    Object.values(dict).forEach((arr) => {
+      arr.forEach((r) => {
+        rowLabelMap[r.key] = r.label;
+      });
     });
   });
 
-  const sections = [
-    { cat: 'powertrain', title: vt.secPowertrain, keys: ['engineName', 'forcedInduction', 'injection', 'gearbox', 'transmissionType', 'clutchDmf', 'driveline', 'timingDrive'] },
-    { cat: 'perf', title: vt.secPerfChassis, keys: ['sprint0100', 'topSpeed', 'peakTorque', 'passingPunch', 'chassisFeel', 'tractionDiff', 'braking1000', 'brakeSetup', 'suspensionWear'] },
-    { cat: 'dim', title: vt.secDimSpace, keys: ['rearRoom', 'isofixEntry', 'bootVolume', 'seatUtility', 'payloadRoof', 'towingBraked', 'turningCircle', 'visibility'] },
-    { cat: 'comfort', title: vt.secComfortSafety, keys: ['rideTuning', 'highwayNoise', 'cabinMaterials', 'controls', 'euroNcap', 'safetyTech', 'rustProtection', 'starterAlternator', 'electronicsRisk'] },
-    { cat: 'eff', title: vt.secEffOwnership, keys: ['realWorldFuel', 'tankRange', 'euroNorm', 'taxInsurance', 'serviceWear', 'valueRetention', 'resaleDemand'] }
-  ];
+  const sections = isEnthusiastMode()
+    ? [
+        { cat: 'powertrain', title: vt.secPowertrain, keys: ['engineName', 'forcedInduction', 'injection', 'redlineRpm', 'peakTorque', 'gearbox', 'transmissionType', 'clutchDmf', 'driveline', 'timingDrive', 'shiftFeel', 'exhaustNote'] },
+        { cat: 'perf', title: vt.secPerfChassis, keys: ['sprint0100', 'quarterMile', 'sprint100200', 'topSpeed', 'kerbWeight', 'powerToWeight', 'chassisFeel', 'steeringRack', 'braking1000', 'brakeSetup', 'tractionDiff'] },
+        { cat: 'tuning', title: vt.tabs.tuning, keys: ['stage1Gain', 'maxStageHp', 'internalsLimit', 'aftermarketSupport', 'trackCooling', 'driverAidsOff', 'bespokeHardware'] },
+        { cat: 'eff', title: vt.secEffOwnership, keys: ['realWorldFuel', 'knownWeakPoints', 'trackConsumables', 'partsCostTier', 'rideTuning', 'bootVolume', 'valueRetention', 'resaleDemand'] }
+      ]
+    : [
+        { cat: 'powertrain', title: vt.secPowertrain, keys: ['engineName', 'forcedInduction', 'injection', 'gearbox', 'transmissionType', 'clutchDmf', 'driveline', 'timingDrive'] },
+        { cat: 'perf', title: vt.secPerfChassis, keys: ['sprint0100', 'topSpeed', 'peakTorque', 'passingPunch', 'chassisFeel', 'tractionDiff', 'braking1000', 'brakeSetup', 'suspensionWear'] },
+        { cat: 'dim', title: vt.secDimSpace, keys: ['rearRoom', 'isofixEntry', 'bootVolume', 'seatUtility', 'payloadRoof', 'towingBraked', 'turningCircle', 'visibility'] },
+        { cat: 'comfort', title: vt.secComfortSafety, keys: ['rideTuning', 'highwayNoise', 'cabinMaterials', 'controls', 'euroNcap', 'safetyTech', 'rustProtection', 'starterAlternator', 'electronicsRisk'] },
+        { cat: 'eff', title: vt.secEffOwnership, keys: ['realWorldFuel', 'tankRange', 'euroNorm', 'taxInsurance', 'serviceWear', 'valueRetention', 'resaleDemand'] }
+      ];
 
   const cardsHtml = sections
     .map((sec) => {
@@ -1083,9 +1137,11 @@ function buildVehicleTabReliabilityHtml(car, vt) {
   const stats = (grp && grp.stats && (grp.stats[currentLang] || grp.stats.en)) || [];
   const extChecks = (grp && grp.extendedChecks && (grp.extendedChecks[currentLang] || grp.extendedChecks.en)) || [];
 
-  const ptSub = car.subStats && car.subStats.powertrainDurability;
+  const relStatKey = isEnthusiastMode() ? 'enthusiastReliability' : 'powertrainDurability';
+  const guideStatKey = isEnthusiastMode() ? 'consumablesPartsCost' : 'maintenanceRepairCosts';
+  const ptSub = car.subStats && car.subStats[relStatKey];
   const ptScore = ptSub ? Number(ptSub.score || 0) : 0;
-  const ptDossier = getSubStatDossier(car, 'powertrainDurability') || {};
+  const ptDossier = getSubStatDossier(car, relStatKey) || {};
   const ptBadges = (ptSub && ptSub.badges && (ptSub.badges[currentLang] || ptSub.badges.en)) || [];
   const watchoutExtras = (grp && grp.watchoutExtra && (grp.watchoutExtra[currentLang] || grp.watchoutExtra.en)) || [];
 
@@ -1094,8 +1150,9 @@ function buildVehicleTabReliabilityHtml(car, vt) {
   const drags = [...new Set([...(ptDossier.lowScoreReasons || []), ...(ptDossier.watchouts || []), ...watchoutExtras])];
 
   const beforeBuy = Array.isArray(ptDossier.beforeYouBuy) ? ptDossier.beforeYouBuy : [];
-  const highMileage = Array.isArray(ptDossier.highMileage) ? ptDossier.highMileage : [];
-  const guide = car.subStats?.maintenanceRepairCosts?.repairGuide;
+  const highMileage = !isEnthusiastMode() && Array.isArray(ptDossier.highMileage) ? ptDossier.highMileage : [];
+  const trackNotes = isEnthusiastMode() && Array.isArray(ptDossier.trackAndTuningNotes) ? ptDossier.trackAndTuningNotes : [];
+  const guide = car.subStats?.[guideStatKey]?.repairGuide;
   const pick = (v) => (v == null ? '' : typeof v === 'string' ? v : (v[currentLang] || v.en || ''));
 
   const defaultStatTone =
@@ -1172,7 +1229,7 @@ function buildVehicleTabReliabilityHtml(car, vt) {
               (item) => `
             <div class="v-rg-row">
               <div class="v-rg-row-top">
-                <span class="v-rg-when">${pick(item.when)}</span>
+                <span class="v-rg-when">${pick(item.when || item.interval)}</span>
                 <span class="v-rg-cost">${pick(item.cost)}</span>
               </div>
               <div class="v-rg-action">${pick(item.action)}</div>
@@ -1193,7 +1250,7 @@ function buildVehicleTabReliabilityHtml(car, vt) {
                     (item) => `
                 <div class="v-rg-row">
                   <div class="v-rg-row-top">
-                    <span class="v-rg-when is-crit">${pick(item.when)}</span>
+                    <span class="v-rg-when is-crit">${pick(item.when || item.interval)}</span>
                     <span class="v-rg-cost">${pick(item.cost)}</span>
                   </div>
                   <div class="v-rg-action">${pick(item.action)}</div>
@@ -1270,6 +1327,17 @@ function buildVehicleTabReliabilityHtml(car, vt) {
     `
       : '';
 
+    const trackNotesCardHtml = trackNotes.length
+      ? `
+      <div class="v-ed-card" style="margin-top:14px;">
+        <h3>${ui.dossierTrackTuningTitle || 'Track, Cooling & Tuning Headroom'}</h3>
+        <div class="dossier-track-notes-list">
+          ${trackNotes.map((n) => `<div class="dossier-track-note-item">${n}</div>`).join('')}
+        </div>
+      </div>
+    `
+      : '';
+
     depthContentHtml = `
       <div class="v-rel-simple-grid">
         <div class="v-ed-card">
@@ -1286,6 +1354,7 @@ function buildVehicleTabReliabilityHtml(car, vt) {
         </div>
       </div>
       ${repairsHtml}
+      ${trackNotesCardHtml}
       ${roadmapHtml}
     `;
   }
@@ -1333,7 +1402,7 @@ function buildVehicleTabCostsHtml(car, vt) {
   const savingsYr = classBaseline - totalYr;
   const savingsNote = (grp && grp.savingsNote && (grp.savingsNote[currentLang] || grp.savingsNote.en)) || '';
 
-  const tcoPillar = STAT_PILLARS.find((p) => p.id === 'runningCostsTco');
+  const tcoPillar = getActivePillars().find((p) => p.id === (isEnthusiastMode() ? 'enthOwnership' : 'runningCostsTco'));
   const subCardsHtml = (tcoPillar ? tcoPillar.subRatings : [])
     .map((sub) => {
       const subObj = car.subStats && car.subStats[sub.key];
@@ -1573,6 +1642,114 @@ function buildVehicleTabMarketHtml(car, vt) {
   `;
 }
 
+function buildVehicleTabTuningStagesHtml(car, vt) {
+  const ui = t();
+  const stages = (car && car.availableStages) || [];
+  if (!stages.length) {
+    return `<div class="v-ed-card"><p class="v-card-hint">${ui.tuningStageNoData}</p></div>`;
+  }
+
+  const stockStage = stages.find((s) => s.id === 'stock') || stages[0];
+  const stockHp = Number((stockStage && stockStage.hp) || car.stockHp || car.hp || 0);
+  const stockNm = Number((stockStage && stockStage.nm) || 0);
+  const kerbVal = car && car.specs ? car.specs.kerbWeight : null;
+
+  const order = typeof TUNING_STAGE_ORDER !== 'undefined'
+    ? TUNING_STAGE_ORDER
+    : stages.map((s) => ({ id: s.id, label: s.label || { en: s.id, de: s.id, ru: s.id } }));
+
+  const riskLabelMap = {
+    stock: ui.tuningStageRiskStock || 'Factory Spec',
+    safe: ui.tuningStageRiskSafe || 'Stock-Safe',
+    moderate: ui.tuningStageRiskModerate || 'Supporting Mods',
+    built: ui.tuningStageRiskBuilt || 'Built Internals'
+  };
+
+  const stageById = new Map(stages.map((s) => [s.id, s]));
+  const rowsHtml = order
+    .map((meta) => {
+      const st = stageById.get(meta.id);
+      if (!st && !vehicleShowNaStages) return '';
+      const stageTitle = (st && st.label && (st.label[currentLang] || st.label.en)) || meta.label[currentLang] || meta.label.en;
+      if (!st) {
+        return `
+          <tr class="is-na">
+            <td>
+              <div class="v-tt-stage-cell">
+                <span class="v-tt-stage-name">${stageTitle}</span>
+                <span class="v-tuning-risk-badge risk-stock">N/A</span>
+              </div>
+            </td>
+            <td colspan="6" class="v-tt-na-msg">${ui.tuningStageNotAvailable}</td>
+            <td class="v-tt-cost">—</td>
+          </tr>
+        `;
+      }
+
+      const dHp = st.id === 'stock' ? 0 : Math.max(0, Number(st.hp || 0) - stockHp);
+      const dNm = st.id === 'stock' ? 0 : Math.max(0, Number(st.nm || 0) - stockNm);
+      const risk = st.riskTier || (st.id === 'stock' ? 'stock' : 'safe');
+      const ptw = computePowerToWeightStr(kerbVal, Number(st.hp || 0)) || '—';
+      const modsText = (st.mods && (st.mods[currentLang] || st.mods.en)) || '—';
+      const notesText = (st.notes && (st.notes[currentLang] || st.notes.en)) || '';
+
+      return `
+        <tr class="${st.id === 'stock' ? 'is-stock' : ''}">
+          <td>
+            <div class="v-tt-stage-cell">
+              <span class="v-tt-stage-name">${stageTitle}</span>
+              <span class="v-tuning-risk-badge risk-${risk}">${riskLabelMap[risk] || risk}</span>
+            </div>
+          </td>
+          <td class="v-tt-num">${formatPowerUnit(`${st.hp} HP`)}${dHp > 0 ? `<span class="v-tuning-delta-pill">+${dHp}</span>` : ''}</td>
+          <td class="v-tt-num">${st.nm} Nm${dNm > 0 ? `<span class="v-tuning-delta-pill">+${dNm}</span>` : ''}</td>
+          <td class="v-tt-num">${st.sprint0100 || '—'}</td>
+          <td class="v-tt-num">${st.quarterMile || '—'}</td>
+          <td class="v-tt-num">${st.sprint100200 || '—'}</td>
+          <td class="v-tt-num">${ptw}</td>
+          <td class="v-tt-mods">
+            <div>${modsText}</div>
+            ${notesText ? `<div class="v-tt-notes">${notesText}</div>` : ''}
+          </td>
+          <td class="v-tt-cost">${st.estCost || '—'}</td>
+        </tr>
+      `;
+    })
+    .filter(Boolean)
+    .join('');
+
+  return `
+    <div class="v-tuning-head">
+      <div>
+        <h3 class="v-section-heading">${vt.tabs.tuning || ui.tuningStagesTab}</h3>
+        <p class="v-card-hint" style="margin:2px 0 0;">${formatPowerUnit(`${car.fullName}`)}</p>
+      </div>
+      <button type="button" class="v-tuning-na-toggle" id="v-tuning-na-toggle">
+        <span>${vehicleShowNaStages ? '☑' : '☐'}</span>
+        <span>${ui.tuningStageShowNa}</span>
+      </button>
+    </div>
+    <div class="v-tuning-table-wrap">
+      <table class="v-tuning-table">
+        <thead>
+          <tr>
+            <th>${ui.tuningStageLabel || 'Stage'}</th>
+            <th>${currentLang === 'de' ? 'Leistung' : currentLang === 'ru' ? 'Мощность' : 'Power'}</th>
+            <th>${currentLang === 'de' ? 'Drehmoment' : currentLang === 'ru' ? 'Момент' : 'Torque'}</th>
+            <th>0–100</th>
+            <th>${ui.tuningStageQuarterMile}</th>
+            <th>${ui.tuningStage100200}</th>
+            <th>${ui.tuningStagePowerToWeight}</th>
+            <th>${ui.tuningStageMods}</th>
+            <th>${ui.tuningStageCost}</th>
+          </tr>
+        </thead>
+        <tbody>${rowsHtml}</tbody>
+      </table>
+    </div>
+  `;
+}
+
 function renderVehicleInDepthTabs(car) {
   const shell = document.getElementById('vehicle-indepth-shell');
   const tabsBar = document.getElementById('vehicle-tabs-bar');
@@ -1593,6 +1770,7 @@ function renderVehicleInDepthTabs(car) {
     { id: 'overview', label: vt.tabs.overview },
     { id: 'ratings', label: vt.tabs.ratings },
     { id: 'specs', label: vt.tabs.specs },
+    ...(isEnthusiastMode() ? [{ id: 'tuning', label: vt.tabs.tuning }] : []),
     { id: 'trims', label: vt.tabs.trims },
     { id: 'reliability', label: vt.tabs.reliability },
     { id: 'costs', label: vt.tabs.costs },
@@ -1630,10 +1808,11 @@ function renderVehicleInDepthTabs(car) {
     const expAllBtn = document.getElementById('v-expand-all-btn');
     if (expAllBtn) {
       expAllBtn.addEventListener('click', () => {
-        if (vehicleExpandedPillars.size === STAT_PILLARS.length) {
+        const pillars = getActivePillars();
+        if (vehicleExpandedPillars.size === pillars.length) {
           vehicleExpandedPillars.clear();
         } else {
-          STAT_PILLARS.forEach((p) => vehicleExpandedPillars.add(p.id));
+          pillars.forEach((p) => vehicleExpandedPillars.add(p.id));
         }
         renderVehicleInDepthTabs(car);
       });
@@ -1653,6 +1832,15 @@ function renderVehicleInDepthTabs(car) {
     });
   } else if (vehicleActiveTab === 'specs') {
     panel.innerHTML = buildVehicleTabSpecsHtml(car, vt);
+  } else if (vehicleActiveTab === 'tuning') {
+    panel.innerHTML = buildVehicleTabTuningStagesHtml(car, vt);
+    const naToggle = document.getElementById('v-tuning-na-toggle');
+    if (naToggle) {
+      naToggle.addEventListener('click', () => {
+        vehicleShowNaStages = !vehicleShowNaStages;
+        renderVehicleInDepthTabs(car);
+      });
+    }
   } else if (vehicleActiveTab === 'trims') {
     panel.innerHTML = buildVehicleTabTrimsHtml(car, vt);
     const track = document.getElementById('v-trims-scroll-track');

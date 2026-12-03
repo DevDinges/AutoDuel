@@ -29,22 +29,8 @@ function formatHomeDevCommitDate(dateIso) {
 
 function renderHomeDevBanner() {
   const ui = t();
-  const badgeEl = document.getElementById('home-dev-badge');
-  const noticeEl = document.getElementById('home-dev-notice');
-  const closeBtn = document.getElementById('home-dev-close');
-  const commitWrap = document.getElementById('home-dev-commit-wrap');
-  const bannerEl = document.getElementById('home-dev-banner');
-
-  if (bannerEl && ui.homeDevBadge) {
-    bannerEl.setAttribute('aria-label', ui.homeDevBadge);
-  }
-  if (badgeEl) badgeEl.textContent = ui.homeDevBadge;
-  if (noticeEl) noticeEl.textContent = ui.homeDevNotice;
-  if (closeBtn) {
-    closeBtn.title = ui.homeDevClose;
-    closeBtn.setAttribute('aria-label', ui.homeDevClose);
-  }
-  if (!commitWrap) return;
+  const tooltipEl = document.getElementById('home-version-tooltip');
+  if (!tooltipEl) return;
 
   if (latestRepoCommit && latestRepoCommit.title) {
     const formattedDate = formatHomeDevCommitDate(latestRepoCommit.dateIso || HOME_DEV_FALLBACK_DATE_ISO);
@@ -52,53 +38,25 @@ function renderHomeDevBanner() {
       ? `${ui.homeDevLatestLabel} (${formattedDate}):`
       : `${ui.homeDevLatestLabel}:`;
     const safeTitle = escapeHtmlAttr(latestRepoCommit.title);
-    const commitHref =
-      latestRepoCommit.commitUrl && String(latestRepoCommit.commitUrl).toLowerCase().startsWith('https://github.com/')
-        ? latestRepoCommit.commitUrl
-        : GITHUB_COMMITS_WEB_URL;
-    commitWrap.innerHTML = `
+    tooltipEl.innerHTML = `
       <span class="home-dev-commit-meta">${escapeHtmlAttr(metaLabel)}</span>
-      <a class="home-dev-commit-link" href="${escapeHtmlAttr(commitHref)}" target="_blank" rel="noopener noreferrer" title="${safeTitle}">
-        <span class="home-dev-commit-title">&ldquo;${safeTitle}&rdquo;</span>
-        <span class="home-dev-commit-arrow" aria-hidden="true">↗</span>
-      </a>
+      <span class="home-dev-commit-title">&ldquo;${safeTitle}&rdquo;</span>
     `;
   } else {
     const fallbackDate = formatHomeDevCommitDate(HOME_DEV_FALLBACK_DATE_ISO);
     const fallbackMeta = fallbackDate
       ? `${ui.homeDevLatestLabel} (${fallbackDate}):`
       : `${ui.homeDevLatestLabel}:`;
-    commitWrap.innerHTML = `
+    tooltipEl.innerHTML = `
       <span class="home-dev-commit-meta">${escapeHtmlAttr(fallbackMeta)}</span>
-      <a class="home-dev-commit-link" href="${GITHUB_COMMITS_WEB_URL}" target="_blank" rel="noopener noreferrer">
-        <span>${escapeHtmlAttr(ui.homeDevChangelog)}</span>
-        <span class="home-dev-commit-arrow" aria-hidden="true">↗</span>
-      </a>
+      <span class="home-dev-commit-title">${escapeHtmlAttr(ui.homeDevChangelog)}</span>
     `;
   }
 }
 
 async function initHomeDevBanner() {
-  const bannerEl = document.getElementById('home-dev-banner');
-  const closeBtn = document.getElementById('home-dev-close');
-  if (!bannerEl) return;
-
-  try {
-    if (sessionStorage.getItem(HOME_DEV_DISMISSED_KEY) === '1') {
-      bannerEl.classList.add('is-dismissed');
-      bannerEl.setAttribute('aria-hidden', 'true');
-    }
-  } catch {}
-
-  if (closeBtn) {
-    closeBtn.addEventListener('click', () => {
-      bannerEl.classList.add('is-dismissed');
-      bannerEl.setAttribute('aria-hidden', 'true');
-      try {
-        sessionStorage.setItem(HOME_DEV_DISMISSED_KEY, '1');
-      } catch {}
-    });
-  }
+  const tooltipEl = document.getElementById('home-version-tooltip');
+  if (!tooltipEl) return;
 
   let cacheFresh = false;
   try {
@@ -147,7 +105,7 @@ async function initHomeDevBanner() {
   } catch {}
 }
 
-// Render Homepage Hero Content & 5-Pillar Strip
+// Render Homepage Hero Content & Marquee Wings
 function renderHomeLanding() {
   const ui = t();
   renderHomeDevBanner();
@@ -188,8 +146,10 @@ function renderHomeLanding() {
   if (startTextEl) startTextEl.textContent = ui.homeStartBtn;
   if (metaEl) metaEl.textContent = formatCounts(ui.homeRosterMeta);
   if (upcomingLabelEl) upcomingLabelEl.textContent = ui.homeUpcomingLabel;
-  if (upcomingEnthusiastEl) upcomingEnthusiastEl.textContent = ui.homeUpcomingEnthusiast;
-  if (upcomingEnthusiastSubEl) upcomingEnthusiastSubEl.textContent = ui.homeUpcomingEnthusiastSub;
+  if (upcomingEnthusiastEl) upcomingEnthusiastEl.textContent = ui.homeEnthusiastTitle || ui.homeUpcomingEnthusiast;
+  if (upcomingEnthusiastSubEl) {
+    upcomingEnthusiastSubEl.textContent = ui.homeEnthusiastSub || ui.homeUpcomingEnthusiastSub;
+  }
   if (upcomingRankingEl) upcomingRankingEl.textContent = ui.homeUpcomingRanking;
   if (upcomingRankingSubEl) upcomingRankingSubEl.textContent = ui.homeUpcomingRankingSub;
   if (upcomingMysteryEl) upcomingMysteryEl.textContent = ui.homeUpcomingMystery;
@@ -211,13 +171,12 @@ function renderHomeLanding() {
     }).join('');
   }
 
-  const marqueeEl = document.getElementById('home-bg-marquee');
-  if (marqueeEl && !marqueeEl.dataset.populated) {
-    const orderedCars = [...CAR_ROSTER].sort(
-      (a, b) => (a.gridOrder ?? Number(a.number)) - (b.gridOrder ?? Number(b.number))
-    );
+  const populateMarqueeWing = (marqueeEl, cars, faceLeft) => {
+    if (!marqueeEl || marqueeEl.dataset.populated) return;
     const buildMarqueeTile = (baseCar, isPriority = false) => {
-      const mirrorClass = (baseCar.imageFacing || 'right') === 'left' ? 'mirrored-car' : '';
+      const isLeftAsset = (baseCar.imageFacing || 'right') === 'left';
+      const shouldMirror = faceLeft ? !isLeftAsset : isLeftAsset;
+      const mirrorClass = shouldMirror ? 'mirrored-car' : '';
       const label = getSmashGridLabel(baseCar);
       const priorityAttr = isPriority ? ' fetchpriority="high"' : '';
       const thumbSrc = getCarThumbSrc(baseCar.image);
@@ -232,8 +191,8 @@ function renderHomeLanding() {
         </div>
       `;
     };
-    const firstSetHtml = orderedCars.map((car, idx) => buildMarqueeTile(car, idx < 6)).join('');
-    const repeatSetHtml = orderedCars.map((car) => buildMarqueeTile(car, false)).join('');
+    const firstSetHtml = cars.map((car, idx) => buildMarqueeTile(car, idx < 5)).join('');
+    const repeatSetHtml = cars.map((car) => buildMarqueeTile(car, false)).join('');
     marqueeEl.innerHTML = `
       <div class="home-marquee-track is-loading">
         <div class="home-marquee-set">${firstSetHtml}</div>
@@ -243,7 +202,7 @@ function renderHomeLanding() {
     const trackEl = marqueeEl.querySelector('.home-marquee-track');
     const imgs = Array.from(marqueeEl.querySelectorAll('.home-marquee-thumb'));
     let settledCount = 0;
-    const targetInitial = Math.min(6, orderedCars.length);
+    const targetInitial = Math.min(5, cars.length);
     const unlockTrack = () => {
       if (trackEl) trackEl.classList.remove('is-loading');
     };
@@ -268,7 +227,15 @@ function renderHomeLanding() {
       }
     });
     marqueeEl.dataset.populated = 'true';
-  }
+  };
+
+  const orderedCars = [...CAR_ROSTER].sort(
+    (a, b) => (a.popularity ?? a.gridOrder ?? Number(a.number)) - (b.popularity ?? b.gridOrder ?? Number(b.number))
+  );
+  const splitIdx = Math.floor(orderedCars.length / 2);
+  const offsetCars = orderedCars.slice(splitIdx).concat(orderedCars.slice(0, splitIdx));
+  populateMarqueeWing(document.getElementById('home-marquee-left'), orderedCars, false);
+  populateMarqueeWing(document.getElementById('home-marquee-right'), offsetCars, true);
 }
 
 // Update Static HUD Text for Current Language
@@ -297,7 +264,10 @@ function getCarTypeLabel(typeKey) {
     hatchback: ui.carTypeHatchback,
     'hot-hatch': ui.carTypeHotHatch,
     sedan: ui.carTypeSedan,
-    suv: ui.carTypeSuv
+    suv: ui.carTypeSuv,
+    roadster: ui.carTypeRoadster || 'Roadster',
+    coupe: ui.carTypeCoupe || 'Coupé',
+    'sports-sedan': ui.carTypeSportsSedan || 'Sports Sedan'
   };
   return map[typeKey] || typeKey;
 }
@@ -348,7 +318,7 @@ function getCarBrand(car) {
 
 function getCatalogBrands() {
   const counts = new Map();
-  (CAR_ROSTER || []).forEach((car) => {
+  getActiveRoster().forEach((car) => {
     const label = getCarBrand(car);
     if (!label) return;
     const key = label.toLowerCase();
@@ -374,7 +344,7 @@ function renderBrandDropdown() {
   if (curEl) curEl.textContent = active ? active.label : ui.brandAll;
   if (!menuEl) return;
 
-  const totalCount = Array.isArray(CAR_ROSTER) ? CAR_ROSTER.length : 0;
+  const totalCount = getActiveRoster().length;
   const options = [{ key: 'all', label: ui.brandAll, count: totalCount }].concat(brands);
 
   menuEl.innerHTML = options
@@ -418,7 +388,7 @@ function renderCatalogFilters() {
   if (!container) return;
 
   const types = [{ key: 'all', label: ui.filterAll }].concat(
-    CAR_TYPE_ORDER.map((k) => ({ key: k, label: getCarTypeLabel(k) }))
+    getActiveCarTypeOrder().map((k) => ({ key: k, label: getCarTypeLabel(k) }))
   );
 
   container.innerHTML = types
@@ -442,6 +412,7 @@ function renderCatalogFilters() {
 function renderSortDropdown() {
   const ui = t();
   const options = [
+    { val: 'popularity', label: ui.sortPopularity },
     { val: 'curated', label: ui.sortCurated },
     { val: 'score-desc', label: ui.sortScore },
     { val: 'price-asc', label: ui.sortPrice },
@@ -464,7 +435,7 @@ function renderSortDropdown() {
   menuEl.querySelectorAll('[data-sort-val]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      catalogSort = btn.getAttribute('data-sort-val') || 'curated';
+      catalogSort = btn.getAttribute('data-sort-val') || 'popularity';
       const wrap = document.getElementById('catalog-sort-dropdown');
       const trig = document.getElementById('catalog-sort-trigger');
       if (wrap) wrap.classList.remove('open');
@@ -848,6 +819,18 @@ function renderSmashPicker() {
   if (titleEl) titleEl.textContent = ui.smashTitle;
   if (hintEl) hintEl.textContent = bothSelected ? ui.smashReadyHint : ui.smashPickingHint;
 
+  const smashWeightsBtn = document.getElementById('smash-weights-cta-btn');
+  const smashWeightsTitle = document.getElementById('smash-weights-cta-title');
+  const smashWeightsSub = document.getElementById('smash-weights-cta-sub');
+  const isCustomW = typeof hasCustomPillarWeights === 'function' && hasCustomPillarWeights();
+  if (smashWeightsBtn) smashWeightsBtn.classList.toggle('has-custom-weights', isCustomW);
+  if (smashWeightsTitle) smashWeightsTitle.textContent = ui.stageWeightsTitle || 'PRIORITY WEIGHTS';
+  if (smashWeightsSub) {
+    smashWeightsSub.textContent = isCustomW
+      ? (ui.stageWeightsSubActive || 'Custom active ✓')
+      : (ui.stageWeightsSubDefault || 'Tailor scores to you');
+  }
+
   const leftBase = selectedLeftId ? getBaseCarById(selectedLeftId) : null;
   const rightBase = selectedRightId ? getBaseCarById(selectedRightId) : null;
 
@@ -927,7 +910,7 @@ function renderSmashPicker() {
     });
   });
 
-  let items = CAR_ROSTER.map((baseCar) => {
+  let items = getActiveRoster().map((baseCar) => {
     const idx = calculateLineupAverageIndex(baseCar);
     const medianUsedNum = calculateMedianUsedPrice(baseCar);
     const usedPriceRange = getUsedPriceRange(baseCar);
@@ -947,7 +930,9 @@ function renderSmashPicker() {
     items = items.filter((item) => matchesCatalogQuery(item, catalogQuery));
   }
 
-  if (catalogSort === 'curated') {
+  if (catalogSort === 'popularity') {
+    items.sort((a, b) => (a.baseCar.popularity ?? a.baseCar.gridOrder ?? Number(a.baseCar.number)) - (b.baseCar.popularity ?? b.baseCar.gridOrder ?? Number(b.baseCar.number)));
+  } else if (catalogSort === 'curated') {
     items.sort((a, b) => (a.baseCar.gridOrder ?? Number(a.baseCar.number)) - (b.baseCar.gridOrder ?? Number(b.baseCar.number)));
   } else if (catalogSort === 'score-desc') {
     items.sort((a, b) => b.idx.piNum - a.idx.piNum);
@@ -1078,5 +1063,265 @@ function renderSmashPicker() {
       }
     });
   });
+
+  maybeStartShowroomTour();
+}
+
+const SHOWROOM_TOUR_DONE_KEY = 'autoduel_showroom_tour_done';
+let showroomTourStep = 0;
+let showroomTourActive = false;
+let showroomTourWired = false;
+let showroomTourTimer = null;
+
+function getShowroomTourSteps() {
+  const ui = t();
+  const cards = Array.from(document.querySelectorAll('#smash-car-grid .smash-car-tile'));
+  const firstCard = cards[0] || null;
+  const secondCard = cards[1] || firstCard;
+  const firstInspect = firstCard ? firstCard.querySelector('.catalog-inspect-pill') : null;
+
+  return [
+    {
+      el: firstCard,
+      title: ui.tourStep1Title || 'Select a Car',
+      body: ui.tourStep1Body || 'Click any vehicle card to lock in your first contender (C1).'
+    },
+    {
+      el: secondCard,
+      title: ui.tourStep2Title || 'Select a Contender',
+      body: ui.tourStep2Body || 'Select a Contender. The duel will begin shortly.'
+    },
+    {
+      el: firstInspect || firstCard,
+      title: ui.tourStep3Title || 'Open In-Depth View',
+      body: ui.tourStep3Body || 'You can also open the in-depth view here.'
+    }
+  ];
+}
+
+function positionShowroomTour() {
+  if (!showroomTourActive) return;
+  const steps = getShowroomTourSteps();
+  const current = steps[showroomTourStep];
+  const overlay = document.getElementById('showroom-tour-overlay');
+  const spotlight = document.getElementById('showroom-tour-spotlight');
+  const arrow = document.getElementById('showroom-tour-arrow');
+  const card = document.getElementById('showroom-tour-card');
+  if (!overlay || !spotlight || !arrow || !card || !current || !current.el) return;
+
+  const rect = current.el.getBoundingClientRect();
+  const pad = 6;
+  const spotLeft = Math.max(8, rect.left - pad);
+  const spotTop = Math.max(8, rect.top - pad);
+  const spotWidth = Math.min(window.innerWidth - 16, rect.width + pad * 2);
+  const spotHeight = Math.min(window.innerHeight - 16, rect.height + pad * 2);
+
+  spotlight.style.left = `${Math.round(spotLeft)}px`;
+  spotlight.style.top = `${Math.round(spotTop)}px`;
+  spotlight.style.width = `${Math.round(spotWidth)}px`;
+  spotlight.style.height = `${Math.round(spotHeight)}px`;
+
+  const cardRect = card.getBoundingClientRect();
+  const cardW = cardRect.width || 310;
+  const cardH = cardRect.height || 165;
+  const margin = 14;
+
+  const placeAbove = spotTop > cardH + 46;
+  const arrowTop = placeAbove ? spotTop - 28 : spotTop + spotHeight + 6;
+  arrow.textContent = placeAbove ? '▼' : '▲';
+  arrow.style.left = `${Math.round(spotLeft + spotWidth / 2)}px`;
+  arrow.style.top = `${Math.round(arrowTop)}px`;
+
+  let cardTop = placeAbove ? spotTop - cardH - 34 : spotTop + spotHeight + 34;
+  cardTop = Math.max(margin, Math.min(window.innerHeight - cardH - margin, cardTop));
+  let cardLeft = spotLeft + spotWidth / 2 - cardW / 2;
+  cardLeft = Math.max(margin, Math.min(window.innerWidth - cardW - margin, cardLeft));
+
+  card.style.left = `${Math.round(cardLeft)}px`;
+  card.style.top = `${Math.round(cardTop)}px`;
+}
+
+function renderShowroomTourStep() {
+  const ui = t();
+  const steps = getShowroomTourSteps();
+  const stepObj = steps[showroomTourStep];
+  if (!stepObj || !stepObj.el) {
+    closeShowroomTour(false);
+    return;
+  }
+
+  stepObj.el.scrollIntoView({ behavior: 'auto', block: 'nearest' });
+
+  const stepLabel = document.getElementById('showroom-tour-step');
+  const titleEl = document.getElementById('showroom-tour-title');
+  const bodyEl = document.getElementById('showroom-tour-body');
+  const backBtn = document.getElementById('showroom-tour-back');
+  const nextBtn = document.getElementById('showroom-tour-next');
+  const closeBtn = document.getElementById('showroom-tour-close');
+  const dotsEl = document.getElementById('showroom-tour-dots');
+
+  if (stepLabel) {
+    stepLabel.textContent = (ui.tourStepLabel || 'STEP {n} OF 3').replace('{n}', String(showroomTourStep + 1));
+  }
+  if (titleEl) titleEl.textContent = stepObj.title;
+  if (bodyEl) bodyEl.textContent = stepObj.body;
+  if (backBtn) {
+    backBtn.textContent = ui.tourBackBtn || '← Back';
+    backBtn.hidden = showroomTourStep === 0;
+  }
+  if (nextBtn) {
+    nextBtn.textContent = showroomTourStep >= steps.length - 1 ? (ui.tourDoneBtn || 'Got it') : (ui.tourNextBtn || 'Next →');
+  }
+  if (closeBtn) {
+    const skipTxt = ui.tourSkipTitle || 'Skip tutorial';
+    closeBtn.title = skipTxt;
+    closeBtn.setAttribute('aria-label', skipTxt);
+  }
+  if (dotsEl) {
+    dotsEl.innerHTML = steps
+      .map((_, i) => `<span class="showroom-tour-dot ${i === showroomTourStep ? 'active' : ''}"></span>`)
+      .join('');
+  }
+
+  requestAnimationFrame(positionShowroomTour);
+}
+
+function closeShowroomTour(markDone = true) {
+  clearTimeout(showroomTourTimer);
+  showroomTourActive = false;
+  const overlay = document.getElementById('showroom-tour-overlay');
+  if (overlay) {
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden', 'true');
+  }
+  if (markDone) {
+    try {
+      localStorage.setItem(SHOWROOM_TOUR_DONE_KEY, '1');
+    } catch {}
+  }
+}
+
+function syncTourHelpButton() {
+  const btn = document.getElementById('tour-help-btn');
+  const ui = t();
+  const bothSelected = Boolean(selectedLeftId && selectedRightId);
+  const inShowroom = !isHomeView && !isRankingView && !isVehicleView && (!bothSelected || smashPickerForceOpen);
+  if (!inShowroom && showroomTourActive) {
+    closeShowroomTour(false);
+  }
+  if (!btn) return;
+  btn.disabled = !inShowroom;
+  btn.setAttribute('aria-disabled', String(!inShowroom));
+  const tip = inShowroom ? (ui.tourHelpOpen || 'Replay page tutorial') : (ui.tourHelpComingSoon || 'Tutorial coming soon for this view');
+  btn.title = tip;
+  btn.setAttribute('aria-label', tip);
+}
+
+function wireShowroomTourEvents(overlay) {
+  if (showroomTourWired) return;
+  showroomTourWired = true;
+  const closeBtn = document.getElementById('showroom-tour-close');
+  const backBtn = document.getElementById('showroom-tour-back');
+  const nextBtn = document.getElementById('showroom-tour-next');
+
+  const advanceStep = () => {
+    if (showroomTourStep >= 2) {
+      closeShowroomTour(true);
+    } else {
+      showroomTourStep += 1;
+      renderShowroomTourStep();
+    }
+  };
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      closeShowroomTour(true);
+    });
+  }
+  if (backBtn) {
+    backBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (showroomTourStep > 0) {
+        showroomTourStep -= 1;
+        renderShowroomTourStep();
+      }
+    });
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      advanceStep();
+    });
+  }
+  overlay.addEventListener('click', (e) => {
+    if (
+      e.target.closest('#showroom-tour-close') ||
+      e.target.closest('#showroom-tour-back') ||
+      e.target.closest('#showroom-tour-next')
+    ) {
+      return;
+    }
+    advanceStep();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (showroomTourActive && e.key === 'Escape') {
+      closeShowroomTour(true);
+    }
+  });
+  window.addEventListener('resize', () => {
+    if (showroomTourActive) positionShowroomTour();
+  });
+}
+
+function openShowroomTour(force = false) {
+  if (isHomeView || isRankingView || isVehicleView) return;
+  if (selectedLeftId && selectedRightId && !smashPickerForceOpen) return;
+  if (!force) {
+    try {
+      if (localStorage.getItem(SHOWROOM_TOUR_DONE_KEY) === '1') return;
+    } catch {}
+  }
+
+  const cards = document.querySelectorAll('#smash-car-grid .smash-car-tile');
+  if (cards.length < 2) return;
+
+  const overlay = document.getElementById('showroom-tour-overlay');
+  if (!overlay) return;
+
+  wireShowroomTourEvents(overlay);
+
+  clearTimeout(showroomTourTimer);
+  showroomTourStep = 0;
+  showroomTourActive = true;
+  overlay.classList.add('is-open');
+  overlay.setAttribute('aria-hidden', 'false');
+  renderShowroomTourStep();
+}
+
+function maybeStartShowroomTour() {
+  if (isHomeView || isRankingView || isVehicleView) return;
+  if (selectedLeftId && selectedRightId && !smashPickerForceOpen) return;
+  try {
+    if (localStorage.getItem(SHOWROOM_TOUR_DONE_KEY) === '1') return;
+  } catch {}
+
+  const cards = document.querySelectorAll('#smash-car-grid .smash-car-tile');
+  if (cards.length < 2) return;
+
+  const overlay = document.getElementById('showroom-tour-overlay');
+  if (!overlay) return;
+
+  wireShowroomTourEvents(overlay);
+
+  if (showroomTourActive) {
+    renderShowroomTourStep();
+    return;
+  }
+
+  clearTimeout(showroomTourTimer);
+  showroomTourTimer = setTimeout(() => {
+    openShowroomTour(false);
+  }, 440);
 }
 

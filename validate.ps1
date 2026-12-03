@@ -731,8 +731,12 @@ public static class JsInDepthValidator {
 
 try {
   $manifestPath = './data/manifest.js'
+  $enthManifestPath = './data/enthusiast-manifest.js'
   $carFiles = if (Test-Path -LiteralPath './data/cars') {
     @(Get-ChildItem -LiteralPath './data/cars' -Filter '*.js' -File | Where-Object { -not $_.Name.StartsWith('_') } | Sort-Object Name)
+  } else { @() }
+  $enthCarFiles = if (Test-Path -LiteralPath './data/enthusiast-cars') {
+    @(Get-ChildItem -LiteralPath './data/enthusiast-cars' -Filter '*.js' -File | Where-Object { -not $_.Name.StartsWith('_') } | Sort-Object Name)
   } else { @() }
 
   $cssModules = @(
@@ -757,8 +761,10 @@ try {
     @(Get-ChildItem -LiteralPath './data/engines' -Filter '*.js' -File | Sort-Object Name)
   } else { @() }
   [JsInDepthValidator]::EnginesDir = $(if (Test-Path -LiteralPath './data/engines') { (Resolve-Path -LiteralPath './data/engines').Path } else { '' })
-  $jsFiles = @($manifestPath) + $appJsModules + @($carFiles | ForEach-Object { "./data/cars/$($_.Name)" }) + @($engineLibFiles | ForEach-Object { "./data/engines/$($_.Name)" })
+  $jsFiles = @($manifestPath) + @(if (Test-Path -LiteralPath $enthManifestPath) { $enthManifestPath }) + $appJsModules + @($carFiles | ForEach-Object { "./data/cars/$($_.Name)" }) + @($enthCarFiles | ForEach-Object { "./data/enthusiast-cars/$($_.Name)" }) + @($engineLibFiles | ForEach-Object { "./data/engines/$($_.Name)" })
   $allSourceFiles = @('./index.html') + $cssModules + $jsFiles
+  $enthTemplateFile = './data/enthusiast-cars/_template.js'
+  if (Test-Path -LiteralPath $enthTemplateFile) { $jsFiles += $enthTemplateFile; $allSourceFiles += $enthTemplateFile }
   if (Test-Path -LiteralPath $templateFile) { $jsFiles += $templateFile; $allSourceFiles += $templateFile }
   else { Add-Fail "Missing golden vehicle template: $templateFile" }
   $fileCache = @{}
@@ -875,7 +881,7 @@ try {
       if ($mc.Success) { $cssLastIdx = $mc.Index }
     }
 
-    $expectedScripts = @('data/manifest.js') + @($appJsModules | ForEach-Object { $_.Substring(2) })
+    $expectedScripts = @('data/manifest.js', 'data/enthusiast-manifest.js') + @($appJsModules | ForEach-Object { $_.Substring(2) })
     $jsLastIdx = -1
     $jsOrderOk = $true
     foreach ($sf in $expectedScripts) {
@@ -1314,7 +1320,7 @@ try {
   foreach ($f in ($cssModules + $appJsModules + @('./data/manifest.js') + @($carFiles | ForEach-Object { "./data/cars/$($_.Name)" }))) {
     if (-not $fileCache.ContainsKey($f)) { continue }
     $txt = $fileCache[$f]
-    if ($txt -match 'dark-soft|light-soft|isEnthusiast|CAR_ENTHUSIAST_IDS|outlookEnthusiast') {
+    if ($txt -match 'dark-soft|light-soft|\bisEnthusiast\b|CAR_ENTHUSIAST_IDS|outlookEnthusiast') {
       $legacyHits += $f
     }
   }
@@ -1352,6 +1358,63 @@ try {
 
   if ($msrpOutliers.Count -gt 0) { Add-Fail "originalMsrp.en must parse to a single Euro figure (5,000-300,000): $($msrpOutliers -join '; ')" }
   else { Add-Pass "All originalMsrp values parse cleanly within €5k-€300k" }
+
+  # 7b. Enthusiast-Car Showdown Roster & Schema Integrity
+  $reqEnthKeys = @(
+    'accelerationSpeed', 'throttlePowerband', 'gearboxEngagement', 'exhaustSoundCharacter',
+    'corneringBalanceGrip', 'steeringFeedback', 'brakingTrackFade', 'trackHardwareCooling',
+    'rawnessAnalogFeel', 'drivingPositionCockpit', 'presenceSpecialness',
+    'powerGainsPotential', 'internalsHeadroom', 'aftermarketEcosystem',
+    'enthusiastReliability', 'consumablesPartsCost', 'collectorResaleValue', 'weekendDailyUsability'
+  )
+  $enthIssues = New-Object System.Collections.Generic.List[string]
+  foreach ($ecf in $enthCarFiles) {
+    $epath = "./data/enthusiast-cars/$($ecf.Name)"
+    $etxt = $fileCache[$epath]
+    if ($etxt -notmatch 'registerAutoDuelEnthusiastVehicle\(') {
+      $enthIssues.Add("$($ecf.Name): missing registerAutoDuelEnthusiastVehicle wrapper")
+    }
+    foreach ($rk in $reqEnthKeys) {
+      if ($etxt -notmatch "\b${rk}:\s*\{") {
+        $enthIssues.Add("$($ecf.Name): missing Enthusiast subStat '$rk'")
+      }
+    }
+    if ($etxt -notmatch 'tuningStages:\s*\[') {
+      $enthIssues.Add("$($ecf.Name): missing tuningStages[]")
+    }
+    if ($etxt -notmatch 'engineName:\s*') {
+      $enthIssues.Add("$($ecf.Name): missing engineName")
+    }
+    if ($etxt -notmatch "paints:\s*\[") {
+      $enthIssues.Add("$($ecf.Name): missing paints[]")
+    }
+    if ($etxt -match "en:\s*'[^']*Sportfahrwerk") {
+      $enthIssues.Add("$($ecf.Name): English Sportfahrwerk leak")
+    }
+    foreach ($dm in [regex]::Matches($etxt, "de:\s*'([^'\\]*(?:\\.[^'\\]*)*)'")) {
+      $dv = $dm.Groups[1].Value
+      if ($dv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b') {
+        $enthIssues.Add("$($ecf.Name): German wording leak ($dv)")
+      }
+    }
+    $eidM = [regex]::Match($etxt, "id:\s*'([^']+)'")
+    if ($eidM.Success) {
+      $eid = $eidM.Groups[1].Value
+      foreach ($suf in @('', '-front', '-side', '-side-rear', '-rear')) {
+        if (-not (Test-Path -LiteralPath "./assets/${eid}${suf}.webp")) {
+          $enthIssues.Add("$($ecf.Name): missing asset ./assets/${eid}${suf}.webp")
+        }
+      }
+      if (-not (Test-Path -LiteralPath "./assets/thumbs/${eid}.webp")) {
+        $enthIssues.Add("$($ecf.Name): missing thumb ./assets/thumbs/${eid}.webp")
+      }
+    }
+  }
+  if ($enthIssues.Count -gt 0) {
+    Add-Fail "Enthusiast schema/asset issues: $($enthIssues -join '; ')"
+  } else {
+    Add-Pass "All $($enthCarFiles.Count) Enthusiast vehicle files pass 18-subStat, tuningStages, asset & hygiene checks"
+  }
 
   # 8. Summary
   $webpFiles = @(Get-ChildItem -LiteralPath './assets' -Filter '*.webp' -File)

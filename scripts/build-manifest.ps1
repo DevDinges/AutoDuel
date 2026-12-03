@@ -1,6 +1,8 @@
 param(
   [switch]$Check,
-  [switch]$NextSlot
+  [switch]$NextSlot,
+  [ValidateSet('all', 'everyday', 'enthusiast')]
+  [string]$Mode = 'all'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -164,9 +166,31 @@ public static class JsManifestParser {
 '@
 
 $carsDir = Join-Path (Join-Path $repoRoot 'data') 'cars'
+$enthCarsDir = Join-Path (Join-Path $repoRoot 'data') 'enthusiast-cars'
 $enginesDir = Join-Path (Join-Path $repoRoot 'data') 'engines'
 if (-not (Test-Path -LiteralPath $carsDir)) {
   throw "Missing directory: $carsDir"
+}
+
+if ($NextSlot -and $Mode -eq 'enthusiast') {
+  $enthFiles = if (Test-Path -LiteralPath $enthCarsDir) {
+    @(Get-ChildItem -LiteralPath $enthCarsDir -Filter '*.js' -File | Where-Object { -not $_.Name.StartsWith('_') } | Sort-Object { $_.Name } -CaseSensitive)
+  } else { @() }
+  $maxNum = 0
+  $maxGrid = 0
+  foreach ($ef in $enthFiles) {
+    $raw = [IO.File]::ReadAllText($ef.FullName, [Text.Encoding]::UTF8)
+    $top = [JsManifestParser]::ParseRegisterCallNamed($raw, 'registerAutoDuelEnthusiastVehicle')
+    $rp = [JsManifestParser]::ParseObject($top['roster'])
+    $n = [int]($rp['number'].Trim("'", '"'))
+    $g = if ($rp.ContainsKey('gridOrder')) { [int]($rp['gridOrder'].Trim("'", '"')) } else { $n }
+    if ($n -gt $maxNum) { $maxNum = $n }
+    if ($g -gt $maxGrid) { $maxGrid = $g }
+  }
+  $nextNum = '{0:D2}' -f ($maxNum + 1)
+  $nextGrid = $maxGrid + 1
+  Write-Host ("NEXT_SLOT (enthusiast): number='{0}' | gridOrder={1} | currentRoster={2}" -f $nextNum, $nextGrid, $enthFiles.Count) -ForegroundColor Cyan
+  exit 0
 }
 
 # Shared engine library (data/engines/<ref>.js): engine-owned subStats override car-level copies
@@ -296,7 +320,7 @@ foreach ($cf in $carFiles) {
   }
 
   $carLines = New-Object System.Collections.Generic.List[string]
-  foreach ($rk in @('id', 'number', 'carType', 'gridOrder', 'gridLabel', 'yearMake', 'shortTitle', 'fullName', 'drivetrain', 'image', 'imageFacing', 'defaultEngineId')) {
+  foreach ($rk in @('id', 'number', 'carType', 'gridOrder', 'popularity', 'gridLabel', 'yearMake', 'shortTitle', 'fullName', 'drivetrain', 'image', 'imageFacing', 'defaultEngineId')) {
     if ($rp.ContainsKey($rk) -and -not [string]::IsNullOrWhiteSpace($rp[$rk])) {
       $carLines.Add("    ${rk}: $($rp[$rk])")
     }
@@ -409,6 +433,7 @@ const CAR_INDEPTH_DATA = {};
 $manifestText = $manifestText.Replace("`r`n", "`n").Replace("`n", "`r`n")
 $manifestPath = Join-Path (Join-Path $repoRoot 'data') 'manifest.js'
 
+if ($Mode -eq 'all' -or $Mode -eq 'everyday') {
 if ($Check) {
   if (-not (Test-Path -LiteralPath $manifestPath)) {
     Write-Host "FAIL: data/manifest.js missing (run scripts/build-manifest.ps1)" -ForegroundColor Red
@@ -432,9 +457,110 @@ if ($Check) {
     exit 1
   }
   Write-Host "PASS: data/manifest.js is up to date ($($sortedCars.Count) cars, version $versionHash)" -ForegroundColor Green
-  exit 0
+} else {
+  [IO.File]::WriteAllText($manifestPath, $manifestText, $utf8NoBom)
+  $sizeKb = [math]::Round(($manifestText.Length / 1024), 1)
+  Write-Host "Generated data/manifest.js ($($sortedCars.Count) cars, ${sizeKb} KB, version $versionHash)" -ForegroundColor Cyan
+}
 }
 
-[IO.File]::WriteAllText($manifestPath, $manifestText, $utf8NoBom)
-$sizeKb = [math]::Round(($manifestText.Length / 1024), 1)
-Write-Host "Generated data/manifest.js ($($sortedCars.Count) cars, ${sizeKb} KB, version $versionHash)" -ForegroundColor Cyan
+if ($Mode -eq 'all' -or $Mode -eq 'enthusiast') {
+  $enthFiles = if (Test-Path -LiteralPath $enthCarsDir) {
+    @(Get-ChildItem -LiteralPath $enthCarsDir -Filter '*.js' -File | Where-Object { -not $_.Name.StartsWith('_') } | Sort-Object { $_.Name } -CaseSensitive)
+  } else { @() }
+
+  $enthParsed = New-Object System.Collections.Generic.List[object]
+  $enthBytesStream = New-Object System.IO.MemoryStream
+
+  foreach ($ef in $enthFiles) {
+    $raw = [IO.File]::ReadAllText($ef.FullName, [Text.Encoding]::UTF8)
+    $eb = $utf8NoBom.GetBytes($raw.Replace("`r`n", "`n"))
+    $enthBytesStream.Write($eb, 0, $eb.Length)
+
+    $top = [JsManifestParser]::ParseRegisterCallNamed($raw, 'registerAutoDuelEnthusiastVehicle')
+    $rp = [JsManifestParser]::ParseObject($top['roster'])
+    $idVal = $rp['id'].Trim("'", '"')
+    $numStr = $rp['number'].Trim("'", '"')
+    $numInt = [int]$numStr
+    $gridInt = if ($rp.ContainsKey('gridOrder')) { [int]($rp['gridOrder'].Trim("'", '"')) } else { $numInt }
+
+    $engArray = [JsManifestParser]::ParseArrayObjects($rp['engines'])
+    $engineStubs = New-Object System.Collections.Generic.List[string]
+    foreach ($engRaw in $engArray) {
+      $ep = [JsManifestParser]::ParseObject($engRaw)
+      $engLines = New-Object System.Collections.Generic.List[string]
+      foreach ($ek in @('id', 'isDefault', 'fuelType', 'hp', 'drivetrain', 'fullName', 'engineBadge', 'engineSubLabel', 'msrpPrice', 'estUsedPrice', 'tuningStages')) {
+        if ($ep.ContainsKey($ek) -and -not [string]::IsNullOrWhiteSpace($ep[$ek])) {
+          $engLines.Add("        ${ek}: $($ep[$ek])")
+        }
+      }
+      if ($ep.ContainsKey('subStats')) {
+        $subObj = [JsManifestParser]::ParseObject($ep['subStats'])
+        $subScoreEntries = New-Object System.Collections.Generic.List[string]
+        foreach ($sk in $subObj.Keys) {
+          $sv = [JsManifestParser]::ParseObject($subObj[$sk])
+          if ($sv.ContainsKey('score')) {
+            $subScoreEntries.Add("${sk}: { score: $($sv['score']) }")
+          }
+        }
+        $engLines.Add("        subStats: { $($subScoreEntries -join ', ') }")
+      }
+      $engineStubs.Add("      {`r`n$($engLines -join ",`r`n")`r`n      }")
+    }
+
+    $carLines = New-Object System.Collections.Generic.List[string]
+    foreach ($rk in @('id', 'number', 'carType', 'gridOrder', 'popularity', 'gridLabel', 'yearMake', 'shortTitle', 'fullName', 'drivetrain', 'image', 'imageFacing', 'defaultEngineId')) {
+      if ($rp.ContainsKey($rk) -and -not [string]::IsNullOrWhiteSpace($rp[$rk])) {
+        $carLines.Add("    ${rk}: $($rp[$rk])")
+      }
+    }
+    $carLines.Add("    _hydrated: false")
+    $carLines.Add("    engines: [`r`n$($engineStubs -join ",`r`n")`r`n    ]")
+
+    $enthParsed.Add([pscustomobject]@{
+      Id = $idVal
+      Num = $numInt
+      GridOrder = $gridInt
+      Stub = "  {`r`n$($carLines -join ",`r`n")`r`n  }"
+    })
+  }
+
+  $enthHashBytes = $sha.ComputeHash($enthBytesStream.ToArray())
+  $enthVersionHash = -join ($enthHashBytes[0..5] | ForEach-Object { $_.ToString('x2') })
+  $sortedEnth = @($enthParsed | Sort-Object Num, Id)
+  $enthRosterOut = ($sortedEnth | ForEach-Object { $_.Stub }) -join ",`r`n"
+
+  $enthManifestText = @"
+// ============================================================================
+// AUTO DUEL -- Auto-Generated Enthusiast Catalog Manifest
+// Generated by scripts/build-manifest.ps1 from data/enthusiast-cars/*.js -- DO NOT HAND-EDIT
+// ============================================================================
+
+const ENTHUSIAST_DATA_VERSION = '$enthVersionHash';
+
+const ENTHUSIAST_ROSTER = [
+$enthRosterOut
+];
+"@
+  $enthManifestText = $enthManifestText.Replace("`r`n", "`n").Replace("`n", "`r`n")
+  $enthManifestPath = Join-Path (Join-Path $repoRoot 'data') 'enthusiast-manifest.js'
+
+  if ($Check) {
+    if (-not (Test-Path -LiteralPath $enthManifestPath)) {
+      Write-Host "FAIL: data/enthusiast-manifest.js missing (run scripts/build-manifest.ps1)" -ForegroundColor Red
+      exit 1
+    }
+    $exEnth = [IO.File]::ReadAllText($enthManifestPath, [Text.Encoding]::UTF8).Replace("`r`n", "`n")
+    $epEnth = $enthManifestText.Replace("`r`n", "`n")
+    if ($exEnth -ne $epEnth) {
+      Write-Host "FAIL: data/enthusiast-manifest.js is stale (run scripts/build-manifest.ps1)" -ForegroundColor Red
+      exit 1
+    }
+    Write-Host "PASS: data/enthusiast-manifest.js is up to date ($($sortedEnth.Count) cars, version $enthVersionHash)" -ForegroundColor Green
+  } else {
+    [IO.File]::WriteAllText($enthManifestPath, $enthManifestText, $utf8NoBom)
+    $enthSizeKb = [math]::Round(($enthManifestText.Length / 1024), 1)
+    Write-Host "Generated data/enthusiast-manifest.js ($($sortedEnth.Count) cars, ${enthSizeKb} KB, version $enthVersionHash)" -ForegroundColor Cyan
+  }
+}
+exit 0

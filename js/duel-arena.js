@@ -196,7 +196,7 @@ function buildDossierSpecBreakdownHtml(car, statKey, oppCar) {
   const sharedBd = car && car.sharedDossierBreakdowns && car.sharedDossierBreakdowns[statKey];
   const engineBd = subObj && subObj.specBreakdown;
   const breakdown = sharedBd || engineBd ? { ...(sharedBd || {}), ...(engineBd || {}) } : null;
-  const specRows = SUB_STAT_SPEC_ROWS[statKey];
+  const specRows = getActiveSpecRows()[statKey];
   if (!breakdown || !specRows || !specRows.length) return '';
 
   const sections = specRows
@@ -1039,10 +1039,11 @@ function bindStatColumnEvents() {
 
   document.querySelectorAll('[data-action="toggle-all-pillars"]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      if (expandedPillars.size === STAT_PILLARS.length) {
+      const pillars = getActivePillars();
+      if (expandedPillars.size === pillars.length) {
         expandedPillars.clear();
       } else {
-        STAT_PILLARS.forEach((p) => expandedPillars.add(p.id));
+        pillars.forEach((p) => expandedPillars.add(p.id));
       }
       updateStatColumnsOnly();
     });
@@ -1500,7 +1501,9 @@ function buildFusedBottomSummaryHtml(leftCar, rightCar, ui) {
 
 function buildFusedStatConsoleHtml(leftCar, rightCar) {
   const ui = t();
-  const allExpanded = expandedPillars.size === STAT_PILLARS.length;
+  const pillars = getActivePillars();
+  const activeSpecRows = getActiveSpecRows();
+  const allExpanded = expandedPillars.size === pillars.length;
 
   const formatScoreHtml = (val, cmp) =>
     cmp.isLR
@@ -1518,7 +1521,7 @@ function buildFusedStatConsoleHtml(leftCar, rightCar) {
     }).join('');
   };
 
-  const pillarsHtml = STAT_PILLARS.map((pillar) => {
+  const pillarsHtml = pillars.map((pillar) => {
     const leftVal = getPillarScore(leftCar, pillar);
     const rightVal = getPillarScore(rightCar, pillar);
     const isExpanded = expandedPillars.has(pillar.id);
@@ -1545,7 +1548,7 @@ function buildFusedStatConsoleHtml(leftCar, rightCar) {
             ? `<button type="button" class="stat-info-btn" data-dossier-stat="${sub.key}" data-side="${side}" title="${ui.dossierInspectBtn}" aria-label="${ui.dossierInspectBtn}"><svg class="stat-info-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="4.25" r="1.3" fill="currentColor" /><path d="M8 7.25V12.25" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg></button>`
             : '';
 
-        const specRowDefs = SUB_STAT_SPEC_ROWS[sub.key] || [];
+        const specRowDefs = activeSpecRows[sub.key] || [];
         const hasStructuredSpecs =
           Boolean(leftCar.specs && rightCar.specs) &&
           specRowDefs.length > 0 &&
@@ -1681,7 +1684,7 @@ function buildFusedStatConsoleHtml(leftCar, rightCar) {
   let leftPillarWins = 0;
   let rightPillarWins = 0;
   let pillarTies = 0;
-  STAT_PILLARS.forEach((p) => {
+  pillars.forEach((p) => {
     const lv = getPillarScore(leftCar, p);
     const rv = getPillarScore(rightCar, p);
     if (lv > rv) leftPillarWins++;
@@ -1691,8 +1694,8 @@ function buildFusedStatConsoleHtml(leftCar, rightCar) {
 
   const leftTotalCmp = getComparisonState(leftTotal, rightTotal);
   const rightTotalCmp = getComparisonState(rightTotal, leftTotal);
-  const leftTotalSegments = buildSegmentsHtml(leftTotal / STAT_PILLARS.length, rightTotal / STAT_PILLARS.length, leftTotal >= 48.0);
-  const rightTotalSegments = buildSegmentsHtml(rightTotal / STAT_PILLARS.length, leftTotal / STAT_PILLARS.length, rightTotal >= 48.0);
+  const leftTotalSegments = buildSegmentsHtml(leftTotal / pillars.length, rightTotal / pillars.length, leftTotal >= 48.0);
+  const rightTotalSegments = buildSegmentsHtml(rightTotal / pillars.length, leftTotal / pillars.length, rightTotal >= 48.0);
 
   const totalLabels = {
     en: {
@@ -1796,8 +1799,8 @@ function updateStatColumnsOnly() {
       statsCenterEl.innerHTML = '';
       return;
     }
-    const leftCar = getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId);
-    const rightCar = getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId);
+    const leftCar = getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId, isEnthusiastMode() ? selectedLeftStageId : null);
+    const rightCar = getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId, isEnthusiastMode() ? selectedRightStageId : null);
     const prevList = statsCenterEl.querySelector('.stats-rows-list');
     const prevScrollTop = prevList ? prevList.scrollTop : 0;
 
@@ -1949,6 +1952,60 @@ function renderGearboxSelector(side, resolvedCar) {
   });
 }
 
+function renderStageSelector(side, resolvedCar) {
+  const gbBtn = document.getElementById(side === 'left' ? 'gearbox-btn-left' : 'gearbox-btn-right');
+  const hostRow = gbBtn && gbBtn.parentElement ? gbBtn.parentElement.parentElement : null;
+  if (!hostRow) return;
+
+  const barId = side === 'left' ? 'duel-stage-bar-left' : 'duel-stage-bar-right';
+  let bar = document.getElementById(barId);
+  const stages = (resolvedCar && resolvedCar.availableStages) || [];
+
+  if (!isEnthusiastMode() || stages.length <= 1) {
+    if (bar) bar.remove();
+    return;
+  }
+
+  const ui = t();
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.id = barId;
+    bar.className = 'duel-stage-bar';
+    hostRow.appendChild(bar);
+  }
+
+  const activeStageId = resolvedCar.selectedStageId || 'stock';
+  const stageLabels = {};
+  if (typeof TUNING_STAGE_ORDER !== 'undefined') {
+    TUNING_STAGE_ORDER.forEach((st) => {
+      stageLabels[st.id] = st.label[currentLang] || st.label.en;
+    });
+  }
+
+  bar.innerHTML = `
+    <span class="duel-stage-kicker">${ui.tuningStageLabel || 'Stage'}:</span>
+    ${stages
+      .map((st) => {
+        const lbl = (st.label && (st.label[currentLang] || st.label.en)) || stageLabels[st.id] || st.id;
+        return `<button type="button" class="duel-stage-pill ${st.id === activeStageId ? 'active' : ''}" data-duel-stage="${st.id}" title="${escapeHtmlAttr(`${lbl} — ${formatPowerUnit(`${st.hp} HP`)}`)}">${lbl}</button>`;
+      })
+      .join('')}
+  `;
+
+  bar.querySelectorAll('[data-duel-stage]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const chosen = btn.getAttribute('data-duel-stage') || 'stock';
+      if (side === 'left') {
+        selectedLeftStageId = chosen;
+      } else {
+        selectedRightStageId = chosen;
+      }
+      updateArena();
+    });
+  });
+}
+
 // Render Car Selection Menu Button at bottom of center arena
 
 let lightboxGallery = [];
@@ -2018,8 +2075,8 @@ function openCarLightbox(side, customCar = null, startAngleIdx = null) {
   const car =
     customCar ||
     (side === 'left'
-      ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId)
-      : getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId));
+      ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId, isEnthusiastMode() ? selectedLeftStageId : null)
+      : getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId, isEnthusiastMode() ? selectedRightStageId : null));
   if (!car) return;
   const { piClassLabel, piScore } = calculateOverallIndex(car);
   const lightbox = document.getElementById('car-lightbox');
@@ -2074,8 +2131,8 @@ function openBuyerFitModal(side) {
 
   const currentCar =
     side === 'left'
-      ? (selectedLeftId ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId) : null)
-      : (selectedRightId ? getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId) : null);
+      ? (selectedLeftId ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId, isEnthusiastMode() ? selectedLeftStageId : null) : null)
+      : (selectedRightId ? getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId, isEnthusiastMode() ? selectedRightStageId : null) : null);
   const fit = getBuyerFit(currentCar);
   if (!fit) return;
 
@@ -2158,7 +2215,7 @@ let activeDossierSide = 'left';
 
 function getOrderedSubRatings() {
   const list = [];
-  STAT_PILLARS.forEach((pillar) => {
+  getActivePillars().forEach((pillar) => {
     pillar.subRatings.forEach((sub) => {
       list.push({ pillar, sub });
     });
@@ -2235,20 +2292,20 @@ function openStatDossier(statKey, side) {
     side === 'vehicle'
       ? (vehicleViewCarId ? getCarById(vehicleViewCarId, vehicleViewEngineId, vehicleViewGearboxId) : null)
       : side === 'left'
-        ? (selectedLeftId ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId) : null)
-        : (selectedRightId ? getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId) : null);
+        ? (selectedLeftId ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId, isEnthusiastMode() ? selectedLeftStageId : null) : null)
+        : (selectedRightId ? getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId, isEnthusiastMode() ? selectedRightStageId : null) : null);
   if (!currentCar) return;
   const oppCar =
     side === 'vehicle'
       ? null
       : side === 'left'
-        ? (selectedRightId ? getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId) : null)
-        : (selectedLeftId ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId) : null);
+        ? (selectedRightId ? getCarById(selectedRightId, selectedRightEngineId, selectedRightGearboxId, isEnthusiastMode() ? selectedRightStageId : null) : null)
+        : (selectedLeftId ? getCarById(selectedLeftId, selectedLeftEngineId, selectedLeftGearboxId, isEnthusiastMode() ? selectedLeftStageId : null) : null);
 
   // Find pillar and subRating definition
   let foundPillar = null;
   let foundSub = null;
-  for (const pillar of STAT_PILLARS) {
+  for (const pillar of getActivePillars()) {
     for (const sub of pillar.subRatings) {
       if (sub.key === statKey) {
         foundPillar = pillar;
@@ -2397,14 +2454,30 @@ function openStatDossier(statKey, side) {
   `
       : '';
 
-  const hasBeforeBuy = Array.isArray(dossier?.beforeYouBuy) && dossier.beforeYouBuy.length > 0;
-  const hasRoadmap = Array.isArray(dossier?.highMileage) && dossier.highMileage.length > 0;
-  const hasBuyerGuide = Boolean(hasBeforeBuy || hasRoadmap);
+  const hasBeforeBuy = !isEnthusiastMode() && Array.isArray(dossier?.beforeYouBuy) && dossier.beforeYouBuy.length > 0;
+  const hasTrackNotes = isEnthusiastMode() && Array.isArray(dossier?.trackAndTuningNotes) && dossier.trackAndTuningNotes.length > 0;
+  const hasRoadmap = !isEnthusiastMode() && Array.isArray(dossier?.highMileage) && dossier.highMileage.length > 0;
+  const hasBuyerGuide = Boolean(hasBeforeBuy || hasRoadmap || hasTrackNotes);
+
+  const trackNotesCardHtml = hasTrackNotes
+    ? `
+      <div class="dossier-card">
+        <div class="dossier-card-title">
+          <span>🏁</span>
+          <span>${ui.dossierTrackTuningTitle || 'Track, Cooling & Tuning Headroom'}</span>
+        </div>
+        <div class="dossier-track-notes-list">
+          ${dossier.trackAndTuningNotes.map((n) => `<div class="dossier-track-note-item">${n}</div>`).join('')}
+        </div>
+      </div>
+    `
+    : '';
 
   const buyerGuideHtml = hasBuyerGuide
     ? `
     <!-- Pre-Purchase Checklist & Click-to-Expand Future Repair Roadmap (100k–250k km) -->
     <div class="dossier-buyer-guide-wrap">
+      ${trackNotesCardHtml}
       ${
         hasBeforeBuy
           ? `
@@ -2561,7 +2634,10 @@ function openStatDossier(statKey, side) {
     `;
   }
 
-  const customRepairGuideHtml = useSpecBreakdownLayout && statKey === 'maintenanceRepairCosts' ? buildRepairGuideAccordionHtml(currentCar) : '';
+  const customRepairGuideHtml =
+    useSpecBreakdownLayout && (statKey === 'maintenanceRepairCosts' || statKey === 'consumablesPartsCost')
+      ? buildRepairGuideAccordionHtml(currentCar)
+      : '';
   const roadmapOnlyHtml = customRepairGuideHtml || (
     useSpecBreakdownLayout && hasRoadmap
       ? `
