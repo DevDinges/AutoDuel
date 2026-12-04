@@ -1605,42 +1605,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'CRISP RWD CHASSIS BALANCE',
-            'SMOOTH SUPERCHARGED RESPONSE',
-            'ROBUST 5-SPEED AUTOMATIC',
-            'SOLID W204 TÜV TRACK RECORD',
-            '1,800 KG BRAKED TOWING'
+            'Port injection (no carbon) & tough 5G-Tronic',
+            'Instant supercharger response & crisp RWD balance',
+            '475 L boot & 1,800 kg braked towing',
+            'Quiet 67 dB cabin & 5-star Euro NCAP',
+            'Low €6,900 entry & cheap aftermarket parts'
           ],
           de: [
-            'AUSGEWOGENES HECKANTRIEB-FAHRWERK',
-            'SPONTANER KOMPRESSOR-ANTRITT',
-            'SEHR ROBUSTE 5G-TRONIC AUTOMATIK',
-            'STARKE TÜV-LANGZEITBILANZ',
-            '1.800 KG ANHÄNGELAST GEBREMST'
+            'Saugrohreinspritzung (keine Verkokung) & robuste 5G-Tronic',
+            'Spontaner Kompressor-Antritt & ausgewogener Heckantrieb',
+            '475 L Kofferraum & 1.800 kg gebremste Anhängelast',
+            'Ruhige 67 dB Kabine & 5-Sterne Euro NCAP',
+            'Günstiger 6.900-€-Einstieg & preiswerte Ersatzteile'
           ],
           ru: [
-            'СБАЛАНСИРОВАННЫЙ ЗАДНИЙ ПРИВОД',
-            'РОВНАЯ ТЯГА КОМПРЕССОРА БЕЗ ЯМ',
-            'НАДЁЖНЫЙ 5-СТ. АВТОМАТ 722.6',
-            'ВЫСОКАЯ НАДЁЖНОСТЬ ПО TÜV',
-            'БУКСИРОВКА ДО 1 800 КГ'
+            'Распределённый впрыск (без нагара) и крепкий 5G-Tronic',
+            'Мгновенный отклик компрессора и баланс заднего привода',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий салон 67 дБ и 5 звёзд Euro NCAP',
+            'Доступный вход от €6 900 и дешёвые запчасти'
           ]
         },
         notableNegatives: {
           en: [
-            'TIMING CHAIN STRETCH PAST 120K KM',
-            'CHECK REAR AXLE SUBFRAME RUST',
-            'THIRSTY 8.2 L/100KM'
+            'M271 simplex timing chain stretches past 120k km',
+            'Rear steel subframe rust & ELV steering lock',
+            'Snug rear legroom behind tall front drivers',
+            'Pre-facelift cabin & optional split rear seats',
+            'Thirsty 7.8–8.6 L/100km & Euro 4 petrol'
           ],
           de: [
-            'STEUERKETTE AB 120 TKM PRÜFEN',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN',
-            'DURSTIG: 8,2 L/100KM'
+            'M271-Simplex-Steuerkette längt sich ab 120 Tkm gern',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Knapper Knieraum im Fond hinter großen Fahrern',
+            'Vor-Mopf-Cockpit & oft starre Rücksitzlehne',
+            'Durstige 7,8–8,6 L/100km & Euro-4-Einstufung'
           ],
           ru: [
-            'РАСТЯЖЕНИЕ ЦЕПИ ГРМ ПОСЛЕ 120 ТЫС.',
-            'ПРОВЕРЯТЬ КОРРОЗИЮ ЗАДНЕГО ПОДРАМНИКА',
-            'РАСХОД 8,2 Л/100 КМ В РЕАЛЬНОСТИ'
+            'Однорядная цепь M271 тянется после 120 тыс. км',
+            'Ржавчина заднего подрамника и отказ блокиратора ELV',
+            'Тесноватый задний ряд за высоким водителем',
+            'Дорестайлинговый салон и опциональная складная спинка',
+            'Высокий расход 7,8–8,6 л/100 км и Euro 4'
           ]
         },
         pillarScores: {
@@ -2084,39 +2090,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LOWER FUEL BILLS THAN 1.8K',
-            'PORT INJECTION (NO CARBON BUILDUP)',
-            'CRISP RWD CHASSIS BALANCE',
-            '1,800 KG BRAKED TOWING'
+            'Port injection (no carbon) & bulletproof 5G-Tronic',
+            '230 km/h top speed & balanced RWD chassis',
+            '475 L boot & 1,800 kg braked towing',
+            'Tight 10.8 m turning circle & 7 airbags',
+            'Lower 1.6L CO2 tax (Euro 5) & 7.4–8.2 L'
           ],
           de: [
-            'SPARSAMER ALS DER ALTE 1.8K',
-            'KEINE VERKOKUNG (SAUGROHR)',
-            'AUSGEWOGENES HECKANTRIEB-FAHRWERK',
-            '1.800 KG ANHÄNGELAST GEBREMST'
+            'Saugrohreinspritzung (keine Verkokung) & solide 5G-Tronic',
+            '230 km/h Spitze & ausgewogener Heckantrieb',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Handlicher 10,8-m-Wendekreis & 7 Airbags',
+            'Niedrigere 1.6L-CO2-Steuer (Euro 5) & 7,4–8,2 L'
           ],
           ru: [
-            'ЭКОНОМИЧНЕЕ СТАРОГО 1.8 KOMPRESSOR',
-            'ЧИСТЫЕ КЛАПАНЫ (MPI ВПРЫСК)',
-            'ОТЛИЧНЫЙ ЗАДНИЙ ПРИВОД',
-            'БУКСИРОВКА ДО 1 800 КГ'
+            'Распределённый впрыск (без нагара) и 5G-Tronic',
+            'Макс. 230 км/ч и сбалансированный задний привод',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Малый разворот 10,8 м и 7 подушек безопасности',
+            'Ниже налог на 1.6L (Euro 5) и расход 7,4–8,2 л'
           ]
         },
         notableNegatives: {
           en: [
-            'SAME M271 TIMING CHAIN WATCH-OUT',
-            'LONG GEARING REDUCES HIGHWAY AGILITY',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'Same M271 simplex chain & cam-gear wear',
+            'Rear subframe rust & ELV lock failure risk',
+            'Tall BlueEfficiency gearing blunts highway passing',
+            'Tight rear knee room & optional folding seats',
+            'Still drinks 7.4–8.2 L/100km in city traffic'
           ],
           de: [
-            'GLEICHE M271 STEUERKETTEN-SCHWÄCHE',
-            'LÄNGERE ÜBERSETZUNG NIMMT ETWAS AGILITÄT',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            'Gleiche M271-Simplex-Kette & Nockenwellenrad-Verschleiß',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Lange BlueEfficiency-Übersetzung dämpft Durchzug',
+            'Knapper Fond-Knieraum & optionale Durchlade',
+            'Verbraucht in der Stadt weiter 7,4–8,2 L/100km'
           ],
           ru: [
-            'ТА ЖЕ ЦЕПЬ ГРМ СЕМЕЙСТВА M271',
-            'ДЛИННЫЕ ПЕРЕДАЧИ СНИЖАЮТ ДИНАМИКУ',
-            'ПРОВЕРЯТЬ ЗАДНИЙ ПОДРАМНИК НА РЖАВЧИНУ'
+            'Та же однорядная цепь M271 и звёзды распредвала',
+            'Ржавчина подрамника и риск отказа замка ELV',
+            'Длинные передачи BlueEfficiency снижают отзывчивость',
+            'Скромный запас для ног сзади и жёсткая спинка',
+            'В городе расход по-прежнему 7,4–8,2 л/100 км'
           ]
         },
         pillarScores: {
@@ -2574,42 +2589,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '250 NM FROM 1,600 RPM',
-            'SMOOTH 7G-TRONIC PLUS OPTION',
-            '8.9S 0–100 QUICKER THAN KOMPRESSOR',
-            'QUIETER TURBO REFINEMENT',
-            '1,800 KG BRAKED TOWING'
+            'Galvanized body & smooth 7G-Tronic Plus (2011+)',
+            'Early 250 Nm @ 1,600 rpm & 8.9 s sprint',
+            '475 L boot & 1,800 kg braked towing',
+            'Quieter turbo refinement & Agility Control dampers',
+            '7.2–8.0 L/100km & Euro 5 urban access'
           ],
           de: [
-            '250 NM SCHON AB 1.600 U/MIN',
-            'SANFTE 7G-TRONIC PLUS OPTIONAL',
-            '8,9S 0–100 ZÜGIGER ALS KOMPRESSOR',
-            'LEISERER MOTORLAUF IM INNENRAUM',
-            '1.800 KG ANHÄNGELAST GEBREMST'
+            'Verzinkte Karosserie & sanfte 7G-Tronic Plus (ab 2011)',
+            'Frühe 250 Nm ab 1.600 U/min & 8,9 s Sprint',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Ruhigerer Turbo-Lauf & Agility-Control-Dämpfer',
+            '7,2–8,0 L/100km & Euro-5-Umweltplakette'
           ],
           ru: [
-            '250 Н·М УЖЕ С 1 600 ОБ/МИН',
-            'ПЛАВНАЯ 7-СТ. АКПП 7G-TRONIC PLUS',
-            'РАЗГОН 8,9 С БЫСТРЕЕ КОМПРЕССОРА',
-            'ТИШЕ В САЛОНЕ НА ТРАССЕ',
-            'БУКСИРОВКА ДО 1 800 КГ'
+            'Оцинкованный кузов и плавная 7G-Tronic Plus (2011+)',
+            'Ранние 250 Н·м с 1 600 об/мин и 8,9 с до 100',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий турбомотор и амортизаторы Agility Control',
+            'Расход 7,2–8,0 л/100 км и стандарт Euro 5'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH TIMING CHAIN & CAM GEAR RISK',
-            'FUEL-IN-OIL DILUTION ON SHORT TRIPS',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'High M271 EVO cam-phaser & timing-chain risk',
+            'Direct-injection fuel-in-oil dilution on short trips',
+            'Rear subframe rust & ELV steering lock motor',
+            'Snug rear legroom & center driveline tunnel',
+            'Budget ~€1,200+ for chain & phaser refresh'
           ],
           de: [
-            'BEKANNTE STEUERKETTEN- & VERSTELLERRISIKEN',
-            'ÖLVERDÜNNUNG BEI VIEL KURZSTRECKE',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            'Hohes M271-EVO-Nockenwellenversteller- & Kettenrisiko',
+            'Ölverdünnung durch Direkteinspritzung auf Kurzstrecken',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Defekt',
+            'Knapper Fond-Knieraum & hoher Kardantunnel',
+            'Ca. 1.200 €+ für Ketten- & Versteller-Überholung einplanen'
           ],
           ru: [
-            'РИСК ИЗНОСА ЦЕПИ И ФАЗОВРАЩАТЕЛЕЙ',
-            'РАЗЖИЖЕНИЕ МАСЛА ПРИ КОРОТКИХ ПОЕЗДКАХ',
-            'ПРОВЕРЯТЬ ЗАДНИЙ ПОДРАМНИК НА РЖАВЧИНУ'
+            'Высокий риск износа муфт фаз и цепи M271 EVO',
+            'Разжижение масла топливом в коротких поездках',
+            'Ржавчина подрамника и моторчик замка ELV',
+            'Тесный задний ряд и высокий центральный тоннель',
+            'Закладывайте ~€1 200+ на замену цепи и муфт'
           ]
         },
         pillarScores: {
@@ -3070,42 +3091,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'MOST RELIABLE W204 4-CYL PETROL',
-            '7.0 L/100KM ECONOMY',
-            '8.5S 0–100 + 250 NM FROM 1,250 RPM',
-            'LATEST FACELIFT CABIN & TECH',
-            '7G-TRONIC PLUS START-STOP'
+            'Most reliable W204 4-cyl; fixes M271 chain',
+            '250 Nm from 1,250 rpm & 8.5 s sprint',
+            '475 L boot & 1,800 kg braked towing',
+            '2012+ facelift cabin & 7G-Tronic Plus',
+            'Best petrol economy (6.6–7.4 L) & ~940 km range'
           ],
           de: [
-            'ZUVERLÄSSIGSTER W204 4-ZYL.-BENZINER',
-            '7,0 L/100KM VERBRAUCH',
-            '8,5S 0–100 + 250 NM AB 1.250 U/MIN',
-            'MODERNSTER MOPF-INNENRAUM',
-            '7G-TRONIC PLUS START-STOPP'
+            'Zuverlässigster 4-Zyl.-Benziner; löst M271-Kettenproblem',
+            '250 Nm ab 1.250 U/min & 8,5 s Sprint',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            '2012+-Mopf-Innenraum & 7G-Tronic Plus',
+            'Sparsamster Benziner (6,6–7,4 L) & ~940 km Reichweite'
           ],
           ru: [
-            'САМЫЙ НАДЁЖНЫЙ БЕНЗИНОВЫЙ 4-ЦИЛ. W204',
-            'РАСХОД ВСЕГО 7,0 Л/100 КМ',
-            '8,5 С ДО 100 + 250 Н·М С 1 250 ОБ/МИН',
-            'ЛУЧШАЯ ОТДЕЛКА РЕСТАЙЛИНГА',
-            'АКПП 7G-TRONIC PLUS СО СТАРТ-СТОП'
+            'Самый надёжный 4-цил. бензин; решена проблема цепи M271',
+            '250 Н·м с 1 250 об/мин и 8,5 с до 100',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Рестайлинговый салон (2012+) и 7G-Tronic Plus',
+            'Лучший расход 6,6–7,4 л/100 км и запас ~940 км'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGHER USED ENTRY PRICE',
-            'CHECK REAR AXLE SUBFRAME RUST',
-            'WATCH PLASTIC THERMOSTAT HOUSING'
+            'Plastic thermostat housing & rear subframe rust',
+            'ELV steering lock motor can fail past 150k km',
+            '1.6L turbo loses urgency above 160 km/h',
+            'Snug rear legroom & optional split-fold seats',
+            'Higher €10,900 used entry than M271 models'
           ],
           de: [
-            'HÖHERER GEBRAUCHTPREIS',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN',
-            'KUNSTSTOFF-THERMOSTATGEHÄUSE PRÜFEN'
+            'Kunststoff-Thermostatgehäuse & Hinterachsträger-Rost prüfen',
+            'ELV-Lenkradschloss kann ab 150 Tkm ausfallen',
+            '1.6L-Turbo wirkt über 160 km/h etwas zugeschnürt',
+            'Knapper Fond-Knieraum & optionale Rücksitz-Teilung',
+            'Höherer Gebrauchtwagenpreis (10.900 €) als M271'
           ],
           ru: [
-            'ВЫШЕ ЦЕНА НА ВТОРИЧНОМ РЫНКЕ',
-            'ПРОВЕРЯТЬ ЗАДНИЙ ПОДРАМНИК',
-            'СЛЕДИТЬ ЗА КОРПУСОМ ТЕРМОСТАТА'
+            'Пластиковый корпус термостата и ржавчина подрамника',
+            'Моторчик блокиратора руля ELV после 150 тыс. км',
+            'Турбо 1.6 л сдувается на скоростях выше 160 км/ч',
+            'Скромное место сзади и опция складной спинки',
+            'Дороже на вторичке (€10 900), чем старые M271'
           ]
         },
         pillarScores: {
@@ -3548,42 +3575,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '184 HP & 8.6S 0–100 PACE',
-            'NO DIRECT-INJECTION CARBON ISSUES',
-            'ROBUST 5-SPEED AUTOMATIC',
-            'CRISP RWD CHASSIS BALANCE',
-            '235 KM/H AUTOBAHN CAPABILITY'
+            'Port injection (no carbon) & tough 5G-Tronic',
+            '184 HP / 250 Nm supercharged punch (8.6 s)',
+            '475 L boot & 1,800 kg braked towing',
+            'Tight 10.8 m turning circle & 7 airbags',
+            'Affordable €7,600 entry & cheap parts'
           ],
           de: [
-            '184 PS & 8,6S 0–100 DURCHZUG',
-            'KEINE VERKOKUNG (SAUGROHR)',
-            'UNVERWÜSTLICHE 5G-TRONIC',
-            'AUSGEWOGENER HECKANTRIEB',
-            '235 KM/H AUTOBAHN-TEMPO'
+            'Saugrohreinspritzung (keine Verkokung) & robuste 5G-Tronic',
+            '184 PS / 250 Nm Kompressor-Schub (8,6 s)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Handlicher 10,8-m-Wendekreis & 7 Airbags',
+            'Günstiger 7.600-€-Einstieg & preiswerte Teile'
           ],
           ru: [
-            '184 Л.С. И РАЗГОН 8,6 С ДО 100',
-            'НЕТ НАГАРА НА КЛАПАНАХ (MPI)',
-            'НЕУБИВАЕМАЯ 5G-TRONIC',
-            'ЧЁТКИЙ ЗАДНИЙ ПРИВОД',
-            'УВЕРЕННЫЕ 235 КМ/Ч НА ТРАССЕ'
+            'Распределённый впрыск (без нагара) и 5G-Tronic',
+            'Бодрые 184 л.с. / 250 Н·м компрессора (8,6 с)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Малый разворот 10,8 м и 7 подушек безопасности',
+            'Доступная цена (€7 600) и недорогие запчасти'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTIER 8.5 L/100KM CONSUMPTION',
-            'TIMING CHAIN STRETCH PAST 120K KM',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'M271 simplex timing chain stretches past 120k km',
+            'Rear subframe rust & ELV steering lock risk',
+            'Snug rear legroom & optional split-fold seats',
+            'Pre-facelift interior & higher supercharger whine',
+            'Thirsty 8.1–8.9 L/100km & Euro 4 petrol'
           ],
           de: [
-            'DURSTIG: 8,5 L/100KM',
-            'STEUERKETTE AB 120 TKM PRÜFEN',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            'M271-Simplex-Kette längt sich ab 120 Tkm gern',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Knapper Fond-Knieraum & oft starre Rückbank',
+            'Vor-Mopf-Cockpit & hörbares Kompressor-Heulen',
+            'Durstige 8,1–8,9 L/100km & Euro-4-Einstufung'
           ],
           ru: [
-            'РАСХОД 8,5 Л/100 КМ',
-            'ЦЕПЬ ГРМ ТРЕБУЕТ ПРОВЕРКИ ПОСЛЕ 120 ТЫС.',
-            'ОСМОТРЕТЬ ЗАДНИЙ ПОДРАМНИК'
+            'Цепь ГРМ M271 тянется после 120 тыс. км',
+            'Ржавчина заднего подрамника и замок руля ELV',
+            'Тесноватый задний ряд и опция складной спинки',
+            'Дорестайлинговый салон и вой компрессора',
+            'Высокий расход 8,1–8,9 л/100 км и Euro 4'
           ]
         },
         pillarScores: {
@@ -4050,42 +4083,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'STRONG 270 NM MID-RANGE PUNCH',
-            '7.8S 0–100 • 237 KM/H TOP SPEED',
-            'SMOOTH 7G-TRONIC PLUS (2011+)',
-            'CRISP RWD CHASSIS BALANCE',
-            'REASONABLE 7.8 L/100KM ECONOMY'
+            'Smooth 7G-Tronic Plus (2011+) & galvanized body',
+            'Strong 270 Nm punch & 7.8 s sprint',
+            '475 L boot & 1,800 kg braked towing',
+            'Quiet 66 dB cabin & tactile COMAND controls',
+            'Balanced 7.4–8.2 L/100km & Euro 5 tax'
           ],
           de: [
-            'KRAFTVOLLE 270 NM DURCHZUG',
-            '7,8S 0–100 • 237 KM/H SPITZE',
-            'SANFTE 7G-TRONIC PLUS (AB 2011)',
-            'AGILES HECKANTRIEB-FAHRWERK',
-            'SOLIDE 7,8 L/100KM VERBRAUCH'
+            'Sanfte 7G-Tronic Plus (ab 2011) & verzinkte Karosserie',
+            'Kräftige 270 Nm Schubkraft & 7,8 s Sprint',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Ruhige 66 dB Kabine & griffige COMAND-Drehregler',
+            'Solide 7,4–8,2 L/100km & Euro-5-Steuer'
           ],
           ru: [
-            'УВЕРЕННАЯ ТЯГА 270 Н·М',
-            '7,8 С ДО 100 • МАКС. 237 КМ/Ч',
-            'ПЛАВНАЯ 7G-TRONIC PLUS (2011+)',
-            'ОСТРОЕ ШАССИ С ЗАДНИМ ПРИВОДОМ',
-            'УМЕРЕННЫЙ РАСХОД 7,8 Л/100 КМ'
+            'Плавная 7G-Tronic Plus (2011+) и оцинкованный кузов',
+            'Уверенная тяга 270 Н·м и 7,8 с до 100',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий салон 66 дБ и удобная шайба COMAND',
+            'Умеренный расход 7,4–8,2 л/100 км и Euro 5'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH TIMING CHAIN & CAM GEAR RISK',
-            'FUEL-IN-OIL DILUTION ON SHORT TRIPS',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'High M271 EVO cam-phaser & timing-chain risk',
+            'Fuel-in-oil dilution on short urban trips',
+            'Rear subframe rust & ELV steering lock motor',
+            'Snug rear legroom behind tall front drivers',
+            '60k km ATF flush & pricey cam-gear repair'
           ],
           de: [
-            'HOHES STEUERKETTEN- & VERSTELLERRISIKO',
-            'ÖLVERDÜNNUNG BEI KURZSTRECKE',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            'Hohes M271-EVO-Nockenwellenversteller- & Kettenrisiko',
+            'Ölverdünnung durch Direkteinspritzung auf Kurzstrecke',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Defekt',
+            'Knapper Fond-Knieraum hinter großen Fahrern',
+            '60-Tkm-Automatikspülung & teure Versteller-Reparatur'
           ],
           ru: [
-            'РИСК ИЗНОСА ЦЕПИ И ФАЗОВРАЩАТЕЛЕЙ',
-            'РАЗЖИЖЕНИЕ МАСЛА НА КОРОТКИХ ПОЕЗДКАХ',
-            'ПРОВЕРЯТЬ ЗАДНИЙ ПОДРАМНИК'
+            'Высокий риск износа муфт фаз и цепи M271 EVO',
+            'Разжижение масла топливом на коротких поездках',
+            'Ржавчина подрамника и отказ моторчика ELV',
+            'Тесноватый задний ряд за высоким водителем',
+            'Замена ATF раз в 60 тыс. км и дорогие муфты ГРМ'
           ]
         },
         pillarScores: {
@@ -4548,42 +4587,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '310 NM TURBO PUNCH (7.2S 0–100)',
-            'LIGHTER FRONT AXLE THAN V6',
-            '240 KM/H AUTOBAHN TOP SPEED',
-            'STANDARD AUTOMATIC (5-AT / 7G-PLUS)',
-            'THIRSTY 8.2 L/100KM (204 HP)'
+            'Standard 5G-Tronic or 7G-Tronic Plus automatic',
+            'Brisk 310 Nm turbo pull (7.2 s, 240 km/h)',
+            '475 L boot & 1,800 kg braked towing',
+            'Lighter nose than V6 & quiet 66 dB cruise',
+            'Reasonable 7.8–8.6 L/100km for 204 HP'
           ],
           de: [
-            '310 NM TURBO-SCHUB (7,2S 0–100)',
-            'HANDLICHER ALS DIE SCHWEREN V6',
-            '240 KM/H SPITZENGESCHWINDIGKEIT',
-            'SERIENMÄSSIGE AUTOMATIK',
-            '8,2 L/100KM FÜR 204 PS SPARSAM'
+            'Serienmäßige 5G-Tronic oder 7G-Tronic Plus Automatik',
+            'Kräftige 310 Nm Turbo-Schub (7,2 s, 240 km/h)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Leichtere Front als V6 & ruhige 66 dB',
+            'Faire 7,8–8,6 L/100km für 204 PS'
           ],
           ru: [
-            'ТЯГА 310 Н·М (7,2 С ДО 100)',
-            'МАНЁВРЕННЕЕ ТЯЖЁЛЫХ V6',
-            'МАКС. СКОРОСТЬ 240 КМ/Ч',
-            'ТОЛЬКО НАДЁЖНЫЕ АВТОМАТЫ',
-            'РАСХОД 8,2 Л/100 КМ ПРИ 204 Л.С.'
+            'В базе надёжные автоматы 5G или 7G-Tronic Plus',
+            'Резвый разгон 310 Н·м (7,2 с, 240 км/ч)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Легче V6 спереди и тишина 66 дБ на трассе',
+            'Умеренные 7,8–8,6 л/100 км для 204 л.с.'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH-BOOST M271 TIMING CHAIN WEAR',
-            'NO MANUAL GEARBOX OPTION',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'High-boost M271 EVO chain & phasers wear faster',
+            'Rear subframe rust & ELV steering lock risk',
+            'No 6-speed manual gearbox option offered',
+            'Snug rear legroom & center driveline tunnel',
+            'Higher tax tier & €1,200+ chain budget'
           ],
           de: [
-            'STARKE BELASTUNG FÜR M271-STEUERKETTE',
-            'NICHT ALS SCHALTER ERHÄLTLICH',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            'Hoher Ladedruck belastet M271-EVO-Kette & Versteller',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Nicht mit 6-Gang-Schaltgetriebe erhältlich',
+            'Knapper Fond-Knieraum & hoher Kardantunnel',
+            'Höhere Steuerklasse & 1.200 €+ Kettenbudget'
           ],
           ru: [
-            'ПОВЫШЕННАЯ НАГРУЗКА НА ЦЕПЬ M271 EVO',
-            'НЕТ ВЕРСИИ НА МЕХАНИКЕ',
-            'ПРОВЕРЯТЬ ЗАДНИЙ ПОДРАМНИК'
+            'Высокий наддув быстрее изнашивает цепь M271 EVO',
+            'Ржавчина подрамника и риск отказа замка ELV',
+            'Нет версии с 6-ступенчатой механикой',
+            'Тесный задний ряд и высокий тоннель',
+            'Выше налог и бюджет €1 200+ на цепь ГРМ'
           ]
         },
         pillarScores: {
@@ -5035,42 +5080,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'REFINED 6-CYLINDER SOUND & SMOOTHNESS',
-            'PORT INJECTION (NO CARBON BUILDUP)',
-            'NO TURBO OR HIGH-PRESSURE FUEL SYSTEM',
-            '2008+ UNITS AVOID BALANCE-SHAFT ISSUE',
-            '240 KM/H AUTOBAHN TOP SPEED'
+            'Port-injected NA V6; zero turbo or DI hardware',
+            'Silky 6-cylinder soundtrack & 240 km/h top',
+            '475 L boot & 1,800 kg braked towing',
+            'Whisper-quiet V6 refinement & 7G-Tronic auto',
+            'Accessible €8,500 entry for a 6-cylinder Benz'
           ],
           de: [
-            'SEIDIGER SECHSZYLINDER-LAUF & KLANG',
-            'SAUGROHREINSPRITZUNG (KEIN VERKOKEN)',
-            'KEIN TURBOLADER / KEINE INJEKTOREN',
-            'AB 2008 OHNE AUSGLEICHSWELLEN-PROBLEM',
-            '240 KM/H SPITZENGESCHWINDIGKEIT'
+            'Saugrohreinspritz-V6-Sauger; kein Turbo oder Direkteinspritzer',
+            'Seidiger Sechszylinder-Klang & 240 km/h Spitze',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Flüsterleise V6-Laufkultur & 7G-Tronic Automatik',
+            'Günstiger 8.500-€-Einstieg in die Sechszylinder-Klasse'
           ],
           ru: [
-            'БЛАГОРОДНЫЙ ЗВУК И ПЛАВНОСТЬ V6',
-            'ЧИСТЫЙ ВПУСК БЕЗ НАГАРА (MPI)',
-            'НЕТ ТУРБИНЫ И СЛОЖНОГО ТНВД',
-            'С 2008 Г. ИСПРАВЛЕНА ШЕСТЕРНЯ БАЛАНСИРА',
-            'МАКСИМАЛЬНАЯ СКОРОСТЬ 240 КМ/Ч'
+            'Атмосферный V6 с MPI: без турбины и ТНВД',
+            'Благородный звук 6 цилиндров и макс. 240 км/ч',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий бархатный ход V6 и автомат 7G-Tronic',
+            'Доступная цена (€8 500) за 6-цилиндровый Mercedes'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 9.8 L/100KM FUEL CONSUMPTION',
-            'CHECK PRE-2008 BALANCE-SHAFT SPROCKET',
-            'PLASTIC INTAKE MANIFOLD FLAPS WEAR'
+            'Pre-2008 M272 balance-shaft sprocket wear risk',
+            'Plastic intake manifold flaps & rear subframe rust',
+            'Modest 245 Nm torque needs revs (8.4 s)',
+            'Snug rear legroom & optional split-fold seats',
+            'Thirsty 9.3–10.3 L/100km & 8 L oil service'
           ],
           de: [
-            'DURSTIGE DURSTIG: 9,8 L/100KM',
-            'BIS ENDE 2007 AUSGLEICHSWELLE PRÜFEN',
-            'SAUGROHR-DRALLKLAPPEN VERSCHLEISSEN'
+            'Vor-2008er M272 mit Ausgleichswellen-Kettenrad-Risiko',
+            'Kunststoff-Saugrohrklappen & Hinterachsträger-Rost prüfen',
+            '245 Nm Drehmoment brauchen Drehzahl (8,4 s)',
+            'Knapper Fond-Knieraum & optionale Durchlade',
+            'Durstige 9,3–10,3 L/100km & 8 L Ölwechsel'
           ],
           ru: [
-            'ПРОЖОРЛИВЫЙ: 9,8 Л/100 КМ',
-            'ДО 2008 Г. ПРОВЕРИТЬ ЗВЕЗДУ БАЛАНСИРА',
-            'ИЗНОС ЗАСЛОНОК ВПУСКНОГО КОЛЛЕКТОРА'
+            'Риск износа звезды балансира M272 до 2008 года',
+            'Пластиковые заслонки впуска и ржавчина подрамника',
+            'Скромные 245 Н·м просят оборотов (8,4 с)',
+            'Тесный задний ряд и опция складной спинки',
+            'Высокий расход 9,3–10,3 л/100 км и 8 л масла'
           ]
         },
         pillarScores: {
@@ -5496,42 +5547,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '231 HP & 300 NM SMOOTH V6 PULL',
-            '7.2S 0–100 • 250 KM/H TOP SPEED',
-            'PORT INJECTION (NO CARBON BUILDUP)',
-            'OPTIONAL 4MATIC ALL-WHEEL GRIP',
-            '2009–2011 C 300 VERY DURABLE'
+            'Port-injected NA V6; 2009+ C 300 avoids shaft issue',
+            'Smooth 231 HP / 300 Nm pull (7.2 s, 250 km/h)',
+            '475 L boot & 1,800 kg braked towing',
+            'Whisper-quiet V6 refinement & optional 4MATIC',
+            'Clean C 300 examples hold strong collector value'
           ],
           de: [
-            '231 PS & 300 NM V6-DURCHZUG',
-            '7,2S 0–100 • 250 KM/H SPITZE',
-            'SAUGROHR-V6 (KEINE VERKOKUNG)',
-            'OPTIONAL MIT 4MATIC ALLRAD',
-            'C 300 (2009–2011) SEHR STANDFEST'
+            'Saugrohr-V6-Sauger; C 300 ab 2009 ohne Wellenproblem',
+            'Souveräne 231 PS / 300 Nm (7,2 s, 250 km/h)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Flüsterleise V6-Laufkultur & optional 4MATIC',
+            'Saubere C 300 bleiben sehr wertstabil'
           ],
           ru: [
-            'ТЯГА 3.0 V6 (231 Л.С. / 300 Н·М)',
-            '7,2 С ДО 100 • МАКС. 250 КМ/Ч',
-            'НАДЁЖНЫЙ ВПРЫСК MPI БЕЗ НАГАРА',
-            'ДОСТУПЕН ПОЛНЫЙ ПРИВОД 4MATIC',
-            'ВЕРСИИ C 300 (2009–2011) ОЧЕНЬ КРЕПКИЕ'
+            'Атмосферный V6 MPI; C 300 с 2009 г. без дефекта вала',
+            'Плавные 231 л.с. / 300 Н·м (7,2 с, 250 км/ч)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий бархатный V6 и опция полного привода 4MATIC',
+            'Ухоженные C 300 отлично держат цену'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 10.2 L/100KM FUEL CONSUMPTION',
-            'CHECK PRE-2008 C 280 BALANCE SHAFT',
-            'PLASTIC INTAKE MANIFOLD FLAPS WEAR'
+            'Pre-2008 C 280 balance-shaft sprocket wear risk',
+            'Plastic intake manifold flaps & rear subframe rust',
+            'Snug rear legroom behind tall front drivers',
+            'Thirsty 9.7–10.7 L/100km & high 3.0L CO2 tax',
+            '8 L oil service & 60k km 7G-Tronic ATF flush'
           ],
           de: [
-            'DURSTIGE DURSTIG: 10,2 L/100KM',
-            'FRÜHE 2007ER C 280 AUSGLEICHSWELLE PRÜFEN',
-            'SAUGROHR-DRALLKLAPPEN VERSCHLEISSEN'
+            'Vor-2008er C 280 mit Ausgleichswellen-Kettenrad-Risiko',
+            'Kunststoff-Saugrohrklappen & Hinterachsträger-Rost prüfen',
+            'Knapper Knieraum im Fond hinter großen Fahrern',
+            'Durstige 9,7–10,7 L/100km & hohe 3.0L-CO2-Steuer',
+            '8 L Ölwechsel & 60-Tkm-7G-Tronic-Spülung Pflicht'
           ],
           ru: [
-            'РАСХОД 10,2 Л/100 КМ В ГОРОДЕ И ТРАССЕ',
-            'РАННИЕ C 280 2007 Г. — ПРОВЕРКА БАЛАНСИРА',
-            'ИЗНОС ЗАСЛОНОК ВПУСКНОГО КОЛЛЕКТОРА'
+            'Риск износа звезды балансира на ранних C 280 (до 2008)',
+            'Пластиковые заслонки впуска и ржавчина подрамника',
+            'Тесноватый задний ряд за высоким водителем',
+            'Высокий расход 9,7–10,7 л/100 км и налог за 3.0 л',
+            '8 л масла при ТО и замена ATF 7G-Tronic (60 тыс. км)'
           ]
         },
         pillarScores: {
@@ -5957,42 +6014,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '272 HP • 6.4S 0–100 PERFORMANCE',
-            'PORT INJECTION (NO PIEZO INJECTORS)',
-            'UPGRADED 322MM SPORT BRAKES',
-            'OPTIONAL 4MATIC TRACTION',
-            '250 KM/H TOP SPEED'
+            'Port injection avoids pricey piezo DI injectors',
+            'Effortless 272 HP / 350 Nm (6.4 s) & 322 mm brakes',
+            '475 L boot & 1,800 kg braked towing',
+            'Silky V6 Autobahn refinement & optional 4MATIC',
+            'High enthusiast V6 demand keeps resale firm'
           ],
           de: [
-            '272 PS • 6,4S 0–100 PERFORMANCE',
-            'OHNE ANFÄLLIGE PIEZO-INJEKTOREN',
-            'GROSSE 322MM BREMSANLAGE',
-            'OPTIONAL MIT 4MATIC ALLRAD',
-            '250 KM/H AUTOBAHN-EXPRESS'
+            'Saugrohreinspritzung spart teure Piezo-Injektoren',
+            'Kräftige 272 PS / 350 Nm (6,4 s) & 322-mm-Bremsen',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Seidige V6-Autobahn-Kultur & optional 4MATIC',
+            'Hohe Liebhaber-Nachfrage hält Restwert stabil'
           ],
           ru: [
-            'ДИНАМИКА 6,4 С ДО 100 (272 Л.С.)',
-            'БЕЗ ДОРОГИХ ПЬЕЗОФОРСУНОК',
-            'УСИЛЕННЫЕ ТОРМОЗА 322 ММ',
-            'ОПЦИЯ ПОЛНОГО ПРИВОДА 4MATIC',
-            'КРЕЙСЕРСКИЕ 250 КМ/Ч'
+            'Распределённый впрыск без дорогих пьезофорсунок',
+            'Мощные 272 л.с. / 350 Н·м (6,4 с) и диски 322 мм',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Бархатный ход V6 на трассе и опция 4MATIC',
+            'Высокий спрос ценителей держит цену'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 10.8 L/100KM',
-            'CHECK PRE-2008 BALANCE SHAFT',
-            'HIGHER 3.5L TAX & RUNNING COSTS'
+            'Check pre-2008 M272 balance-shaft sprocket',
+            'Rear subframe rust & plastic intake flaps',
+            'Snug rear legroom & center driveline tunnel',
+            'Thirsty 10.3–11.3 L/100km (610 km tank range)',
+            'Steep 3.5L CO2 tax & 272 HP insurance tier'
           ],
           de: [
-            'DURSTIG: 10,8 L/100KM',
-            'FRÜHE 2007ER AUSGLEICHSWELLE PRÜFEN',
-            'HÖHERE 3.5L STEUER & UNTERHALT'
+            'Vor-2008er M272 auf Ausgleichswellen-Rad prüfen',
+            'Hinterachsträger-Rost & Kunststoff-Saugrohrklappen',
+            'Knapper Fond-Knieraum & hoher Kardantunnel',
+            'Durstige 10,3–11,3 L/100km (nur 610 km Reichweite)',
+            'Hohe 3.5L-CO2-Steuer & 272-PS-Versicherung'
           ],
           ru: [
-            'РАСХОД 10,8 Л/100 КМ',
-            'ДО 2008 Г. ПРОВЕРИТЬ БАЛАНСИРНЫЙ ВАЛ',
-            'ДОРОГОЕ СОДЕРЖАНИЕ И НАЛОГ ЗА 3.5 Л'
+            'Проверить звезду балансира M272 до 2008 года',
+            'Ржавчина подрамника и пластиковые заслонки впуска',
+            'Тесноватый задний ряд и высокий тоннель',
+            'Расход 10,3–11,3 л/100 км (запас ~610 км)',
+            'Высокий налог за 3.5 л и страховка на 272 л.с.'
           ]
         },
         pillarScores: {
@@ -6421,42 +6484,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '292 HP • 6.2S 0–100 ACCELERATION',
-            'GOOD 9.6 L/100KM ECONOMY FOR A 3.5L V6',
-            'ALL UNITS POST-BALANCE-SHAFT FIX',
-            'UPGRADED 322MM FRONT BRAKES',
-            'RARE COLLECTOR SPEC'
+            'All CGI units post-date M272 balance-shaft issue',
+            'Crisp 292 HP / 365 Nm RWD (6.2 s) & 322 mm brakes',
+            '475 L boot & 1,800 kg braked towing',
+            'Whisper-quiet V6 cabin & Dynamic Handling option',
+            'Rare 292 HP spec & 9.1–10.1 L/100km for 3.5L'
           ],
           de: [
-            '292 PS • 6,2S 0–100 SPRINT',
-            'GUTE 9,6 L/100KM FÜR EINEN 3.5L V6',
-            'ALLE OHNE AUSGLEICHSWELLEN-DEFEKT',
-            'GROSSE 322MM SPORTBREMSEN',
-            'SELTENES SAMMLER-MODELL'
+            'Alle CGI-Modelle ohne M272-Ausgleichswellen-Defekt',
+            'Spritzige 292 PS / 365 Nm RWD (6,2 s) & 322-mm-Bremse',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Flüsterleiser V6 & Fahrdynamik-Paket optional',
+            'Seltenes 292-PS-Modell & faire 9,1–10,1 L für 3.5L'
           ],
           ru: [
-            'РАЗГОН 6,2 С ДО 100 (292 Л.С.)',
-            'ЭКОНОМИЧНЫЕ 9,6 Л/100 КМ ДЛЯ 3.5 V6',
-            'БЕЗ ПРОБЛЕМЫ ШЕСТЕРНИ БАЛАНСИРА',
-            'УСИЛЕННЫЕ ТОРМОЗА 322 ММ',
-            'РЕДКАЯ И ЦЕННАЯ МОДИФИКАЦИЯ'
+            'Все CGI выпущены уже без дефекта балансира M272',
+            'Резвые 292 л.с. / 365 Н·м (6,2 с) и диски 322 мм',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий салон с V6 и опция пакета Dynamic Handling',
+            'Редкая версия 292 л.с. и умеренные 9,1–10,1 л для 3.5'
           ]
         },
         notableNegatives: {
           en: [
-            'EXPENSIVE PIEZO INJECTORS & NOX SENSORS',
-            'STRICTER DIRECT-INJECTION FUEL CARE',
-            'NO 4MATIC OPTION ON CGI'
+            'Very expensive piezo injectors & NOx sensors',
+            'Rear subframe rust & ELV steering lock motor',
+            'RWD-only (no 4MATIC all-weather option)',
+            'Snug rear legroom & 525 kg payload limit',
+            'High 3.5L tax, 8 L oil & 292 HP insurance'
           ],
           de: [
-            'TEURE PIEZO-INJEKTOREN & NOX-SENSOREN',
-            'EMPFINDLICHERE DIREKTEINSPRITZUNG',
-            'ALS CGI NICHT MIT 4MATIC ERHÄLTLICH'
+            'Sehr teure Piezo-Injektoren & NOx-Sensoren',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Nur Hinterradantrieb (kein 4MATIC-Allrad verfügbar)',
+            'Knapper Fond-Knieraum & 525 kg Zuladung',
+            'Hohe 3.5L-Steuer, 8 L Öl & 292-PS-Versicherung'
           ],
           ru: [
-            'ДОРОГИЕ ПЬЕЗОФОРСУНКИ И ДАТЧИКИ NOx',
-            'ТРЕБОВАТЕЛЕН К КАЧЕСТВУ ТОПЛИВА',
-            'НЕ БЫВАЕТ С ПОЛНЫМ ПРИВОДОМ 4MATIC'
+            'Очень дорогие пьезофорсунки и датчики NOx',
+            'Ржавчина подрамника и отказ замка руля ELV',
+            'Только задний привод (версии 4MATIC не было)',
+            'Тесноватый задний ряд и нагрузка до 525 кг',
+            'Высокий налог за 3.5 л, 8 л масла и страховка'
           ]
         },
         pillarScores: {
@@ -6890,42 +6959,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '306 HP • SPORTY 6.0S 0–100 PERFORMANCE',
-            'GOOD ECO 8.8 L/100KM FOR 3.5L V6',
-            'ROBUST & MODERN M276 ENGINE',
-            'FACELIFT CABIN + 7G-TRONIC PLUS',
-            'OPTIONAL 4MATIC + 322MM BRAKES'
+            'Modern, robust M276 V6 & 7G-Tronic Plus',
+            'Rapid 306 HP / 370 Nm (6.0 s) & 322 mm brakes',
+            '475 L boot & 1,800 kg braked towing',
+            'Facelift cabin, optional 4MATIC & 66 dB quiet',
+            'Impressive 8.3–9.3 L/100km for 306 HP'
           ],
           de: [
-            '306 PS • 6,0S 0–100 SPRINTWERT',
-            'GUTE 8,8 L/100KM FÜR EINEN 3.5L V6',
-            'ROBUSTER & MODERNER M276-MOTOR',
-            'MOPF-COCKPIT + 7G-TRONIC PLUS',
-            'OPTIONAL 4MATIC + 322MM BREMSEN'
+            'Moderner, robuster M276-V6 & 7G-Tronic Plus',
+            'Starke 306 PS / 370 Nm (6,0 s) & 322-mm-Bremse',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Mopf-Cockpit, optional 4MATIC & ruhige 66 dB',
+            'Sparsame 8,3–9,3 L/100km für 306 PS'
           ],
           ru: [
-            '306 Л.С. • РАЗГОН ВСЕГО 6,0 С ДО 100',
-            'ЭКОНОМИЧНЫЕ 8,8 Л/100 КМ ДЛЯ 3.5 V6',
-            'НАДЁЖНЫЙ И СОВРЕМЕННЫЙ МОТОР M276',
-            'РЕСТАЙЛИНГОВЫЙ САЛОН + 7G-TRONIC PLUS',
-            'ОПЦИЯ 4MATIC И ТОРМОЗА 322 ММ'
+            'Современный надёжный V6 M276 и 7G-Tronic Plus',
+            'Быстрые 306 л.с. / 370 Н·м (6,0 с) и диски 322 мм',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Рестайлинг-салон, опция 4MATIC и тишина 66 дБ',
+            'Удивительные 8,3–9,3 л/100 км для 306 л.с.'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH COLLECTOR USED PRICES (€16.5K+)',
-            'EARLY 2011–2012 CHAIN TENSIONER CHECK-VALVE TSB',
-            '3.5L TAX & INSURANCE BRACKET'
+            'Early 2011–2012 chain tensioner check-valve TSB',
+            'Rear subframe rust & ELV steering lock risk',
+            'Snug rear legroom & optional split-fold seats',
+            'High €16,500+ collector used entry prices',
+            'Steep 3.5L road tax & 306 HP insurance tier'
           ],
           de: [
-            'HOHER GEBRAUCHTPREIS (AB CA. 16.500 €)',
-            '2011–2012 KETTENSPANNER-RÜCKSCHLAGVENTILE PRÜFEN',
-            'HOHE 3.5L STEUER & VERSICHERUNG'
+            '2011–2012er Kettenspanner-Rückschlagventile prüfen',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Knapper Fond-Knieraum & optionale Durchlade',
+            'Hohe Sammler-Gebrauchtpreise ab 16.500 €+',
+            'Hohe 3.5L-Kfz-Steuer & 306-PS-Versicherung'
           ],
           ru: [
-            'ВЫСОКАЯ ЦЕНА НА ВТОРИЧКЕ (€16 500+)',
-            'НА АВТО 2011–2012 Г. ОБНОВИТЬ НАТЯЖИТЕЛИ',
-            'ДОРОГОЙ НАЛОГ И СТРАХОВКА ЗА 3.5 Л'
+            'На авто 2011–2012 г. проверить клапаны натяжителей',
+            'Ржавчина подрамника и риск отказа замка ELV',
+            'Тесный задний ряд и опция складной спинки',
+            'Высокие цены на вторичке от €16 500+',
+            'Высокий налог за 3.5 л и страховка на 306 л.с.'
           ]
         },
         pillarScores: {
@@ -7371,42 +7446,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'EFFICIENT 5.3 L/100KM',
-            '300 NM FROM DETUNED 2.1L BLOCK',
-            'LOW STRESS ON ENGINE INTERNALS',
-            'CRISP RWD CHASSIS BALANCE',
-            '1,800 KG BRAKED TOWING'
+            'Detuned 2.1L OM651 runs minimal internal stress',
+            'Early 300 Nm @ 1,400 rpm & balanced RWD',
+            '475 L boot & 1,800 kg braked towing',
+            'Tight 10.8 m turning circle & 66 dB cabin',
+            '4.9–5.7 L/100km yields ~1,245 km tank range'
           ],
           de: [
-            'SPARSAM: 5,3 L/100KM',
-            '300 NM TROTZ GEDROSSELTER LEISTUNG',
-            'GERINGE MOTORBELASTUNG (LANGLEBIG)',
-            'AUSGEWOGENES HECKANTRIEB-FAHRWERK',
-            '1.800 KG ANHÄNGELAST GEBREMST'
+            'Gedrosselter 2.1L OM651 läuft sehr materialschonend',
+            'Frühe 300 Nm ab 1.400 U/min & ruhiger Heckantrieb',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Handlicher 10,8-m-Wendekreis & ruhige 66 dB',
+            '4,9–5,7 L/100km ergeben ~1.245 km Reichweite'
           ],
           ru: [
-            'РЕАЛЬНЫЙ РАСХОД 5,3 Л/100 КМ',
-            'ТЯГА 300 Н·М С НИЗКИХ ОБОРОТОВ',
-            'МИНИМАЛЬНАЯ НАГРУЗКА НА БЛОК 2.1 Л',
-            'СБАЛАНСИРОВАННЫЙ ЗАДНИЙ ПРИВОД',
-            'БУКСИРОВКА ДО 1 800 КГ'
+            'Дефорсированный 2.1L OM651 работает с большим запасом',
+            'Ранние 300 Н·м с 1 400 об/мин и баланс RWD',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Малый разворот 10,8 м и тихий салон 66 дБ',
+            'Расход 4,9–5,7 л/100 км даёт ~1 245 км на баке'
           ]
         },
         notableNegatives: {
           en: [
-            'MODEST 10.5S 0–100 TOP-END PACE',
-            'WATCH OM651 REAR TIMING CHAIN & WATER PUMP',
-            'EURO 5 CITY DIESEL RESTRICTIONS'
+            'OM651 rear timing chain & plastic water pump',
+            'Rear subframe rust & ELV steering lock motor',
+            'Modest 10.5 s sprint & 208 km/h top end',
+            'Snug rear legroom behind tall front drivers',
+            'Euro 5 diesel faces urban low-emission bans'
           ],
           de: [
-            'GEMÄCHLICHE 10,5S 0–100 OBENHERAUS',
-            'OM651 STEUERKETTE & WASSERPUMPE PRÜFEN',
-            'EURO-5-UMWELTZONEN-LIMIT'
+            'OM651-Steuerkette hinten & Kunststoff-Wasserpumpe',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Gemächliche 10,5 s Sprintzeit & 208 km/h Spitze',
+            'Knapper Fond-Knieraum hinter großen Fahrern',
+            'Euro-5-Diesel von städtischen Fahrverboten betroffen'
           ],
           ru: [
-            'СПОКОЙНЫЙ РАЗГОН 10,5 С ДО 100',
-            'ПРОВЕРЯТЬ ЦЕПЬ ГРМ И ПОМПУ OM651',
-            'НОРМЫ EURO 5 ДЛЯ ЦЕНТРА ГОРОДОВ'
+            'Задняя цепь ГРМ OM651 и пластиковая помпа',
+            'Ржавчина подрамника и моторчик замка руля ELV',
+            'Скромный разгон 10,5 с и 208 км/ч максималки',
+            'Тесный задний ряд за высоким водителем',
+            'Дизель Euro 5 ограничен в центрах городов ЕС'
           ]
         },
         pillarScores: {
@@ -7849,42 +7930,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LEGENDARY DUPLEX-CHAIN OM646 ENGINE',
-            'IRON BLOCK & FRONT-ACCESS TIMING CHAIN',
-            'BULLETPROOF 5-SPEED AUTOMATIC',
-            '6.1 L/100KM',
-            'CHEAPEST RELIABLE DIESEL ENTRY'
+            'Legendary duplex-chain iron-block OM646 & 5G-Tronic',
+            'Steady 270 Nm pull & balanced RWD chassis',
+            '475 L boot & 1,800 kg braked towing',
+            'Tight 10.8 m turning circle & 7 airbags',
+            'Cheapest reliable diesel (€6,800) & 5.7–6.5 L'
           ],
           de: [
-            'LEGENDÄRER DUPLEX-KETTEN-OM646',
-            'GRAUGUSS-BLOCK & SOLIDE VORDER-KETTE',
-            'UNVERWÜSTLICHE 5G-TRONIC AUTOMATIK',
-            '6,1 L/100KM VERBRAUCH',
-            'GÜNSTIGSTER ROBUSTER DIESEL-EINSTIEG'
+            'Legendärer Duplex-Ketten-OM646 (Grauguss) & 5G-Tronic',
+            'Ruhige 270 Nm Schubkraft & ausgewogener Heckantrieb',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Handlicher 10,8-m-Wendekreis & 7 Airbags',
+            'Günstigster Dauerläufer-Diesel (6.800 €) & 5,7–6,5 L'
           ],
           ru: [
-            'ЛЕГЕНДАРНЫЙ МОТОР OM646 С ДВОЙНОЙ ЦЕПЬЮ',
-            'ЧУГУННЫЙ БЛОК И ПЕРЕДНЯЯ ЦЕПЬ ГРМ',
-            'НЕУБИВАЕМЫЙ 5-СТ. АВТОМАТ',
-            'РЕАЛЬНЫЙ РАСХОД 6,1 Л/100 КМ',
-            'ЛУЧШИЙ БЮДЖЕТНЫЙ ДИЗЕЛЬ ПО НАДЁЖНОСТИ'
+            'Легендарный чугунный OM646 с двойной цепью и 5G-Tronic',
+            'Ровная тяга 270 Н·м и баланс заднего привода',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Малый разворот 10,8 м и 7 подушек безопасности',
+            'Самый доступный крепкий дизель (€6 800) и 5,7–6,5 л'
           ]
         },
         notableNegatives: {
           en: [
-            'EURO 4 CITY BAN RESTRICTIONS',
-            'MODEST 10.4S 0–100 PACE (270 NM)',
-            'CHECK INJECTOR COPPER SEALS & SUBFRAME'
+            'Injector copper seals & rear subframe rust',
+            'Modest 10.4 s sprint & 215 km/h top end',
+            'Snug rear legroom behind tall front drivers',
+            'Louder pre-facelift diesel clatter at cold idle',
+            'Euro 4 diesel faces urban low-emission bans'
           ],
           de: [
-            'EURO-4-DIESEL (UMWELTZONEN-LIMIT)',
-            'GEMÄCHLICHE 10,4S 0–100 (270 NM)',
-            'INJEKTORDICHTUNGEN & HINTERACHSE PRÜFEN'
+            'Injektor-Kupferdichtungen & Hinterachsträger-Rost prüfen',
+            'Gemächliche 10,4 s Sprintzeit & 215 km/h Spitze',
+            'Knapper Fond-Knieraum hinter großen Fahrern',
+            'Kernigeres Vor-Mopf-Dieselnageln im Kaltlauf',
+            'Euro-4-Diesel von Umweltzonen-Verboten betroffen'
           ],
           ru: [
-            'ЭКОКЛАСС EURO 4 (ОГРАНИЧЕНИЯ В ЕС)',
-            'СПОКОЙНЫЙ РАЗГОН 10,4 С ДО 100',
-            'ПРОВЕРЯТЬ ШАЙБЫ ФОРСУНОК И ПОДРАМНИК'
+            'Медные шайбы форсунок и ржавчина подрамника',
+            'Спокойный разгон 10,4 с и 215 км/ч максималки',
+            'Тесноватый задний ряд за высоким водителем',
+            'Более шумный дорестайлинговый дизель на холодную',
+            'Экокласс Euro 4 ограничен в центрах городов ЕС'
           ]
         },
         pillarScores: {
@@ -8327,39 +8414,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BIG 360 NM MID-RANGE PUNCH',
-            'EFFICIENT 5.5 L/100KM',
-            'EURO 5 & 7G-TRONIC PLUS OPTION',
-            'PROVEN 350K+ KM FLEET BASE'
+            'Proven 350k+ km fleet base & 7G-Tronic Plus',
+            'Big 360 Nm upgrade (+90 Nm over OM646, 9.1 s)',
+            '475 L boot & 1,800 kg braked towing',
+            'Quiet 66 dB cruise & Euro 5 urban access',
+            '5.1–5.9 L/100km yields ~1,200 km tank range'
           ],
           de: [
-            'STARKE 360 NM DREHMOMENT-AUSBEUTE',
-            'SPARSAM: 5,5 L/100KM',
-            'EURO 5 & 7G-TRONIC PLUS OPTIONAL',
-            'LANGSTRECKENERPROBTE TAXI-BASIS'
+            'Langstreckenerprobte 350-Tkm+-Basis & 7G-Tronic Plus',
+            'Starkes 360-Nm-Plus (+90 Nm vs. OM646, 9,1 s)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Ruhige 66 dB auf Langstrecke & Euro 5',
+            '5,1–5,9 L/100km ergeben ~1.200 km Reichweite'
           ],
           ru: [
-            'ОЩУТИМЫЕ 360 Н·М ТЯГИ В СЕРЕДИНЕ',
-            'РАСХОД ВСЕГО 5,5 Л/100 КМ',
-            'EURO 5 И АКПП 7G-TRONIC PLUS',
-            'ПРОВЕРЕННЫЙ КОРПОРАТИВНЫЙ РЕСУРС'
+            'Проверенная база с ресурсом 350+ тыс. км и 7G-Tronic Plus',
+            'Мощная прибавка 360 Н·м (+90 Н·м к OM646, 9,1 с)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий ход 66 дБ на трассе и стандарт Euro 5',
+            'Расход 5,1–5,9 л/100 км даёт ~1 200 км на баке'
           ]
         },
         notableNegatives: {
           en: [
-            'WATCH OM651 REAR TIMING CHAIN & WATER PUMP',
-            'EARLY 2009–2011 DELPHI INJECTOR RECALL',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'OM651 rear timing chain & plastic water pump',
+            'Early 2009–2011 Delphi injector recall check',
+            'Rear subframe rust & ELV steering lock risk',
+            'Snug rear legroom & center driveline tunnel',
+            '60k km 7G-Tronic ATF flush & DPF care'
           ],
           de: [
-            'OM651 STEUERKETTE HINTEN & WASSERPUMPE',
-            'FRÜHE 2009–11 DELPHI-INJEKTOR-AKTION PRÜFEN',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            'OM651-Steuerkette hinten & Kunststoff-Wasserpumpe',
+            'Frühe 2009–11er Delphi-Injektor-Aktion prüfen',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Knapper Fond-Knieraum & hoher Kardantunnel',
+            '60-Tkm-7G-Tronic-Spülung & DPF-Pflege nötig'
           ],
           ru: [
-            'ЗАДНЯЯ ЦЕПЬ ГРМ И ПОМПА OM651',
-            'ПРОВЕРИТЬ ЗАМЕНУ ФОРСУНОК DELPHI (2009–11)',
-            'ОСМОТРЕТЬ ЗАДНИЙ ПОДРАМНИК'
+            'Задняя цепь ГРМ OM651 и пластиковая помпа',
+            'На авто 2009–2011 проверить замену форсунок Delphi',
+            'Ржавчина подрамника и риск отказа замка ELV',
+            'Тесноватый задний ряд и центральный тоннель',
+            'Замена ATF раз в 60 тыс. км и контроль DPF'
           ]
         },
         pillarScores: {
@@ -8801,42 +8897,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '170 HP & 400 NM AUTOBAHN PUNCH',
-            'LEGENDARY DUPLEX-CHAIN OM646 BLOCK',
-            'INDESTRUCTIBLE 5-SPEED AUTOMATIC',
-            '6.3 L/100KM',
-            'NO PIEZO INJECTOR RECALL ISSUES'
+            'Indestructible duplex-chain OM646 & 5G-Tronic',
+            'Strong 170 HP / 400 Nm punch (8.5 s, 229 km/h)',
+            '475 L boot & 1,800 kg braked towing',
+            'Balanced RWD poise & 5-star Euro NCAP',
+            '5.9–6.7 L/100km & no piezo injector woes'
           ],
           de: [
-            '170 PS & 400 NM AUTOBAHN-DURCHZUG',
-            'UNZERSTÖRBARER DUPLEX-KETTEN-OM646',
-            'ROBUSTE 5G-TRONIC WANDLERAUTOMATIK',
-            '6,3 L/100KM VERBRAUCH',
-            'OHNE PIEZO-INJEKTOR-PROBLEME'
+            'Unzerstörbarer Duplex-Ketten-OM646 & 5G-Tronic',
+            'Kräftige 170 PS / 400 Nm (8,5 s, 229 km/h)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Ausgewogener Heckantrieb & 5-Sterne Euro NCAP',
+            '5,9–6,7 L/100km & ohne Piezo-Injektor-Probleme'
           ],
           ru: [
-            '170 Л.С. И 400 Н·М ДЛЯ ТРАССЫ',
-            'ЛЕГЕНДАРНЫЙ OM646 С ДВОЙНОЙ ЦЕПЬЮ',
-            'НЕУБИВАЕМАЯ АКПП 5G-TRONIC',
-            'РАСХОД 6,3 Л/100 КМ',
-            'БЕЗ КАПРИЗНЫХ ПЬЕЗОФОРСУНОК'
+            'Неубиваемый OM646 с двойной цепью и 5G-Tronic',
+            'Уверенные 170 л.с. / 400 Н·м (8,5 с, 229 км/ч)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Сбалансированный RWD и 5 звёзд Euro NCAP',
+            'Расход 5,9–6,7 л/100 км без капризных пьезофорсунок'
           ]
         },
         notableNegatives: {
           en: [
-            'EURO 4 EMISSIONS CITY LIMIT',
-            'LOUDER ENGINE NOISE THAN FACELIFT MODEL',
-            'CHECK INJECTOR SEALS & REAR SUBFRAME'
+            'Injector copper seals & rear subframe rust',
+            'Snug rear legroom & optional split-fold seats',
+            'Louder pre-facelift diesel note than OM651',
+            'Euro 4 emissions restrict low-emission city zones',
+            '60k km 5G-Tronic ATF & pilot bushing check'
           ],
           de: [
-            'NUR EURO 4 (STADT-FAHRVERBOTSRISIKO)',
-            'KERNIGERER KLANG ALS FACELIFT-OM651',
-            'INJEKTORDICHTUNGEN & HINTERACHSE PRÜFEN'
+            'Injektor-Kupferdichtungen & Hinterachsträger-Rost prüfen',
+            'Knapper Fond-Knieraum & optionale Durchlade',
+            'Kernigerer Diesel-Klang als beim neueren OM651',
+            'Euro-4-Einstufung schränkt städtische Umweltzonen ein',
+            '60-Tkm-5G-Tronic-Ölwechsel & Steckerhülse prüfen'
           ],
           ru: [
-            'НОРМЫ EURO 4 (ОГРАНИЧЕНИЯ В ЕВРОПЕ)',
-            'БОЛЕЕ ШУМНЫЙ МОТОР ПО СРАВНЕНИЮ С РЕСТАЙЛИНГОМ',
-            'ПРОВЕРЯТЬ ШАЙБЫ ФОРСУНОК И ПОДРАМНИК'
+            'Медные шайбы форсунок и ржавчина подрамника',
+            'Тесный задний ряд и опциональная складная спинка',
+            'Шумнее на холостом ходу, чем рестайлинговый OM651',
+            'Нормы Euro 4 ограничивают въезд в центры городов ЕС',
+            'Замена ATF в 5G-Tronic (60 тыс. км) и разъём платы'
           ]
         },
         pillarScores: {
@@ -9279,42 +9381,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '400 NM BI-TURBO SMOOTH PULL (8.1S)',
-            '5.6 L/100KM HIGHWAY',
-            '7G-TRONIC PLUS + OPTIONAL 4MATIC',
-            '1,800 KG BRAKED TOWING CAPACITY',
-            'HIGHEST PARTS & MECHANIC SUPPORT'
+            '#1 European W204 bestseller; vast parts support',
+            'Instant 400 Nm @ 1,400 rpm (8.1 s, 232 km/h)',
+            '475 L boot & 1,800 kg braked towing',
+            '7G-Tronic Plus, optional 4MATIC & 66 dB quiet',
+            '5.2–6.0 L/100km yields ~1,180 km tank range'
           ],
           de: [
-            '400 NM BI-TURBO-DURCHZUG (8,1S)',
-            '5,6 L/100KM AUTOBAHN',
-            '7G-TRONIC PLUS + OPTIONAL 4MATIC',
-            '1.800 KG STARKE ANHÄNGELAST',
-            'BESTE TEILE- & WERKSTATTVERSORGUNG'
+            'Europas W204-Bestseller Nr. 1; beste Teileversorgung',
+            'Sofortige 400 Nm ab 1.400 U/min (8,1 s, 232 km/h)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            '7G-Tronic Plus, optional 4MATIC & ruhige 66 dB',
+            '5,2–6,0 L/100km ergeben ~1.180 km Reichweite'
           ],
           ru: [
-            '400 Н·М БИ-ТУРБО (8,1 С ДО 100)',
-            'РАСХОД 5,6 Л/100 КМ НА ТРАССЕ',
-            '7G-TRONIC PLUS И ОПЦИЯ 4MATIC',
-            'БУКСИРОВКА ПРИЦЕПА ДО 1 800 КГ',
-            'МАКСИМУМ ЗАПЧАСТЕЙ И ОПЫТА СЕРВИСА'
+            'Бестселлер W204 в Европе; максимум запчастей и сервиса',
+            'Мгновенные 400 Н·м с 1 400 об/мин (8,1 с, 232 км/ч)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            '7G-Tronic Plus, опция 4MATIC и тишина 66 дБ',
+            'Расход 5,2–6,0 л/100 км даёт ~1 180 км на баке'
           ]
         },
         notableNegatives: {
           en: [
-            'WATCH OM651 REAR TIMING CHAIN & WATER PUMP',
-            'EARLY 2009–2011 DELPHI INJECTOR RECALL',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'OM651 rear timing chain & plastic water pump',
+            'Early 2009–2011 Delphi injector recall check',
+            'Rear subframe rust & ELV steering lock risk',
+            'Snug rear legroom behind tall front drivers',
+            '60k km ATF flush & Euro 5 city limits'
           ],
           de: [
-            'OM651 STEUERKETTE HINTEN & WASSERPUMPE',
-            'FRÜHE 2009–11 DELPHI-INJEKTOR-AKTION PRÜFEN',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            'OM651-Steuerkette hinten & Kunststoff-Wasserpumpe',
+            'Frühe 2009–11er Delphi-Injektor-Aktion prüfen',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Knapper Fond-Knieraum hinter großen Fahrern',
+            '60-Tkm-Automatikspülung & Euro-5-Umweltzonen'
           ],
           ru: [
-            'ЗАДНЯЯ ЦЕПЬ ГРМ И ПОМПА OM651',
-            'НА 2009–11 ПРОВЕРИТЬ ЗАМЕНУ ФОРСУНОК',
-            'ОСМОТРЕТЬ ЗАДНИЙ ПОДРАМНИК'
+            'Задняя цепь ГРМ OM651 и пластиковая помпа',
+            'На 2009–2011 проверить замену форсунок Delphi',
+            'Ржавчина подрамника и риск отказа замка ELV',
+            'Тесный задний ряд за высоким водителем',
+            'Замена ATF (60 тыс. км) и ограничения Euro 5'
           ]
         },
         pillarScores: {
@@ -9748,42 +9856,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'MONSTROUS 500 NM FROM 4-CYLINDER',
-            '7.0S 0–100 • 240 KM/H TOP SPEED',
-            'ONLY 5.9 L/100KM',
-            'LIGHTER FRONT END THAN V6 CDI',
-            '7G-TRONIC PLUS + OPTIONAL 4MATIC'
+            '7G-Tronic Plus & lighter nose than V6 CDI',
+            'V8-rivaling 500 Nm & 7.0 s sprint (240 km/h)',
+            '475 L boot & 1,800 kg braked towing',
+            'Quiet 66 dB cruise & optional 4MATIC grip',
+            '5.5–6.3 L/100km yields ~1,120 km tank range'
           ],
           de: [
-            'BRACHIALE 500 NM AUS VIER ZYLINDERN',
-            '7,0S 0–100 • 240 KM/H SPITZE',
-            'NUR 5,9 L/100KM VERBRAUCH',
-            'HANDLICHER ALS DIE SCHWEREN V6 CDI',
-            '7G-TRONIC PLUS + OPTIONAL 4MATIC'
+            '7G-Tronic Plus & leichtere Front als beim V6 CDI',
+            'Starke 500 Nm & 7,0 s Sprintzeit (240 km/h)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Ruhige 66 dB auf Langstrecke & optional 4MATIC',
+            '5,5–6,3 L/100km ergeben ~1.120 km Reichweite'
           ],
           ru: [
-            'ВПЕЧАТЛЯЮЩИЕ 500 Н·М С 2.1 ЛИТРА',
-            '7,0 С ДО 100 • МАКС. 240 КМ/Ч',
-            'РАСХОД ВСЕГО 5,9 Л/100 КМ',
-            'ЛЕГЧЕ ТЯЖЁЛЫХ ДИЗЕЛЕЙ V6 НА НОСУ',
-            '7G-TRONIC PLUS И ОПЦИЯ 4MATIC'
+            '7G-Tronic Plus и более лёгкий передок, чем у V6 CDI',
+            'Паровозные 500 Н·м и 7,0 с до 100 (240 км/ч)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий ход 66 дБ и опция полного привода 4MATIC',
+            'Расход 5,5–6,3 л/100 км даёт ~1 120 км на баке'
           ]
         },
         notableNegatives: {
           en: [
-            'EARLY 2008–11 DELPHI INJECTORS CRITICAL',
-            'HIGHER STRESS ON OM651 CHAIN & TURBOS',
-            'CHECK REAR AXLE SUBFRAME RUST'
+            'Early 2008–2011 Delphi injectors critical recall',
+            'High boost stresses OM651 chain & twin turbos',
+            'Rear subframe rust & ELV steering lock risk',
+            'Snug rear legroom behind tall front drivers',
+            '15k km oil changes & higher 204 HP tax'
           ],
           de: [
-            '2008–11 DELPHI-INJEKTOR-RÜCKRUF PFLICHT',
-            'STÄRKERE BELASTUNG FÜR KETTE & LADER',
-            'HINTERACHSTRÄGER AUF ROST PRÜFEN'
+            '2008–2011er Delphi-Injektor-Rückruf zwingend prüfen',
+            'Hoher Ladedruck belastet OM651-Kette & Bi-Turbo',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Knapper Fond-Knieraum hinter großen Fahrern',
+            '15-Tkm-Ölwechsel & höhere 204-PS-Steuerklasse'
           ],
           ru: [
-            'КРИТИЧНА ЗАМЕНА ФОРСУНОК DELPHI (2008–11)',
-            'ВЫШЕ НАГРУЗКА НА ЦЕПЬ ГРМ И БИ-ТУРБО',
-            'ОСМОТРЕТЬ ЗАДНИЙ ПОДРАМНИК'
+            'Критична проверка отзыва форсунок Delphi (2008–2011)',
+            'Высокий наддув нагружает цепь OM651 и би-турбо',
+            'Ржавчина подрамника и риск отказа замка ELV',
+            'Тесный задний ряд за высоким водителем',
+            'Замена масла каждые 15 тыс. км и налог на 204 л.с.'
           ]
         },
         pillarScores: {
@@ -10209,45 +10323,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'REFINED 6-CYLINDER DIESEL SMOOTHNESS',
-            'STRONG 510 NM TORQUE (6.9S 0–100)',
-            '250 KM/H AUTOBAHN CRUISER',
-            'OPTIONAL 4MATIC + 322MM BRAKES',
-            'PROVEN 400K+ KM V6 BOTTOM END'
+            'Proven 400k+ km OM642 V6 bottom end',
+            '510 Nm V6 wave (6.9 s) & 322 mm brakes',
+            '475 L boot & 1,800 kg braked towing',
+            'Whisper-quiet V6 diesel & optional 4MATIC',
+            'Strong €8,900 value for 250 km/h V6 luxury'
           ],
           de: [
-            'SEIDIGE SECHSZYLINDER-LAUFRUHE',
-            '510 NM DREHMOMENT-WELLE (6,9S 0–100)',
-            '250 KM/H AUTOBAHN-EXPRESS',
-            'OPTIONAL 4MATIC + 322MM BREMSEN',
-            'ROBUSTER 400.000+ KM RUMPFMOTOR'
+            'Robuster 400.000-km+-OM642-V6-Rumpfmotor',
+            '510 Nm V6-Welle (6,9 s) & 322-mm-Bremsen',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Flüsterleiser V6-Diesel & optional 4MATIC',
+            'Starkes 8.900-€-Angebot für 250-km/h-V6-Luxus'
           ],
           ru: [
-            'ПЛАВНОСТЬ И ЗВУК 6-ЦИЛИНДРОВОГО ДИЗЕЛЯ',
-            'ТЯГА 510 Н·М (6,9 С ДО 100)',
-            'КРЕЙСЕРСКИЕ 250 КМ/Ч НА ТРАССЕ',
-            'ОПЦИЯ 4MATIC И ТОРМОЗА 322 ММ',
-            'ВЫНОСЛИВЫЙ БЛОК С РЕСУРСОМ 400+ ТЫС. КМ'
+            'Выносливый низ блока V6 OM642 (ресурс 400+ тыс. км)',
+            'Волна тяги 510 Н·м (6,9 с) и диски 322 мм',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Тихий бархатный V6 дизель и опция 4MATIC',
+            'Отличная цена €8 900 за премиум-V6 на 250 км/ч'
           ]
         },
         notableNegatives: {
           en: [
-            'OIL COOLER SEALS IN V-VALLEY LEAK',
-            'EURO 4 EMISSIONS & HIGH 3.0L TAX',
-            'THIRSTIER 7.6 L/100KM CONSUMPTION',
-            'SWIRL FLAP MOTOR WEARS OUT'
+            'V-valley oil cooler seals leak (upgrade to Viton)',
+            'Swirl flap (EKAS) motor & rear subframe rust',
+            'Snug rear legroom & center driveline tunnel',
+            'Euro 4 diesel faces urban low-emission bans',
+            '7.2–8.0 L/100km & steep 3.0L diesel tax'
           ],
           de: [
-            'ÖLKÜHLER-DICHTUNGEN IM V-RAUM UNDICHT',
-            'EURO 4 & HOHE 3.0L DIESELSTEUER',
-            'HÖHERER VERBRAUCH (7,6 L/100KM)',
-            'DRALLKLAPPEN-STELLMOTOR VERSCHLEISST'
+            'Ölkühler-Dichtungen im V-Raum undicht (Viton-Umbau)',
+            'Drallklappen-Stellmotor (EKAS) & Hinterachsträger-Rost',
+            'Knapper Fond-Knieraum & hoher Kardantunnel',
+            'Euro-4-Diesel von Umweltzonen-Verboten betroffen',
+            '7,2–8,0 L/100km & hohe 3.0L-Dieselsteuer'
           ],
           ru: [
-            'ТЕЧЬ ТЕПЛООБМЕННИКА В РАЗВАЛЕ V6',
-            'НОРМЫ EURO 4 И ВЫСОКИЙ НАЛОГ НА 3.0 Л',
-            'РАСХОД 7,6 Л/100 КМ В СМЕШАННОМ ЦИКЛЕ',
-            'ИЗНОС ПРИВОДА ЗАСЛОНОК ВПУСКА'
+            'Течь прокладок теплообменника в V-развале (нужен Viton)',
+            'Моторчик заслонок EKAS и ржавчина подрамника',
+            'Тесный задний ряд и высокий тоннель',
+            'Экокласс Euro 4 ограничен в центрах городов ЕС',
+            'Расход 7,2–8,0 л/100 км и высокий налог 3.0 л'
           ]
         },
         pillarScores: {
@@ -10674,42 +10791,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'ALL-WEATHER 4MATIC AWD TRACTION',
-            '540 NM V6 TORQUE (6.4S 0–100)',
-            'EURO 5 & REVISED VITON SEALS (2011+)',
-            '250 KM/H AUTOBAHN STABILITY',
-            '322MM BRAKES + 7G-TRONIC PLUS'
+            'Euro 5 OM642 with revised Viton seals (2011+)',
+            '540 Nm V6 torque & standard 4MATIC (6.4 s)',
+            '475 L boot & 1,800 kg braked towing',
+            '250 km/h all-weather poise & 322 mm brakes',
+            '7.1–7.9 L/100km & 880 km range with AWD'
           ],
           de: [
-            'ALLWETTER-TRAKTION DURCH 4MATIC',
-            '540 NM V6-DREHMOMENT (6,4S 0–100)',
-            'EURO 5 & BESSERE DICHTUNGEN AB 2011',
-            '250 KM/H AUTOBAHN-SOUVERÄNITÄT',
-            '322MM BREMSEN + 7G-TRONIC PLUS'
+            'Euro-5-OM642 mit besseren Viton-Dichtungen (ab 2011)',
+            '540 Nm V6-Schub & Serien-4MATIC (6,4 s)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            '250 km/h Allwetter-Souveränität & 322-mm-Bremsen',
+            '7,1–7,9 L/100km & 880 km Reichweite trotz Allrad'
           ],
           ru: [
-            'УВЕРЕННЫЙ ПОЛНЫЙ ПРИВОД 4MATIC',
-            '540 Н·М КРУТЯЩЕГО МОМЕНТА (6,4 С)',
-            'EURO 5 И УЛУЧШЕННЫЕ САЛЬНИКИ (2011+)',
-            'НЕЗЫБЛЕМАЯ СТАБИЛЬНОСТЬ НА 250 КМ/Ч',
-            'ТОРМОЗА 322 ММ + 7G-TRONIC PLUS'
+            'Euro 5 OM642 с улучшенными сальниками Viton (2011+)',
+            'Тяга 540 Н·м и штатный полный привод 4MATIC (6,4 с)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Всепогодные 250 км/ч и тормоза 322 мм',
+            'Расход 7,1–7,9 л/100 км и запас 880 км с 4MATIC'
           ]
         },
         notableNegatives: {
           en: [
-            'WATCH OM642 OIL COOLER & EKAS MOTOR',
-            '7.5 L/100KM + AWD WEIGHT',
-            'HIGHER 3.0L TAX & TRANSFER CASE SERVICE'
+            'Watch V-valley oil cooler & EKAS swirl motor',
+            '4MATIC transfer-case bearings & subframe rust',
+            'Snug rear legroom & 11.1 m AWD turning circle',
+            'High 3.0L diesel tax & 231 HP insurance',
+            '60k km 7G-Tronic ATF & transfer-case upkeep'
           ],
           de: [
-            'OM642 ÖLKÜHLER-DICHTUNG & EKAS PRÜFEN',
-            '7,5 L/100KM + ALLRAD-GEWICHT',
-            'HOHE 3.0L STEUER & 4MATIC-WARTUNG'
+            'Ölkühler im V-Raum & EKAS-Stellmotor beachten',
+            '4MATIC-Verteilergetriebelager & Hinterachsträger-Rost',
+            'Knapper Fond-Knieraum & 11,1 m Allrad-Wendekreis',
+            'Hohe 3.0L-Dieselsteuer & 231-PS-Versicherung',
+            '60-Tkm-7G-Tronic- & Verteilergetriebe-Service'
           ],
           ru: [
-            'ТЕПЛООБМЕННИК И ЗАСЛОНКИ EKAS OM642',
-            'РАСХОД 7,5 Л/100 КМ И МАССА ПОЛНОГО ПРИВОДА',
-            'ДОРОГОЙ НАЛОГ И ОБСЛУЖИВАНИЕ 4MATIC'
+            'Теплообменник в развале V и заслонки EKAS',
+            'Подшипники раздатки 4MATIC и ржавчина подрамника',
+            'Тесный задний ряд и разворот 11,1 м с 4MATIC',
+            'Высокий налог за 3.0 л и страховка на 231 л.с.',
+            'Обслуживание АКПП 7G-Tronic и раздатки (60 тыс. км)'
           ]
         },
         pillarScores: {
@@ -11134,42 +11257,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '620 NM TORQUE MONSTER',
-            '6.0S 0–100 • 250 KM/H AUTOBAHN KING',
-            'ONLY 7.2 L/100KM FOR 265 HP V6',
-            'REVISED OM642 LS WITH UPGRADED SEALS',
-            'FACELIFT CABIN + 7G-TRONIC PLUS'
+            'Revised OM642 LS seals & 7G-Tronic Plus',
+            'Monstrous 620 Nm & 6.0 s sprint (250 km/h)',
+            '475 L boot & 1,800 kg braked towing',
+            'Facelift cabin, 66 dB quiet & 322 mm brakes',
+            'Remarkable 6.8–7.6 L/100km for 265 HP V6'
           ],
           de: [
-            '620 NM DREHMOMENT-MONSTER',
-            '6,0S 0–100 • 250 KM/H AUTOBAHN-KÖNIG',
-            'NUR 7,2 L/100KM FÜR 265 PS V6',
-            'ÜBERARBEITETER OM642 LS (VERBESSERTE DICHTUNGEN)',
-            'MOPF-INNENRAUM + 7G-TRONIC PLUS'
+            'Überarbeitete OM642-LS-Dichtungen & 7G-Tronic Plus',
+            'Brachiale 620 Nm & 6,0 s Sprintzeit (250 km/h)',
+            '475 L Kofferraum & 1.800 kg Anhängelast',
+            'Mopf-Cockpit, ruhige 66 dB & 322-mm-Bremsen',
+            'Erstaunliche 6,8–7,6 L/100km für 265 PS V6'
           ],
           ru: [
-            'МОНСТРУОЗНАЯ ТЯГА 620 Н·М',
-            '6,0 С ДО 100 • МАКС. 250 КМ/Ч',
-            'РАСХОД ЛИШЬ 7,2 Л/100 КМ ПРИ 265 Л.С.',
-            'МОДЕРНИЗИРОВАННЫЙ OM642 LS (УЛУЧШЕННЫЕ ПРОКЛАДКИ)',
-            'РЕСТАЙЛИНГ + АКПП 7G-TRONIC PLUS'
+            'Улучшенные сальники OM642 LS и 7G-Tronic Plus',
+            'Колоссальные 620 Н·м и 6,0 с до 100 (250 км/ч)',
+            'Багажник 475 л и прицеп до 1 800 кг',
+            'Рестайлинг-салон, тишина 66 дБ и диски 322 мм',
+            'Поразительные 6,8–7,6 л/100 км для 265-сильного V6'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH 3.0L DIESEL TAX & INSURANCE',
-            'HIGH TORQUE WEARS REAR TYRES & DRIVELINE FASTER',
-            'STILL WATCH OM642 COOLER SEALS AT HIGH KM'
+            'Still watch V-valley oil cooler at high km',
+            'Rear subframe rust & ELV steering lock motor',
+            'Snug rear legroom behind tall front drivers',
+            '620 Nm wears rear tyres & driveline faster',
+            'Steep 3.0L diesel tax & 265 HP insurance'
           ],
           de: [
-            'HOHE 3.0L DIESELSTEUER & VERSICHERUNG',
-            'HOHES DREHMOMENT VERSCHLEISST HINTERREIFEN & ANTRIEB SCHNELLER',
-            'AB HOHER LAUFLEISTUNG ÖLKÜHLER PRÜFEN'
+            'Ölkühler im V-Raum bei hoher Laufleistung prüfen',
+            'Hinterachsträger-Rost & ELV-Lenkradschloss-Risiko',
+            'Knapper Fond-Knieraum hinter großen Fahrern',
+            '620 Nm verschleißen Hinterreifen & Antrieb schneller',
+            'Hohe 3.0L-Dieselsteuer & 265-PS-Versicherung'
           ],
           ru: [
-            'ДОРОГОЙ НАЛОГ И СТРАХОВКА ЗА 3.0 Л',
-            'ВЫСОКИЙ МОМЕНТ БЫСТРЕЕ ИЗНАШИВАЕТ ЗАДНИЕ ШИНЫ И ПРИВОД',
-            'НА БОЛЬШИХ ПРОБЕГАХ СЛЕДИТЬ ЗА ТЕПЛООБМЕННИКОМ'
+            'На больших пробегах следить за теплообменником',
+            'Ржавчина подрамника и моторчик замка ELV',
+            'Тесный задний ряд за высоким водителем',
+            '620 Н·м быстрее изнашивают задние шины и привод',
+            'Высокий налог за 3.0 л и страховка на 265 л.с.'
           ]
         },
         pillarScores: {

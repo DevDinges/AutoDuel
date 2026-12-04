@@ -1369,42 +1369,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'TÜV TOP 3% RELIABILITY',
-            'EFFICIENT ~4.8 L/100KM',
-            'LOW RUNNING COSTS',
-            'FEWER PARTS THAT CAN BREAK',
-            'SILENT EV CITY DRIVING'
+            'Clutchless e-CVT eliminates flywheel and starter wear',
+            'Instant electric city launch and smooth braking',
+            'Tight 10.4 m turn and 60/40 flat fold',
+            'Silent EV city glide and 5-star Euro NCAP',
+            '4.5–5.2 L/100km economy and ~850 km range',
+            'Long-life regen brakes and top resale demand'
           ],
           de: [
-            'TÜV TOP 3% ZUVERLÄSSIGKEIT',
-            'SPARSAM: ~4,8 L/100KM',
-            'NIEDRIGE HALTUNGSKOSTEN',
-            'WENIGER VERSCHLEISSTEILE',
-            'LAUTLOSES EV-STADTFAHREN'
+            'Kupplungsloses e-CVT ohne ZMS- und Anlasser-Verschleiß',
+            'Direkter E-Antritt in der Stadt, ruhiges Bremsen',
+            'Knapper 10,4-m-Wendekreis und 60/40-Klappbank',
+            'Lautloses E-Gleiten im Stadtverkehr, 5 Sterne NCAP',
+            'Sparsame 4,5–5,2 L/100km und ~850 km Reichweite',
+            'Langlebige Rekuperationsbremsen und sehr hoher Wiederverkauf'
           ],
           ru: [
-            'НАДЁЖНОСТЬ ТОП 3% TÜV',
-            'РАСХОД ~4,8 Л/100 КМ',
-            'ДЕШЁВОЕ ОБСЛУЖИВАНИЕ',
-            'МЕНЬШЕ ДЕТАЛЕЙ ДЛЯ ПОЛОМОК',
-            'ТИХИЙ EV-РЕЖИМ В ГОРОДЕ'
+            'Планетарный e-CVT без сцепления, маховика и стартера',
+            'Мгновенный электростарт в городе и плавный ход',
+            'Разворот 10,4 м и ровный пол 60/40',
+            'Тихий режим EV в городе и 5 звёзд NCAP',
+            'Расход 4,5–5,2 л/100 км и запас ~850 км',
+            'Долгий ресурс тормозов и высокий спрос'
           ]
         },
         notableNegatives: {
           en: [
-            '385 KG TOWING LIMIT',
-            'COMPACT 360L BOOT',
-            'ENGINE DRONE ON INCLINES'
+            'EGR cooler clogging and HV battery aging',
+            '10.9s sprint and e-CVT drone up hills',
+            'Compact 360 L boot and 385 kg tow',
+            'Firm brake pedal feel from regen transition',
+            'Higher €9,400 used price than petrol siblings'
           ],
           de: [
-            'NUR 385 KG ANHÄNGELAST',
-            'KOMPAKTER 360L KOFFERRAUM',
-            'MOTORHEULEN AM BERG'
+            'AGR-Kühler-Verkokung und alternder Hybrid-Akku',
+            'Träge 10,9 s auf 100, e-CVT-Aufheulen am Berg',
+            'Kompakter 360-L-Kofferraum und nur 385 kg Anhängelast',
+            'Gewöhnungsbedürftiges Bremsgefühl durch Rekuperations-Übergang',
+            'Höherer Gebrauchtpreis (9.400 €) als Benziner-Brüder'
           ],
           ru: [
-            'БУКСИРОВКА ЛИШЬ 385 КГ',
-            'СКРОМНЫЙ БАГАЖНИК 360 Л',
-            'ГУЛ МОТОРА НА ПОДЪЁМАХ'
+            'Закоксовка охладителя EGR и старение батареи',
+            'Разгон 10,9 с и гул мотора в гору',
+            'Скромный багажник 360 л и прицеп 385 кг',
+            'Специфическая педаль тормоза из-за рекуперации',
+            'Дороже на вторичке (€9 400), чем бензиновые версии'
           ]
         },
         pillarScores: {
@@ -2052,48 +2061,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LOW €6,900 ENTRY PRICE',
-            'SIMPLE 1.33 CHAIN ENGINE',
-            'LOW TAX & INSURANCE',
-            '1,000 KG BRAKED TOWING',
-            'LIGHT CITY STEERING'
+            'Simple port-injected 1.33 chain petrol, no DMF',
+            'Light 6-MT shift and easy city steering',
+            '1,300 kg braked tow and 10.4 m turn',
+            '5-star Euro NCAP and physical climate dials',
+            'Low €6,900 entry price and cheap tax'
           ],
           de: [
-            '6.900 € EINSTIEGSPREIS',
-            'SIMPLER 1.33 KETTENMOTOR',
-            'NIEDRIGE STEUER & VERSICHERUNG',
-            '1.000 KG ANHÄNGELAST',
-            'LEICHTE STADTLENKUNG'
+            'Simpler 1.33-Saugrohr-Kettenmotor ohne Zweimassenschwungrad',
+            'Leichtgängige 6-Gang-Schaltung und handliche Stadtlenkung',
+            '1.300 kg Anhängelast und 10,4 m Wendekreis',
+            '5 Sterne Euro NCAP und klassische Drehregler',
+            'Günstiger 6.900-€-Einstieg und niedrige Steuer & Versicherung'
           ],
           ru: [
-            'ЦЕНА ОТ €6 900 Б/У',
-            'ЦЕПНОЙ МОТОР 1.33 NA',
-            'НИЗКИЙ НАЛОГ И СТРАХОВКА',
-            'БУКСИРОВКА ДО 1 000 КГ',
-            'ЛЁГКИЙ РУЛЬ В ГОРОДЕ'
+            'Простой цепной атмосферник 1.33 без ДММ',
+            'Лёгкая 6-МКПП и манёвренность в городе',
+            'Прицеп до 1 300 кг и разворот 10,4 м',
+            '5 звёзд Euro NCAP и физические кнопки климата',
+            'Доступная цена €6 900 и малый налог'
           ]
         },
         notableNegatives: {
           en: [
-            'WEAK OVERTAKING (128 NM)',
-            'SLOW 12.6S 0–100 KM/H',
-            'COMMON PISTON RING ISSUES',
-            'COMPACT 360L BOOT',
-            'BUMPIER REAR RIDE'
+            '1NR-FE piston rings prone to oil burning',
+            'Sluggish 12.6s 0–100 and weak 128 Nm',
+            'Compact 360 L boot limits family luggage',
+            'Torsion-beam rear rides bumpier over potholes',
+            'Loud high-rpm engine strain on motorways',
+            '5.9–6.5 L/100km burns more than expected'
           ],
           de: [
-            'WENIG DURCHZUG (128 NM)',
-            'TRÄGE 12,6S 0–100 KM/H',
-            'BEKANNTE KOLBENRING-PROBLEME',
-            'KOMPAKTER 360L KOFFERRAUM',
-            'HOLPRIGERE HINTERACHSE'
+            '1NR-FE-Kolbenringe neigen zu erhöhtem Ölverbrauch',
+            'Träge 12,6 s auf 100 und magere 128 Nm',
+            'Kompakter 360-L-Kofferraum schränkt Familiengepäck ein',
+            'Verbundlenker-Hinterachse poltert stärker auf Schlaglöchern',
+            'Lauter Motor bei hohem Autobahntempo durch Drehzahl',
+            '5,9–6,5 L/100km Verbrauch höher als gedacht'
           ],
           ru: [
-            'СЛАБАЯ ТЯГА (128 Н·М)',
-            'РАЗГОН 12,6 С ДО 100',
-            'ЧАСТЫЕ ПРОБЛЕМЫ С КОЛЬЦАМИ',
-            'СКРОМНЫЙ БАГАЖНИК 360 Л',
-            'ЖЁСТЧЕ НА КОЧКАХ СЗАДИ'
+            'Поршневые кольца 1NR-FE склонны к масложору',
+            'Медленный разгон 12,6 с и слабые 128 Н·м',
+            'Багажник 360 л тесноват для семейного багажа',
+            'Задняя балка жёстче проходит ямы и стыки',
+            'Шумный мотор на высоких оборотах на трассе',
+            'Расход 5,9–6,5 л/100 км выше ожидаемого'
           ]
         },
         pillarScores: {
@@ -2520,42 +2532,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BULLETPROOF 1.6 CHAIN NA',
-            '1,300 KG BRAKED TOWING',
-            'MULTI-LINK REAR AXLE',
-            'NO TURBO OR HYBRID PARTS',
-            'SMOOTH 6-MT (200 KM/H)'
+            'Bulletproof 1ZR-FAE chain NA, zero turbo parts',
+            '200 km/h top speed and multi-link rear',
+            '1,300 kg braked tow and 60/40 split',
+            'Quiet ~69 dB cruise and plush ride',
+            '5-star Euro NCAP and physical cabin controls',
+            'Low tax, no DMF, and cheap servicing'
           ],
           de: [
-            'ROBUSTER 1.6 KETTENMOTOR',
-            '1.300 KG ANHÄNGELAST',
-            'MEHRLENKER-HINTERACHSE',
-            'OHNE TURBO-KOMPLEXITÄT',
-            '6-GANG-SCHALTER (200 KM/H)'
+            'Unverwüstlicher 1ZR-FAE-Ketten-Sauger ohne Turbo-Risiken',
+            '200 km/h Spitze und spurstabile Mehrlenker-Hinterachse',
+            '1.300 kg Anhängelast und 60/40 umklappbare Rückbank',
+            'Ruhige ~69 dB Reisegeräusche und komfortable Abstimmung',
+            '5 Sterne Euro NCAP und intuitive Drehregler',
+            'Niedrige Steuer, kein ZMS und günstige Wartung'
           ],
           ru: [
-            'НАДЁЖНЫЙ ЦЕПНОЙ 1.6 NA',
-            'БУКСИРОВКА ДО 1 300 КГ',
-            'МНОГОРЫЧАЖКА СЗАДИ',
-            'БЕЗ ТУРБИНЫ И ГИБРИДА',
-            '6-СТ. МКПП (200 КМ/Ч)'
+            'Надёжный цепной атмосферник 1ZR-FAE без турбины',
+            'Макс. 200 км/ч и задняя многорычажная подвеска',
+            'Прицеп до 1 300 кг и спинка 60/40',
+            'Тихий ход ~69 дБ и мягкая подвеска',
+            '5 звёзд Euro NCAP и удобные физические кнопки',
+            'Низкий налог, без ДММ и дешёвое ТО'
           ]
         },
         notableNegatives: {
           en: [
-            'NEEDS REVS FOR TORQUE',
-            '6.6 L/100KM ECONOMY',
-            'COMPACT 360L BOOT'
+            'Valvematic actuator module costly if it fails',
+            '160 Nm torque needs high revs to pass',
+            'Compact 360 L boot behind rear seats',
+            'Optional Multidrive-S CVT drones under load',
+            '6.4–7.1 L/100km thirstier than hybrid/diesel'
           ],
           de: [
-            'BRAUCHT VIEL DREHZAHL',
-            '6,6 L/100KM VERBRAUCH',
-            'KOMPAKTER 360L KOFFERRAUM'
+            'Defekter Valvematic-Stellmotor kann teuer werden',
+            '160 Nm verlangen hohe Drehzahl zum Überholen',
+            'Nur 360 L Kofferraum hinter der Rückbank',
+            'Optionales Multidrive-S-CVT heult unter Last auf',
+            '6,4–7,1 L/100km durstiger als Hybrid und Diesel'
           ],
           ru: [
-            'ТРЕБУЕТ ВЫСОКИХ ОБОРОТОВ',
-            'РАСХОД 6,6 Л/100 КМ',
-            'СКРОМНЫЙ БАГАЖНИК 360 Л'
+            'Дорогой ремонт актуатора Valvematic при отказе',
+            'Тяга 160 Н·м требует высоких оборотов на обгонах',
+            'Небольшой багажник 360 л в хэтчбеке',
+            'Опциональный вариатор CVT гудит под нагрузкой',
+            'Расход 6,4–7,1 л/100 км выше гибрида и дизеля'
           ]
         },
         pillarScores: {
@@ -2963,45 +2984,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'EFFICIENT 4.7 L/100KM',
-            'TOUGH 1.4 DIESEL ENGINE',
-            'CHEAPER CLUTCH REPAIRS',
-            'LOW 1.4L DIESEL ROAD TAX',
-            '1,000 KG BRAKED TOWING'
+            'Tough 8-valve 1ND-TV chain diesel, no DMF',
+            '205 Nm low-end pull beats 1.33 petrol',
+            '1,000 kg towing and 10.4 m turning',
+            '5-star Euro NCAP and easy physical dials',
+            '4.6–5.2 L/100km and ~1,000 km tank range'
           ],
           de: [
-            'SPARSAM: 4,7 L/100KM',
-            'ROBUSTER 1.4 DIESELMOTOR',
-            'GÜNSTIGERE KUPPLUNGSREPARATUR',
-            'NIEDRIGE 1.4L KFZ-STEUER',
-            '1.000 KG ANHÄNGELAST'
+            'Robuster 8V-1ND-TV-Kettendiesel ohne Zweimassenschwungrad',
+            '205 Nm Antritt ab 1.800/min schlägt den 1.33er',
+            '1.000 kg Anhängelast und 10,4 m Wendekreis',
+            '5 Sterne Euro NCAP und klassische Bedienelemente',
+            '4,6–5,2 L/100km und ~1.000 km Reichweite'
           ],
           ru: [
-            'РАСХОД 4,7 Л/100 КМ',
-            'НАДЁЖНЫЙ ДИЗЕЛЬ 1.4',
-            'ДЕШЁВЫЙ РЕМОНТ СЦЕПЛЕНИЯ',
-            'МАЛЫЙ НАЛОГ И СТРАХОВКА',
-            'БУКСИРОВКА ДО 1 000 КГ'
+            'Крепкий 8-клапанный цепной дизель 1ND-TV без ДММ',
+            'Тяга 205 Н·м с 1800 об/мин лучше 1.33',
+            'Прицеп 1 000 кг и разворот 10,4 м',
+            '5 звёзд Euro NCAP и понятная эргономика',
+            'Расход 4,6–5,2 л/100 км и запас ~1 000 км'
           ]
         },
         notableNegatives: {
           en: [
-            'SLOW 12.5S 0–100 KM/H',
-            'DPF DISLIKES SHORT TRIPS',
-            'EURO 5 CITY RESTRICTIONS',
-            'COMPACT 360L BOOT'
+            'DPF clogs fast on short city commutes',
+            'Slow 12.5s 0–100 and 180 km/h max',
+            '360 L boot and torsion-beam rear axle',
+            'Audible diesel clatter when cold in winter',
+            'Euro 5 early cars face urban bans',
+            'Higher diesel tax than small petrols'
           ],
           de: [
-            'TRÄGE 12,5S 0–100 KM/H',
-            'DPF MAG KEINE KURZSTRECKE',
-            'EURO-5-UMWELTZONEN',
-            'KOMPAKTER 360L KOFFERRAUM'
+            'DPF setzt sich auf reiner Kurzstrecke zu',
+            'Träge 12,5 s auf 100 und 180 km/h Spitze',
+            'Nur 360 L Kofferraum und einfache Verbundlenkerachse',
+            'Hörbares Dieselnageln bei winterlichem Kaltstart',
+            'Frühe Euro-5-Modelle drohen Umweltzonen-Verbote',
+            'Höhere Kfz-Steuer als bei kleinen Benzinern'
           ],
           ru: [
-            'РАЗГОН 12,5 С ДО 100',
-            'DPF НЕ ЛЮБИТ ПРОБКИ',
-            'ОГРАНИЧЕНИЯ ЕВРО-5 В ЕС',
-            'СКРОМНЫЙ БАГАЖНИК 360 Л'
+            'Сажевый фильтр DPF быстро забивается в городе',
+            'Медленный разгон 12,5 с и макс. 180 км/ч',
+            'Багажник 360 л и простая задняя балка',
+            'Заметный дизельный рокот на холодную зимой',
+            'Ранние версии Евро-5 ограничены в экозонах ЕС',
+            'Выше транспортный налог, чем у бензиновых'
           ]
         },
         pillarScores: {
@@ -3444,45 +3471,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '310 NM LOW-RPM TORQUE',
-            '1,500 KG BRAKED TOWING',
-            'MULTI-LINK REAR AXLE',
-            '200 KM/H HIGHWAY CRUISER',
-            'EFFICIENT 5.3 L/100KM'
+            'Toyota-built 1AD-FTV chain diesel avoids N47 issues',
+            '310 Nm torque and 200 km/h highway pace',
+            '1,500 kg braked tow and multi-link rear',
+            'Calm ~69 dB motorway cruise and 5-star NCAP',
+            '5.2–5.9 L/100km yields ~900 km range',
+            'Strong €7,600 used value for high-mileage commuters'
           ],
           de: [
-            '310 NM DREHMOMENT',
-            '1.500 KG ANHÄNGELAST',
-            'MEHRLENKER-HINTERACHSE',
-            '200 KM/H AUTOBAHN-GLEITER',
-            'SPARSAM: 5,3 L/100KM'
+            'Hauseigener 1AD-FTV-Kettendiesel ohne BMW-N47-Risiken',
+            '310 Nm Drehmoment und 200 km/h Autobahntempo',
+            '1.500 kg Anhängelast und stabile Mehrlenker-Hinterachse',
+            'Ruhiger ~69 dB Autobahn-Lauf und 5 Sterne NCAP',
+            '5,2–5,9 L/100km ergeben ~900 km Reichweite',
+            'Attraktive 7.600 € Gebrauchtpreis für Vielfahrer'
           ],
           ru: [
-            'ТЯГА 310 Н·М С НИЗОВ',
-            'БУКСИРОВКА ДО 1 500 КГ',
-            'МНОГОРЫЧАЖКА СЗАДИ',
-            'КРУИЗЕР (200 КМ/Ч)',
-            'РАСХОД 5,3 Л/100 КМ'
+            'Собственный цепной дизель 1AD-FTV без проблем N47',
+            'Тяга 310 Н·м и уверенные 200 км/ч на трассе',
+            'Прицеп до 1 500 кг и задняя многорычажка',
+            'Тихий ход ~69 дБ на трассе и 5 звёзд NCAP',
+            '5,2–5,9 л/100 км и запас хода ~900 км',
+            'Выгодная цена €7 600 на вторичке для трассы'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH 2.0L DIESEL ROAD TAX',
-            'EGR & DPF DISLIKE CITY USE',
-            'EURO 5 CITY RESTRICTIONS',
-            'COMPACT 360L BOOT'
+            'EGR valve and DPF dislike urban stop-go',
+            '10.0s 0–100 feels steady rather than brisk',
+            'Compact 360 L hatchback luggage capacity',
+            'Heavier nose adds slight front-end understeer',
+            'Euro 5 emissions and higher 2.0L tax'
           ],
           de: [
-            'HÖHERE 2.0L KFZ-STEUER',
-            'AGR & DPF BEI KURZSTRECKE',
-            'EURO-5-UMWELTZONEN',
-            'KOMPAKTER 360L KOFFERRAUM'
+            'AGR-Ventil und DPF leiden im reinen Stadtverkehr',
+            '10,0 s auf 100 wirken eher gelassen als spritzig',
+            'Nur 360 L Kofferraum im Kompaktwagen-Heck',
+            'Schwerer Diesel-Bug schiebt früher über die Vorderräder',
+            'Euro-5-Einstufung und höhere 2.0L-Steuer & Versicherung'
           ],
           ru: [
-            'ВЫШЕ НАЛОГ (2.0 ДИЗЕЛЬ)',
-            'EGR И DPF В ПРОБКАХ',
-            'ОГРАНИЧЕНИЯ ЕВРО-5 В ЕС',
-            'СКРОМНЫЙ БАГАЖНИК 360 Л'
+            'Клапан EGR и DPF страдают в городских пробках',
+            'Разгон 10,0 с до 100 ощущается спокойным',
+            'Скромный багажник 360 л для дальних поездок',
+            'Тяжёлый дизель спереди усиливает снос в поворотах',
+            'Экокласс Евро-5 и повышенный налог за 2.0 л'
           ]
         },
         pillarScores: {
@@ -3909,42 +3942,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'PUNCHY 185 NM LOW-END PULL',
-            '6.5 L/100KM ECONOMY',
-            'COMFORTABLE REAR SUSPENSION',
-            'TOYOTA BUILD QUALITY',
-            '1,300 KG BRAKED TOWING'
+            'Timing chain 8NR-FTS built to Toyota standards',
+            '185 Nm at 1,500 rpm pulls cleanly',
+            '1,300 kg towing and multi-link rear axle',
+            '2015+ facelift acoustic glass quiets cabin',
+            '5.8–6.6 L/100km and low 1.2L tax',
+            'Euro 6 compliance with no diesel bans'
           ],
           de: [
-            'KRAFTVOLLE 185 NM AB 1.500/MIN',
-            '6,5 L/100KM VERBRAUCH',
-            'KOMFORTABLE MEHRLENKERACHSE',
-            'SOLIDE TOYOTA-VERARBEITUNG',
-            '1.300 KG ANHÄNGELAST'
+            'Steuerketten-Motor 8NR-FTS mit solider Toyota-Qualität',
+            '185 Nm ab 1.500/min sorgen für starken Durchzug',
+            '1.300 kg Anhängelast und komfortable Mehrlenker-Hinterachse',
+            'Facelift ab 2015 mit Akustik-Frontscheibe und Top-Dämmung',
+            '5,8–6,6 L/100km und günstige 1,2L-Steuer & Versicherung',
+            'Euro-6-Einstufung ohne Fahrverbote in Umweltzonen'
           ],
           ru: [
-            'БОДРАЯ ТЯГА 185 Н·М С НИЗОВ',
-            'РАСХОД 6,5 Л/100 КМ',
-            'КОМФОРТНАЯ ЗАДНЯЯ МНОГОРЫЧАЖКА',
-            'КАЧЕСТВО СБОРКИ TOYOTA',
-            'БУКСИРОВКА ДО 1 300 КГ'
+            'Цепной мотор 8NR-FTS с надёжностью Toyota',
+            'Тяга 185 Н·м с 1500 об/мин в городе',
+            'Прицеп 1 300 кг и задняя многорычажка',
+            'Акустическое стекло рестайлинга с 2015 года',
+            'Расход 5,8–6,6 л/100 км и малый налог 1.2 л',
+            'Экокласс Евро-6 без дизельных ограничений'
           ]
         },
         notableNegatives: {
           en: [
-            'VALVE CARBON BUILDUP RISK',
-            'MORE COMPLEX THAN 1.6 NA',
-            '360L AVERAGE BOOT SPACE'
+            'Direct injection risks intake valve carbon buildup',
+            'More turbo/DMF hardware than 1.6 NA',
+            '10.1s sprint runs out of top-end breath',
+            'Average 360 L hatchback boot space',
+            'Higher €10,400 used price as facelift model'
           ],
           de: [
-            'VERKOKUNG DER EINLASSVENTILE',
-            'KOMPLEXER ALS 1.6 SAUGMOTOR',
-            '360L DURCHSCHNITTS-KOFFERRAUM'
+            'Direkteinspritzung birgt Risiko für Einlassventil-Verkokung',
+            'Mehr Turbo- und ZMS-Technik als beim 1.6 Sauger',
+            '10,1 s auf 100, obenherum fehlt etwas Hubraum',
+            'Nur durchschnittliche 360 L Kofferraum im Kompaktwagen',
+            'Mit 10.400 € teurer als ältere Vor-Facelift-Benziner'
           ],
           ru: [
-            'НАГАР НА ВПУСКНЫХ КЛАПАНАХ',
-            'СЛОЖНЕЕ АТМОСФЕРНИКА 1.6',
-            'СРЕДНИЙ БАГАЖНИК 360 Л'
+            'Прямой впрыск грозит нагаром на впускных клапанах',
+            'Сложнее атмосферника 1.6 из-за турбины и ДММ',
+            'Разгон 10,1 с, на высокой скорости не хватает объёма',
+            'Средний по классу багажник 360 л',
+            'Выше цена на вторичке (€10 400) из-за рестайлинга'
           ]
         },
         pillarScores: {
@@ -4473,42 +4515,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'EFFICIENT 5.4 L/100KM',
-            'STRONG 270 NM TORQUE',
-            'EURO 6 HIGHWAY CRUISER',
-            '1,300 KG BRAKED TOWING',
-            'TOYOTA BUILD QUALITY'
+            '2015+ facelift quality and revised N47 chain',
+            '270 Nm torque cruises effortlessly at 195 km/h',
+            '1,300 kg towing and multi-link rear axle',
+            'Updated 2015+ cabin insulation and 5-star NCAP',
+            '4.8–5.4 L/100km yields ~960 km range',
+            'Euro 6 avoids older Euro 5 restrictions'
           ],
           de: [
-            'SPARSAM: 5,4 L/100KM',
-            'STARKE 270 NM DREHMOMENT',
-            'EURO-6 LANGSTRECKEN-DIESEL',
-            '1.300 KG ANHÄNGELAST',
-            'SOLIDE TOYOTA-VERARBEITUNG'
+            'Facelift-Qualität ab 2015 mit überarbeiteter Steuerkette',
+            '270 Nm Drehmoment und entspannte 195 km/h Spitze',
+            '1.300 kg Anhängelast und spurstabile Mehrlenker-Hinterachse',
+            'Bessere 2015+-Innenraumdämmung und 5 Sterne NCAP',
+            '4,8–5,4 L/100km sorgen für ~960 km Reichweite',
+            'Euro-6-Norm vermeidet ältere Euro-5-Beschränkungen'
           ],
           ru: [
-            'РАСХОД 5,4 Л/100 КМ',
-            'ОТЛИЧНАЯ ТЯГА 270 Н·М',
-            'ЕВРО-6 ДЛЯ ДАЛЬНИХ ТРАСС',
-            'БУКСИРОВКА ДО 1 300 КГ',
-            'КАЧЕСТВО СБОРКИ TOYOTA'
+            'Качество рестайлинга 2015+ и обновлённая цепь',
+            'Тяга 270 Н·м и спокойные 195 км/ч по трассе',
+            'Прицеп 1 300 кг и задняя многорычажка',
+            'Улучшенная шумоизоляция 2015+ и 5 звёзд NCAP',
+            '4,8–5,4 л/100 км и запас хода ~960 км',
+            'Экокласс Евро-6 без ограничений Евро-5'
           ]
         },
         notableNegatives: {
           en: [
-            'BMW-BASED DIESEL (NOT TOYOTA)',
-            'COOLING & DPF SHORT-TRIP RISK',
-            '360L AVERAGE BOOT SPACE'
+            'BMW-sourced 1WW unit has rear-chain service risk',
+            'EGR cooler and DPF dislike short commutes',
+            '10.5s 0–100 feels mild for a diesel',
+            'Compact 360 L hatchback boot volume',
+            'Higher diesel tax and costly clutch/DMF'
           ],
           de: [
-            'BMW-MOTORBASIS (KEIN TOYOTA-BLOCK)',
-            'KÜHLUNG & DPF BEI KURZSTRECKE',
-            '360L DURCHSCHNITTS-KOFFERRAUM'
+            'BMW-1WW-Motor birgt teures Risiko an hinterer Steuerkette',
+            'AGR-Kühler und DPF vertragen keine Kurzstrecken',
+            '10,5 s auf 100 wirken eher gemütlich',
+            'Kompakter 360-L-Kofferraum im Schrägheck-Kompaktwagen',
+            'Höhere Steuer & Versicherung sowie teures ZMS'
           ],
           ru: [
-            'МОТОР БАЗЫ BMW (НЕ TOYOTA)',
-            'РИСК ОХЛАЖДЕНИЯ И DPF В ГОРОДЕ',
-            'СРЕДНИЙ БАГАЖНИК 360 Л'
+            'Мотор BMW 1WW имеет дорогую заднюю цепь ГРМ',
+            'Охладитель EGR и DPF не любят короткие поездки',
+            'Разгон 10,5 с ощущается довольно спокойным',
+            'Компактный багажник 360 л для дальних поездок',
+            'Выше налог на дизель и дорогой маховик ДММ'
           ]
         },
         pillarScores: {

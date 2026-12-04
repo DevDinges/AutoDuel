@@ -707,8 +707,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€17,850 New', de: '17.850 € Neu', ru: '€17 850 новый' },
         estUsedPrice: '€9,200',
         perkLabel: { en: 'Belt-Driven EA211 • Low Tax & Insurance', de: 'EA211 Zahnriemen • Niedriger Unterhalt', ru: 'Ременной EA211 • Недорогой в содержании' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Modest motorway acceleration', '5-speed manual revs higher at 130 km/h', 'Thermostat / water pump can seep around 110k km'], de: ['Zurückhaltende Autobahn-Beschleunigung', '5-Gang dreht bei 130 km/h höher', 'Wasserpumpenmodul ab ca. 110 Tkm prüfen'], ru: ['Спокойная динамика на трассе', '5-ступ. МКПП держит выше обороты на 130 км/ч', 'Осмотрите корпус помпы к 110 тыс. км'] },
+        remarkablePositives: {
+          en: ['Belt-driven EA211 avoids chain stretch', '175 Nm low-end pull suits city driving', '380 L / 1,270 L square hatchback boot', 'Quiet ~67.5 dB cabin & 5★ Euro NCAP', '5.0–5.8 L/100km & €9,200 entry price'],
+          de: ['EA211-Zahnriemenmotor ohne Kettenprobleme', '175 Nm Drehmoment für flotten Stadtverkehr', '380 L / 1.270 L gut nutzbarer Kofferraum', 'Ruhige ~67,5 dB Kabine & 5★ Euro NCAP', '5,0–5,8 L/100km & günstiger 9.200-€-Einstieg'],
+          ru: ['Ременной EA211 без проблем с цепью', 'Тяга 175 Н·м удобна в городе', 'Практичный багажник 380 / 1 270 л', 'Тихий салон ~67,5 дБ и 5★ Euro NCAP', 'Расход 5,0–5,8 л/100 км и цена ~€9 200']
+        },
+        notableNegatives: {
+          en: ['Plastic water pump can seep around 110k km', 'Modest 11.9 s sprint & 5-speed motorway revs', '1,000 kg braked towing limit (lowest in range)', 'Torsion-beam rear axle firms over sharp bumps', 'MIB1/2 touchscreens age; base trims sparse'],
+          de: ['Kunststoff-Wasserpumpe ab ca. 110 Tkm prüfen', 'Träge 11,9 s & 5-Gang dreht auf Autobahn hoch', 'Nur 1.000 kg Anhängelast gebremst', 'Verbundlenker-Hinterachse auf Querfugen straff', 'MIB1/2-Display teils träge; Basis mager'],
+          ru: ['Пластиковая помпа подтекает к 110 тыс. км', 'Разгон 11,9 с и высокие обороты на 5-й', 'Прицеп всего до 1 000 кг с тормозами', 'Задняя балка жёстко проходит стыки', 'Экраны MIB1/2 стареют; бедная база']
+        },
         specOverrides: {
           engineName: { en: '1.0 TSI (85) I3 Turbo', de: '1.0 TSI (85) Dreizylinder-Turbo', ru: '1.0 TSI (85) R3 Турбо' },
           forcedInduction: '@turbo',
@@ -871,8 +879,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€19,800 New', de: '19.800 € Neu', ru: '€19 800 новый' },
         estUsedPrice: '€10,600',
         perkLabel: { en: 'Belt-Driven EA211 • Low Tax & Insurance', de: 'EA211 Zahnriemen • Niedriger Unterhalt', ru: 'Ременной EA211 • Недорогой в содержании' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Proven belt-driven EA211 1.0 TSI reliability', '200 Nm torque delivers brisk 9.9 s sprint', '380 L / 1,270 L boot & 1,300 kg towing', 'Quiet ~67.5 dB MQB cabin & physical dials', '5.1–5.9 L/100km & strong Golf resale'],
+          de: ['Bewährter EA211-Zahnriemen-Dreizylinder', '200 Nm sorgen für flotte 9,9 s auf 100', '380 L Kofferraum & 1.300 kg Anhängelast', 'Leise ~67,5 dB Kabine & echte Drehregler', '5,1–5,9 L/100km & hoher Golf-Restwert'],
+          ru: ['Надёжный ременной трёхцилиндровый EA211', '200 Н·м дают бодрый разгон 9,9 с', 'Багажник 380 л и прицеп 1 300 кг', 'Тихий салон ~67,5 дБ и крутилки климата', 'Расход 5,1–5,9 л/100 км и ликвидность']
+        },
+        notableNegatives: {
+          en: ['Plastic water-pump housing seeps at 90–140k km', 'Optional DQ200 dry 7-DSG dislikes heavy traffic', 'Torsion-beam rear axle under heavy load', 'Three-cylinder thrum audible under hard load', 'MIB1/2 screens can develop dead touch zones'],
+          de: ['Wasserpumpenmodul leckt oft bei 90–140 Tkm', 'Trocken-7-DSG (DQ200) mag keinen Stau', 'Verbundlenkerachse bei voller Beladung straff', 'Dreizylinder-Klang unter Volllast hörbar', 'MIB1/2-Touchscreen teils mit Aussetzern'],
+          ru: ['Модуль помпы течёт на 90–140 тыс. км', 'Сухой 7-DSG DQ200 не любит пробки', 'Задняя балка жестковата под нагрузкой', 'Звук трёх цилиндров слышен под газом', 'Сенсор MIB1/2 иногда теряет отклик']
+        },
         specOverrides: {
           engineName: { en: '1.0 TSI (110) I3 Turbo', de: '1.0 TSI (110) Dreizylinder-Turbo', ru: '1.0 TSI (110) R3 Турбо' },
           forcedInduction: '@turbo',
@@ -1036,8 +1052,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€20,400 New', de: '20.400 € Neu', ru: '€20 400 новый' },
         estUsedPrice: '€11,200',
         perkLabel: { en: 'Belt-Driven EA211 • Low Tax & Insurance', de: 'EA211 Zahnriemen • Niedriger Unterhalt', ru: 'Ременной EA211 • Недорогой в содержании' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Updated Mk7.5 EA211 1.0 TSI belt-drive unit', '115 HP / 200 Nm hits 100 km/h in 9.7 s', '380 L / 1,270 L boot & 1,300 kg towing', '~67.5 dB cabin with standard Front Assist AEB', '5.1–5.9 L/100km & low tax/insurance'],
+          de: ['Überarbeiteter Facelift-EA211 mit Zahnriemen', '115 PS / 200 Nm schaffen 0–100 in 9,7 s', '380 L Kofferraum & 1.300 kg Anhängelast', '~67,5 dB Kabine samt Front-Assist-Notbrems', '5,1–5,9 L/100km & günstige Steuer & Versicherung'],
+          ru: ['Обновлённый ременной EA211 рестайлинга 7.5', '115 л.с. / 200 Н·м разгоняют за 9,7 с', 'Багажник 380 л и прицеп 1 300 кг', 'Салон ~67,5 дБ и автоторможение Front Assist', 'Расход 5,1–5,9 л/100 км и низкий налог']
+        },
+        notableNegatives: {
+          en: ['Plastic water-pump housing seeps past 100k km', 'Optional DQ200 dry 7-DSG needs warm check', 'Torsion-beam rear axle on sub-122 HP Golfs', 'Three-cylinder vibration felt at cold idle', '€11,200+ facelift commands Mk7.5 premium'],
+          de: ['Wasserpumpenmodul ab 100 Tkm oft undicht', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'Nur Verbundlenker-Hinterachse unter 122 PS', 'Dreizylinder-Vibration im Kaltleerlauf spürbar', 'Facelift ab 11.200 € spürbar teurer'],
+          ru: ['Пластиковая помпа подтекает после 100 тыс. км', 'Сухой 7-DSG требует проверки в пробках', 'Сзади простая балка (до 122 л.с.)', 'Вибрация трёх цилиндров на холодном пуске', 'Рестайлинг дороже на вторичке (€11 200+)']
+        },
         specOverrides: {
           engineName: { en: '1.0 TSI (115) I3 Turbo', de: '1.0 TSI (115) Dreizylinder-Turbo', ru: '1.0 TSI (115) R3 Турбо' },
           gearbox: '@manual6',
@@ -1107,8 +1131,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€16,975 New', de: '16.975 € Neu', ru: '€16 975 новый' },
         estUsedPrice: '€7,900',
         perkLabel: { en: 'Belt-Driven EA211 • Low Tax & Insurance', de: 'EA211 Zahnriemen • Niedriger Unterhalt', ru: 'Ременной EA211 • Недорогой в содержании' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Modest motorway acceleration', '5-speed manual revs higher at 130 km/h', 'Thermostat / water pump can seep around 110k km'], de: ['Zurückhaltende Autobahn-Beschleunigung', '5-Gang dreht bei 130 km/h höher', 'Wasserpumpenmodul ab ca. 110 Tkm prüfen'], ru: ['Спокойная динамика на трассе', '5-ступ. МКПП держит выше обороты на 130 км/ч', 'Осмотрите корпус помпы к 110 тыс. км'] },
+        remarkablePositives: {
+          en: ['Belt-driven EA211 four-cylinder (no chain)', 'Smooth 160 Nm from 1,400 rpm in town', '380 L / 1,270 L boot & 510 kg payload', 'Refined ~67.5 dB cabin & 5★ Euro NCAP', 'Lowest €7,900 used entry & cheap parts'],
+          de: ['EA211-Reihenvierzylinder mit Zahnriemen', 'Ruhige 160 Nm ab 1.400/min im Stadtverkehr', '380 L Kofferraum & 510 kg Zuladung', 'Leiser ~67,5 dB Innenraum & 5★ Euro NCAP', 'Günstigster 7.900-€-Einstieg & billige Teile'],
+          ru: ['Ременной 4-цилиндровый EA211 без цепи', 'Ровные 160 Н·м с 1 400 об/мин в городе', 'Багажник 380 / 1 270 л и нагрузка 510 кг', 'Тихий салон ~67,5 дБ и 5★ Euro NCAP', 'Самый доступный вход €7 900 и дешёвое ТО']
+        },
+        notableNegatives: {
+          en: ['Check 2013–14 cam-phaser bolts & water pump', 'Slow 11.9 s sprint & 5-speed motorway revs', '1,100 kg braked towing limits heavy trailers', 'Torsion-beam axle & sparse early Trendline', '5.4–6.2 L/100km trails newer 1.0 TSI'],
+          de: ['2013–14er Nockenwellen-Schrauben & Pumpe prüfen', 'Langsame 11,9 s & kurzes 5-Gang-Getriebe', 'Nur 1.100 kg Anhängelast gebremst', 'Verbundlenkerachse & magere Basis-Trendline', '5,4–6,2 L/100km etwas höher als 1.0 TSI'],
+          ru: ['Проверьте фазорегулятор 2013–14 и помпу', 'Разгон 11,9 с и короткая 5-ступ. МКПП', 'Прицеп ограничен 1 100 кг с тормозами', 'Балка сзади и скромный ранний Trendline', 'Расход 5,4–6,2 л/100 км выше, чем у 1.0 TSI']
+        },
         specOverrides: {
           engineName: { en: '1.2 TSI (86) I4 Turbo', de: '1.2 TSI (86) Reihenvierzylinder Turbo', ru: '1.2 TSI (86) R4 Турбо' },
           forcedInduction: '@turbo',
@@ -1272,8 +1304,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€18,825 New', de: '18.825 € Neu', ru: '€18 825 новый' },
         estUsedPrice: '€8,600',
         perkLabel: { en: 'Belt-Driven EA211 • Low Tax & Insurance', de: 'EA211 Zahnriemen • Niedriger Unterhalt', ru: 'Ременной EA211 • Недорогой в содержании' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Four-cylinder EA211 belt-drive reliability', '6-speed manual & 175 Nm give 10.2 s pace', '380 L / 1,270 L boot & 1,300 kg towing', 'Smooth four-cylinder idle in ~67.5 dB cabin', 'Accessible €8,600 value with low running costs'],
+          de: ['Zuverlässiger EA211-Reihenvierzylinder', '6-Gang-Schalter & 175 Nm für 10,2 s Sprint', '380 L Kofferraum & 1.300 kg Anhängelast', 'Ruhiger Vierzylinder-Lauf im ~67,5 dB Innenraum', 'Attraktive 8.600 € mit geringen Unterhaltskosten'],
+          ru: ['Надёжный ременной 4-цилиндровый EA211', '6-МКПП и 175 Н·м дают разгон за 10,2 с', 'Багажник 380 л и прицеп 1 300 кг', 'Ровный холостой ход в тихом салоне ~67,5 дБ', 'Выгодная цена ~€8 600 и низкие расходы']
+        },
+        notableNegatives: {
+          en: ['2013–14 cam-adjuster & water-pump leaks', 'Optional DQ200 dry 7-DSG clutch shudder risk', 'Torsion-beam rear axle on sub-122 HP Golfs', 'Early MIB1 infotainment lacks Apple CarPlay', '5.5–6.3 L/100km trails newer 1.0 TSI'],
+          de: ['2013–14er Versteller & Wasserpumpe prüfen', 'Trocken-7-DSG (DQ200) mit Kupplungsruckeln', 'Verbundlenkerachse unter 122 PS weniger satt', 'Frühes MIB1-System oft ohne CarPlay', '5,5–6,3 L/100km etwas höher als 1.0 TSI'],
+          ru: ['Проверьте фазорегулятор 2013–14 и помпу', 'Риск рывков сухого 7-DSG DQ200', 'Задняя балка вместо многорычажки', 'Ранний MIB1 без Apple CarPlay', 'Расход 5,5–6,3 л/100 км выше, чем у 1.0 TSI']
+        },
         specOverrides: {
           engineName: { en: '1.2 TSI (105) I4 Turbo', de: '1.2 TSI (105) Reihenvierzylinder Turbo', ru: '1.2 TSI (105) R4 Турбо' },
           gearbox: '@manual6',
@@ -1358,8 +1398,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€19,550 New', de: '19.550 € Neu', ru: '€19 550 новый' },
         estUsedPrice: '€9,600',
         perkLabel: { en: 'Belt-Driven EA211 • Low Tax & Insurance', de: 'EA211 Zahnriemen • Niedriger Unterhalt', ru: 'Ременной EA211 • Недорогой в содержании' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Revised Euro 6 EA211 four-cylinder belt unit', '9.9 s 0–100 & smooth 6-speed cruising', '380 L / 1,270 L boot & 1,300 kg towing', 'Quiet ~67.5 dB cabin with physical dials', '5.3–6.1 L/100km & €9,600 sweet-spot price'],
+          de: ['Überarbeiteter Euro-6-EA211-Reihenvierzylinder', '9,9 s auf 100 & ruhiges 6-Gang-Reisen', '380 L Kofferraum & 1.300 kg Anhängelast', 'Leise ~67,5 dB Kabine mit echten Drehreglern', '5,3–6,1 L/100km & fairer 9.600-€-Preis'],
+          ru: ['Доработанный ременной 4-цил. EA211 Euro 6', 'Разгон 9,9 с и спокойный крейсер на 6-МКПП', 'Багажник 380 л и прицеп 1 300 кг', 'Тихий салон ~67,5 дБ и физические кнопки', 'Расход 5,3–6,1 л/100 км и цена ~€9 600']
+        },
+        notableNegatives: {
+          en: ['Plastic water-pump housing seeps at 90–140k km', 'DQ200 dry 7-DSG dislikes heavy urban traffic', 'Torsion-beam rear axle instead of multi-link', 'Less mid-range punch loaded than 200 Nm 1.0 TSI', 'MIB1/2 screens can age with dead touch zones'],
+          de: ['Wasserpumpenmodul leckt oft bei 90–140 Tkm', 'Trocken-7-DSG (DQ200) im Stop-and-go sensibel', 'Verbundlenker- statt Mehrlenker-Hinterachse', 'Beladen weniger Zug als 200-Nm-1.0-TSI', 'MIB1/2-Display neigt teils zu Touch-Fehlern'],
+          ru: ['Пластиковая помпа течёт к 90–140 тыс. км', 'Сухой 7-DSG DQ200 не любит частые пробки', 'Сзади балка вместо многорычажки', 'Под нагрузкой слабее 200-Н·м мотора 1.0 TSI', 'У экранов MIB1/2 возможны мёртвые зоны']
+        },
         specOverrides: {
           engineName: { en: '1.2 TSI (110) I4 Turbo', de: '1.2 TSI (110) Reihenvierzylinder Turbo', ru: '1.2 TSI (110) R4 Турбо' },
           gearbox: '@manual6',
@@ -1444,8 +1492,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€23,400 New', de: '23.400 € Neu', ru: '€23 400 новый' },
         estUsedPrice: '€9,400',
         perkLabel: { en: 'Ultra-Low CNG Fuel Cost • Bivalent Range', de: 'Extrem günstige CNG-Kosten • Bivalent', ru: 'Минимальные затраты на газ • Бивалент' },
-        remarkablePositives: { en: ['Ultra-low CNG fuel cost per km', 'Clean urban emissions & bivalent range', 'Quiet, refined MQB cabin', '5-star Euro NCAP & physical dials'], de: ['Extrem niedrige CNG-Spritkosten', 'Saubere Emissionen & bivalente Reichweite', 'Ruhiger, wertiger MQB-Innenraum', '5★ Euro NCAP & echte Drehregler'], ru: ['Минимальные затраты на метан (CNG)', 'Чистый выхлоп и двойной запас хода', 'Тихий и качественный салон MQB', '5★ Euro NCAP и физические кнопки'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Durable belt-driven EA211 1.4 block for CNG', '200 Nm torque & bivalent petrol/CNG range', '1,400 kg towing & 60/40 folding rear bench', 'Quiet ~67.5 dB MQB cabin & 5★ Euro NCAP', 'Ultra-low 4.1 kg/100km CNG fuel cost'],
+          de: ['Robuster EA211-1.4-Zahnriemenblock für Erdgas', '200 Nm & bivalente Benzin-/CNG-Reichweite', '1.400 kg Anhängelast & 60/40-Rückbank', 'Ruhige ~67,5 dB Kabine & 5★ Euro NCAP', 'Extrem günstige 4,1 kg/100km CNG-Kosten'],
+          ru: ['Крепкий ременной 1.4 EA211 под метан (CNG)', '200 Н·м и двойной запас хода газ/бензин', 'Прицеп 1 400 кг и складной диван 60/40', 'Тихий салон ~67,5 дБ и 5★ Euro NCAP', 'Минимальный расход 4,1 кг/100 км метана']
+        },
+        notableNegatives: {
+          en: ['CNG pressure regulator & tank valves need checks', 'Extra tank weight slows 0–100 to 10.9 s', 'Underfloor CNG tanks reduce spare-wheel space', 'DQ200 dry 7-DSG needs warm traffic check', 'Sparse CNG station network in many regions'],
+          de: ['CNG-Druckregler & Tankventile prüfen lassen', 'Zusatzgewicht drückt 0–100 auf 10,9 s', 'Unterflurtanks kosten Reserveradmulde', 'Trocken-7-DSG (DQ200) warm auf Ruckeln prüfen', 'Dünnes CNG-Tankstellennetz in vielen Regionen'],
+          ru: ['Редуктор и клапаны CNG требуют проверки', 'Вес баллонов замедляет разгон до 10,9 с', 'Баллоны под полом убирают нишу запаски', 'Сухой 7-DSG требует проверки в пробках', 'Редкая сеть метановых АГНКС в регионах']
+        },
         specOverrides: {
           engineName: { en: '1.4 TGI CNG I4 Turbo', de: '1.4 TGI CNG Reihenvierzylinder Turbo', ru: '1.4 TGI CNG R4 Турбо' },
           gearbox: '@manual6',
@@ -1530,8 +1586,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€21,450 New', de: '21.450 € Neu', ru: '€21 450 новый' },
         estUsedPrice: '€11,200',
         perkLabel: { en: 'Multi-Link Rear • Balanced All-Rounder', de: 'Mehrlenker-Achse • Top Allrounder', ru: 'Многорычажка сзади • Баланс во всём' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Mature EA211 1.4 TSI without ACT complexity', 'Effortless 200 Nm pull & 9.1 s 0–100', '380 L / 1,270 L boot & 1,400 kg towing', 'Multi-link rear axle & ~67.5 dB cabin', 'Strong resale & 5.6–6.4 L/100km economy'],
+          de: ['Ausgereifter 1.4 TSI ohne ACT-Technik', 'Souveräne 200 Nm & 9,1 s auf 100 km/h', '380 L Kofferraum & 1.400 kg Anhängelast', 'Mehrlenker-Hinterachse & ~67,5 dB Kabine', 'Hoher Restwert & 5,6–6,4 L/100km Verbrauch'],
+          ru: ['Проверенный 1.4 TSI без системы ACT', 'Уверенные 200 Н·м и 9,1 с до 100 км/ч', 'Багажник 380 л и прицеп 1 400 кг', 'Многорычажка сзади и салон ~67,5 дБ', 'Высокий спрос и расход 5,6–6,4 л/100 км']
+        },
+        notableNegatives: {
+          en: ['Plastic water-pump housing seeps near 100k km', 'Optional DQ200 dry 7-DSG needs warm check', 'Raised centre tunnel cramps rear middle seat', 'MIB1/2 touchscreens can develop dead zones', '€11,200 price sits above 1.2 TSI equivalents'],
+          de: ['Wasserpumpenmodul um 100 Tkm oft undicht', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'Hoher Mitteltunnel engt Fond-Mitte ein', 'MIB1/2-Display teils mit Touch-Aussetzern', 'Mit 11.200 € teurer als 1.2-TSI-Modelle'],
+          ru: ['Пластиковая помпа подтекает к 100 тыс. км', 'Сухой 7-DSG проверяйте в городских пробках', 'Высокий тоннель мешает среднему пассажиру', 'Экраны MIB1/2 иногда теряют чувствительность', 'Цена ~€11 200 заметно выше 1.2 TSI']
+        },
         specOverrides: {
           engineName: { en: '1.4 TSI (122/125) I4 Turbo', de: '1.4 TSI (122/125) Reihenvierzylinder Turbo', ru: '1.4 TSI (122/125) R4 Турбо' },
           gearbox: '@manual6',
@@ -1616,8 +1680,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€23,200 New', de: '23.200 € Neu', ru: '€23 200 новый' },
         estUsedPrice: '€10,400',
         perkLabel: { en: 'Multi-Link Rear • Balanced All-Rounder', de: 'Mehrlenker-Achse • Top Allrounder', ru: 'Многорычажка сзади • Баланс во всём' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Proven belt-driven EA211 1.4 TSI block', 'Strong 250 Nm mid-range & 8.4 s 0–100', '380 L / 1,270 L boot & 1,500 kg towing', 'Multi-link rear axle & ~67.5 dB cabin', '5.7–6.5 L/100km with €10,400 used value'],
+          de: ['Bewährter EA211-1.4-TSI-Zahnriemenmotor', 'Starke 250 Nm & flotte 8,4 s auf 100', '380 L Kofferraum & 1.500 kg Anhängelast', 'Mehrlenker-Hinterachse & ~67,5 dB Kabine', '5,7–6,5 L/100km zum fairen 10.400-€-Kurs'],
+          ru: ['Надёжный ременной 1.4 TSI EA211', 'Мощные 250 Н·м и 8,4 с до 100 км/ч', 'Багажник 380 л и прицеп 1 500 кг', 'Многорычажка сзади и салон ~67,5 дБ', 'Расход 5,7–6,5 л/100 км при цене ~€10 400']
+        },
+        notableNegatives: {
+          en: ['Early ACT actuators & plastic pump need checks', '250 Nm sits at DQ200 dry 7-DSG torque limit', 'Wide C-pillar & raised rear centre tunnel', 'Early pre-facelift models lack Apple CarPlay', '17-inch Highline tyres & brakes cost more'],
+          de: ['Frühe ACT-Steller & Wasserpumpe prüfen', '250 Nm reizen Trocken-7-DSG-Limit voll aus', 'Breite C-Säule & hoher Fond-Mitteltunnel', 'Frühe Modelle ohne Apple CarPlay / Android Auto', '17-Zoll-Reifen & größere Bremsen teurer'],
+          ru: ['Проверьте актуаторы ACT и пластиковую помпу', '250 Н·м — предел для сухого 7-DSG DQ200', 'Широкая стойка C и высокий тоннель сзади', 'В ранних авто нет Apple CarPlay', '17-дюймовые шины и тормоза дороже']
+        },
         specOverrides: {
           engineName: { en: '1.4 TSI ACT (140) I4 Turbo', de: '1.4 TSI ACT (140) Reihenvierzylinder Turbo', ru: '1.4 TSI ACT (140) R4 Турбо' },
           gearbox: '@manual6',
@@ -1702,8 +1774,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€24,150 New', de: '24.150 € Neu', ru: '€24 150 новый' },
         estUsedPrice: '€12,400',
         perkLabel: { en: 'Multi-Link Rear • Balanced All-Rounder', de: 'Mehrlenker-Achse • Top Allrounder', ru: 'Многорычажка сзади • Баланс во всём' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Refined Euro 6 EA211 1.4 TSI belt-drive unit', 'Punchy 150 HP / 250 Nm hits 100 in 8.2 s', '380 L / 1,270 L boot & 1,500 kg towing', 'Multi-link rear axle & ~67.5 dB cabin', 'ACT 2-cyl mode keeps cruise to 5.7–6.5 L'],
+          de: ['Kultivierter Euro-6-EA211 mit Zahnriemen', 'Spritzige 150 PS / 250 Nm in 8,2 s auf 100', '380 L Kofferraum & 1.500 kg Anhängelast', 'Mehrlenker-Hinterachse & ~67,5 dB Kabine', 'Zylinderabschaltung ACT spart auf 5,7–6,5 L'],
+          ru: ['Доработанный ременной 1.4 TSI Euro 6', 'Бодрые 150 л.с. / 250 Н·м — 8,2 с до 100', 'Багажник 380 л и прицеп 1 500 кг', 'Многорычажка сзади и тишина ~67,5 дБ', 'Отключение цилиндров ACT: 5,7–6,5 л/100 км']
+        },
+        notableNegatives: {
+          en: ['Water pump & ACT solenoids age past 110k km', '250 Nm pushes DQ200 dry 7-DSG near ceiling', 'Rear middle seat tight over centre tunnel', 'Subtle vibration in 2-cylinder ACT transition', '€12,400+ Highline/R-Line commands a premium'],
+          de: ['Wasserpumpe & ACT-Magnete ab 110 Tkm prüfen', '250 Nm belasten Trocken-7-DSG am Limit', 'Mittelsitz hinten durch Tunnel eingeschränkt', 'Leichtes Brummen beim ACT-Zylinderwechsel', 'Highline/R-Line ab 12.400 € spürbar teurer'],
+          ru: ['Помпа и соленоиды ACT стареют к 110 тыс. км', '250 Н·м нагружают сухой 7-DSG на пределе', 'Среднее место сзади тесное из-за тоннеля', 'Лёгкая вибрация при переходе в 2-цил. режим', 'Версии Highline/R-Line дороже (~€12 400+)']
+        },
         specOverrides: {
           engineName: { en: '1.4 TSI ACT (150) I4 Turbo', de: '1.4 TSI ACT (150) Reihenvierzylinder Turbo', ru: '1.4 TSI ACT (150) R4 Турбо' },
           gearbox: '@manual6',
@@ -1787,8 +1867,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€23,600 New', de: '23.600 € Neu', ru: '€23 600 новый' },
         estUsedPrice: '€13,500',
         perkLabel: { en: 'Multi-Link Rear • Balanced All-Rounder', de: 'Mehrlenker-Achse • Top Allrounder', ru: 'Многорычажка сзади • Баланс во всём' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Modern EA211 evo Miller-cycle belt 1.5 TSI', 'Smooth 200 Nm torque & 9.1 s 0–100', '380 L / 1,270 L boot & 1,400 kg towing', 'Multi-link rear axle & Mk7.5 Front Assist AEB', '5.2–6.0 L/100km efficiency & strong resale'],
+          de: ['Moderner EA211-evo-Miller-Zyklus mit Zahnriemen', 'Ruhige 200 Nm & 9,1 s auf 100 km/h', '380 L Kofferraum & 1.400 kg Anhängelast', 'Mehrlenkerachse & Facelift Front Assist', '5,2–6,0 L/100km Verbrauch & hoher Restwert'],
+          ru: ['Современный ременной 1.5 TSI цикла Миллера', 'Ровные 200 Н·м и 9,1 с до 100 км/ч', 'Багажник 380 л и прицеп 1 400 кг', 'Многорычажка сзади и Front Assist в 7.5', 'Расход 5,2–6,0 л/100 км и высокая ликвидность']
+        },
+        notableNegatives: {
+          en: ['Early 2017–18 cold kangarooing needs ECU fix', 'DQ200 dry 7-DSG wears faster in city jams', 'Raised centre tunnel restricts middle rear seat', 'Coasting & ACT transitions feel slightly synthetic', '€13,500+ facelift pricing nears 2.0 TDI'],
+          de: ['2017–18er Ruckeln kalt braucht Software-Update', 'Trocken-7-DSG verschleißt im Stau schneller', 'Hoher Mitteltunnel engt Fond-Mitte ein', 'Segeln & ACT-Übergänge wirken teils synthetisch', 'Facelift ab 13.500 € nah am 2.0 TDI'],
+          ru: ['Ранние авто 2017–18 требуют прошивку от рывков', 'Сухой 7-DSG быстрее изнашивается в пробках', 'Высокий тоннель мешает третьему сзади', 'Переходы в режим наката и ACT ощущаются', 'Цена €13 500+ близка к 2.0 TDI']
+        },
         specOverrides: {
           engineName: { en: '1.5 TSI EVO (130) I4 Turbo', de: '1.5 TSI EVO (130) Reihenvierzylinder Turbo', ru: '1.5 TSI EVO (130) R4 Турбо' },
           forcedInduction: '@turbo',
@@ -1938,8 +2026,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€27,900 New', de: '27.900 € Neu', ru: '€27 900 новый' },
         estUsedPrice: '€13,200',
         perkLabel: { en: 'Ultra-Low CNG Fuel Cost • Bivalent Range', de: 'Extrem günstige CNG-Kosten • Bivalent', ru: 'Минимальные затраты на газ • Бивалент' },
-        remarkablePositives: { en: ['Ultra-low CNG fuel cost per km', 'Clean urban emissions & bivalent range', 'Quiet, refined MQB cabin', '5-star Euro NCAP & physical dials'], de: ['Extrem niedrige CNG-Spritkosten', 'Saubere Emissionen & bivalente Reichweite', 'Ruhiger, wertiger MQB-Innenraum', '5★ Euro NCAP & echte Drehregler'], ru: ['Минимальные затраты на метан (CNG)', 'Чистый выхлоп и двойной запас хода', 'Тихий и качественный салон MQB', '5★ Euro NCAP и физические кнопки'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Modern Mk7.5 EA211 evo 1.5 TGI belt unit', '200 Nm torque & quicker 9.6 s 0–100', '1,400 kg towing & 60/40 folding rear bench', 'Multi-link rear axle & quiet ~67.5 dB cabin', '~4.0 kg/100km CNG fuel cost & low tax'],
+          de: ['Moderner Facelift-EA211-evo 1.5 TGI', '200 Nm & flottere 9,6 s auf 100 km/h', '1.400 kg Anhängelast & 60/40-Rückbank', 'Mehrlenkerachse & leise ~67,5 dB Kabine', '~4,0 kg/100km CNG-Verbrauch & wenig Steuer'],
+          ru: ['Современный ременной 1.5 TGI рестайлинга 7.5', '200 Н·м и более быстрый разгон 9,6 с', 'Прицеп 1 400 кг и складной диван 60/40', 'Многорычажка сзади и тихий салон ~67,5 дБ', 'Расход ~4,0 кг/100 км метана и низкий налог']
+        },
+        notableNegatives: {
+          en: ['CNG pressure regulator & composite tank checks', 'Standard DQ200 dry 7-DSG needs traffic test', 'Small 9 L petrol reserve limits non-CNG range', 'Rear tank weight firms ride over speed bumps', 'Declining CNG stations hurt regional resale'],
+          de: ['CNG-Druckregler & Komposittanks prüfen', 'Serien-Trocken-7-DSG warm auf Ruckeln testen', 'Kleiner 9-L-Benzintank begrenzt Notreichweite', 'Tankgewicht hinten lässt Querfugen straffer wirken', 'Schrumpfendes CNG-Netz drückt Wiederverkauf'],
+          ru: ['Редуктор и композитные баллоны требуют осмотра', 'Штатный сухой 7-DSG проверяйте в пробках', 'Бак бензина всего 9 л на резервный ход', 'Вес баллонов делает зад жёстче на лежачих', 'Сокращение метановых АГНКС снижает спрос']
+        },
         specOverrides: {
           engineName: { en: '1.5 TGI CNG I4 Turbo', de: '1.5 TGI CNG Reihenvierzylinder Turbo', ru: '1.5 TGI CNG R4 Турбо' },
           gearbox: '@dsg7Dry',
@@ -2024,8 +2120,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€25,500 New', de: '25.500 € Neu', ru: '€25 500 новый' },
         estUsedPrice: '€14,400',
         perkLabel: { en: 'Multi-Link Rear • Balanced All-Rounder', de: 'Mehrlenker-Achse • Top Allrounder', ru: 'Многорычажка сзади • Баланс во всём' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Plastic water-pump housing can seep at 90–140k km', 'DQ200 dry 7-DSG needs warm traffic check', 'MIB1/2 touchscreens can age'], de: ['Wasserpumpenmodul neigt bei 90–140 Tkm zu Lecks', 'Trocken-7-DSG warm auf Ruckeln prüfen', 'MIB1/2-Touchscreen teils träge'], ru: ['Пластиковый модуль помпы подтекает к 90–140 тыс. км', 'Сухой 7-DSG проверяйте в пробках', 'Сенсор MIB1/2 иногда сбоит'] },
+        remarkablePositives: {
+          en: ['Updated EA211 evo 1.5 TSI with timing belt', 'Effortless 250 Nm mid-range & 8.3 s 0–100', '380 L / 1,270 L boot & 1,500 kg towing', 'Multi-link rear axle & quiet ~67.5 dB cabin', '5.6–6.4 L/100km ACT economy & high resale'],
+          de: ['Überarbeiteter EA211-evo 1.5 TSI mit Zahnriemen', 'Kräftige 250 Nm & flotte 8,3 s auf 100', '380 L Kofferraum & 1.500 kg Anhängelast', 'Mehrlenkerachse & leise ~67,5 dB Kabine', '5,6–6,4 L/100km mit ACT & top Werterhalt'],
+          ru: ['Современный ременной 1.5 TSI EA211 evo', 'Уверенные 250 Н·м и 8,3 с до 100 км/ч', 'Багажник 380 л и прицеп 1 500 кг', 'Многорычажка сзади и тихий салон ~67,5 дБ', 'Расход 5,6–6,4 л/100 км и высокая ликвидность']
+        },
+        notableNegatives: {
+          en: ['2018 manuals suffered cold kangarooing without fix', '250 Nm stresses DQ200 dry 7-DSG in traffic', 'Raised centre tunnel limits fifth passenger', 'OPF filter mutes exhaust note on 2019+ cars', '€14,400+ price overlaps GTI/GTD territory'],
+          de: ['2018er Schalter kalt ruckelig ohne ECU-Update', '250 Nm belasten Trocken-7-DSG im Stau stark', 'Hoher Mitteltunnel engt den Mittelsitz ein', 'OPF-Filter ab 2019 dämpft den Motorklang', 'Preis ab 14.400 € nah an GTI-/GTD-Modellen'],
+          ru: ['МКПП 2018 г. дёргалась на холодную без прошивки', '250 Н·м нагружают сухой 7-DSG в пробках', 'Высокий тоннель мешает пятому пассажиру', 'Фильтр OPF с 2019 г. приглушает звук', 'Цена €14 400+ уже близка к GTI и GTD']
+        },
         specOverrides: {
           engineName: { en: '1.5 TSI EVO (150) I4 Turbo', de: '1.5 TSI EVO (150) Reihenvierzylinder Turbo', ru: '1.5 TSI EVO (150) R4 Турбо' },
           gearbox: '@manual6',
@@ -2095,8 +2199,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€32,800 New', de: '32.800 € Neu', ru: '€32 800 новый' },
         estUsedPrice: '€15,800',
         perkLabel: { en: '180 HP 4Motion AWD • Wet 6-DSG', de: '180 PS 4Motion Allrad • Nasses 6-DSG', ru: '180 л.с. Полный привод • Мокрый 6-DSG' },
-        remarkablePositives: { en: ['Quiet belt-driven EA211 refinement', 'Benchmark ~67.5 dB MQB cabin', '5-star Euro NCAP & physical dials', 'Strong resale & affordable parts'], de: ['Laufruhiger EA211-Zahnriemenmotor', 'Sehr leiser (~67,5 dB) MQB-Innenraum', '5★ Euro NCAP & echte Drehregler', 'Hoher Restwert & günstige Teile'], ru: ['Тихий ременной мотор EA211', 'Эталонная шумоизоляция (~67,5 дБ)', '5★ Euro NCAP и физические кнопки', 'Высокая ликвидность и доступное ТО'] },
-        notableNegatives: { en: ['Higher fuel use (~7.7 L/100km)', 'Haldex AWD & wet DSG fluid upkeep', 'Thermostat housing can seep around 100k km'], de: ['Höherer Verbrauch (~7,7 L/100km)', 'Haldex- & Nass-DSG-Ölservice nötig', 'Thermostatgehäuse ab ca. 100 Tkm prüfen'], ru: ['Повышенный расход (~7,7 л/100 км)', 'Требует ТО муфты Haldex и 6-DSG', 'Корпус термостата подтекает к 100 тыс. км'] },
+        remarkablePositives: {
+          en: ['Robust EA888 Gen3 chain engine & wet 6-DSG', '280 Nm & Haldex 4Motion hit 100 in 7.8 s', 'Class-leading 1,800 kg towing & 380 L boot', 'Multi-link rear axle & all-weather grip', 'Rare Alltrack/4Motion spec holds strong value'],
+          de: ['Robuster EA888-Gen3-Motor & nasses 6-DSG', '280 Nm & Allrad schaffen 0–100 in 7,8 s', 'Starke 1.800 kg Anhängelast & 380 L Kofferraum', 'Mehrlenkerachse & sichere Allrad-Traktion', 'Seltene Alltrack-Variante bleibt wertstabil'],
+          ru: ['Крепкий цепной EA888 Gen3 и мокрый 6-DSG', '280 Н·м и полный привод: 7,8 с до 100', 'Прицеп до 1 800 кг и багажник 380 л', 'Многорычажка и уверенный зацеп зимой', 'Редкий Alltrack/4Motion хорошо держит цену']
+        },
+        notableNegatives: {
+          en: ['Plastic thermostat housing seeps around 100k km', 'Extra AWD weight dulls agility vs. FWD Golfs', 'Raised AWD boot floor trims under-floor space', 'Audible tyre & drivetrain hum on coarse roads', '7.3–8.1 L/100km burn plus Haldex & DSG fluids'],
+          de: ['Thermostatgehäuse leckt oft ab ca. 100 Tkm', 'Allrad-Mehrgewicht dämpft Agilität spürbar', 'Erhöhter Allrad-Boden kostet Fach unter Boden', 'Hörbares Abroll- und Antriebsgeräusch auf Rauasphalt', '7,3–8,1 L/100km plus Haldex- & DSG-Ölservice'],
+          ru: ['Пластиковый термостат подтекает к 100 тыс. км', 'Лишний вес полного привода снижает остроту', 'Приподнятый пол скрадывает подполье багажника', 'Слышен гул шин и трансмиссии на шершавом асфальте', 'Расход 7,3–8,1 л/100 км и ТО Haldex с 6-DSG']
+        },
         specOverrides: {
           engineName: { en: '1.8 TSI 4Motion I4 Turbo', de: '1.8 TSI 4Motion Reihenvierzylinder Turbo', ru: '1.8 TSI 4Motion R4 Турбо' },
           forcedInduction: '@turbo',
@@ -2245,8 +2357,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€20,825 New', de: '20.825 € Neu', ru: '€20 825 новый' },
         estUsedPrice: '€7,800',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.5 L/100km-world economy', 'Strong 230 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,5 L/100km Praxisverbrauch', 'Kräftige 230 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,5 л/100 км', 'Тяга 230 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
-        notableNegatives: { en: ['Modest motorway acceleration', '5-speed manual revs higher at 130 km/h', 'Thermostat / water pump can seep around 110k km'], de: ['Zurückhaltende Autobahn-Beschleunigung', '5-Gang dreht bei 130 km/h höher', 'Wasserpumpenmodul ab ca. 110 Tkm prüfen'], ru: ['Спокойная динамика на трассе', '5-ступ. МКПП держит выше обороты на 130 км/ч', 'Осмотрите корпус помпы к 110 тыс. км'] },
+        remarkablePositives: {
+          en: ['Long-life EA288 diesel with 210,000 km belt', 'Effortless 230 Nm low-end diesel torque', '380 L / 1,270 L boot & 1,400 kg towing', 'Quiet ~67.5 dB cabin & 5★ Euro NCAP', '4.2–4.8 L/100km & €7,800 entry price'],
+          de: ['Langlebiger EA288-TDI mit 210.000-km-Riemen', 'Souveräne 230 Nm Diesel-Zugkraft ab unten', '380 L Kofferraum & 1.400 kg Anhängelast', 'Ruhige ~67,5 dB Kabine & 5★ Euro NCAP', '4,2–4,8 L/100km & günstiger 7.800-€-Einstieg'],
+          ru: ['Ресурсный дизель EA288 с ремнём на 210 тыс. км', 'Уверенная дизельная тяга 230 Н·м с низов', 'Багажник 380 л и прицеп 1 400 кг', 'Тихий салон ~67,5 дБ и 5★ Euro NCAP', 'Расход 4,2–4,8 л/100 км и цена ~€7 800']
+        },
+        notableNegatives: {
+          en: ['DPF, EGR & water pump hate short city trips', 'Modest 11.9 s sprint & 5-speed motorway revs', 'Torsion-beam rear axle on sub-122 HP Golfs', 'Diesel clatter audible at cold idle', 'Higher diesel tax & Euro 5/6 urban zones'],
+          de: ['DPF, AGR & Pumpe leiden auf Kurzstrecken', 'Träge 11,9 s & 5-Gang dreht auf Autobahn hoch', 'Nur Verbundlenker-Hinterachse unter 122 PS', 'Diesel-Nageln beim Kaltstart hörbar', 'Höhere Diesel-Steuer & Umweltzonen-Thema'],
+          ru: ['DPF, EGR и помпа не любят короткие поездки', 'Разгон 11,9 с и высокие обороты на 5-й', 'Сзади простая балка (до 122 л.с.)', 'Дизельный звук слышен на холодном пуске', 'Выше налог на дизель и эконормы в городах']
+        },
         specOverrides: {
           engineName: { en: '1.6 TDI (90) I4 Turbo-Diesel', de: '1.6 TDI (90) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (90) R4 Турбодизель' },
           forcedInduction: '@turbo',
@@ -2410,8 +2530,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€21,825 New', de: '21.825 € Neu', ru: '€21 825 новый' },
         estUsedPrice: '€8,300',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.6 L/100km-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,6 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,6 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
-        notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
+        remarkablePositives: {
+          en: ['Durable EA288 diesel with 210,000 km belt', 'Strong 250 Nm torque pulls cleanly mid-range', '380 L / 1,270 L boot & 1,500 kg towing', 'Composed ~67.5 dB cruiser & 5★ safety', '4.3–4.9 L/100km (~1,100 km tank range)'],
+          de: ['Haltbarer EA288-Diesel mit 210.000-km-Riemen', 'Kräftige 250 Nm für souveräne Zwischenspurts', '380 L Kofferraum & 1.500 kg Anhängelast', 'Ruhiger ~67,5 dB Reisegleiter & 5★ Schutz', '4,3–4,9 L/100km (~1.100 km Reichweite)'],
+          ru: ['Выносливый EA288 с ремнём на 210 тыс. км', 'Тяга 250 Н·м для уверенных обгонов', 'Багажник 380 л и прицеп 1 500 кг', 'Тихий крейсер ~67,5 дБ и 5★ безопасности', 'Расход 4,3–4,9 л/100 км (~1 100 км на баке)']
+        },
+        notableNegatives: {
+          en: ['DPF & EGR clog in town; water pump weeps', '5-speed manual lacks 6th; optional dry 7-DSG', 'Torsion-beam axle less supple on potholes', 'Early Euro 5 units louder than Euro 6 TDIs', 'Higher diesel road tax & Euro 5 city limits'],
+          de: ['DPF & AGR verkoken im Ort; Pumpe schwitzt', '5-Gang ohne 6. Stufe; optionales Trocken-7-DSG', 'Verbundlenkerachse auf Schlaglöchern straffer', 'Frühe Euro-5-Diesel rauer als Euro-6-Motoren', 'Höhere Diesel-Steuer & Euro-5-Fahrverbote'],
+          ru: ['DPF и EGR страдают в городе; помпа течёт', 'У 5-МКПП нет 6-й передачи; сухой 7-DSG', 'Задняя балка жестковата на ямах', 'Ранние Euro 5 шумнее поздних Euro 6', 'Выше налог и ограничения Euro 5 в городах']
+        },
         specOverrides: {
           engineName: { en: '1.6 TDI (105) I4 Turbo-Diesel', de: '1.6 TDI (105) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (105) R4 Турбодизель' },
           gearbox: '@manual5',
@@ -2510,8 +2638,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€22,600 New', de: '22.600 € Neu', ru: '€22 600 новый' },
         estUsedPrice: '€9,200',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.5 L/100km-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,5 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,5 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
-        notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
+        remarkablePositives: {
+          en: ['Euro 6 EA288 1.6 TDI with 210,000 km belt', '250 Nm torque & 6-speed BlueMotion option', '380 L / 1,270 L boot & 1,500 kg towing', 'Smooth ~67.5 dB MQB cabin & physical dials', '4.2–4.8 L/100km & €9,200 used sweet spot'],
+          de: ['Euro-6-EA288 mit 210.000 km Zahnriemen', '250 Nm & sparsames 6-Gang-BlueMotion-Getriebe', '380 L Kofferraum & 1.500 kg Anhängelast', 'Leise ~67,5 dB Kabine & echte Drehregler', '4,2–4,8 L/100km & fairer 9.200-€-Sweet-Spot'],
+          ru: ['EA288 Euro 6 с ремнём ГРМ на 210 тыс. км', '250 Н·м и 6-МКПП у версии BlueMotion', 'Багажник 380 л и прицеп 1 500 кг', 'Тихий салон ~67,5 дБ и физические кнопки', 'Расход 4,2–4,8 л/100 км и цена ~€9 200']
+        },
+        notableNegatives: {
+          en: ['EGR cooler, DPF & pump weep before 150k km', 'Optional DQ200 dry 7-DSG needs warm check', 'Torsion-beam rear axle on sub-122 HP Golfs', 'Base 5-speed manual hums louder at 130 km/h', 'Higher diesel tax than 1.0/1.2 TSI petrols'],
+          de: ['AGR-Kühler, DPF & Pumpe vor 150 Tkm prüfen', 'Optionales Trocken-7-DSG warm testen', 'Nur Verbundlenker-Hinterachse unter 122 PS', 'Basis-5-Gang bei 130 km/h etwas lauter', 'Höhere Steuer als bei 1.0/1.2 TSI Benzinern'],
+          ru: ['Клапан EGR, DPF и помпа требуют внимания к 150 тыс.', 'Сухой 7-DSG проверяйте в городском потоке', 'Задняя балка вместо многорычажки', 'Базовая 5-МКПП громче на 130 км/ч', 'Налог выше, чем у бензиновых 1.0/1.2 TSI']
+        },
         specOverrides: {
           engineName: { en: '1.6 TDI (110) I4 Turbo-Diesel', de: '1.6 TDI (110) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (110) R4 Турбодизель' },
           gearbox: '@manual5',
@@ -2596,8 +2732,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€24,300 New', de: '24.300 € Neu', ru: '€24 300 новый' },
         estUsedPrice: '€11,500',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['4.6 L/100km-world economy', 'Strong 250 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['4,6 L/100km Praxisverbrauch', 'Kräftige 250 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 4,6 л/100 км', 'Тяга 250 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
-        notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
+        remarkablePositives: {
+          en: ['Revised Mk7.5 EA288 1.6 TDI (210k km belt)', '250 Nm torque & 10.2 s 0–100 poise', '380 L / 1,270 L boot & 1,500 kg towing', 'Quiet ~67.5 dB cabin with Front Assist AEB', '4.3–4.9 L/100km & strong fleet/private demand'],
+          de: ['Facelift-EA288 1.6 TDI (210.000-km-Riemen)', '250 Nm & souveräne 10,2 s auf 100 km/h', '380 L Kofferraum & 1.500 kg Anhängelast', 'Leise ~67,5 dB Kabine samt Front Assist', '4,3–4,9 L/100km & hohe Gebrauchtnachfrage'],
+          ru: ['Доработанный EA288 7.5 (ремень 210 тыс. км)', '250 Н·м и уверенные 10,2 с до 100 км/ч', 'Багажник 380 л и прицеп 1 500 кг', 'Тихий салон ~67,5 дБ и Front Assist', 'Расход 4,3–4,9 л/100 км и высокий спрос']
+        },
+        notableNegatives: {
+          en: ['DPF, AdBlue (late) & EGR dislike short trips', 'Base 5-speed manual or dry-clutch DQ200 7-DSG', 'Torsion-beam rear axle instead of multi-link', 'Diesel rumble noticeable vs. 1.5 TSI in town', 'Higher diesel tax & €11,500+ Mk7.5 premium'],
+          de: ['DPF, AdBlue & AGR leiden im Kurzstreckenbetrieb', 'Basis-5-Gang oder trockenes DQ200-7-DSG', 'Verbundlenker- statt Mehrlenker-Hinterachse', 'Im Stadtverkehr rauer als ein 1.5 TSI', 'Höhere Steuer & Facelift-Preis ab 11.500 €'],
+          ru: ['DPF, AdBlue и EGR не любят короткие поездки', 'Базовая 5-МКПП или сухой 7-DSG DQ200', 'Сзади балка вместо многорычажки', 'В городе громче бензинового 1.5 TSI', 'Выше налог и доплата за рестайлинг (€11 500+)']
+        },
         specOverrides: {
           engineName: { en: '1.6 TDI (115) I4 Turbo-Diesel', de: '1.6 TDI (115) Reihenvierzylinder Turbodiesel', ru: '1.6 TDI (115) R4 Турбодизель' },
           gearbox: '@manual5',
@@ -2696,8 +2840,16 @@ registerAutoDuelVehicle({
         originalMsrp: { en: '€26,900 New', de: '26.900 € Neu', ru: '€26 900 новый' },
         estUsedPrice: '€12,800',
         perkLabel: { en: '900+ km Tank Range • Low Diesel Burn', de: '900+ km Reichweite • Sparsamer TDI', ru: 'Запас хода 900+ км • Тяговитый TDI' },
-        remarkablePositives: { en: ['5.1 L/100km-world economy', 'Strong 340 Nm torque & quiet MQB cabin', '210,000 km timing belt interval', '5-star Euro NCAP & physical dials'], de: ['5,1 L/100km Praxisverbrauch', 'Kräftige 340 Nm & ruhiger MQB-Innenraum', '210.000 km Zahnriemen-Intervall', '5★ Euro NCAP & echte Drehregler'], ru: ['Реальный расход 5,1 л/100 км', 'Тяга 340 Н·м и тихий салон MQB', 'Ремень ГРМ на 210 000 км', '5★ Euro NCAP и физические кнопки'] },
-        notableNegatives: { en: ['DPF & EGR dislike short urban trips', 'Water pump can weep before 150,000 km', 'Higher diesel road tax'], de: ['DPF & AGR empfindlich bei reiner Kurzstrecke', 'Wasserpumpe schwitzt teils vor 150.000 km', 'Höhere Diesel-Kfz-Steuer'], ru: ['Сажевый фильтр и EGR не любят короткие поездки', 'Помпа может подтекать до 150 тыс. км', 'Выше налог и ТО дизеля'] },
+        remarkablePositives: {
+          en: ['Tough EA288 2.0 TDI & wet 6/7-DSG options', 'Effortless 340 Nm overtaking & 8.6 s 0–100', '1,600 kg braked towing & 380 L / 1,270 L boot', 'Multi-link rear axle & ~67.5 dB cruiser', '4.7–5.5 L/100km (~1,000 km range) & resale'],
+          de: ['Starker EA288 2.0 TDI mit nassem 6/7-DSG', 'Mühelose 340 Nm & 8,6 s auf 100 km/h', '1.600 kg Anhängelast & 380 L Kofferraum', 'Mehrlenkerachse & leiser ~67,5 dB Langläufer', '4,7–5,5 L/100km (~1.000 km) & top Restwert'],
+          ru: ['Крепкий 2.0 TDI EA288 и мокрые 6/7-DSG', 'Мощные 340 Н·м и разгон 8,6 с до 100', 'Прицеп 1 600 кг и багажник 380 / 1 270 л', 'Многорычажка и тихий ход ~67,5 дБ на трассе', 'Расход 4,7–5,5 л/100 км (~1 000 км) и спрос']
+        },
+        notableNegatives: {
+          en: ['Water pump, DMF & DPF/EGR on city-only cars', 'Heavier diesel nose dulls turn-in vs. TSI', 'Raised centre tunnel cramps rear middle seat', 'Cold-start diesel clatter; AdBlue on 2018+', 'Higher diesel tax & €12,800+ clean examples'],
+          de: ['Wasserpumpe, ZMS & DPF/AGR bei Kurzstrecke', 'Schwerere Front lenkt träger ein als TSI', 'Hoher Mitteltunnel engt Fond-Mitte ein', 'Kaltlauf-Nageln; AdBlue ab Baujahr 2018', 'Höhere Steuer & gute Exemplare ab 12.800 €'],
+          ru: ['Помпа, ДММ и DPF/EGR при езде по городу', 'Тяжёлый передок рулится менее остро, чем TSI', 'Высокий тоннель мешает среднему пассажиру', 'Дизельный шум на холодную; AdBlue с 2018 г.', 'Выше налог и цены от €12 800 за ухоженные авто']
+        },
         specOverrides: {
           engineName: { en: '2.0 TDI (150) I4 Turbo-Diesel', de: '2.0 TDI (150) Reihenvierzylinder Turbodiesel', ru: '2.0 TDI (150) R4 Турбодизель' },
           gearbox: '@manual6',

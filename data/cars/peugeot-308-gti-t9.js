@@ -819,48 +819,54 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '1,205 KG FEATHERWEIGHT',
-            'HIGH-GRIP FRONT DIFF',
-            'BIG BRAKES FROM FACTORY (380MM)',
-            '6.0S 0–100 • 250 KM/H TOP SPEED',
-            '7.4 L/100KM ECONOMY',
-            '420L BOOT & MASSAGE SEATS'
+            'Forged-piston 1.6 THP with chain drive',
+            '1,205 kg featherweight hits 100 in 6.0s',
+            'Torsen LSD and 380 mm Alcon 4-pots',
+            '420 L boot and 70 kg roof load',
+            'Supple Peugeot Sport ride, massage buckets',
+            '7.5–9.2 L/100km combined fuel economy'
           ],
           de: [
-            'NUR 1.205 KG LEERGEWICHT',
-            'SPERRDIFFERENTIAL VORN',
-            'GROSSE BREMSEN AB WERK (380MM)',
-            '6,0S 0–100 • 250 KM/H SPITZE',
-            '7,4 L/100KM VERBRAUCH',
-            '420L KOFFERRAUM & MASSAGESITZE'
+            'Geschmiedeter 1.6 THP mit Steuerkette',
+            'Nur 1.205 kg leicht, 6,0 s auf 100',
+            'Torsen-Sperre und 380-mm-Alcon-4-Kolben',
+            '420 L Kofferraum und 70 kg Dachlast',
+            'Alltagstaugliches Fahrwerk, Alcantara-Massagesitze',
+            'Sparsame 7,5–9,2 L/100km im Alltag'
           ],
           ru: [
-            'ВЕС ВСЕГО 1 205 КГ',
-            'ПЕРЕДНИЙ САМОБЛОК ДИФФ.',
-            'БОЛЬШИЕ ТОРМОЗА С ЗАВОДА (380 ММ)',
-            '6,0 С ДО 100 • МАКС. 250 КМ/Ч',
-            'РАСХОД 7,4 Л/100 КМ',
-            'БАГАЖНИК 420 Л + МАССАЖ'
+            'Кованый турбомотор 1.6 THP с цепью',
+            'Вес 1 205 кг и 6,0 с до 100 км/ч',
+            'Самоблок Torsen и тормоза Alcon 380 мм',
+            'Багажник 420 л и нагрузка на крышу 70 кг',
+            'Комфортная подвеска и ковши с массажем',
+            'Умеренный расход 7,5–9,2 л/100 км'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH BRAKE REPLACEMENT COSTS',
-            'TOUCHSCREEN-ONLY CLIMATE',
-            '0 KG TOWING (NO TRAILER)',
-            'FIRM 19-INCH SPORT RIDE'
+            'Direct-injection carbon buildup and Alcon pistons',
+            'Light-gate 6-MT needs deliberate shifts',
+            'Tight rear kneeroom and 0 kg tow limit',
+            'Touchscreen climate and small wheel blocks dials',
+            'Wide C-pillars restrict rear-quarter view',
+            'Expensive 380 mm two-piece Alcon discs'
           ],
           de: [
-            'HOHE BREMSEN-ERSATZKOSTEN',
-            'KLIMA NUR IM TOUCHSCREEN',
-            '0 KG ANHÄNGELAST (KEINE AHK)',
-            'STRAFFES 19-ZOLL-FAHRWERK'
+            'Einlass-Verkokung und empfindliche Alcon-Kolben',
+            'Leichte 6-Gang-Schaltung braucht saubere Führung',
+            'Knappe Fond-Kniefreiheit und 0 kg Anhängelast',
+            'Touchscreen-Klima, kleines Lenkrad verdeckt Tacho',
+            'Breite C-Säulen schränken Sicht nach hinten ein',
+            'Sehr teure 380-mm-Alcon-Bremsscheiben'
           ],
           ru: [
-            'ДОРОГАЯ ЗАМЕНА ТОРМОЗОВ',
-            'КЛИМАТ ТОЛЬКО В ЭКРАНЕ',
-            '0 КГ БУКСИРОВКА (БЕЗ ТСУ)',
-            'ЖЁСТКАЯ ПОДВЕСКА НА R19'
+            'Нагар на впуске и закисание поршней Alcon',
+            'Лёгкая 6-МКПП требует чётких включений',
+            'Тесно сзади в коленях и 0 кг буксировки',
+            'Климат в экране и руль перекрывает приборы',
+            'Широкие задние стойки ухудшают обзор',
+            'Дорогая замена составных дисков Alcon 380 мм'
           ]
         },
         pillarScores: {

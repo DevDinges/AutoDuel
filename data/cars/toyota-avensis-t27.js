@@ -1405,35 +1405,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LOWEST PURCHASE PRICE & TAX',
-            'SIMPLE CHAIN PETROL, NO TURBO',
-            'ROOMY 509L SEDAN BOOT',
-            'QUIET COMFORTABLE CRUISER'
+            'Simple port-injected 1.6 chain petrol, no turbo',
+            'Smooth 6-MT shift and 195 km/h cruise',
+            'Roomy 509 L boot and 1,300 kg tow',
+            'Calm highway ride, 5-star Euro NCAP, 7 airbags',
+            'Low €7,400 used price and cheap tax'
           ],
           de: [
-            'NIEDRIGSTER PREIS & STEUER',
-            'SCHLICHTER KETTENBENZINER OHNE TURBO',
-            'GERÄUMIGER 509L-KOFFERRAUM',
-            'LEISER KOMFORT-GLEITER'
+            'Schlichter 1.6-Saugrohr-Kettenbenziner ohne Turbo-Risiken',
+            'Leichte 6-Gang-Schaltung und ruhige 195 km/h Spitze',
+            'Geräumiger 509-L-Kofferraum und 1.300 kg Anhängelast',
+            'Komfortables Fahrwerk, 5 Sterne NCAP, 7 Airbags',
+            'Günstige 7.400 € Gebrauchtpreis und niedrige Steuer'
           ],
           ru: [
-            'САМАЯ НИЗКАЯ ЦЕНА И НАЛОГ',
-            'ПРОСТОЙ ЦЕПНОЙ МОТОР БЕЗ ТУРБИНЫ',
-            'ПРОСТОРНЫЙ БАГАЖНИК 509 Л',
-            'ТИХИЙ КОМФОРТНЫЙ КРЕЙСЕР'
+            'Простой цепной 1.6 без турбины и ДММ',
+            'Чёткая 6-МКПП и уверенные 195 км/ч на трассе',
+            'Просторный багажник 509 л и прицеп 1 300 кг',
+            'Плавный ход, 5 звёзд Euro NCAP и 7 подушек',
+            'Доступная цена €7 400 и низкий налог'
           ]
         },
         notableNegatives: {
-          en: ['WEAK 160 NM — SLOW WHEN LOADED', 'ONLY A 6-SPEED MANUAL', 'EARLY CARS CAN BURN OIL'],
+          en: [
+            'Early 1ZR-FAE cars can burn some oil',
+            'Modest 160 Nm struggles on steep climbs',
+            'Manual-only 6-speed gearbox, no automatic option',
+            'Sedan boot lid limits tall boxy cargo',
+            'Soft steering and dated Toyota Touch screen'
+          ],
           de: [
-            'SCHWACHE 160 NM — LAHM BELADEN',
-            'NUR MIT 6-GANG-SCHALTUNG',
-            'FRÜHE AUTOS KÖNNEN ÖL VERBRAUCHEN'
+            'Frühe 1ZR-FAE-Motoren neigen teils zu Ölverbrauch',
+            'Magere 160 Nm wirken beladen am Berg träge',
+            'Nur als 6-Gang-Schalter, keine Automatik erhältlich',
+            'Limousinen-Kofferraumdeckel erschwert sperriges Beladen',
+            'Synthetische Lenkung und veraltetes Toyota-Touch-System'
           ],
           ru: [
-            'СЛАБЫЕ 160 Н·М — ВЯЛО С ГРУЗОМ',
-            'ТОЛЬКО 6-СТ. МЕХАНИКА',
-            'РАННИЕ МАШИНЫ МОГУТ ЕСТЬ МАСЛО'
+            'Ранние моторы 1ZR-FAE склонны к расходу масла',
+            'Скромные 160 Н·м слабы с грузом в гору',
+            'Только 6-ст. механика без выбора автомата',
+            'Узкий проём крышки седана для крупных вещей',
+            'Пустой руль и устаревшая графика мультимедиа'
           ]
         },
         pillarScores: {
@@ -1877,42 +1890,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BEST BALANCE OF PRICE & POWER',
-            'TURBO-FREE CHAIN-DRIVEN PETROL',
-            'AVAILABLE SMOOTH CVT AUTOMATIC',
-            'ROOMY 509L SEDAN BOOT',
-            'QUIET COMFORTABLE CRUISER'
+            'Bulletproof 2ZR-FAE chain petrol, zero diesel traps',
+            '147 HP reaches 200 km/h with optional CVT',
+            '509 L sedan boot and 1,500 kg towing',
+            'Quiet long-distance cabin with 7 airbags',
+            'Balanced €8,200 price and low maintenance bills',
+            'Strong private demand keeps resale values steady'
           ],
           de: [
-            'BESTES VERHÄLTNIS AUS PREIS & LEISTUNG',
-            'KETTENBENZINER OHNE TURBO',
-            'WAHLWEISE SANFTE CVT-AUTOMATIK',
-            'GERÄUMIGER 509L-KOFFERRAUM',
-            'LEISER KOMFORT-GLEITER'
+            'Robuster 2ZR-FAE-Kettenbenziner völlig ohne Diesel-Risiken',
+            '147 PS laufen 200 km/h, wahlweise mit CVT',
+            '509 L Kofferraum und 1.500 kg Anhängelast',
+            'Ruhiger Langstrecken-Innenraum mit 7 Airbags',
+            'Ausgewogene 8.200 € Kaufpreis und günstige Wartung',
+            'Hohe Privatnachfrage hält den Wiederverkauf stabil'
           ],
           ru: [
-            'ЛУЧШИЙ БАЛАНС ЦЕНЫ И МОЩНОСТИ',
-            'ЦЕПНОЙ БЕНЗИН БЕЗ ТУРБИНЫ',
-            'ДОСТУПЕН ПЛАВНЫЙ ВАРИАТОР',
-            'ПРОСТОРНЫЙ БАГАЖНИК 509 Л',
-            'ТИХИЙ КОМФОРТНЫЙ КРЕЙСЕР'
+            'Надёжный цепной 2ZR-FAE без дизельных проблем',
+            '147 л.с., 200 км/ч и опциональный вариатор',
+            'Багажник 509 л и прицеп до 1 500 кг',
+            'Тихий салон для трассы и 7 подушек безопасности',
+            'Отличная цена €8 200 и недорогое обслуживание',
+            'Высокий спрос на вторичке держит цену'
           ]
         },
         notableNegatives: {
           en: [
-            'MODEST 180 NM PULLING POWER',
-            'CVT FEELS DRONY WHEN REVVED',
-            'EARLY CARS CAN BURN OIL'
+            'Early 2009–2011 rings and Valvematic actuator risk',
+            '180 Nm torque requires revs for brisk passing',
+            'Narrower 4-door sedan boot aperture than wagon',
+            'Multidrive-S CVT drones under hard throttle',
+            '7.2–8.0 L/100km CVT fuel burn in cities'
           ],
           de: [
-            'MÄSSIGE 180 NM DURCHZUG',
-            'CVT DRÖHNT BEI HOHEN DREHZAHLEN',
-            'FRÜHE AUTOS KÖNNEN ÖL VERBRAUCHEN'
+            'Frühe Kolbenringe und teurer Valvematic-Stellmotor möglich',
+            '180 Nm brauchen hohe Drehzahl zum Überholen',
+            'Schmalere Limousinen-Ladeluke als beim Kombi',
+            'Multidrive-S-CVT dröhnt bei Vollgas deutlich',
+            '7,2–8,0 L/100km Verbrauch mit CVT in der Stadt'
           ],
           ru: [
-            'СКРОМНЫЕ 180 Н·М ТЯГИ',
-            'ВАРИАТОР ГУДИТ НА ВЫСОКИХ ОБОРОТАХ',
-            'РАННИЕ МАШИНЫ МОГУТ ЕСТЬ МАСЛО'
+            'Ранний расход масла и дорогой актуатор Valvematic',
+            'Тяга 180 Н·м требует оборотов при обгоне',
+            'Узкий проём седана уступает универсалу по высоте',
+            'Вариатор Multidrive-S гудит при резком разгоне',
+            'Расход 7,2–8,0 л/100 км с вариатором в городе'
           ]
         },
         pillarScores: {
@@ -2365,35 +2387,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'STRONGEST PETROL (152 HP)',
-            '9.8S 0–100 KM/H & 205 KM/H',
-            'TURBO-FREE CHAIN-DRIVEN PETROL',
-            'AVAILABLE SMOOTH CVT AUTOMATIC'
+            'Simple 3ZR-FAE chain petrol, no turbo/DMF',
+            'Strongest 152 HP petrol hits 100 in 9.8s',
+            '509 L boot and 1,500 kg braked tow',
+            'Refined 205 km/h cruise, optional CVT, 5-star NCAP',
+            'Attractively priced €7,900 used top petrol'
           ],
           de: [
-            'STÄRKSTER BENZINER (152 PS)',
-            '9,8S AUF 100 KM/H & 205 KM/H',
-            'KETTENBENZINER OHNE TURBO',
-            'WAHLWEISE SANFTE CVT-AUTOMATIK'
+            'Robuster 3ZR-FAE-Kettenbenziner ohne Turbo und ZMS',
+            'Stärkster 152-PS-Benziner sprintet in 9,8 s',
+            '509 L Kofferraum und 1.500 kg Anhängelast',
+            'Souveräne 205 km/h, optional CVT, 5 Sterne NCAP',
+            'Mit 7.900 € günstig als gebrauchter Top-Benziner'
           ],
           ru: [
-            'САМЫЙ МОЩНЫЙ БЕНЗИН (152 Л.С.)',
-            '9,8 С ДО 100 И 205 КМ/Ч',
-            'ЦЕПНОЙ БЕНЗИН БЕЗ ТУРБИНЫ',
-            'ДОСТУПЕН ПЛАВНЫЙ ВАРИАТОР'
+            'Простой цепной 3ZR-FAE без турбины и ДММ',
+            'Самый мощный бензин 152 л.с. за 9,8 с',
+            'Багажник 509 л и прицеп 1 500 кг',
+            'Уверенные 205 км/ч, опция CVT, 5 звёзд NCAP',
+            'Выгодная цена €7 900 за топовый бензин'
           ]
         },
         notableNegatives: {
-          en: ['THIRSTIER 7.8 L/100KM', 'ONLY 196 NM — NOT TORQUEY', 'HIGHER 2.0L TAX & INSURANCE'],
+          en: [
+            'Valvematic module expensive if faults develop',
+            '196 Nm still lacks diesel low-end surge',
+            'Sedan lid restricts tall bulky items',
+            'Older 2008–2015 cars lack later facelift tech',
+            'Thirstier 7.4–8.2 L/100km and 2.0L tax'
+          ],
           de: [
-            'DURSTIGER: 7,8 L/100KM',
-            'NUR 196 NM — NICHT DREHMOMENTSTARK',
-            'HÖHERE 2.0L-STEUER & VERSICHERUNG'
+            'Defektes Valvematic-Modul verursacht hohe Reparaturkosten',
+            '196 Nm bieten weniger Schub als Diesel-Motoren',
+            'Limousinen-Deckel begrenzt hohe, sperrige Ladung',
+            'Ältere 2008–2015er ohne spätes Facelift-Infotainment',
+            'Durstiger (7,4–8,2 L/100km) und höhere 2.0L-Steuer'
           ],
           ru: [
-            'ПРОЖОРЛИВЕЕ: 7,8 Л/100 КМ',
-            'ВСЕГО 196 Н·М — НЕ ТЯГОВИТ',
-            'ВЫШЕ НАЛОГ И СТРАХОВКА 2,0 Л'
+            'Модуль Valvematic дорог при выходе из строя',
+            '196 Н·м уступают дизелям в тяге с низов',
+            'Крышка седана ограничивает загрузку высоких вещей',
+            'Дорестовые 2008–2015 гг. со старой мультимедиа',
+            'Расход 7,4–8,2 л/100 км и налог за 2.0 л'
           ]
         },
         pillarScores: {
@@ -2829,39 +2864,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'EFFICIENT 5.0 L/100KM',
-            '270 NM FROM LOW REVS',
-            'YOUNGEST CARS, EURO 6 EMISSIONS',
-            'QUIET MODERN DIESEL'
+            'Youngest 2015–2018 facelift builds, Euro 6 clean',
+            '270 Nm low-rev pull handles motorway grades',
+            '509 L boot and 1,500 kg braked tow',
+            'Updated 2015+ cabin trim and quiet cruise',
+            '4.7–5.3 L/100km yields ~1,200 km tank range'
           ],
           de: [
-            'SPARSAME SPARSAM: 5,0 L/100KM',
-            '270 NM AB NIEDRIGEN DREHZAHLEN',
-            'JÜNGSTE AUTOS, EURO 6',
-            'LEISER MODERNER DIESEL'
+            'Jüngste 2015–2018er Facelift-Autos mit Euro-6-Norm',
+            '270 Nm ab 1.750/min ziehen sauber durch',
+            '509 L Kofferraum und 1.500 kg Anhängelast',
+            'Aufgewertetes 2015+-Cockpit und ruhiges Abrollverhalten',
+            '4,7–5,3 L/100km ermöglichen ~1.200 km Reichweite'
           ],
           ru: [
-            'ЭКОНОМИЧНЫЕ 5,0 Л/100 КМ',
-            '270 Н·М С НИЗКИХ ОБОРОТОВ',
-            'САМЫЕ СВЕЖИЕ АВТО, ЕВРО-6',
-            'ТИХИЙ СОВРЕМЕННЫЙ ДИЗЕЛЬ'
+            'Свежие авто 2015–2018 гг. с классом Евро-6',
+            'Тяга 270 Н·м с 1750 об/мин уверенна на трассе',
+            'Багажник 509 л и прицеп 1 500 кг',
+            'Обновлённый салон 2015+ и тихий ход',
+            '4,7–5,3 л/100 км и запас хода ~1 200 км'
           ]
         },
         notableNegatives: {
           en: [
-            'SLOW 12.0S TO 100 KM/H',
-            'REAR TIMING CHAIN = COSTLY IF NEGLECTED',
-            'DPF DISLIKES SHORT TRIPS'
+            'BMW N47-based 1WW rear chain costly past 150k',
+            'DPF and EGR cooler dislike short urban hops',
+            'Slow 12.0s 0–100 and 190 km/h max',
+            'Sedan boot opening narrower than Touring Sports',
+            'Higher €10,800 used price and DMF wear'
           ],
           de: [
-            'LAHME 12,0S AUF 100 KM/H',
-            'HINTERE STEUERKETTE TEUER BEI VERNACHLÄSSIGUNG',
-            'DPF MAG KEINE KURZSTRECKEN'
+            'BMW-N47-Basis (1WW): hintere Steuerkette ab 150 Tkm teuer',
+            'DPF und AGR-Kühler leiden bei reinen Kurzstrecken',
+            'Gemütliche 12,0 s auf 100 und 190 km/h Spitze',
+            'Limousinen-Ladeöffnung schmaler als beim Kombi',
+            'Hohe 10.800 € Gebrauchtpreis plus ZMS-Verschleiß'
           ],
           ru: [
-            'МЕДЛЕННЫЕ 12,0 С ДО 100 КМ/Ч',
-            'ЦЕПЬ СЗАДИ ДОРОГА ПРИ ЗАПУСКЕ',
-            'DPF НЕ ЛЮБИТ КОРОТКИЕ ПОЕЗДКИ'
+            'Задняя цепь мотора BMW 1WW дорога после 150 тыс.',
+            'DPF и охладитель EGR не любят короткие поездки',
+            'Медленный разгон 12,0 с и макс. 190 км/ч',
+            'Проём багажника седана уже, чем у универсала',
+            'Высокая цена €10 800 и износ маховика ДММ'
           ]
         },
         pillarScores: {
@@ -3287,39 +3331,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LOWEST DIESEL PRICE (5.9K)',
-            '310 NM LOW-REV TORQUE',
-            'CHAIN-DRIVEN ENGINE, NO BELT',
-            'FRUGAL 5.9 L/100KM'
+            'Chain-driven 2.0 diesel avoids timing belt swaps',
+            '310 Nm torque cruises easily at 200 km/h',
+            '509 L boot and 1,500 kg towing',
+            'Relaxed motorway suspension and 7 airbags',
+            'Lowest €5,900 diesel entry, ~1,015 km range'
           ],
           de: [
-            'GÜNSTIGSTER DIESEL (5,9K)',
-            '310 NM BEI NIEDRIGEN DREHZAHLEN',
-            'KETTENMOTOR OHNE ZAHNRIEMEN',
-            'SPARSAME 5,9 L/100KM'
+            'Ketten-Diesel ohne teure Zahnriemen-Wechselintervalle',
+            '310 Nm Drehmoment und entspannte 200 km/h Spitze',
+            '509 L Kofferraum und 1.500 kg Anhängelast',
+            'Komfortable Autobahn-Abstimmung und 7 Airbags',
+            'Günstigster Diesel ab 5.900 €, ~1.015 km Reichweite'
           ],
           ru: [
-            'САМЫЙ ДЕШЁВЫЙ ДИЗЕЛЬ (5,9К)',
-            'ТЯГА 310 Н·М С НИЗОВ',
-            'ЦЕПНОЙ МОТОР БЕЗ РЕМНЯ',
-            'ЭКОНОМИЧНЫЕ 5,9 Л/100 КМ'
+            'Цепной дизель 2.0 без замены ремня ГРМ',
+            'Тяга 310 Н·м и спокойные 200 км/ч на трассе',
+            'Багажник 509 л и прицеп 1 500 кг',
+            'Мягкая трассовая подвеска и 7 подушек',
+            'Самый доступный дизель €5 900 и запас ~1 015 км'
           ]
         },
         notableNegatives: {
           en: [
-            'HEAD SEAL SEEPAGE RISK (2008–2011)',
-            'ONLY EURO 4/5 — OLDER CAR',
-            'DPF & EGR DISLIKE CITY TRIPS'
+            '2008–2011 1AD-FTV head gasket seepage risk',
+            'EGR valve and DPF clog in city traffic',
+            '10.5s 0–100 feels steady, manual gearbox only',
+            'Pre-facelift cabin plastics and older infotainment',
+            'Euro 4/5 bans and 2.0L diesel tax'
           ],
           de: [
-            'KOPFDICHTUNGS-RISIKO (2008–2011)',
-            'NUR EURO 4/5 — ÄLTERES AUTO',
-            'DPF & AGR MÖGEN KEINE STADTFAHRTEN'
+            'Kopfdichtungs-Schwitzen bei frühen 2008–2011er Modellen',
+            'AGR-Ventil und DPF verkoken im Stadtverkehr',
+            '10,5 s auf 100 eher gelassen, nur Handschalter',
+            'Vor-Facelift-Hartplastik und veraltete Multimedia-Einheit',
+            'Euro-4/5-Umweltzonen und höhere 2.0L-Kfz-Steuer'
           ],
           ru: [
-            'РИСК ПРОКЛАДКИ ГБЦ (2008–2011)',
-            'ТОЛЬКО ЕВРО-4/5 — СТАРОЕ АВТО',
-            'DPF И ЕГР НЕ ЛЮБЯТ ГОРОД'
+            'Риск течи прокладки ГБЦ на ранних 2008–2011 гг.',
+            'Клапан EGR и DPF забиваются в городских пробках',
+            'Разгон 10,5 с спокойный, только механика',
+            'Устаревший пластик дореста и старая мультимедиа',
+            'Ограничения Евро-4/5 и повышенный налог 2.0 л'
           ]
         },
         pillarScores: {
@@ -3744,39 +3797,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'FACELIFT-ERA REFINEMENT (2012–2015)',
-            'FRUGAL 5.7 L/100KM',
-            '310 NM LOW-REV TORQUE',
-            'CHAIN-DRIVEN ENGINE, NO BELT'
+            'Revised 2012+ 1AD-FTV cuts head-gasket risk',
+            '310 Nm torque with quicker turbo spool',
+            '509 L sedan boot and 1,500 kg towing',
+            '2012–2015 facelift cabin and calm 200 km/h cruise',
+            '5.3–6.1 L/100km yields ~1,050 km range',
+            'Strong €7,300 used sweet spot for commuters'
           ],
           de: [
-            'FACELIFT-VERFEINERUNG (2012–2015)',
-            'SPARSAME 5,7 L/100KM',
-            '310 NM BEI NIEDRIGEN DREHZAHLEN',
-            'KETTENMOTOR OHNE ZAHNRIEMEN'
+            'Überarbeiteter 2012+ 1AD-FTV reduziert ZKD-Risiko deutlich',
+            '310 Nm Drehmoment mit spontanerem Turbo-Ansprechen',
+            '509 L Kofferraum und 1.500 kg Anhängelast',
+            'Aufgewertetes 2012–2015-Cockpit und ruhige 200 km/h',
+            '5,3–6,1 L/100km ergeben ~1.050 km Reichweite',
+            'Starke 7.300 € Preis-Leistung für Pendler'
           ],
           ru: [
-            'ДОРАБОТКИ РЕСТАЙЛИНГА (2012–2015)',
-            'ЭКОНОМИЧНЫЕ 5,7 Л/100 КМ',
-            'ТЯГА 310 Н·М С НИЗОВ',
-            'ЦЕПНОЙ МОТОР БЕЗ РЕМНЯ'
+            'Доработанный 1AD-FTV с 2012 года надёжнее по ГБЦ',
+            'Тяга 310 Н·м и более живой отклик турбины',
+            'Багажник 509 л и прицеп 1 500 кг',
+            'Салон рестайлинга 2012–2015 и тихие 200 км/ч',
+            '5,3–6,1 л/100 км и запас хода ~1 050 км',
+            'Отличная цена €7 300 для трассовых поездок'
           ]
         },
         notableNegatives: {
           en: [
-            'STILL A HEAD SEAL CHECK ITEM',
-            'DUAL-MASS FLYWHEEL WEARS ~150K KM',
-            'DPF & EGR DISLIKE CITY TRIPS'
+            'EGR soot and DPF still dislike short trips',
+            '10.7s sprint and manual-only 6-speed gearbox',
+            'Narrower sedan trunk opening than estate wagon',
+            'Dual-mass flywheel wear past 150,000 km',
+            'Euro 5 limits access to some city centres'
           ],
           de: [
-            'KOPFDICHTUNG WEITERHIN PRÜFEN',
-            'ZWEIMASSENSCHWUNGRAD VERSCHLEISST AB ~150TKM',
-            'DPF & AGR MÖGEN KEINE STADTFAHRTEN'
+            'AGR-Ruß und DPF vertragen keine reinen Kurzstrecken',
+            '10,7 s auf 100 und nur als 6-Gang-Schalter',
+            'Schmalere Limousinen-Kofferraumöffnung als beim Kombi',
+            'Zweimassenschwungrad verschleißt ab rund 150.000 km',
+            'Euro-5-Norm schränkt Zufahrt in manche Umweltzonen ein'
           ],
           ru: [
-            'ПРОКЛАДКУ ГБЦ ВСЁ ЕЩЁ ПРОВЕРЯТЬ',
-            'МАХОВИК ИЗНАШИВАЕТСЯ К ~150 ТЫС.',
-            'DPF И ЕГР НЕ ЛЮБЯТ ГОРОД'
+            'Сажа EGR и DPF по-прежнему не любят город',
+            'Разгон 10,7 с до 100 и только 6-МКПП',
+            'Узкий проём багажника седана для крупного груза',
+            'Износ двухмассового маховика к ~150 тыс. км',
+            'Экокласс Евро-5 ограничен в ряде центров городов'
           ]
         },
         pillarScores: {
@@ -4209,39 +4274,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'MODERN QUIET DIESEL (EURO 6)',
-            '9.7S 0–100 KM/H & 210 KM/H',
-            'EFFICIENT 5.5 L/100KM',
-            'YOUNGEST CARS, LOWEST WEAR'
+            'Youngest 2015–2018 facelift cars with lowest wear',
+            '9.7s 0–100 and 210 km/h with 320 Nm',
+            '509 L boot and 1,500 kg braked tow',
+            'Refined Euro 6 diesel and updated 2015+ cabin',
+            '5.1–5.9 L/100km yields ~1,090 km range',
+            'Euro 6 compliance keeps urban access open'
           ],
           de: [
-            'MODERNER LEISER DIESEL (EURO 6)',
-            '9,7S AUF 100 KM/H & 210 KM/H',
-            'SPARSAME SPARSAM: 5,5 L/100KM',
-            'JÜNGSTE AUTOS, WENIG VERSCHLEISS'
+            'Jüngste 2015–2018er Modelle mit geringstem Verschleiß',
+            '9,7 s auf 100 und 210 km/h mit 320 Nm',
+            '509 L Kofferraum und 1.500 kg Anhängelast',
+            'Kultivierter Euro-6-Diesel und modernes 2015+-Cockpit',
+            '5,1–5,9 L/100km sichern ~1.090 km Reichweite',
+            'Euro-6-Einstufung sichert freie Fahrt in Umweltzonen'
           ],
           ru: [
-            'СОВРЕМЕННЫЙ ТИХИЙ ДИЗЕЛЬ (ЕВРО-6)',
-            '9,7 С ДО 100 И 210 КМ/Ч',
-            'ЭКОНОМИЧНЫЕ 5,5 Л/100 КМ',
-            'САМЫЕ СВЕЖИЕ АВТО, МАЛЫЙ ИЗНОС'
+            'Самые свежие авто 2015–2018 гг. с малым износом',
+            '9,7 с до 100 и 210 км/ч при 320 Н·м',
+            'Багажник 509 л и прицеп 1 500 кг',
+            'Тихий дизель Евро-6 и обновлённый салон 2015+',
+            '5,1–5,9 л/100 км и запас хода ~1 090 км',
+            'Класс Евро-6 открывает въезд во все экозоны'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGHEST USED PRICE OF THE RANGE',
-            'REAR TIMING CHAIN = COSTLY IF NEGLECTED',
-            'DPF DISLIKES SHORT TRIPS'
+            'BMW-derived 2WW rear chain needs 15k oil',
+            'DPF and EGR cooler dislike short urban hops',
+            'Soft suspension prioritizes comfort over cornering',
+            'Sedan trunk lid limits tall boxy items',
+            'Highest €11,900 used price of the range'
           ],
           de: [
-            'HÖCHSTER GEBRAUCHTPREIS DER REIHE',
-            'HINTERE STEUERKETTE TEUER BEI VERNACHLÄSSIGUNG',
-            'DPF MAG KEINE KURZSTRECKEN'
+            'Hintere BMW-2WW-Kette braucht strikte 15-Tkm-Ölwechsel',
+            'DPF und AGR-Kühler mögen keine kurzen Stadtfahrten',
+            'Weiche Abstimmung stellt Komfort klar vor Kurvendynamik',
+            'Limousinen-Deckel begrenzt sperrige, hohe Kartons',
+            'Mit 11.900 € teuerster Gebrauchtwagen der Baureihe'
           ],
           ru: [
-            'САМАЯ ВЫСОКАЯ ЦЕНА НА ВТОРИЧКЕ',
-            'ЦЕПЬ СЗАДИ ДОРОГА ПРИ ЗАПУСКЕ',
-            'DPF НЕ ЛЮБИТ КОРОТКИЕ ПОЕЗДКИ'
+            'Задняя цепь мотора BMW 2WW требует масла раз в 15 тыс.',
+            'DPF и охладитель EGR не любят короткие поездки',
+            'Мягкое шасси настроено на комфорт, а не драйв',
+            'Крышка седана ограничивает загрузку высоких вещей',
+            'Самая высокая цена €11 900 в линейке T27'
           ]
         },
         pillarScores: {
@@ -4699,39 +4776,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '340 NM EFFORTLESS TORQUE',
-            '1,800 KG BRAKED TOWING',
-            'AVAILABLE 6-SPEED AUTOMATIC',
-            'RELAXED LONG-DISTANCE CRUISER'
+            'Tough optional Aisin 6-speed torque-converter auto',
+            '340 Nm at 1,400 rpm pulls 9.5s 0–100',
+            '1,800 kg braked tow and 509 L boot',
+            'Relaxed 205 km/h cruiser with 7 airbags',
+            'Affordable €6,700 used price for heavy towing'
           ],
           de: [
-            'MÜHELOSE 340 NM DREHMOMENT',
-            '1.800 KG ANHÄNGELAST',
-            'WAHLWEISE 6-STUFEN-AUTOMATIK',
-            'ENTSPANNTER LANGSTRECKEN-GLEITER'
+            'Robuste optionale Aisin-6-Stufen-Wandlerautomatik',
+            '340 Nm ab 1.400/min für 9,5 s auf 100',
+            'Starke 1.800 kg Anhängelast und 509 L Kofferraum',
+            'Entspannter 205-km/h-Gleiter mit 7 Airbags',
+            'Günstige 6.700 € Gebrauchtpreis für starken Zugwagen'
           ],
           ru: [
-            'ТЯГА 340 Н·М БЕЗ УСИЛИЙ',
-            'БУКСИРОВКА ДО 1 800 КГ',
-            'ДОСТУПНА 6-АКПП',
-            'СПОКОЙНЫЙ ТРАССОВЫЙ КРЕЙСЕР'
+            'Надёжный опциональный 6-ступенчатый автомат Aisin',
+            '340 Н·м с 1400 об/мин и 9,5 с до 100',
+            'Прицеп до 1 800 кг и багажник 509 л',
+            'Спокойный круиз до 205 км/ч и 7 подушек',
+            'Доступная цена €6 700 за мощный тягач'
           ]
         },
         notableNegatives: {
           en: [
-            'HEAD GASKET SEEPAGE KNOWN (EARLY CARS)',
-            'HIGHER 2.2L TAX & REAL 6.6 L/100KM',
-            'DPF & EGR DISLIKE CITY TRIPS'
+            '2AD-FTV head gasket seepage risk on early cars',
+            'DPF and EGR clog in short city commutes',
+            'Heavy diesel nose increases front-end understeer',
+            'Dated pre-2015 interior graphics and trim',
+            '6.2–7.0 L/100km manual (6.9–7.7 L with 6-AT)',
+            'Higher 2.2L road tax and Euro 5 limits'
           ],
           de: [
-            'KOPFDICHTUNGS-PROBLEM BEKANNT (FRÜHE AUTOS)',
-            'HÖHERE 2.2L-STEUER & 6,6 L/100KM',
-            'DPF & AGR MÖGEN KEINE STADTFAHRTEN'
+            '2AD-FTV-Kopfdichtungsschaden bei frühen Baujahren bekannt',
+            'DPF und AGR verkoken im reinen Stadtverkehr',
+            'Schwerer 2,2L-Bug verstärkt Untersteuern in Kurven',
+            'Ältere Cockpit-Grafik bei Baujahren vor 2015',
+            '6,2–7,0 L/100km Verbrauch (6,9–7,7 L mit 6-AT)',
+            'Höhere 2.2L-Steuer & Versicherung plus Euro-5-Limits'
           ],
           ru: [
-            'ИЗВЕСТНА ТЕЧЬ ПРОКЛАДКИ ГБЦ (РАННИЕ)',
-            'ВЫШЕ НАЛОГ 2,2 Л И РАСХОД 6,6 Л/100 КМ',
-            'DPF И ЕГР НЕ ЛЮБЯТ ГОРОД'
+            'Известен риск прокладки ГБЦ 2AD-FTV на ранних авто',
+            'DPF и EGR забиваются в коротких поездках',
+            'Тяжёлый дизель 2.2 усиливает снос передней оси',
+            'Устаревшая графика салона на версиях до 2015 г.',
+            'Расход 6,2–7,0 л/100 км (6,9–7,7 л с АКПП)',
+            'Высокий налог за 2.2 л и ограничения Евро-5'
           ]
         },
         pillarScores: {
@@ -5200,39 +5289,51 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '400 NM • 8.4S 0–100 KM/H',
-            '220 KM/H EFFORTLESS TOP SPEED',
-            '1,800 KG BRAKED TOWING',
-            'RICH TOP-TRIM EQUIPMENT'
+            'Optional Aisin 6-AT handles 400 Nm cleanly',
+            'Fastest Avensis: 400 Nm, 8.4s, 220 km/h',
+            '1,800 kg towing and 509 L boot',
+            'High-spec Executive trims with 7 airbags',
+            'Strong 177 HP pace for €7,800 used'
           ],
           de: [
-            '400 NM • 8,4S AUF 100 KM/H',
-            '220 KM/H MÜHELOSE SPITZE',
-            '1.800 KG ANHÄNGELAST',
-            'MEIST TOP-AUSSTATTUNG'
+            'Optionale Aisin-6-Automatik verkraftet 400 Nm souverän',
+            'Schnellster Avensis: 400 Nm, 8,4 s, 220 km/h',
+            '1.800 kg Anhängelast und 509 L Kofferraum',
+            'Meist reichhaltige Executive-Ausstattung samt 7 Airbags',
+            'Viel 177-PS-Druck für 7.800 € Gebrauchtpreis'
           ],
           ru: [
-            '400 Н·М • 8,4 С ДО 100 КМ/Ч',
-            '220 КМ/Ч БЕЗ НАТУГИ',
-            'БУКСИРОВКА ДО 1 800 КГ',
-            'БОГАТАЯ ТОП-КОМПЛЕКТАЦИЯ'
+            'Опциональная 6-АКПП Aisin уверенно держит 400 Н·м',
+            'Самый быстрый Avensis: 400 Н·м, 8,4 с, 220 км/ч',
+            'Прицеп 1 800 кг и багажник 509 л',
+            'Богатые топовые комплектации и 7 подушек',
+            'Динамика 177 л.с. за €7 800 на вторичке'
           ]
         },
         notableNegatives: {
           en: [
-            'D-CAT EXHAUST INJECTOR CAN CLOG',
-            'HIGHEST DIESEL REPAIR RISK',
-            'HIGHER 177 HP TAX & INSURANCE'
+            'D-CAT 5th exhaust injector clogs with soot',
+            'Costly piezo injectors and head-gasket risk',
+            'Heavy front end dulls steering agility',
+            'Older pre-2015 multimedia and conservative cabin',
+            '6.8–7.6 L/100km thirst (up to 8.2 L 6-AT)',
+            'Highest 177 HP tax and repair bills'
           ],
           de: [
-            'D-CAT-ABGASDÜSE KANN VERSTOPFEN',
-            'HÖCHSTES DIESEL-REPARATURRISIKO',
-            'HÖHERE 177-PS-STEUER & VERSICHERUNG'
+            'D-CAT-5.-Abgasdüse verstopft häufig durch Ruß',
+            'Teure Piezo-Injektoren und bekanntes ZKD-Risiko',
+            'Schwere Front dämpft die Lenkagilität spürbar',
+            'Veraltetes Infotainment vor 2015 und nüchternes Cockpit',
+            'Hoher Verbrauch: 6,8–7,6 L/100km (bis 8,2 L 6-AT)',
+            'Höchste 177-PS-Steuer & Versicherung und teure Teile'
           ],
           ru: [
-            'ФОРСУНКА D-CAT МОЖЕТ ЗАБИТЬСЯ',
-            'САМЫЙ ВЫСОКИЙ РИСК РЕМОНТОВ',
-            'ДОРОЖЕ НАЛОГ И СТРАХОВКА 177 Л.С.'
+            '5-я форсунка D-CAT в выхлопе часто закоксовывается',
+            'Дорогие пьезофорсунки и риск прокладки ГБЦ',
+            'Тяжёлый передок притупляет управляемость',
+            'Устаревшая мультимедиа и консервативный салон',
+            'Расход 6,8–7,6 л/100 км (до 8,2 л с АКПП)',
+            'Максимальный налог 177 л.с. и дорогой ремонт'
           ]
         },
         pillarScores: {

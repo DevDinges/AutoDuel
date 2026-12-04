@@ -601,14 +601,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€40,800',
         perkLabel: { en: '85–100 km EV Range • 50 kW DC Fast Charge • Wet 6-DSG', de: '85–100 km E-Reichweite • 50-kW-DC-Laden • Nass-6-DSG', ru: '85–100 км на токе • Быстрая зарядка 50 кВт • Мокрый 6-DSG' },
         remarkablePositives: {
-          en: ['25.7 kWh battery delivers 85–100 km mixed EV range', '50 kW DC fast charging (10–80% in ~25 min)', 'Whisper-quiet urban driving & very low road tax', '1,800 kg braked towing capacity for a PHEV'],
-          de: ['25,7-kWh-Akku ermöglicht 85–100 km E-Reichweite im Alltag', '50-kW-DC-Schnellladen (10–80 % in ca. 25 Min.)', 'Flüsterleises Pendeln & sehr niedrige Kfz-Steuer', 'Starke 1.800 kg Anhängelast trotz Plug-in-Hybrid'],
-          ru: ['Батарея 25,7 кВт·ч даёт 85–100 км пробега на токе', 'Быстрая зарядка DC 50 кВт (10–80% за ~25 мин)', 'Тихий ход в городе и минимальный налог', 'Прицеп до 1 800 кг — редкость для гибрида']
+          en: [
+            'Fast MIB4 & tough wet-clutch DQ400e 6-DSG',
+            'Smooth 204 HP hybrid pull (8.1 s)',
+            'Chauffeur rear legroom & 1,800 kg PHEV towing',
+            'Silent 85–100 km EV range & Smart Dials',
+            '50 kW DC fast charge & PHEV tax breaks'
+          ],
+          de: [
+            'Schnelles MIB4 & robustes Nass-6-DSG DQ400e',
+            'Kultivierter 204-PS-Hybrid-Antritt (8,1 s)',
+            'Chauffeur-Beinfreiheit & 1.800 kg PHEV-Anhängelast',
+            'Leise 85–100 km E-Reichweite & Smart Dials',
+            '50-kW-DC-Laden & niedrige PHEV-Steuer'
+          ],
+          ru: [
+            'Быстрая MIB4 и крепкий мокрый DQ400e 6-DSG',
+            'Плавный гибридный разгон 204 л.с. (8,1 с)',
+            'Рекордный задний ряд и прицеп 1 800 кг',
+            'Тихие 85–100 км на токе и шайбы Smart Dials',
+            'Зарядка DC 50 кВт и льготный налог PHEV'
+          ]
         },
         notableNegatives: {
-          en: ['Boot drops from 690 L to 510 L with higher load floor', 'Extra ~240 kg battery weight dulls cornering agility', 'Complex HV battery & coolant valve hardware out of warranty'],
-          de: ['Kofferraum sinkt von 690 auf 510 Liter ohne Unterbodenfach', 'Rund 240 kg Akku-Mehrgewicht dämpfen die Agilität', 'Komplexe HV-Technik außerhalb der Garantie kostspielig'],
-          ru: ['Багажник уменьшен с 690 до 510 л из-за батареи', 'Лишние ~240 кг веса снижают манёвренность', 'Сложная высоковольтная часть дорога после гарантии']
+          en: [
+            'HV coolant valves & charger pricey out of warranty',
+            'Extra ~240 kg battery mass dulls agility',
+            'Boot shrinks from 690 L to 510 L',
+            '4.90 m length & 11.1 m turning circle',
+            '60k km DSG oil service & regen disc rust'
+          ],
+          de: [
+            'HV-Kühlventile & Lader außerhalb der Garantie teuer',
+            'Rund 240 kg Akku-Mehrgewicht dämpfen Agilität',
+            'Kofferraum schrumpft von 690 auf 510 Liter',
+            '4,90 m Fahrzeuglänge & 11,1 m Wendekreis',
+            '60-Tkm-DSG-Ölservice & Rost an hinteren Scheiben'
+          ],
+          ru: [
+            'Клапаны HV и зарядник дороги после гарантии',
+            'Лишние ~240 кг батареи снижают манёвренность',
+            'Багажник урезан с 690 до 510 л',
+            'Длина 4,90 м и разворот 11,1 м',
+            'ТО DSG раз в 60 тыс. км и ржавчина задних дисков'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.5 TSI iV PHEV (204 HP)', de: '1.5 TSI iV Plug-in-Hybrid (204 PS)', ru: '1.5 TSI iV PHEV (204 л.с.)' },
@@ -697,14 +733,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€47,500',
         perkLabel: { en: '272 HP / 400 Nm Flagship PHEV • 7.1 s Sprint • 2,000 kg Tow', de: '272 PS / 400 Nm Top-PHEV • 7,1 s Sprint • 2.000 kg Zuglast', ru: '272 л.с. / 400 Н·м Топ-PHEV • 7,1 с • Прицеп 2 000 кг' },
         remarkablePositives: {
-          en: ['272 HP / 400 Nm high-output PHEV hits 100 km/h in 7.1 s', '85–95 km real EV range + 50 kW DC fast charging', 'Upgraded 2,000 kg towing & larger front brakes', 'Whisper-quiet urban driving & low PHEV road tax'],
-          de: ['272 PS / 400 Nm Systemleistung (7,1 s auf 100 km/h)', '85–95 km E-Reichweite + 50-kW-DC-Schnellladen', 'Erhöhte 2.000 kg Anhängelast & größere Bremse vorn', 'Leises E-Pendeln & niedrige PHEV-Steuer'],
-          ru: ['272 л.с. и 400 Н·м разгоняют флагман за 7,1 с', '85–95 км реального электрохода + быстрая зарядка 50 кВт', 'Усиленные тормоза и прицеп до 2 000 кг', 'Тихая езда в городе и налоговые льготы']
+          en: [
+            '8-yr HV battery warranty & wet DQ400e 6-DSG',
+            'Flagship 272 HP / 400 Nm (7.1 s)',
+            'Uprated 2,000 kg towing & chauffeur rear room',
+            '85–95 km EV commute & 340 mm front brakes',
+            '50 kW DC charge & low PHEV road tax'
+          ],
+          de: [
+            '8 Jahre Akku-Garantie & robustes Nass-6-DSG DQ400e',
+            'Top-PHEV mit 272 PS / 400 Nm (7,1 s)',
+            'Starke 2.000 kg Anhängelast & riesiger Fond',
+            '85–95 km E-Pendeln & 340-mm-Bremse vorn',
+            '50-kW-DC-Laden & niedrige PHEV-Steuer'
+          ],
+          ru: [
+            'Гарантия 8 лет на АКБ и мокрый DQ400e 6-DSG',
+            'Флагманские 272 л.с. / 400 Н·м (7,1 с)',
+            'Прицеп до 2 000 кг и простор бизнес-класса',
+            '85–95 км на токе и диски 340 мм спереди',
+            'Быстрая зарядка 50 кВт и льготный налог PHEV'
+          ]
         },
         notableNegatives: {
-          en: ['400 Nm through front wheels only can spin in the wet', 'Boot drops from 690 L to 510 L with higher load floor', 'Highest PHEV purchase price & complex HV hardware'],
-          de: ['400 Nm rein auf der Vorderachse zerren bei Nässe', 'Kofferraum auf 510 Liter reduziert', 'Hoher Neupreis & komplexe HV-Technik'],
-          ru: ['400 Н·м только на передней оси могут буксовать на мокром', 'Багажник уменьшен до 510 л', 'Высокая цена и сложная высоковольтная часть']
+          en: [
+            '400 Nm stresses K0 clutch & HV cooling',
+            'FWD-only 400 Nm spins wheels in the wet',
+            'Boot drops from 690 L to 510 L',
+            'Extra ~240 kg mass & 11.1 m turning circle',
+            'Steep €47,500 entry price & front tyre wear'
+          ],
+          de: [
+            '400 Nm belasten K0-Kupplung & HV-Kühlung stärker',
+            '400 Nm rein vorn zerren bei Nässe',
+            'Kofferraum schrumpft von 690 auf 510 Liter',
+            'Rund 240 kg Mehrgewicht & 11,1 m Wendekreis',
+            'Hoher Einstiegspreis (47.500 €) & Vorderreifen-Verschleiß'
+          ],
+          ru: [
+            '400 Н·м сильнее нагружают муфту K0 и охлаждение HV',
+            '400 Н·м на передней оси буксуют на мокром',
+            'Багажник урезан с 690 до 510 л',
+            'Лишние ~240 кг массы и разворот 11,1 м',
+            'Высокая цена (€47 500) и износ передних шин'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.5 TSI iV High-Output (272 HP)', de: '1.5 TSI iV High-Output (272 PS)', ru: '1.5 TSI iV High-Output (272 л.с.)' },
@@ -873,14 +945,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€32,900',
         perkLabel: { en: 'Lowest Superb IV Entry Price • Full 690 L Boot • 48V Coasting', de: 'Günstigster Superb-Einstieg • Volle 690 L • 48V-Segeln', ru: 'Самый доступный вход • Полные 690 л • Накат 48V' },
         remarkablePositives: {
-          en: ['Lowest purchase price and lowest insurance tier in Superb IV', 'Full 690 L / 1,920 L Combi boot capacity', '48V mild-hybrid coasting & smooth 4-cylinder idle'],
-          de: ['Günstigster Kaufpreis und niedrigste Unterhaltsklasse im Superb IV', 'Volle 690 L / 1.920 L Kofferraumvolumen', '48V-Segelfunktion & ruhiger Vierzylinderlauf'],
-          ru: ['Самая доступная цена и низкая страховка в линейке Superb IV', 'Полный объём багажника 690 / 1 920 л', 'Мягкий гибрид 48V и тихая работа четвёрки']
+          en: [
+            'No AdBlue, DPF, or heavy PHEV battery',
+            'Lightest front axle for composed motorway tracking',
+            'Full 690 L / 1,920 L boot & 1,600 kg towing',
+            '66.5 dB quiet cabin & physical Smart Dials',
+            'Lowest Superb entry (€32,900) & 1,060 km range'
+          ],
+          de: [
+            'Ohne AdBlue, DPF oder schweren PHEV-Akku',
+            'Leichteste Vorderachse für ruhigen Geradeauslauf',
+            'Volle 690 L / 1.920 L Kofferraum & 1.600 kg Zuglast',
+            '66,5 dB leise Kabine & physische Smart Dials',
+            'Günstigster Einstieg (32.900 €) & 1.060 km Reichweite'
+          ],
+          ru: [
+            'Без AdBlue, сажевого DPF и тяжёлой батареи PHEV',
+            'Лёгкий передок для ровного хода по трассе',
+            'Полный багажник 690 / 1 920 л и прицеп 1 600 кг',
+            'Тихий салон 66,5 дБ и физические Smart Dials',
+            'Минимальная цена (€32 900) и запас 1 060 км'
+          ]
         },
         notableNegatives: {
-          en: ['Modest 9.3 s sprint for a 1.6-ton flagship estate', 'Dry-clutch DQ200 7-DSG works harder in city hills', '48V belt starter-generator adds long-term complexity'],
-          de: ['Gemächliche 9,3 s im 1,6-Tonnen-Flaggschiff', 'Trockenes DQ200-DSG am Berg stärker gefordert', '48V-Riemenstartergenerator als Zusatzkomponente'],
-          ru: ['Спокойный разгон 9,3 с для крупного универсала', 'Сухой робот DQ200 сильнее нагружен в горных пробках', 'Стартер-генератор 48V усложняет узел']
+          en: [
+            'Dry-clutch DQ200 wears faster in city hills',
+            '48V starter-generator & plastic pump add risk',
+            'Modest 9.3 s sprint for a 1.6-ton flagship',
+            '4.90 m length & 11.1 m turning circle',
+            '5.8–6.6 L/100km petrol trails 2.0 TDI'
+          ],
+          de: [
+            'Trockenes DQ200 verschleißt am Berg im Stau schneller',
+            '48V-Startergenerator & Kunststoffpumpe erhöhen Risiko',
+            'Gemächliche 9,3 s im 1,6-Tonnen-Flaggschiff',
+            '4,90 m Fahrzeuglänge & 11,1 m Wendekreis',
+            '5,8–6,6 L/100km Verbrauch höher als beim 2.0 TDI'
+          ],
+          ru: [
+            'Сухой DQ200 быстрее изнашивается в горных пробках',
+            'Узел 48V и пластиковая помпа повышают риск ремонта',
+            'Скромный разгон 9,3 с для 1,6-тонного флагмана',
+            'Длина 4,90 м и разворот 11,1 м',
+            'Расход 5,8–6,6 л/100 км выше дизеля 2.0 TDI'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.5 TSI mHEV (150 HP)', de: '1.5 TSI mHEV (150 PS)', ru: '1.5 TSI mHEV (150 л.с.)' },
@@ -969,14 +1077,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€37,400',
         perkLabel: { en: '7.4 s Sprint • Tough Wet 7-DSG • Full 690 L Boot', de: '7,4 s Sprint • Robustes Nass-7-DSG • Volle 690 L', ru: '7,4 с до 100 • Мокрый 7-DSG • Полные 690 л' },
         remarkablePositives: {
-          en: ['Brisk 7.4 s sprint & 245 km/h autobahn pace', 'Tough wet-clutch DQ381 7-DSG instead of dry DQ200', 'Full 690 L boot & 2,000 kg braked towing', 'No AdBlue, DPF, or PHEV battery weight penalty'],
-          de: ['Flotte 7,4 s auf 100 km/h & 245 km/h Spitze', 'Standfestes Nass-DSG DQ381 statt trockenem DQ200', 'Volle 690 L Kofferraum & 2.000 kg Anhängelast', 'Kein AdBlue, DPF oder schwerer Hybrid-Akku'],
-          ru: ['Бодрый разгон 7,4 с и 245 км/ч максималки', 'Надёжный мокрый DSG DQ381 вместо сухого DQ200', 'Полные 690 л багажника и прицеп 2 000 кг', 'Без AdBlue, сажевого фильтра и тяжёлой батареи']
+          en: [
+            'Tough wet DQ381 7-DSG; no AdBlue or 48V',
+            'Brisk 7.4 s sprint & 245 km/h pace',
+            'Full 690 L / 1,920 L boot & 2,000 kg towing',
+            'Quiet 66.5 dB cabin & physical Smart Dials',
+            '66 L tank yields ~890 km motorway range'
+          ],
+          de: [
+            'Robustes Nass-DSG DQ381; ohne AdBlue oder 48V',
+            'Flotte 7,4 s Sprintzeit & 245 km/h Spitze',
+            'Volle 690 L / 1.920 L Kofferraum & 2.000 kg Zuglast',
+            'Ruhige 66,5 dB Kabine & physische Smart Dials',
+            '66-L-Tank ermöglicht ~890 km Autobahn-Reichweite'
+          ],
+          ru: [
+            'Крепкий мокрый DQ381 7-DSG без AdBlue и 48V',
+            'Бодрый разгон 7,4 с и 245 км/ч максималки',
+            'Полный багажник 690 / 1 920 л и прицеп 2 000 кг',
+            'Тихий салон 66,5 дБ и шайбы Smart Dials',
+            'Бак 66 л даёт ~890 км запаса на трассе'
+          ]
         },
         notableNegatives: {
-          en: ['6.9–7.9 L/100km mixed petrol consumption', 'EA888 plastic thermostat/water-pump seepage risk', 'Higher road tax and insurance than 1.5 TSI'],
-          de: ['6,9–7,9 L/100km Praxisverbrauch', 'EA888-Thermostatgehäuse neigt zu Kühlmittelschwitzen', 'Höhere Steuer & Versicherung als beim 1.5 TSI'],
-          ru: ['Расход 6,9–7,9 л/100 км в смешанном цикле', 'Риск подтекания пластиковой помпы/термостата EA888', 'Выше налог и страховка по сравнению с 1.5 TSI']
+          en: [
+            'EA888 plastic water pump prone to seepage',
+            'FWD-only struggles for grip on slick launches',
+            '4.90 m length & 11.1 m turning circle',
+            '6.9–7.9 L/100km mixed petrol thirst',
+            'Higher tax, insurance & 60k km DSG oil'
+          ],
+          de: [
+            'EA888-Kunststoff-Wasserpumpe neigt zu Kühlmittelverlust',
+            'Frontantrieb ringt auf nassem Asphalt um Traktion',
+            '4,90 m Fahrzeuglänge & 11,1 m Wendekreis',
+            '6,9–7,9 L/100km Praxisverbrauch beim Benziner',
+            'Höhere Steuer & Versicherung plus 60-Tkm-DSG-Öl'
+          ],
+          ru: [
+            'Пластиковая помпа EA888 склонна к подтеканию',
+            'Передний привод буксует при резком старте в дождь',
+            'Длина 4,90 м и разворот 11,1 м',
+            'Расход 6,9–7,9 л/100 км в смешанном цикле',
+            'Выше налог и ТО DSG каждые 60 тыс. км'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TSI evo4 (204 HP)', de: '2.0 TSI evo4 (204 PS)', ru: '2.0 TSI evo4 (204 л.с.)' },
@@ -1064,14 +1208,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€44,200',
         perkLabel: { en: '5.7 s Rocket • 400 Nm • Haldex 4x4 • 2,200 kg Tow', de: '5,7 s Sprint • 400 Nm • Haldex 4x4 • 2.200 kg Zuglast', ru: '5,7 с до 100 • 400 Н·м • Haldex 4x4 • Прицеп 2 200 кг' },
         remarkablePositives: {
-          en: ['Blistering 5.7 s 0–100 km/h & 250 km/h governed top speed', '400 Nm EA888 evo4 punch with Haldex 4x4 all-weather grip', 'Full 690 L Combi boot & 2,200 kg braked towing', 'Tough wet-clutch DQ381 7-DSG'],
-          de: ['Starke 5,7 s auf 100 km/h & 250 km/h abgeregelte Spitze', '400 Nm EA888 evo4 mit sicherem Haldex-Allrad', 'Volle 690 L Kofferraum & 2.200 kg Anhängelast', 'Robustes Nass-DSG DQ381'],
-          ru: ['Разгон за 5,7 с до 100 км/ч и 250 км/ч максималки', '400 Н·м EA888 evo4 с полным приводом Haldex 4x4', 'Полные 690 л багажника и прицеп 2 200 кг', 'Выносливый мокрый робот DQ381']
+          en: [
+            'EA888 evo4 chain & tough wet DQ381 7-DSG',
+            'Blistering 5.7 s sprint & Haldex 4x4 grip',
+            'Full 690 L boot & 2,200 kg braked towing',
+            '5-star Euro NCAP & 340 mm front brakes',
+            'Rare 265 HP sleeper holds enthusiast demand'
+          ],
+          de: [
+            'EA888-evo4-Steuerkette & robustes Nass-DSG DQ381',
+            'Starke 5,7 s Sprintzeit & Haldex-4x4-Traktion',
+            'Volle 690 L Kofferraum & 2.200 kg Anhängelast',
+            '5-Sterne Euro NCAP & 340-mm-Bremsscheiben vorn',
+            'Seltener 265-PS-Sleeper mit Liebhaber-Nachfrage'
+          ],
+          ru: [
+            'Цепь EA888 evo4 и крепкий мокрый DQ381 7-DSG',
+            'Взрывные 5,7 с до 100 км/ч и зацеп Haldex 4x4',
+            'Полные 690 л багажника и прицеп 2 200 кг',
+            '5 звёзд Euro NCAP и диски 340 мм спереди',
+            'Редкий мощный универсал с высоким спросом'
+          ]
         },
         notableNegatives: {
-          en: ['8.1–9.3 L/100km petrol consumption (higher in city)', 'Requires both DSG and Haldex 4x4 fluid servicing', 'Higher insurance, tax, and 18–19" tyre wear'],
-          de: ['8,1–9,3 L/100km Praxisverbrauch (in der Stadt mehr)', 'Zusätzlicher Wartungsaufwand für DSG & Haldex', 'Höhere Steuer, Versicherung & Reifenverschleiß'],
-          ru: ['Расход 8,1–9,3 л/100 км (в городе выше)', 'Двойное ТО трансмиссии (DSG + Haldex)', 'Высокие налог, страховка и износ шин 18–19"']
+          en: [
+            'EA888 thermostat housing leaks past 80k km',
+            'Comfort suspension still leans in tight bends',
+            '4.90 m length & 11.1 m turning circle',
+            'Thirsty 8.1–9.3 L/100km & high 265 HP tax',
+            'Dual 60k km DSG + Haldex oil & tyre bills'
+          ],
+          de: [
+            'EA888-Thermostatgehäuse schwitzt ab 80 Tkm gern',
+            'Komfortfahrwerk neigt sich in engen Kurven spürbar',
+            '4,90 m Fahrzeuglänge & 11,1 m Wendekreis',
+            'Durstige 8,1–9,3 L/100km & hohe 265-PS-Steuer',
+            'Doppelter 60-Tkm-DSG-/Haldex-Service & Reifenverschleiß'
+          ],
+          ru: [
+            'Корпус термостата EA888 течёт после 80 тыс. км',
+            'Комфортная подвеска кренится в резких поворотах',
+            'Длина 4,90 м и разворот 11,1 м',
+            'Высокий расход 8,1–9,3 л/100 км и налог за 265 л.с.',
+            'Двойное ТО DSG + Haldex (60 тыс. км) и износ шин'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TSI evo4 4x4 (265 HP)', de: '2.0 TSI evo4 4x4 (265 PS)', ru: '2.0 TSI evo4 4x4 (265 л.с.)' },
@@ -1240,14 +1420,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€36,500',
         perkLabel: { en: '1,200+ km Tank Range • Full 690 L Boot • Wet 7-DSG', de: '1.200+ km Reichweite • Volle 690 L • Nass-7-DSG', ru: 'Запас 1 200+ км • Полные 690 л • Мокрый 7-DSG' },
         remarkablePositives: {
-          en: ['66 L tank + 5.4 L/100km mixed fuel yields 1,200+ km range', 'Full 690 L Combi boot & 2,000 kg braked towing', 'Tough wet-clutch DQ381 7-DSG & 360 Nm torque'],
-          de: ['66-L-Tank + ca. 5,4 L/100km ergeben über 1.200 km Reichweite', 'Volle 690 L Kofferraum & 2.000 kg Anhängelast', 'Robustes Nass-DSG DQ381 & 360 Nm Drehmoment'],
-          ru: ['Бак 66 л и расход ~5,4 л/100 км дают 1 200+ км без дозаправки', 'Полный багажник 690 л и прицеп 2 000 кг', 'Надёжный мокрый DSG DQ381 и тяга 360 Н·м']
+          en: [
+            'Tough wet DQ381 7-DSG & 210k km belt',
+            'Effortless 360 Nm cruising & 222 km/h top',
+            'Full 690 L boot & 2,000 kg braked towing',
+            'Multi-link comfort & physical Smart Dials',
+            '66 L tank yields 1,220 km range (5.0–5.8 L)'
+          ],
+          de: [
+            'Robustes Nass-DSG DQ381 & 210-Tkm-Zahnriemen',
+            'Souveräne 360 Nm Reisedrehmoment & 222 km/h Spitze',
+            'Volle 690 L Kofferraum & 2.000 kg Anhängelast',
+            'Mehrlenker-Komfort & physische Smart Dials',
+            '66-L-Tank schafft 1.220 km Reichweite (5,0–5,8 L)'
+          ],
+          ru: [
+            'Крепкий мокрый DQ381 7-DSG и ремень на 210 тыс. км',
+            'Уверенная тяга 360 Н·м и 222 км/ч на трассе',
+            'Полный багажник 690 л и прицеп 2 000 кг',
+            'Комфорт многорычажки и физические Smart Dials',
+            'Бак 66 л даёт 1 220 км хода (5,0–5,8 л/100 км)'
+          ]
         },
         notableNegatives: {
-          en: ['Modest 9.3 s sprint when overtaking uphill fully loaded', 'Twin-dosing AdBlue sensors & DPF dislike short city hops', 'Higher diesel road tax than petrol/PHEV'],
-          de: ['Gemächliche 9,3 s beim Überholen voll beladen am Berg', 'Twin-Dosing-AdBlue & DPF mögen keine Kurzstrecke', 'Höhere Kfz-Steuer als Benziner/PHEV'],
-          ru: ['Спокойный разгон 9,3 с при полной загрузке на подъёме', 'Системы AdBlue и DPF не любят короткие городские поездки', 'Выше транспортный налог']
+          en: [
+            'Twin-Dosing AdBlue & switchable pump risks',
+            'Modest 9.3 s sprint when loaded uphill',
+            '4.90 m length & 11.1 m turning circle',
+            'Higher diesel tax than petrol or PHEV',
+            '60k km DSG oil service & DPF short-trip dislike'
+          ],
+          de: [
+            'Twin-Dosing-AdBlue & schaltbare Wasserpumpe als Risiko',
+            'Gemächliche 9,3 s Beschleunigung voll beladen am Berg',
+            '4,90 m Fahrzeuglänge & 11,1 m Wendekreis',
+            'Höhere Diesel-Steuer als bei Benziner oder PHEV',
+            '60-Tkm-DSG-Ölservice & DPF-Kurzstrecken-Schwäche'
+          ],
+          ru: [
+            'Риски датчиков AdBlue и управляемой помпы',
+            'Скромный разгон 9,3 с в гору с полной загрузкой',
+            'Длина 4,90 м и разворот 11,1 м',
+            'Дизельный налог выше бензина и гибрида',
+            'ТО DSG каждые 60 тыс. км и нелюбовь DPF к городу'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TDI evo (150 HP)', de: '2.0 TDI evo (150 PS)', ru: '2.0 TDI evo (150 л.с.)' },
@@ -1335,14 +1551,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€42,800',
         perkLabel: { en: '400 Nm + Haldex 4x4 • 2,200 kg Tow • 1,000+ km Range', de: '400 Nm + Haldex 4x4 • 2.200 kg Zuglast • 1.000+ km Reichweite', ru: '400 Н·м + Haldex 4x4 • Прицеп 2 200 кг • Запас 1 000+ км' },
         remarkablePositives: {
-          en: ['400 Nm diesel pull + Haldex 4x4 traction in snow and rain', 'Brisk 7.6 s sprint & 2,200 kg braked towing capacity', '66 L tank delivers 1,000+ km range even with AWD', 'Full 690 L Combi boot & tough wet 7-DSG'],
-          de: ['400 Nm Dieselkraft + sicherer Haldex-Allrad bei Schnee & Regen', 'Flotte 7,6 s auf 100 km/h & starke 2.200 kg Anhängelast', '66-L-Tank schafft über 1.000 km Reichweite trotz Allrad', 'Volle 690 L Kofferraum & robustes Nass-7-DSG'],
-          ru: ['Тяга 400 Н·м и полный привод Haldex для снега и дождя', 'Разгон 7,6 с и буксировка прицепа до 2 200 кг', 'Бак 66 л обеспечивает запас хода свыше 1 000 км даже с 4x4', 'Полные 690 л багажника и мокрый 7-DSG']
+          en: [
+            'Single-turbo 2.0L avoids BiTDI complexity',
+            'Strong 400 Nm + Haldex 4x4 (7.6 s)',
+            'Full 690 L boot & 2,200 kg towing capacity',
+            '5-star Euro NCAP & physical Smart Dials',
+            '1,050 km tank range (5.9–6.7 L) despite AWD'
+          ],
+          de: [
+            'Single-Turbo-2.0L vermeidet komplexe BiTDI-Technik',
+            'Kräftige 400 Nm + Haldex-4x4-Traktion (7,6 s)',
+            'Volle 690 L Kofferraum & 2.200 kg Anhängelast',
+            '5-Sterne Euro NCAP & physische Smart Dials',
+            '1.050 km Tankreichweite (5,9–6,7 L) trotz Allrad'
+          ],
+          ru: [
+            'Одна турбина 2.0 л без сложностей старого BiTDI',
+            'Мощные 400 Н·м и полный привод Haldex (7,6 с)',
+            'Полные 690 л багажника и прицеп 2 200 кг',
+            '5 звёзд Euro NCAP и шайбы Smart Dials',
+            'Запас хода 1 050 км (5,9–6,7 л) даже с 4x4'
+          ]
         },
         notableNegatives: {
-          en: ['Requires DSG, Haldex AWD, and AdBlue maintenance', 'High diesel road tax & insurance tier', 'Twin-dosing AdBlue sensors & DPF dislike short city trips'],
-          de: ['Wartungsaufwand für DSG, Haldex-Allrad & AdBlue', 'Höhere Diesel-Steuer- und Versicherungsklasse', 'AdBlue-Sensorik & DPF nicht für reine Kurzstrecke'],
-          ru: ['Обслуживание DSG, Haldex и системы AdBlue', 'Высокий налог и страховка', 'AdBlue и DPF не подходят для коротких городских поездок']
+          en: [
+            'AdBlue sensors & water pump fail past 90k km',
+            'Heavy nose prioritizes stability over agility',
+            '4.90 m length & 11.1 m turning circle',
+            'High diesel tax & €42,800 used entry',
+            'Requires 60k km DSG + Haldex fluid upkeep'
+          ],
+          de: [
+            'AdBlue-Sensoren & Wasserpumpe ab 90 Tkm anfälliger',
+            'Schwere Front setzt Stabilität vor Kurvenagilität',
+            '4,90 m Fahrzeuglänge & 11,1 m Wendekreis',
+            'Hohe Dieselsteuer & 42.800 € Einstiegspreis',
+            'Verlangt 60-Tkm-Ölservice für DSG & Haldex'
+          ],
+          ru: [
+            'Датчики AdBlue и помпа сбоят после 90 тыс. км',
+            'Тяжёлый передок настроен на стабильность, не азарт',
+            'Длина 4,90 м и разворот 11,1 м',
+            'Высокий дизельный налог и цена от €42 800',
+            'Требует ТО масла DSG + Haldex раз в 60 тыс. км'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TDI evo 4x4 (193 HP)', de: '2.0 TDI evo 4x4 (193 PS)', ru: '2.0 TDI evo 4x4 (193 л.с.)' },

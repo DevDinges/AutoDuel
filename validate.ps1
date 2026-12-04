@@ -1183,14 +1183,14 @@ try {
     if ($f -like './data/cars/*') {
       foreach ($dm in [regex]::Matches($txt, "de:\s*'([^'\\]*(?:\\.[^'\\\\]*)*)'")) {
         $dv = $dm.Groups[1].Value
-        if ($dv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b') {
+        if ($dv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b|\bKompakten\b' -or $dv -match '(?i)\bMagic[- ]Seats\b') {
           $deTermLeaks += "$f -> $dv"
         }
       }
       foreach ($ab in [regex]::Matches($txt, "de:\s*\[([\s\S]*?)\]")) {
         foreach ($sm in [regex]::Matches($ab.Groups[1].Value, "'([^'\\]*(?:\\.[^'\\]*)*)'")) {
           $sv = $sm.Groups[1].Value
-          if ($sv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b') {
+          if ($sv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b|\bKompakten\b' -or $sv -match '(?i)\bMagic[- ]Seats\b') {
             $deTermLeaks += "$f -> $sv"
           }
         }
@@ -1310,8 +1310,8 @@ try {
   if ($sportLeak.Count -gt 0) { Add-Fail "English Sportfahrwerk leak in: $($sportLeak -join ', ')" }
   else { Add-Pass "Zero English Sportfahrwerk leaks" }
 
-  if ($deTermLeaks.Count -gt 0) { Add-Fail "German wording leaks (use Kofferraum/Reihenvierzylinder/Sauger/Sportfahrwerk): $($deTermLeaks -join '; ')" }
-  else { Add-Pass "Zero German Boot/Inline-4/NA/Track wording leaks" }
+  if ($deTermLeaks.Count -gt 0) { Add-Fail "German wording leaks (use Kofferraum/Reihenvierzylinder/Sauger/Sportfahrwerk/hochklappbare Sitze/Kompaktwagen): $($deTermLeaks -join '; ')" }
+  else { Add-Pass "Zero German Boot/Inline-4/NA/Track/Magic Seats/Kompakten wording leaks" }
 
   if ($insLeak.Count -gt 0) { Add-Fail "Country-specific KH/TK/VK string found in: $($insLeak -join ', ')" }
   else { Add-Pass "Zero country-specific KH/TK/VK strings" }
@@ -1393,8 +1393,16 @@ try {
     }
     foreach ($dm in [regex]::Matches($etxt, "de:\s*'([^'\\]*(?:\\.[^'\\]*)*)'")) {
       $dv = $dm.Groups[1].Value
-      if ($dv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b') {
+      if ($dv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b|\bKompakten\b' -or $dv -match '(?i)\bMagic[- ]Seats\b') {
         $enthIssues.Add("$($ecf.Name): German wording leak ($dv)")
+      }
+    }
+    foreach ($ab in [regex]::Matches($etxt, "de:\s*\[([\s\S]*?)\]")) {
+      foreach ($sm in [regex]::Matches($ab.Groups[1].Value, "'([^'\\]*(?:\\.[^'\\]*)*)'")) {
+        $sv = $sm.Groups[1].Value
+        if ($sv -cmatch '\bBoot\b|\bInline-4\b|\bNA\b|\bTrack\b|\bKompakten\b' -or $sv -match '(?i)\bMagic[- ]Seats\b') {
+          $enthIssues.Add("$($ecf.Name): German wording leak ($sv)")
+        }
       }
     }
     $eidM = [regex]::Match($etxt, "id:\s*'([^']+)'")
@@ -1414,6 +1422,32 @@ try {
     Add-Fail "Enthusiast schema/asset issues: $($enthIssues -join '; ')"
   } else {
     Add-Pass "All $($enthCarFiles.Count) Enthusiast vehicle files pass 18-subStat, tuningStages, asset & hygiene checks"
+  }
+
+  # 7c. Pro/Con Trait Count Check (>= 5 Pros & >= 5 Cons per engine in en/de/ru)
+  $traitIssues = New-Object System.Collections.Generic.List[string]
+  $traitFiles = @($carFiles) + @($enthCarFiles)
+  foreach ($tf in $traitFiles) {
+    $tTxt = [IO.File]::ReadAllText($tf.FullName)
+    $blocks = [regex]::Matches($tTxt, "(remarkablePositives|notableNegatives):\s*\{\s*en:\s*\[([\s\S]*?)\],\s*de:\s*\[([\s\S]*?)\],\s*ru:\s*\[([\s\S]*?)\]\s*\}")
+    if ($blocks.Count -eq 0) {
+      $traitIssues.Add("$($tf.Name): no remarkablePositives/notableNegatives blocks parsed")
+      continue
+    }
+    foreach ($bm in $blocks) {
+      $kind = $bm.Groups[1].Value
+      $enCnt = ([regex]::Matches($bm.Groups[2].Value, "'[^'\\]*(?:\\.[^'\\]*)*'")).Count
+      $deCnt = ([regex]::Matches($bm.Groups[3].Value, "'[^'\\]*(?:\\.[^'\\]*)*'")).Count
+      $ruCnt = ([regex]::Matches($bm.Groups[4].Value, "'[^'\\]*(?:\\.[^'\\]*)*'")).Count
+      if ($enCnt -lt 5 -or $deCnt -lt 5 -or $ruCnt -lt 5) {
+        $traitIssues.Add("$($tf.Name) ($kind): en=$enCnt de=$deCnt ru=$ruCnt (<5)")
+      }
+    }
+  }
+  if ($traitIssues.Count -gt 0) {
+    Add-Fail "Pro/Con trait count check (<5): $($traitIssues -join '; ')"
+  } else {
+    Add-Pass "All $($traitFiles.Count) vehicle files pass >=5 Pros & >=5 Cons per engine (en/de/ru)"
   }
 
   # 8. Summary

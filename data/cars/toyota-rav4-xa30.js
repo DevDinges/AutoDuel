@@ -1453,48 +1453,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BULLETPROOF 2.0 CHAIN ENGINE',
-            '586L BOOT + UNDERFLOOR BIN',
-            'EASY-FLAT SLIDING REAR SEATS',
-            '4WD LOCK BUTTON (UP TO 40 KM/H)',
-            '2,000 KG BRAKED TOWING (6-MT)',
-            'TIGHT 10.2M TURNING CIRCLE'
+            'Bulletproof 2.0 Valvematic chain engine without turbo',
+            '4WD Lock button up to 40 km/h and 10.2 m circle',
+            '586 L boot, underfloor bin, and 2,000 kg towing',
+            'Easy-Flat sliding rear bench and tall visibility',
+            'Strong Toyota resale and simple port-injected upkeep'
           ],
           de: [
-            'ROBUSTER 2.0 KETTENMOTOR',
-            '586L KOFFERRAUM + UNTERBODENFACH',
-            'VERSCHIEBBARE EASY-FLAT-SITZE',
-            '4WD-LOCK-TASTE (BIS 40 KM/H)',
-            '2.000 KG ANHÄNGELAST (6-GANG)',
-            'WENDIGER 10,2M WENDEKREIS'
+            'Robuster 2.0 Valvematic Kettenmotor ohne Turbo',
+            '4WD-Lock bis 40 km/h und enger 10,2 m Wendekreis',
+            '586-L-Kofferraum, Unterbodenfach und 2.000 kg Anhängelast',
+            'Verschiebbare Easy-Flat-Rückbank und gute Übersicht',
+            'Starker Toyota-Werterhalt bei simpler Wartung'
           ],
           ru: [
-            'ВЕЧНЫЙ ЦЕПНОЙ МОТОР 2.0',
-            'БАГАЖНИК 586 Л + НИША В ПОЛУ',
-            'СДВИЖНОЙ РЯД EASY-FLAT',
-            'КНОПКА 4WD LOCK (ДО 40 КМ/Ч)',
-            'БУКСИРОВКА 2 000 КГ (6-МКПП)',
-            'МАЛЫЙ РАЗВОРОТ 10,2 М'
+            'Надёжный цепной 2.0 Valvematic без турбины и DPF',
+            'Блокировка 4WD Lock до 40 км/ч и разворот 10,2 м',
+            'Багажник 586 л с подпольем и прицеп 2 000 кг',
+            'Сдвижной ряд Easy-Flat и высокая обзорность',
+            'Высокая ликвидность Toyota и простой сервис'
           ]
         },
         notableNegatives: {
           en: [
-            'SIDE-HINGED TAILGATE NEEDS SPACE',
-            'THIRSTY 8.3 L/100KM',
-            'MODEST 198 NM PULLING POWER',
-            'HARD DASHBOARD PLASTICS'
+            'Valvematic actuator replacement is costly if faulty',
+            'Modest 198 Nm torque and 11.0 s CVT sprint',
+            'Side-hinged tailgate needs clear curb room behind',
+            'Utilitarian hard dashboard plastics and firm ride',
+            '7.9–8.9 L/100km combined petrol consumption'
           ],
           de: [
-            'HECKTÜR BRAUCHT PLATZ HINTEN',
-            'DURSTIG: 8,3 L/100KM',
-            'MÄSSIGE 198 NM DURCHZUGSKRAFT',
-            'HARTPLASTIK IM ARMATURENBRETT'
+            'Valvematic-Stellmotor bei Defekt kostspielig zu ersetzen',
+            'Mäßige 198 Nm und 11,0 s mit CVT-Automatik',
+            'Seitlich öffnende Hecktür braucht viel Platz hinten',
+            'Nüchternes Hartplastik-Cockpit und straffe Federung',
+            'Realer Benzinverbrauch von 7,9–8,9 L/100 km'
           ],
           ru: [
-            'РАСПАШНАЯ ДВЕРЬ ТРЕБУЕТ МЕСТА',
-            'РАСХОД 8,3 Л/100 КМ',
-            'СКРОМНАЯ ТЯГА 198 Н·М',
-            'ЖЁСТКИЙ ПЛАСТИК САЛОНА'
+            'Замена актуатора Valvematic дорога при отказе',
+            'Скромные 198 Н·м и 11,0 с разгона на вариаторе',
+            'Распашная задняя дверь требует места сзади',
+            'Жёсткий пластик салона и упругий ход SUV',
+            'Реальный расход бензина 7,9–8,9 л/100 км'
           ]
         },
         pillarScores: {
@@ -1958,45 +1958,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'SIMPLE 1AZ-FE CHAIN ENGINE',
-            'BULLETPROOF 4-SPEED AUTO OPTION',
-            '586L BOOT + UNDERFLOOR BIN',
-            '4WD LOCK BUTTON (UP TO 40 KM/H)',
-            '2,000 KG BRAKED TOWING (5-MT)'
+            'Ultra-simple 1AZ-FE chain engine without Valvematic',
+            'Bulletproof 4-speed auto option and 4WD Lock',
+            '586 L boot, underfloor bin, and 2,000 kg towing',
+            'Easy-Flat sliding seats and 10.2 m turning circle',
+            'Lower pre-facelift buy-in with minimal electronics risk'
           ],
           de: [
-            'SIMPLER 1AZ-FE KETTENMOTOR',
-            'ROBUSTE 4-STUFEN-AUTOMATIK',
-            '586L KOFFERRAUM + UNTERBODENFACH',
-            '4WD-LOCK-TASTE (BIS 40 KM/H)',
-            '2.000 KG ANHÄNGELAST (5-GANG)'
+            'Extrem simpler 1AZ-FE Kettenmotor ohne Valvematic',
+            'Robuste 4-Stufen-Automatik-Option und 4WD-Lock',
+            '586-L-Kofferraum, Unterbodenfach und 2.000 kg Anhängelast',
+            'Verschiebbare Easy-Flat-Sitze und 10,2 m Wendekreis',
+            'Günstigerer Vor-Facelift-Preis bei minimalem Elektronikrisiko'
           ],
           ru: [
-            'ПРОСТОЙ ЦЕПНОЙ МОТОР 1AZ-FE',
-            'НАДЁЖНЫЙ 4-СТ. АВТОМАТ (ОПЦ.)',
-            'БАГАЖНИК 586 Л + НИША В ПОЛУ',
-            'КНОПКА 4WD LOCK (ДО 40 КМ/Ч)',
-            'БУКСИРОВКА 2 000 КГ (5-МКПП)'
+            'Максимально простой цепной 1AZ-FE без Valvematic',
+            'Неубиваемый 4-ст. автомат (опц.) и 4WD Lock',
+            'Багажник 586 л с подпольем и прицеп 2 000 кг',
+            'Сдвижной ряд Easy-Flat и разворот 10,2 м',
+            'Доступная цена дорестайла и минимум электроники'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 9.1 L/100KM FUEL USE',
-            'ONLY 5 MANUAL / 4 AUTO GEARS',
-            'SIDE-HINGED TAILGATE NEEDS SPACE',
-            'MODEST 194 NM TORQUE'
+            'Older 1AZ-FE blocks can consume oil at high mileage',
+            'Only 5 manual or 4 auto gears blunt pace',
+            'Side-hinged tailgate needs clear curb room behind',
+            'Hard dashboard plastics and pre-facelift road noise',
+            'Thirsty 8.6–10.3 L/100km combined petrol burn'
           ],
           de: [
-            'DURSTIGE DURSTIG: 9,1 L/100KM',
-            'NUR 5-GANG / 4-STUFEN-AUTOMATIK',
-            'HECKTÜR BRAUCHT PLATZ HINTEN',
-            'MÄSSIGE 194 NM DURCHZUGSKRAFT'
+            'Ältere 1AZ-FE neigen bei hohen Laufleistungen zu Ölverbrauch',
+            'Nur 5 Schalt- oder 4 Automatikgänge bremsen Dynamik',
+            'Seitlich öffnende Hecktür braucht viel Platz hinten',
+            'Hartplastik-Cockpit und hörbare Fahrgeräusche vor Facelift',
+            'Durstige 8,6–10,3 L/100 km Realverbrauch'
           ],
           ru: [
-            'ВЫСОКИЙ РАСХОД 9,1 Л/100 КМ',
-            'ВСЕГО 5 МКПП / 4 АКПП ПЕРЕДАЧ',
-            'РАСПАШНАЯ ДВЕРЬ ТРЕБУЕТ МЕСТА',
-            'СКРОМНАЯ ТЯГА 194 Н·М'
+            'Ранние 1AZ-FE склонны к расходу масла на пробеге',
+            'Всего 5 МКПП или 4 АКПП снижают динамику',
+            'Распашная задняя дверь требует места сзади',
+            'Жёсткий пластик и более шумный дорестайлинг',
+            'Высокий расход бензина 8,6–10,3 л/100 км'
           ]
         },
         pillarScores: {
@@ -2435,45 +2438,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'OFTEN NO CLOGGING DPF (EURO 4)',
-            'SIMPLER SOLENOID INJECTORS',
-            'STRONG 310 NM DIESEL PULL',
-            '2,000 KG BRAKED TOWING',
-            '7.1 L/100KM SUV ECONOMY'
+            'Simpler solenoid injectors and often no factory DPF',
+            'Strong 310 Nm diesel pull with 4WD Lock',
+            '586 L boot, underfloor bin, and 2,000 kg towing',
+            'Easy-Flat sliding seats and 10.2 m turning circle',
+            '6.7–7.5 L/100 km economy and low buy-in'
           ],
           de: [
-            'OFT AB WERK OHNE DPF (EURO 4)',
-            'ROBUSTERE MAGNET-INJEKTOREN',
-            'STARKE 310 NM DURCHZUGSKRAFT',
-            '2.000 KG ANHÄNGELAST',
-            '7,1 L/100KM SUV-VERBRAUCH'
+            'Robuste Magnet-Injektoren und oft ab Werk ohne DPF',
+            'Kräftige 310 Nm Diesel-Durchzug mit 4WD-Lock',
+            '586-L-Kofferraum, Unterbodenfach und 2.000 kg Anhängelast',
+            'Verschiebbare Easy-Flat-Sitze und 10,2 m Wendekreis',
+            '6,7–7,5 L/100 km Verbrauch und günstiger Einstiegspreis'
           ],
           ru: [
-            'ЧАСТО БЕЗ DPF С ЗАВОДА (ЕВРО-4)',
-            'ПРОСТЫЕ ФОРСУНКИ (НЕ ПЬЕЗО)',
-            'УВЕРЕННАЯ ТЯГА 310 Н·М',
-            'БУКСИРОВКА ДО 2 000 КГ',
-            'РАСХОД 7,1 Л/100 КМ'
+            'Простые электромагнитные форсунки, часто без DPF',
+            'Уверенная тяга 310 Н·м и блокировка 4WD Lock',
+            'Багажник 586 л с подпольем и прицеп 2 000 кг',
+            'Сдвижной ряд Easy-Flat и разворот 10,2 м',
+            'Расход 6,7–7,5 л/100 км и доступная цена'
           ]
         },
         notableNegatives: {
           en: [
-            'PRE-2009 2AD HEAD GASKET RISK',
-            'HIGH 2.2L DIESEL ROAD TAX',
-            'EURO 4 CITY ZONE LIMITS',
-            'SIDE-HINGED TAILGATE NEEDS SPACE'
+            'Pre-2009 2AD-FTV head-gasket blow-by risk',
+            '10.5 s sprint with manual-only 6-speed gearbox',
+            'Side-hinged tailgate needs clear curb room behind',
+            'Hard dashboard plastics and diesel cabin clatter',
+            'High 2.2L tax and Euro 4 city limits'
           ],
           de: [
-            'ZYLINDERKOPFDICHTUNG VOR 2009 PRÜFEN',
-            'HOHE 2.2L DIESEL-STEUER',
-            'EURO-4-UMWELTZONEN',
-            'HECKTÜR BRAUCHT PLATZ HINTEN'
+            'Zylinderkopfdichtungs-Risiko bei frühen 2AD-FTV bis 2009',
+            '10,5 s Sprint ohne Automatik-Option (nur 6-Gang)',
+            'Seitlich öffnende Hecktür braucht viel Platz hinten',
+            'Hartplastik-Cockpit und hörbares Diesel-Nageln',
+            'Hohe 2.2L Steuer & Versicherung sowie Euro-4-Einschränkungen'
           ],
           ru: [
-            'РИСК ПРОКЛАДКИ ГБЦ ДО 2009 Г.',
-            'ВЫСОКИЙ НАЛОГ НА 2.2 ДИЗЕЛЬ',
-            'ОГРАНИЧЕНИЯ ЕВРО-4 В ГОРОДАХ',
-            'РАСПАШНАЯ ДВЕРЬ ТРЕБУЕТ МЕСТА'
+            'Риск пробоя прокладки ГБЦ на ранних 2AD-FTV до 2009 г.',
+            'Разгон 10,5 с и только 6-ст. механика',
+            'Распашная задняя дверь требует места сзади',
+            'Жёсткий пластик салона и шумность дизеля',
+            'Высокий налог на 2.2 л и нормы Euro 4'
           ]
         },
         pillarScores: {
@@ -2943,45 +2949,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'REVISED 2009+ GASKET SPEC',
-            'STRONG 340 NM TORQUE',
-            '6.8 L/100KM ECONOMY (6-MT)',
-            '2,000 KG BRAKED TOWING',
-            'OPTIONAL 6-SPEED AUTOMATIC'
+            'Revised 2009+ 2AD head gasket and tough Aisin 6-AT',
+            'Strong 340 Nm torque with 4WD Lock traction',
+            '586 L boot, underfloor bin, and 2,000 kg towing',
+            'Easy-Flat sliding seats and 10.2 m turning circle',
+            '6.4–7.2 L/100 km Euro 5 economy (6-MT)'
           ],
           de: [
-            'ÜBERARBEITETER BLOCK AB 2009',
-            'STARKE 340 NM DREHMOMENT',
-            '6,8 L/100KM VERBRAUCH (6-MT)',
-            '2.000 KG ANHÄNGELAST',
-            'OPTIONALE 6-STUFEN-AUTOMATIK'
+            'Verbesserte Kopfdichtung ab 2009 und robuste Aisin-6-AT',
+            'Kräftige 340 Nm Durchzugskraft mit 4WD-Lock-Traktion',
+            '586-L-Kofferraum, Unterbodenfach und 2.000 kg Anhängelast',
+            'Verschiebbare Easy-Flat-Sitze und 10,2 m Wendekreis',
+            'Sparsame 6,4–7,2 L/100 km mit Euro-5-Norm (6-Gang)'
           ],
           ru: [
-            'ДОРАБОТАННЫЙ БЛОК С 2009 Г.',
-            'ОТЛИЧНАЯ ТЯГА 340 Н·М',
-            'РАСХОД 6,8 Л/100 КМ (6-МКПП)',
-            'БУКСИРОВКА ДО 2 000 КГ',
-            'ОПЦИОНАЛЬНЫЙ 6-СТ. АВТОМАТ'
+            'Доработанная ГБЦ с 2009 г. и крепкий 6-АКПП Aisin',
+            'Уверенная тяга 340 Н·м и блокировка 4WD Lock',
+            'Багажник 586 л с подпольем и прицеп 2 000 кг',
+            'Сдвижной ряд Easy-Flat и разворот 10,2 м',
+            'Расход 6,4–7,2 л/100 км и стандарт Euro 5'
           ]
         },
         notableNegatives: {
           en: [
-            'DPF & EGR DISLIKE SHORT TRIPS',
-            'HIGH 2.2L DIESEL ROAD TAX',
-            'EURO 5 CITY RESTRICTIONS',
-            'SIDE-HINGED TAILGATE NEEDS SPACE'
+            'DPF and EGR valve clog on short city trips',
+            '6-AT adds ~0.8 L/100 km fuel use and 10.8 s sprint',
+            'Side-hinged tailgate needs clear curb room behind',
+            'Hard dashboard plastics and firm SUV suspension',
+            'High 2.2L diesel tax and Euro 5 city limits'
           ],
           de: [
-            'DPF & AGR BEI KURZSTRECKE',
-            'HOHE 2.2L DIESEL-STEUER',
-            'EURO-5-UMWELTZONEN',
-            'HECKTÜR BRAUCHT PLATZ HINTEN'
+            'DPF und AGR-Ventil verkoken bei reinen Kurzstrecken',
+            '6-AT erhöht Verbrauch um ~0,8 L/100 km (10,8 s Sprint)',
+            'Seitlich öffnende Hecktür braucht viel Platz hinten',
+            'Hartplastik-Cockpit und straffe SUV-Federung',
+            'Hohe 2.2L Steuer & Versicherung und Euro-5-Fahrverbote'
           ],
           ru: [
-            'DPF И EGR НЕ ЛЮБЯТ ПРОБКИ',
-            'ВЫСОКИЙ НАЛОГ НА 2.2 ДИЗЕЛЬ',
-            'ОГРАНИЧЕНИЯ ЕВРО-5 В ГОРОДАХ',
-            'РАСПАШНАЯ ДВЕРЬ ТРЕБУЕТ МЕСТА'
+            'Сажевый фильтр DPF и EGR забиваются в городе',
+            '6-АКПП повышает расход на ~0,8 л и разгон до 10,8 с',
+            'Распашная задняя дверь требует места сзади',
+            'Жёсткий пластик салона и упругая подвеска SUV',
+            'Высокий налог на 2.2 л и ограничения Euro 5'
           ]
         },
         pillarScores: {
@@ -3421,45 +3430,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'MASSIVE 400 NM TORQUE',
-            'BRISK 9.3S • 200 KM/H TOP SPEED',
-            '2,000 KG BRAKED TOWING',
-            'RICH EXECUTIVE / X-GRADE TRIM',
-            '586L BOOT + UNDERFLOOR BIN'
+            'Chain-driven 2.2L D-CAT flagship with 4WD Lock',
+            'Massive 400 Nm torque and 9.3 s sprint',
+            '586 L boot, underfloor bin, and 2,000 kg towing',
+            'Rich Executive / X-grade trim and 10.2 m circle',
+            'Competitive used buy-in for 177 HP AWD SUV'
           ],
           de: [
-            'GEWALTIGE 400 NM DREHMOMENT',
-            'FLOTTE 9,3S • 200 KM/H SPITZE',
-            '2.000 KG ANHÄNGELAST',
-            'UMFANGREICHE TOP-AUSSTATTUNG',
-            '586L KOFFERRAUM + UNTERBODENFACH'
+            'Stärkster 2.2L D-CAT Ketten-Diesel mit 4WD-Lock',
+            'Gewaltige 400 Nm Drehmoment und 9,3 s Sprint',
+            '586-L-Kofferraum, Unterbodenfach und 2.000 kg Anhängelast',
+            'Umfangreiche Top-Ausstattung und 10,2 m Wendekreis',
+            'Günstiger Gebrauchtwagenpreis für 177 PS Allrad-SUV'
           ],
           ru: [
-            'МОЩНЕЙШАЯ ТЯГА 400 Н·М',
-            '9,3 С ДО 100 • МАКС. 200 КМ/Ч',
-            'БУКСИРОВКА ДО 2 000 КГ',
-            'БОГАТЫЕ КОМПЛЕКТАЦИИ TOP/X',
-            'БАГАЖНИК 586 Л + НИША В ПОЛУ'
+            'Топовый цепной дизель 2.2L D-CAT с 4WD Lock',
+            'Мощнейшая тяга 400 Н·м и разгон 9,3 с',
+            'Багажник 586 л с подпольем и прицеп 2 000 кг',
+            'Богатые топ-версии Executive и разворот 10,2 м',
+            'Доступная цена на вторичке за 177 л.с. и 4WD'
           ]
         },
         notableNegatives: {
           en: [
-            'SENSITIVE D-CAT FILTER & 5TH INJECTOR',
-            'PRE-2009 HEAD GASKET RISK',
-            'THIRSTY 7.7 L/100KM DIESEL BURN',
-            'EXPENSIVE PIEZO INJECTORS & DMF'
+            'Pre-2009 head gasket and D-CAT 5th injector risk',
+            'Manual-only 6-speed gearbox with heavy clutch',
+            'Side-hinged tailgate needs clear curb room behind',
+            'Hard dashboard plastics and firm 18" ride',
+            'Costly piezo injectors, DMF, and 7.3–8.1 L/100 km'
           ],
           de: [
-            'EMPFINDLICHER D-CAT-FILTER & 5. DÜSE',
-            'ZYLINDERKOPFDICHTUNG VOR 2009 PRÜFEN',
-            'HOHER VERBRAUCH (7,7 L/100KM DIESEL)',
-            'TEURE PIEZO-INJEKTOREN & ZMS'
+            'Kopfdichtung vor 2009 und D-CAT 5.-Düse sehr anfällig',
+            'Nur 6-Gang-Schalter mit schwerer Kupplung verfügbar',
+            'Seitlich öffnende Hecktür braucht viel Platz hinten',
+            'Hartplastik-Cockpit und straffes 18-Zoll-Fahrwerk',
+            'Teure Piezo-Injektoren, ZMS und 7,3–8,1 L/100 km Verbrauch'
           ],
           ru: [
-            'КАПРИЗНЫЙ ФИЛЬТР D-CAT И 5-Я ФОРСУНКА',
-            'РИСК ПРОКЛАДКИ ГБЦ ДО 2009 Г.',
-            'ПОВЫШЕННЫЙ РАСХОД ДИЗЕЛЯ 7,7 Л/100',
-            'ДОРОГИЕ ПЬЕЗОФОРСУНКИ И МАХОВИК'
+            'Риск ГБЦ до 2009 г. и капризная 5-я форсунка D-CAT',
+            'Только 6-МКПП с тугой педалью сцепления',
+            'Распашная задняя дверь требует места сзади',
+            'Жёсткий пластик салона и жёсткий ход на 18"',
+            'Дорогие пьезофорсунки, маховик и расход 7,3–8,1 л'
           ]
         },
         pillarScores: {

@@ -1304,45 +1304,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BULLETPROOF 2.0 NA ENGINE',
-            '556L DOUBLE-DECK BOOT',
-            'SLIDING 40:20:40 REAR SEATS',
-            'GREAT ALL-AROUND VISIBILITY',
-            '1,600 KG TOWING + AWD'
+            'Bulletproof R20A2 chain-driven 2.0L i-VTEC engine',
+            'Predictable car-like handling and ~37.5 m braking',
+            '556 L double-deck boot and sliding rear bench',
+            'Commanding visibility with ~70 dB cabin calm',
+            'Low routine maintenance and strong resale value'
           ],
           de: [
-            'ROBUSTER 2.0 KETTENMOTOR',
-            '556L DOPPELBODEN-KOFFERRAUM',
-            'VERSCHIEBBARE RÜCKBANK',
-            'SEHR GUTE RUNDUMSICHT',
-            '1.600 KG ZUGLAST & ALLRAD'
+            'Robuster R20A2 2.0L i-VTEC Ketten-Sauger',
+            'PKW-nahes Fahrverhalten und ~37,5 m Bremsweg',
+            '556-L-Doppelboden-Kofferraum und verschiebbare Rückbank',
+            'Hohe Sitzposition mit ruhigen ~70 dB Innenraum',
+            'Geringe Wartungskosten und starker Werterhalt'
           ],
           ru: [
-            'ВЕЧНЫЙ ЦЕПНОЙ 2.0 R20A2',
-            'БАГАЖНИК 556 Л (2 ПОЛКИ)',
-            'СДВИЖНОЙ ЗАДНИЙ РЯД',
-            'ОТЛИЧНАЯ ОБЗОРНОСТЬ ВОКРУГ',
-            'БУКСИРОВКА 1 600 КГ + AWD'
+            'Надёжный цепной атмосферник R20A2 2.0L i-VTEC',
+            'Легковые повадки и торможение за ~37,5 м',
+            'Багажник 556 л (2 полки) и сдвижной ряд',
+            'Отличная обзорность и тихий салон ~70 дБ',
+            'Дешёвое обслуживание и высокая ликвидность'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 8.4 L/100KM',
-            'WEAK PULLING POWER (192 NM)',
-            'REACTIVE DUAL-PUMP AWD',
-            'SUV BODY ROLL IN CORNERS'
+            'Rear subframe rust check needed on older cars',
+            'Modest 192 Nm torque and reactive Dual-Pump AWD',
+            'Limited 1,500–1,600 kg towing versus diesel rivals',
+            'Dated hard-wearing plastics and 4-star Euro NCAP',
+            'Thirsty 8.2–9.0 L/100 km petrol consumption'
           ],
           de: [
-            'DURSTIG: 8,4 L/100KM',
-            'WENIG DURCHZUG (192 NM)',
-            'TRÄGER DUAL-PUMP-ALLRAD',
-            'MEHR KURVEN-SEITENNEIGUNG'
+            'Rostprüfung am hinteren Hilfsrahmen erforderlich',
+            'Mäßige 192 Nm und träge zuschaltender Allrad',
+            'Geringere 1.500–1.600 kg Anhängelast als beim Diesel',
+            'Schlichtes Hartplastik-Cockpit und 4 Sterne Euro NCAP',
+            'Hoher Realverbrauch von 8,2–9,0 L/100 km'
           ],
           ru: [
-            'РАСХОД 8,4 Л/100 КМ',
-            'СЛАБАЯ ТЯГА НА НИЗАХ (192 Н·М)',
-            'ЗАДЕРЖКА МУФТЫ AWD',
-            'КРЕНЫ КУЗОВА В ПОВОРОТАХ'
+            'Коррозия заднего подрамника на ранних экземплярах',
+            'Скромная тяга 192 Н·м и запоздалый Dual-Pump AWD',
+            'Буксировка 1 500–1 600 кг уступает дизелю',
+            'Жёсткий пластик салона и 4 звезды Euro NCAP',
+            'Повышенный реальный расход 8,2–9,0 л/100 км'
           ]
         },
         pillarScores: {
@@ -1777,45 +1780,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LEGENDARY 2.4 K24 ENGINE',
-            'BULLETPROOF 5-SPEED AUTO',
-            '556L DOUBLE-DECK BOOT',
-            'STRONG 220 NM PULL',
-            '1,500 KG TOWING + AWD'
+            'Legendary K24 chain engine and tough 5-speed auto',
+            'Smooth 220 Nm pull without turbo lag',
+            '556 L double-deck boot and flat rear floor',
+            'Commanding visibility with ~70 dB cabin calm',
+            'Strong resale demand for rare K24 automatic'
           ],
           de: [
-            'LEGENDÄRER 2.4 K24 MOTOR',
-            'ROBUSTE 5-GANG-AUTOMATIK',
-            '556L DOPPELBODEN-KOFFERRAUM',
-            'SOUVERÄNE 220 NM KRAFT',
-            '1.500 KG ZUGLAST & ALLRAD'
+            'Legendärer K24 Kettenmotor mit robuster 5-Stufen-Automatik',
+            'Souveräne 220 Nm Kraftentfaltung ohne Turboloch',
+            '556-L-Doppelboden-Kofferraum und ebener Fondboden',
+            'Hohe Sitzposition mit ruhigen ~70 dB Innenraum',
+            'Starke Nachfrage nach seltenen K24-Automatikmodellen'
           ],
           ru: [
-            'ЛЕГЕНДАРНЫЙ МОТОР 2.4 K24',
-            'ВЕЧНЫЙ 5-СТ. АВТОМАТ',
-            'БАГАЖНИК 556 Л (2 ПОЛКИ)',
-            'УВЕРЕННАЯ ТЯГА 220 Н·М',
-            'БУКСИРОВКА 1 500 КГ + AWD'
+            'Легендарный цепной мотор K24 и крепкий 5-АКПП',
+            'Ровная тяга 220 Н·м без турбоямы',
+            'Багажник 556 л (2 полки) и ровный пол сзади',
+            'Отличная обзорность и тихий салон ~70 дБ',
+            'Высокий спрос на редкую версию 2.4 АКПП'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 9.6L/100KM',
-            'HIGHER 2.4L ROAD TAX',
-            'REACTIVE DUAL-PUMP AWD',
-            'SUV BODY ROLL IN CORNERS'
+            'Rear subframe rust check needed on older cars',
+            '11.0 s sprint, body roll, and reactive AWD',
+            'Lower 1,500 kg towing cap than 2.2 diesel',
+            'Dated interior plastics and 4-star Euro NCAP',
+            'Thirsty 9.5–10.5 L/100 km use and 2.4L tax'
           ],
           de: [
-            'DURSTIGE 9,6 L/100KM',
-            'HÖHERE 2.4L KFZ-STEUER',
-            'TRÄGER DUAL-PUMP-ALLRAD',
-            'MEHR KURVEN-SEITENNEIGUNG'
+            'Rostprüfung am hinteren Hilfsrahmen erforderlich',
+            '11,0 s Sprint, Seitenneigung und träger Allrad',
+            'Geringere 1.500 kg Anhängelast als beim Diesel',
+            'Schlichtes Cockpit-Plastik und 4 Sterne Euro NCAP',
+            'Hoher Verbrauch (9,5–10,5 L/100 km) und 2.4L Steuer & Versicherung'
           ],
           ru: [
-            'ВЫСОКИЙ РАСХОД 9,6 Л/100',
-            'ДО 12 Л/100 В ПРОБКАХ',
-            'ЗАДЕРЖКА МУФТЫ AWD',
-            'КРЕНЫ КУЗОВА В ПОВОРОТАХ'
+            'Коррозия заднего подрамника на ранних экземплярах',
+            'Разгон 11,0 с, крены и запоздалый Dual-Pump AWD',
+            'Буксировка 1 500 кг ниже дизельных версий',
+            'Простой пластик салона и 4 звезды Euro NCAP',
+            'Высокий расход 9,5–10,5 л/100 км и налог на 2.4 л'
           ]
         },
         pillarScores: {
@@ -2266,45 +2272,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '2,000 KG BRAKED TOWING',
-            '350 NM DIESEL TORQUE',
-            '556L DOUBLE-DECK BOOT',
-            '6.7L/100KM SUV ECONOMY',
-            'REFINED N22B3 ALU DIESEL'
+            'Refined N22B3 chain diesel with Euro 5 compliance',
+            'Strong 350 Nm torque for effortless highway overtaking',
+            '2,000 kg braked towing and 556 L boot',
+            'Commanding visibility with ~70 dB cabin calm',
+            'Frugal 6.6–7.4 L/100km combined SUV economy'
           ],
           de: [
-            '2.000 KG ANHÄNGELAST',
-            '350 NM DIESEL-DREHMOMENT',
-            '556L DOPPELBODEN-KOFFERRAUM',
-            '6,7 L/100KM SUV-VERBRAUCH',
-            'ROBUSTER N22B3 ALU-DIESEL'
+            'Kultivierter N22B3 Ketten-Diesel mit Euro-5-Norm',
+            'Kräftige 350 Nm Drehmoment für souveräne Überholmanöver',
+            '2.000 kg Anhängelast und 556-L-Kofferraum',
+            'Hohe Sitzposition mit ruhigen ~70 dB Innenraum',
+            'Sparsame 6,6–7,4 L/100 km Realverbrauch im SUV'
           ],
           ru: [
-            'БУКСИРОВКА ДО 2 000 КГ',
-            'ТЯГА ДИЗЕЛЯ 350 Н·М',
-            'БАГАЖНИК 556 Л (2 ПОЛКИ)',
-            'РАСХОД 6,7 Л/100 КМ',
-            'НАДЁЖНЫЙ ДИЗЕЛЬ N22B3'
+            'Культурный цепной дизель N22B3 стандарта Euro 5',
+            'Мощная тяга 350 Н·м для уверенных обгонов',
+            'Буксировка до 2 000 кг и багажник 556 л',
+            'Отличная обзорность и тихий салон ~70 дБ',
+            'Экономичный для SUV расход 6,6–7,4 л/100 км'
           ]
         },
         notableNegatives: {
           en: [
-            'DPF DISLIKES SHORT TRIPS',
-            'HIGH 2.2L DIESEL ROAD TAX',
-            'CLUTCH & DMF WEAR RISK',
-            'EURO 5 CITY RESTRICTIONS'
+            'DPF clogs quickly on short urban commutes',
+            'SUV body roll and reactive Dual-Pump AWD',
+            'Optional 5-AT drops towing to 1,500 kg',
+            'Dated interior plastics and 4-star Euro NCAP',
+            'Costly dual-mass flywheel and 2.2L diesel tax'
           ],
           de: [
-            'DPF MAG KEINE KURZSTRECKE',
-            'HOHE 2.2L DIESEL-STEUER',
-            'ZMS- & KUPPLUNGSVERSCHLEISS',
-            'EURO-5-UMWELTZONEN'
+            'DPF verstopft schnell auf reinen Kurzstrecken',
+            'Spürbare Seitenneigung und träger Dual-Pump-Allrad',
+            'Optionale 5-AT senkt Anhängelast auf 1.500 kg',
+            'Schlichtes Cockpit-Plastik und 4 Sterne Euro NCAP',
+            'Teures Zweimassenschwungrad und höhere 2.2L Steuer & Versicherung'
           ],
           ru: [
-            'DPF НЕ ЛЮБИТ ПРОБКИ',
-            'ДОРОГОЙ НАЛОГ И ТО 2.2',
-            'ИЗНОС ДВУХМАССА И СЦЕПЛЕНИЯ',
-            'ОГРАНИЧЕНИЯ ЕВРО-5 В ЕС'
+            'Сажевый фильтр DPF страдает от коротких поездок',
+            'Крены кузова и запоздалый Dual-Pump AWD',
+            'С 5-АКПП буксировка снижается до 1 500 кг',
+            'Простой пластик салона и 4 звезды Euro NCAP',
+            'Дорогой двухмассовый маховик и налог на 2.2 л'
           ]
         },
         pillarScores: {
@@ -2745,45 +2754,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '340 NM DIESEL TORQUE',
-            '2,000 KG BRAKED TOWING',
-            '7.4 L/100KM ECONOMY',
-            'TOUGH N22A2 ALU DIESEL',
-            '556L SQUARE SUV BOOT'
+            'Tough N22A2 chain diesel with long service life',
+            'Strong 340 Nm torque for confident mid-range pull',
+            '2,000 kg braked towing and 556 L boot',
+            'Commanding visibility and spacious flat-floor cabin',
+            'Frugal 6.8–7.6 L/100 km economy and low buy-in'
           ],
           de: [
-            '340 NM DIESEL-DREHMOMENT',
-            '2.000 KG ANHÄNGELAST',
-            '7,4 L/100KM VERBRAUCH',
-            'ROBUSTER N22A2 ALU-DIESEL',
-            '556L KASTEN-KOFFERRAUM'
+            'Robuster N22A2 Ketten-Diesel mit hoher Laufleistung',
+            'Kräftige 340 Nm Drehmoment für starken Durchzug',
+            '2.000 kg Anhängelast und 556-L-Kofferraum',
+            'Hohe Sitzposition und geräumiger Fond ohne Tunnel',
+            'Sparsame 6,8–7,6 L/100 km und günstiger Einstiegspreis'
           ],
           ru: [
-            'ДИЗЕЛЬНАЯ ТЯГА 340 Н·М',
-            'БУКСИРОВКА ДО 2 000 КГ',
-            'РАСХОД 7,4 Л/100 КМ',
-            'КРЕПКИЙ ДИЗЕЛЬ N22A2',
-            'КВАДРАТНЫЙ БАГАЖНИК 556 Л'
+            'Крепкий цепной дизель N22A2 с большим ресурсом',
+            'Уверенная тяга 340 Н·м в среднем диапазоне',
+            'Буксировка до 2 000 кг и багажник 556 л',
+            'Отличная обзорность и просторный ровный пол сзади',
+            'Расход 6,8–7,6 л/100 км и доступная цена'
           ]
         },
         notableNegatives: {
           en: [
-            'EXHAUST MANIFOLD CRACK RISK',
-            'TIMING CHAIN & DMF WEAR',
-            'HIGH 2.2L DIESEL ROAD TAX',
-            'EURO 4 CITY ZONE LIMITS'
+            'Cracked exhaust manifold and timing chain wear risk',
+            '10.3 s sprint with noticeable SUV body roll',
+            'Manual-only 6-speed gearbox with heavy clutch',
+            'Dated interior plastics and 4-star Euro NCAP',
+            'Euro 4 emission limits and higher 2.2L tax'
           ],
           de: [
-            'RISIKO ABGASKRÜMMER-RISS',
-            'STEUERKETTE & ZMS-VERSCHLEISS',
-            'HOHE 2.2L DIESEL-STEUER',
-            'EURO-4 UMWELTPLAKETTE'
+            'Risiko für Abgaskrümmer-Risse und Steuerketten-Verschleiß',
+            '10,3 s Sprint mit spürbarer SUV-Seitenneigung',
+            'Nur als 6-Gang-Schalter mit schwerer Kupplung verfügbar',
+            'Schlichtes Cockpit-Plastik und 4 Sterne Euro NCAP',
+            'Euro-4-Einschränkungen und höhere 2.2L Steuer & Versicherung'
           ],
           ru: [
-            'ТРЕЩИНЫ ВЫПУСКНОГО КОЛЛЕКТОРА',
-            'ИЗНОС ЦЕПИ ГРМ И МАХОВИКА',
-            'ВЫСОКИЙ НАЛОГ НА 2.2 ДИЗЕЛЬ',
-            'ЭКО-КЛАСС ЕВРО-4 (2007–2009)'
+            'Риск трещин выпускного коллектора и износа цепи',
+            'Разгон 10,3 с и заметные крены в поворотах',
+            'Только 6-МКПП с тяжёлой педалью сцепления',
+            'Простой пластик салона и 4 звезды Euro NCAP',
+            'Ограничения Euro 4 и высокий налог на 2.2 л'
           ]
         },
         pillarScores: {

@@ -1499,48 +1499,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'RAZOR-SHARP STEERING & CHASSIS',
-            'RELIABLE 2010+ FACELIFT CHAIN 2.0',
-            'NO TURBO OR DIESEL FILTER WORRIES',
-            '519L SEDAN BOOT + FOLD-FLAT LEVERS',
-            'IMPROVED 2010+ RIDE & CABIN TRIM',
-            'GREAT DRIVER SEATING POSITION'
+            'Reliable 2010+ chain-driven 2.0L without turbo',
+            'Razor-sharp double-wishbone steering and chassis',
+            '519 L saloon boot with fold-flat levers',
+            'Improved 2010+ ride and driver ergonomics',
+            'Balanced 7.1–7.9 L/100 km petrol economy'
           ],
           de: [
-            'MESSERSCHARFES FAHRWERK & LENKUNG',
-            'ROBUSTER 2010+-KETTENBENZINER',
-            'KEIN TURBOLADER ODER PARTIKELFILTER',
-            '519L KOFFERRAUM + FERNENTRIEGELUNG',
-            'FEINERES 2010+-FACELIFT-FAHRWERK',
-            'HERVORRAGENDE SITZPOSITION'
+            'Robuster 2010+-Kettenbenziner ohne Turbolader',
+            'Messerscharfe Doppelquerlenker-Lenkung und Fahrwerk',
+            '519-L-Kofferraum mit praktischer Fernentriegelung',
+            'Verfeinertes 2010+-Facelift-Fahrwerk und gute Sitzposition',
+            'Ausgewogene 7,1–7,9 L/100 km Benzinverbrauch'
           ],
           ru: [
-            'ОБРАЗЦОВАЯ РУЛЁЖКА И ШАССИ',
-            'НАДЁЖНЫЙ ЦЕПНОЙ РЕСТАЙЛ 2010+',
-            'БЕЗ ТУРБИНЫ И САЖЕВОГО ФИЛЬТРА',
-            'БАГАЖНИК 519 Л + СКЛАДЫВАНИЕ С РЫЧАГА',
-            'УЛУЧШЕННАЯ ПОДВЕСКА С 2010 Г.',
-            'ИДЕАЛЬНАЯ ПОСАДКА ВОДИТЕЛЯ'
+            'Надёжный цепной 2.0L рестайла 2010+ без турбины',
+            'Острая двухрычажная рулёжка и шасси',
+            'Багажник 519 л с рычажками складывания',
+            'Улучшенная подвеска 2010+ и посадка водителя',
+            'Умеренный расход 7,1–7,9 л/100 км'
           ]
         },
         notableNegatives: {
           en: [
-            'CHECK REAR SUBFRAME & ARCH RUST',
-            'AUDIBLE ROAD NOISE OVER 130 KM/H',
-            'NARROWER SEDAN TRUNK APERTURE',
-            'PLAIN INTERIOR SCREEN & HARD TRIM'
+            'Rear wheel-arch, sill, and subframe rust risk',
+            'Optional 5-speed auto slows sprint to 10.7 s',
+            'Narrower 4-door saloon trunk opening',
+            'Audible tyre noise above 130 km/h',
+            'Dated monochrome display and direct-injection fuel sensitivity'
           ],
           de: [
-            'ROST AN HINTERACHSE & RADLÄUFEN',
-            'ABROLLGERÄUSCHE AB 130 KM/H LAUTER',
-            'KLEINERE STUFENHECK-LADELUKE',
-            'SCHLICHTES INFO-DISPLAY OBEN'
+            'Rostrisiko an hinteren Radläufen, Schwellern und Achsträger',
+            'Optionale 5-Stufen-Automatik bremst Sprint auf 10,7 s',
+            'Schmalere Stufenheck-Ladeluke für sperrige Güter',
+            'Hörbare Abrollgeräusche ab 130 km/h',
+            'Schlichtes Monochrom-Display und sensible Direkteinspritzung'
           ],
           ru: [
-            'СКЛОННОСТЬ К РЖАВЧИНЕ АРОК И ДНИЩА',
-            'ШУМ ШИН НА ТРАССЕ ВЫШЕ 130 КМ/Ч',
-            'УЗКИЙ ПРОЁМ БАГАЖНИКА СЕДАНА',
-            'ПРОСТОВАТЫЙ МОНОХРОМНЫЙ ЭКРАН'
+            'Риск ржавчины задних арок, порогов и подрамника',
+            'Опциональный 5-АКПП замедляет разгон до 10,7 с',
+            'Узкий проём багажника классического седана',
+            'Заметный шум шин на скорости выше 130 км/ч',
+            'Устаревший экран и требовательность DISI к топливу'
           ]
         },
         pillarScores: {
@@ -1977,45 +1977,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LOWEST ENTRY PRICE & TAX',
-            'PORT-INJECTED NO-TURBO SIMPLICITY',
-            'SHARP DOUBLE-WISHBONE CHASSIS',
-            '519L SEDAN BOOT + FOLD LEVERS',
-            'LOW FRONT WEIGHT SAVES TYRES'
+            'Simple port-injected 1.8L chain engine',
+            'Sharp double-wishbone handling and light nose',
+            '519 L saloon boot with 1,500 kg towing',
+            'Great driver seating and clear analogue layout',
+            'Lowest purchase price and 1.8L tax'
           ],
           de: [
-            'NIEDRIGSTER PREIS & STEUER',
-            'SIMPLEX-SAUGMOTOR OHNE TURBO',
-            'HANDLICHES DOPPELQUERLENKER-CHASSIS',
-            '519L KOFFERRAUM + FERNENTRIEGELUNG',
-            'LEICHTE VORDERACHSE SCHONT REIFEN'
+            'Schlichter 1.8L Ketten-Sauger mit Saugrohreinspritzung',
+            'Agiles Doppelquerlenker-Handling und leichte Vorderachse',
+            '519-L-Kofferraum mit 1.500 kg Anhängelast',
+            'Gute Sitzposition und klare Analog-Bedienung',
+            'Günstigster Kaufpreis und niedrige Steuer & Versicherung'
           ],
           ru: [
-            'ЛУЧШАЯ ЦЕНА И НИЗКИЙ НАЛОГ',
-            'ПРОСТОЙ АТМОСФЕРНИК БЕЗ ТУРБИНЫ',
-            'ОСТРОЕ ШАССИ НА ДВУХРЫЧАЖКЕ',
-            'БАГАЖНИК 519 Л И ПРОСТОРНЫЙ САЛОН',
-            'ЛЁГКИЙ ПЕРЕДОК БЕРЕЖЁТ ПОДВЕСКУ'
+            'Простой цепной 1.8L с распределённым впрыском',
+            'Острая двухрычажка и лёгкая передняя ось',
+            'Багажник 519 л и буксировка до 1 500 кг',
+            'Удобная посадка и понятная аналоговая эргономика',
+            'Минимальная цена покупки и налоги на 1.8 л'
           ]
         },
         notableNegatives: {
           en: [
-            'ONLY 5 GEARS — LOUD ON MOTORWAY',
-            'CHECK HIGH-MILE OIL BURN & RUST',
-            'MODEST 165 NM WITH PASSENGERS',
-            'NO AUTOMATIC OPTION'
+            'High-mileage oil burn and rear arch rust',
+            'Modest 165 Nm torque and 11.3 s sprint',
+            'Narrower saloon boot opening, no auto option',
+            '5-speed manual revs loud on motorways',
+            '7.0–7.8 L/100 km fuel use under load'
           ],
           de: [
-            'NUR 5 GÄNGE — HOHE DREHZAHL AB 130',
-            'ÖLVERBRAUCH & ROST GENAU PRÜFEN',
-            'MÄSSIGE 165 NM VOLL BELADEN',
-            'KEINE AUTOMATIK VERFÜGBAR'
+            'Ölverbrauch bei hoher Laufleistung und Radlaufrost',
+            'Mäßige 165 Nm Drehmoment und 11,3 s Sprint',
+            'Schmalere Stufenheck-Ladeluke, keine Automatik',
+            'Nur 5 Gänge — hohe Drehzahl auf der Autobahn',
+            '7,0–7,8 L/100 km Verbrauch bei voller Beladung'
           ],
           ru: [
-            'ТОЛЬКО 5-СТ. МКПП — ШУМНЕЕ НА ТРАССЕ',
-            'ПРОВЕРЯТЬ УГАР МАСЛА И РЖАВЧИНУ',
-            'ТЯГИ 165 Н·М МАЛОВАТО ПРИ ЗАГРУЗКЕ',
-            'НЕТ ВЕРСИИ С АВТОМАТОМ'
+            'Риск масложора на пробегах и ржавчины арок',
+            'Скромные 165 Н·м и разгон за 11,3 с',
+            'Узкий проём седана и нет версии с АКПП',
+            'Только 5-МКПП — шумновато на трассе',
+            'Расход 7,0–7,8 л/100 км при полной загрузке'
           ]
         },
         pillarScores: {
@@ -2479,45 +2482,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'CLEAN PORT-INJECTED INTAKE VALVES',
-            'AVAILABLE DURABLE 5-SPEED AUTO',
-            'CRISP 6-MT + 9.9S PACE',
-            'SHARP DOUBLE-WISHBONE CHASSIS',
-            '519L BOOT + LOW BUYING PRICE'
+            'Port-injected 2.0L chain engine keeps valves clean',
+            '9.9 s sprint with crisp 6-MT or 5-AT',
+            '519 L saloon boot with 1,500 kg towing',
+            'Engaging steering and spacious 2,725 mm wheelbase',
+            'Low pre-facelift buy-in with simple upkeep'
           ],
           de: [
-            'KEINE VENTIL-VERKOKUNG (SAUGROHR)',
-            'WAHLWEISE MIT SOLIDER 5-AUTOMATIK',
-            'FLINKES 6-GANG-GETRIEBE (9,9S)',
-            'SEHR AGILES KURVENVERHALTEN',
-            '519L KOFFERRAUM + FAIRER PREIS'
+            'Saugrohreinspritzer-2.0L mit Kette hält Ventile sauber',
+            '9,9 s Sprint mit knackiger 6-Gang oder 5-AT',
+            '519-L-Kofferraum mit 1.500 kg Anhängelast',
+            'Präzise Lenkung und geräumige 2.725 mm Radstand',
+            'Günstiger Vor-Facelift-Preis bei simpler Wartung'
           ],
           ru: [
-            'ЧИСТЫЕ КЛАПАНЫ БЕЗ ПРЯМОГО ВПРЫСКА',
-            'ДОСТУПЕН С КРЕПКОЙ 5-АКПП',
-            'БОДРАЯ 6-МКПП И 9,9 С ДО 100 КМ/Ч',
-            'ОТТОЧЕННАЯ УПРАВЛЯЕМОСТЬ',
-            'БОЛЬШОЙ БАГАЖНИК 519 Л И ДОСТУПНАЯ ЦЕНА'
+            'Цепной 2.0L с распределённым впрыском без нагара',
+            'Разгон 9,9 с с чёткой 6-МКПП или 5-АКПП',
+            'Багажник 519 л и буксировка до 1 500 кг',
+            'Точный руль и просторная база 2 725 мм',
+            'Доступная цена дорестайла и простой сервис'
           ]
         },
         notableNegatives: {
           en: [
-            'PRE-2010 STEERING PULL TO CHECK',
-            'UNDERBODY & REAR ARCH RUST RISK',
-            'SLIGHTLY THIRSTIER THAN DISI',
-            'NOISE & FIRM RIDE PRE-2010'
+            'Pre-2010 steering pull and underbody rust risk',
+            '184 Nm torque needs downshifts for overtakes',
+            'Narrower saloon boot lid for bulky cargo',
+            'Firmer ride and louder cabin pre-2010',
+            '7.4–8.9 L/100 km thirstier than 2.0 DISI'
           ],
           de: [
-            'FRÜHE LENKUNG BIS 2010 PRÜFEN',
-            'UNTERBODEN- & RADLAUF-ROST PRÜFEN',
-            'ETWAS DURSTIGER ALS 2.0 DISI',
-            'VOR-FACELIFT STRAFFER & LAUTER'
+            'Lenkungs-Verzug vor 2010 und Unterboden-Rostrisiko',
+            '184 Nm Drehmoment brauchen Drehzahl beim Überholen',
+            'Schmalere Stufenheck-Ladeluke für sperrige Ladung',
+            'Straffere Federung und lauterer Innenraum vor 2010',
+            '7,4–8,9 L/100 km durstiger als 2.0 DISI'
           ],
           ru: [
-            'ПРОВЕРЯТЬ УВОД РУЛЯ ДО 2010 Г.',
-            'РИСК КОРРОЗИИ АРОК И ПОДРАМНИКА',
-            'ЧУТЬ ПРОЖОРЛИВЕЕ 2.0 DISI',
-            'ЖЁСТЧЕ И ШУМНЕЕ РЕСТАЙЛИНГА'
+            'Риск увода руля до 2010 г. и ржавчины днища',
+            'Тяга 184 Н·м требует понижения передач при обгоне',
+            'Узкий проём седана для крупногабаритных вещей',
+            'Жёстче и шумнее на ходу до рестайлинга',
+            'Расход 7,4–8,9 л/100 км выше, чем у 2.0 DISI'
           ]
         },
         pillarScores: {
@@ -2954,45 +2960,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BRISK 8.0S • 220 KM/H TOP SPEED',
-            'BULLETPROOF 2.5L CHAIN RELIABILITY',
-            'ZERO TURBO OR DPF COMPLEXITY',
-            'SPORT TRIM: BOSE AUDIO & 18" WHEELS',
-            'STRONG ENTHUSIAST RESALE DEMAND'
+            'Bulletproof 2.5L chain engine without turbo',
+            'Brisk 8.0 s sprint and 220 km/h pace',
+            '519 L saloon boot with 1,600 kg towing',
+            'Sport trim brings Bose audio and 18" alloys',
+            'Strong enthusiast resale demand on used market'
           ],
           de: [
-            'FLOTTE 8,0S • 220 KM/H SPITZE',
-            'SEHR LANGLEBIGER 2.5L-KETTENMOTOR',
-            'KEIN TURBO-, DPF- ODER DISI-RISIKO',
-            'MEIST SPORT-TRIM MIT BOSE & 18"',
-            'BELIEBT BEI KENNER-SAMMLERN'
+            'Unverwüstlicher 2.5L Ketten-Sauger ohne Turbolader',
+            'Flotte 8,0 s auf 100 km/h und 220 km/h Spitze',
+            '519-L-Kofferraum mit 1.600 kg Anhängelast',
+            'Top-Ausstattung meist mit Bose-Sound und 18-Zoll-Felgen',
+            'Starke Liebhaber-Nachfrage auf dem Gebrauchtwagenmarkt'
           ],
           ru: [
-            'ДИНАМИЧНЫЕ 8,0 С И МАКС. 220 КМ/Ч',
-            'ОГРОМНЫЙ РЕСУРС ЦЕПНОГО 2.5',
-            'НЕТ ТУРБИНЫ, DPF И ПРЯМОГО ВПРЫСКА',
-            'БОГАТЫЙ СПОРТ-ОБВЕС, BOSE И 18"',
-            'ВЫСОКАЯ ЦЕННОСТЬ НА РЫНКЕ'
+            'Сверхнадёжный цепной 2.5L без турбины и DPF',
+            'Бодрый разгон 8,0 с и максималка 220 км/ч',
+            'Багажник 519 л и буксировка до 1 600 кг',
+            'Топ-версии со звуком Bose и дисками 18"',
+            'Высокая ценность среди ценителей на вторичке'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 8.3 L/100KM IN CITY USE',
-            'HIGHER 2.5L TAX & INSURANCE',
-            'CHECK RIGHT ENGINE MOUNT & RUST',
-            'HARDER TO FIND UNABUSED SEDANS'
+            'Right engine mount wear and underbody rust',
+            'Manual-only 6-speed gearbox limits buyer pool',
+            'Narrower saloon boot opening for tall loads',
+            'Firmer 18" ride and dated monochrome screen',
+            '7.9–8.7 L/100 km thirst and higher 2.5L tax'
           ],
           de: [
-            'HOHER STADTVERBRAUCH (8,3 L/100KM)',
-            'TEURERE 2.5L-STEUER & VERSICHERUNG',
-            'RECHTES HYDROLAGER & ROST PRÜFEN',
-            'ALS GEPFLEGTE LIMOUSINE SELTEN'
+            'Rechtes Hydrolager-Verschleiß und Unterboden-Rostrisiko',
+            'Nur als 6-Gang-Schalter ohne Automatik-Option',
+            'Schmalere Stufenheck-Ladeluke für sperrige Ladung',
+            'Straff auf 18-Zoll-Rädern mit schlichtem Info-Display',
+            '7,9–8,7 L/100 km Verbrauch und höhere 2.5L Steuer & Versicherung'
           ],
           ru: [
-            'РАСХОД В ГОРОДЕ 8,3+ Л/100 КМ',
-            'ВЫШЕ НАЛОГ И СТРАХОВКА 2,5 Л',
-            'ПРОВЕРЯТЬ ГИДРООПОРУ И РЖАВЧИНУ',
-            'ТРУДНО НАЙТИ ЖИВОЙ НЕБИТЫЙ СЕДАН'
+            'Износ правой гидроопоры и риск коррозии кузова',
+            'Только 6-МКПП без варианта с автоматом',
+            'Узкий проём седана для габаритного груза',
+            'Жёстче на 18" колёсах и простой экранчик',
+            'Расход 7,9–8,7 л/100 км и высокий налог 2.5 л'
           ]
         },
         pillarScores: {
@@ -3430,45 +3439,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'CHEAPEST ENTRY PRICE FOR A 6 GH',
-            'STRONG 330 NM TORQUE PULL',
-            'FRUGAL 6.1 L/100KM HIGHWAY',
-            'CRISP 6-MT & SHARP CHASSIS',
-            '519L BOOT + 1,600 KG TOWING'
+            'Proven RF belt diesel with strong low-end',
+            '330 Nm torque with crisp 6-speed manual',
+            '519 L saloon boot with 1,600 kg towing',
+            'Sharp double-wishbone handling and roomy cabin',
+            'Cheapest entry price and 5.7–6.5 L/100 km'
           ],
           de: [
-            'GÜNSTIGSTER KAUFPREIS IM TEST',
-            'KRÄFTIGE 330 NM DURCHZUG',
-            'SPARSAME 6,1 L/100KM AUF REISEN',
-            'AGILES FAHRWERK & 6-GANG',
-            '519L KOFFERRAUM + 1.600 KG ZUG'
+            'Bekannter RF-Zahnriemen-Diesel mit gutem Antritt',
+            '330 Nm Drehmoment mit knackiger 6-Gang-Schaltung',
+            '519-L-Kofferraum mit 1.600 kg Anhängelast',
+            'Agiles Doppelquerlenker-Fahrwerk und geräumiger Fond',
+            'Günstigster Kaufpreis bei 5,7–6,5 L/100 km'
           ],
           ru: [
-            'САМАЯ НИЗКАЯ ЦЕНА ПОКУПКИ',
-            'УВЕРЕННАЯ ТЯГА 330 Н·М',
-            'ЭКОНОМИЧНЫЕ 6,1 Л/100 КМ НА ТРАССЕ',
-            'ЧЁТКАЯ 6-МКПП И ОТЛИЧНОЕ ШАССИ',
-            'БАГАЖНИК 519 Л И ПРИЦЕП 1 600 КГ'
+            'Проверенный ременной дизель RF с тягой с низов',
+            'Момент 330 Н·м в паре с чёткой 6-МКПП',
+            'Багажник 519 л и буксировка до 1 600 кг',
+            'Острая двухрычажка и просторный салон',
+            'Самая низкая цена покупки и расход 5,7–6,5 л'
           ]
         },
         notableNegatives: {
           en: [
-            'COPPER WASHERS CLOG OIL STRAINER',
-            'DIESEL OIL DILUTION ("X" MARK)',
-            'EXPENSIVE BELT + TENSIONER JOB',
-            'EURO 4 EMISSIONS ONLY (2008)'
+            'Copper injector washers clog sump oil strainer',
+            'DPF diesel oil dilution ("X" dipstick mark)',
+            'Narrower saloon boot opening, no auto option',
+            'Pre-2010 road noise and underbody rust risk',
+            'Costly belt job and Euro 4 city limits'
           ],
           de: [
-            'KUPFERRINGE VERSTOPFEN ÖLSIEB',
-            'ÖLVERDÜNNUNG BIS "X"-MARKE',
-            'TEURER ZAHNRIEMEN + SPANNER',
-            'NUR EURO-4-ABGASNORM (2008)'
+            'Kupferdichtringe der Injektoren verstopfen das Ölsieb',
+            'DPF-Ölverdünnung bis zur „X“-Marke am Peilstab',
+            'Schmalere Stufenheck-Ladeluke ohne Automatik-Option',
+            'Lauter vor 2010 und Rostrisiko am Unterboden',
+            'Teurer Zahnriemenwechsel und Euro-4-Fahrverbote'
           ],
           ru: [
-            'ПРОГАР ШАЙБ ЗАБИВАЕТ МАСЛОПРИЁМНИК',
-            'РАЗЖИЖЕНИЕ МАСЛА ДО МЕТКИ "X"',
-            'ДОРОГАЯ ЗАМЕНА РЕМНЯ И НАТЯЖИТЕЛЯ',
-            'ТОЛЬКО СТАРЫЙ СТАНДАРТ ЕВРО-4'
+            'Прогар медных шайб форсунок забивает маслоприёмник',
+            'Разжижение масла соляркой до метки «X»',
+            'Узкий проём седана и нет версии с АКПП',
+            'Шумноват до 2010 г. и риск ржавчины днища',
+            'Дорогая замена ремня ГРМ и нормы Euro 4'
           ]
         },
         pillarScores: {
@@ -3915,45 +3927,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'FRUGAL 5.6 L/100KM DIESEL',
-            '340 NM RELAXED CRUISING',
-            'STRONGER DRIVELINE MARGIN VS 180',
-            'EURO 5 CLEANER THAN 2.0 DIESEL',
-            '519L BOOT + 1,600 KG TOWING'
+            'Gentle 340 Nm tune spares clutch and DMF',
+            'Sharp double-wishbone handling and 6-speed manual',
+            '519 L saloon boot with 1,600 kg towing',
+            'Euro 5 compliance and relaxed highway cruising',
+            'Lowest 5.2–6.0 L/100 km diesel consumption'
           ],
           de: [
-            'SPARSAMER 5,6-L-DIESELVERBRAUCH',
-            'GELASSENE 340 NM DREHMOMENT',
-            'SCHONENDERE KUPPLUNG ALS 180 PS',
-            'EURO 5 STATT ALTEM EURO-4-DIESEL',
-            '519L KOFFERRAUM + 1.600 KG ZUG'
+            'Schonende 340-Nm-Abstimmung schont Kupplung und ZMS',
+            'Präzises Doppelquerlenker-Fahrwerk mit 6-Gang-Schaltung',
+            '519-L-Kofferraum mit 1.600 kg Anhängelast',
+            'Euro-5-Norm und ruhiges Autobahn-Reisen',
+            'Sparsamster Diesel mit 5,2–6,0 L/100 km'
           ],
           ru: [
-            'МИНИМАЛЬНЫЙ РАСХОД 5,6 Л/100 КМ',
-            'СПОКОЙНАЯ ТЯГА 340 Н·М',
-            'МЕНЬШЕ ГРУЗИТ МАХОВИК, ЧЕМ 180 Л.С.',
-            'СТАНДАРТ ЕВРО-5 И МЯГКАЯ РАБОТА',
-            'БАГАЖНИК 519 Л И ПРИЦЕП 1 600 КГ'
+            'Мягкая отдача 340 Н·м бережёт сцепление и маховик',
+            'Точная двухрычажка в паре с 6-МКПП',
+            'Багажник 519 л и буксировка до 1 600 кг',
+            'Стандарт Euro 5 и комфорт на трассе',
+            'Минимальный расход дизеля 5,2–6,0 л/100 км'
           ]
         },
         notableNegatives: {
           en: [
-            'STILL NEEDS TIMING CHAIN CHECK',
-            'COPPER WASHERS & SUMP SCREEN CARE',
-            'OIL DILUTION ("X" MARK) IN CITY',
-            'NO AUTOMATIC GEARBOX OPTION'
+            'Timing chain stretch and copper washer checks needed',
+            '10.7 s sprint, manual-only 6-speed gearbox',
+            'Narrower saloon boot opening for bulky items',
+            'Rear arch rust risk and oil dilution in city',
+            'Higher 2.2L diesel tax for 129 HP'
           ],
           de: [
-            'STEUERKETTEN-LÄNGUNG PRÜFEN',
-            'KUPFERRINGE & ÖLSIEB WICHTIG',
-            'ÖLVERDÜNNUNG BEI KURZSTRECKE',
-            'NUR MIT SCHALTGETRIEBE'
+            'Steuerketten-Längung und Kupferringe regelmäßig prüfen',
+            'Gemächliche 10,7 s ohne Automatik-Option',
+            'Schmalere Stufenheck-Ladeluke für sperrige Güter',
+            'Radlauf-Rostrisiko und Ölverdünnung im Stadtverkehr',
+            'Höhere 2.2L Steuer & Versicherung für 129 PS'
           ],
           ru: [
-            'НУЖЕН КОНТРОЛЬ ЦЕПИ ГРМ',
-            'ОБЯЗАТЕЛЬНЫ ШАЙБЫ И СЕТКА ПОДДОНА',
-            'РОСТ УРОВНЯ МАСЛА В ГОРОДЕ',
-            'ТОЛЬКО 6-СТ. МЕХАНИКА'
+            'Контроль растяжения цепи и медных шайб форсунок',
+            'Разгон 10,7 с и только 6-ст. механика',
+            'Узкий проём седана для габаритного груза',
+            'Риск ржавчины арок и разжижения масла в городе',
+            'Высокий налог за 2.2 л при 129 л.с.'
           ]
         },
         pillarScores: {
@@ -4389,45 +4404,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'SWEET-SPOT 360 NM TORQUE & 9.0S',
-            '5.9 L/100KM',
-            'LESS CLUTCH STRAIN THAN 180 HP',
-            'LONG 6-SPEED MOTORWAY GEARING',
-            'SHARP DOUBLE-WISHBONE HANDLING'
+            'Less clutch/DMF strain than 180 HP sibling',
+            'Sweet-spot 360 Nm torque and 9.0 s sprint',
+            '519 L saloon boot with 1,600 kg towing',
+            'Sharp double-wishbone handling and long 6th gear',
+            'Frugal 5.5–6.3 L/100 km Euro 5 economy'
           ],
           de: [
-            'IDEALER MIX: 360 NM & 9,0S',
-            'NUR 5,9 L/100KM VERBRAUCH',
-            'VERTRÄGLICHER FÜR ZMS ALS 180 PS',
-            'LANGE 6-GANG-AUTOBAHN-ÜBERSETZUNG',
-            'SEHR PRÄZISE KURVENLAGE'
+            'Geringere Kupplungs-/ZMS-Belastung als die 180-PS-Version',
+            'Ideale 360 Nm Durchzugskraft und 9,0 s Sprint',
+            '519-L-Kofferraum mit 1.600 kg Anhängelast',
+            'Präzise Doppelquerlenker-Balance und langer 6. Gang',
+            'Sparsame 5,5–6,3 L/100 km mit Euro-5-Norm'
           ],
           ru: [
-            'ОПТИМАЛЬНЫЕ 360 Н·М И 9,0 С ДО 100',
-            'РАСХОД ВСЕГО 5,9 Л/100 КМ',
-            'БЕРЕЖНЕЕ К МАХОВИКУ, ЧЕМ 180 Л.С.',
-            'ЭКОНОМИЧНАЯ 6-Я ПЕРЕДАЧА',
-            'ОТТОЧЕННАЯ УПРАВЛЯЕМОСТЬ'
+            'Меньше нагрузка на маховик, чем у 180 л.с.',
+            'Оптимальные 360 Н·м и разгон за 9,0 с',
+            'Багажник 519 л и буксировка до 1 600 кг',
+            'Точная двухрычажка и длинная 6-я передача',
+            'Экономичный расход 5,5–6,3 л/100 км (Euro 5)'
           ]
         },
         notableNegatives: {
           en: [
-            'TIMING CHAIN STRETCH (110–160K KM)',
-            'COPPER WASHERS & SUMP SCREEN CARE',
-            'OIL DILUTION ("X" MARK) IN CITY',
-            'HIGHER 2.2L TAX & NO AUTO BOX'
+            'Timing chain stretch risk around 110–160k km',
+            'Manual-only 6-speed gearbox with no auto option',
+            'Narrower saloon boot opening for bulky cargo',
+            'Rear arch rust risk and city oil dilution',
+            'Higher 2.2L diesel tax and copper-washer care'
           ],
           de: [
-            'STEUERKETTEN-LÄNGUNG AB 110 TKM',
-            'KUPFERRINGE & ÖLSIEB WICHTIG',
-            'ÖLVERDÜNNUNG BEI KURZSTRECKE',
-            'HÖHERE 2.2-STEUER • KEINE AUTOMATIK'
+            'Steuerketten-Längung zwischen 110.000 und 160.000 km',
+            'Nur als 6-Gang-Schalter ohne Automatik verfügbar',
+            'Schmalere Stufenheck-Ladeluke für sperrige Güter',
+            'Radlauf-Rostrisiko und Ölverdünnung in der Stadt',
+            'Höhere 2.2L Steuer & Versicherung sowie Kupferring-Pflege'
           ],
           ru: [
-            'РАСТЯЖЕНИЕ ЦЕПИ ГРМ (110–160 ТЫС.)',
-            'НУЖНА СМЕНА ШАЙБ И ЧИСТКА ПОДДОНА',
-            'РОСТ УРОВНЯ МАСЛА В ПРОБКАХ',
-            'НАЛОГ НА 2,2 Л • ТОЛЬКО МКПП'
+            'Риск растяжения цепи ГРМ к 110–160 тыс. км',
+            'Только 6-МКПП без варианта с автоматом',
+            'Узкий проём седана для габаритного груза',
+            'Риск ржавчины арок и разжижения масла в городе',
+            'Налог на 2.2 л и контроль медных шайб'
           ]
         },
         pillarScores: {
@@ -4866,45 +4884,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'MASSIVE 400 NM TORQUE • 8.5S',
-            '218 KM/H EFFORTLESS AUTOBAHN PACE',
-            '6.2 L/100KM FOR 180 HP OUTPUT',
-            'SPORT / TOP-LEVEL CABIN EQUIPMENT',
-            'SHARP DOUBLE-WISHBONE CHASSIS'
+            'Euro 5 2.2L flagship with 400 Nm punch',
+            '8.5 s sprint and 218 km/h motorway pace',
+            '519 L saloon boot with 1,600 kg towing',
+            'Usually loaded with Bose audio and 18" wheels',
+            '5.8–6.6 L/100 km economy for 180 HP'
           ],
           de: [
-            'STARKE 400 NM • 8,5S AUF 100 KM/H',
-            '218 KM/H SOUVERÄNES REISE-TEMPO',
-            'NUR 6,2 L/100KM TROTZ 180 PS',
-            'MEIST TOP-AUSSTATTUNG MIT BOSE/18"',
-            'PRÄZISES DOPPELQUERLENKER-CHASSIS'
+            'Euro-5-Topdiesel mit kraftvollen 400 Nm Drehmoment',
+            '8,5 s Sprint und souveräne 218 km/h Spitze',
+            '519-L-Kofferraum mit 1.600 kg Anhängelast',
+            'Meist voll ausgestattet mit Bose-Sound und 18-Zoll',
+            'Sparsame 5,8–6,6 L/100 km trotz 180 PS'
           ],
           ru: [
-            'ТЯГА 400 Н·М И 8,5 С ДО 100 КМ/Ч',
-            'УВЕРЕННАЯ МАКСИМАЛКА 218 КМ/Ч',
-            'РАСХОД 6,2 Л/100 КМ ПРИ 180 Л.С.',
-            'ТОПОВЫЕ КОМПЛЕКТАЦИИ BOSE / 18"',
-            'ОСТРАЯ УПРАВЛЯЕМОСТЬ СЕДАНА'
+            'Флагманский дизель Euro 5 с тягой 400 Н·м',
+            'Разгон 8,5 с и максималка 218 км/ч на трассе',
+            'Багажник 519 л и буксировка до 1 600 кг',
+            'Обычно в топ-версиях с Bose и дисками 18"',
+            'Расход 5,8–6,6 л/100 км при 180 л.с.'
           ]
         },
         notableNegatives: {
           en: [
-            '400 NM WEARS DMF, CLUTCH & TYRES',
-            'TIMING CHAIN STRETCH (110–160K KM)',
-            'HIGHER 180 HP TAX & INSURANCE',
-            'STRICT COPPER-SEAL & OIL CARE'
+            '400 Nm wears DMF, clutch, and timing chain',
+            'Manual-only 6-speed gearbox with torque steer',
+            'Narrower saloon boot opening for tall cargo',
+            'Firm 18" ride and underbody rust risk',
+            'Highest 180 HP diesel tax and strict upkeep'
           ],
           de: [
-            '400 NM BELASTEN ZMS & KUPPLUNG',
-            'STEUERKETTEN-LÄNGUNG AB 110 TKM',
-            'HÖHERE 180-PS-STEUER & VERSICHERUNG',
-            'STRENGE KUPFERRING- & ÖLPFLEGE'
+            '400 Nm belasten ZMS, Kupplung und Steuerkette stark',
+            'Nur 6-Gang-Schalter mit spürbarem Antriebseinfluss',
+            'Schmalere Stufenheck-Ladeluke für sperrige Güter',
+            'Straffe 18-Zoll-Federung und Unterboden-Rostrisiko',
+            'Höchste 180-PS-Steuer & Versicherung und strenge Wartung'
           ],
           ru: [
-            '400 Н·М БЫСТРЕЕ ИЗНАШИВАЮТ МАХОВИК',
-            'ПРОВЕРЯТЬ ЦЕПЬ ГРМ (110–160 ТЫС.)',
-            'ДОРОЖЕ НАЛОГ И СТРАХОВКА 180 Л.С.',
-            'НУЖНА ЧАСТАЯ ПРОВЕРКА ШАЙБ И МАСЛА'
+            '400 Н·м нагружают маховик, сцепление и цепь ГРМ',
+            'Только 6-МКПП с силовым подруливанием на старте',
+            'Узкий проём седана для габаритного груза',
+            'Жёсткая подвеска на 18" и риск ржавчины',
+            'Максимальный налог на 180 л.с. и строгий сервис'
           ]
         },
         pillarScores: {

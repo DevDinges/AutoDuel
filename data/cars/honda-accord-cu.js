@@ -1067,42 +1067,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BULLETPROOF R20A3 CHAIN NA',
-            'DOUBLE-WISHBONE HANDLING',
-            'LOWEST ROUTINE REPAIR RISK',
-            'QUIET & COMFORTABLE RIDE',
-            '1,500 KG BRAKED TOWING'
+            'Bulletproof R20A3 chain-driven 2.0L i-VTEC engine',
+            'Sharp double-wishbone chassis and ~36.2 m braking',
+            '1,500 kg braked towing and 465 kg payload',
+            'Quiet ~68 dB highway cabin with soft-touch trim',
+            'Low routine repair risk and strong Euro 5 resale'
           ],
           de: [
-            'UNVERWÜSTLICHER R20A3 MOTOR',
-            'DOPPELQUERLENKER-FAHRWERK',
-            'SEHR GERINGES REPARATURRISIKO',
-            'LEISER & KOMFORTABLER FAHRKOMFORT',
-            '1.500 KG ANHÄNGELAST'
+            'Robuster R20A3 2.0L i-VTEC Ketten-Sauger',
+            'Präzises Doppelquerlenker-Fahrwerk und ~36,2 m Bremsweg',
+            '1.500 kg Anhängelast und 465 kg Zuladung',
+            'Leiser ~68 dB Innenraum mit Soft-Touch-Cockpit',
+            'Geringe Wartungskosten und starker Euro-5-Werterhalt'
           ],
           ru: [
-            'ВЕЧНЫЙ ЦЕПНОЙ ДВИГАТЕЛЬ R20A3',
-            'ДВУХРЫЧАЖНАЯ ПОДВЕСКА',
-            'МИНИМАЛЬНЫЙ РИСК ПОЛОМОК',
-            'ТИХИЙ И КОМФОРТНЫЙ ХОД',
-            'БУКСИРОВКА ДО 1 500 КГ'
+            'Надёжный цепной атмосферник R20A3 2.0L i-VTEC',
+            'Точная двухрычажка спереди и торможение ~36,2 м',
+            'Буксировка до 1 500 кг и 465 кг нагрузки',
+            'Тихий салон ~68 дБ с мягкой отделкой',
+            'Низкие расходы на сервис и высокая ликвидность'
           ]
         },
         notableNegatives: {
           en: [
-            'MODEST TORQUE (192 NM)',
-            'NARROW 467L SEDAN TRUNK OPENING',
-            'TIGHT REAR HEADROOM FOR TALL ADULTS'
+            'Valve clearance check required every 40,000 km',
+            'Modest 192 Nm torque needs 4,100+ rpm',
+            'Narrow 467 L saloon opening and tight rear headroom',
+            'Wide 1.84 m body and 11.4 m turning circle',
+            '7.4–8.2 L/100km combined petrol consumption'
           ],
           de: [
-            'MÄSSIGES DREHMOMENT (192 NM)',
-            'SCHMALE 467L LIMO-LADELUKE',
-            'KNAPPE KOPFFREIHEIT HINTEN'
+            'Ventilspielkontrolle alle 40.000 km erforderlich',
+            'Mäßige 192 Nm Drehmoment erst ab 4.100 U/min',
+            'Schmale 467-L-Kofferraumluke und knappe Kopffreiheit hinten',
+            'Breite 1,84-m-Karosserie und 11,4 m Wendekreis',
+            'Realer Benzinverbrauch von 7,4–8,2 L/100 km'
           ],
           ru: [
-            'СКРОМНАЯ ТЯГА (192 Н·М)',
-            'УЗКИЙ ПРОЁМ БАГАЖНИКА (467 Л)',
-            'ТЕСНОВАТО ПО ВЫСОТЕ СЗАДИ'
+            'Регулировка клапанов каждые 40 000 км',
+            'Скромные 192 Н·м требуют раскрутки выше 4 100 об/мин',
+            'Узкий проём 467 л и тесновато над головой сзади',
+            'Широкий кузов 1,84 м и разворот 11,4 м',
+            'Реальный расход 7,4–8,2 л/100 км на трассе'
           ]
         },
         pillarScores: {
@@ -1566,35 +1572,49 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'LEGENDARY K24Z3 NA ENGINE',
-            '7.8S 0–100 • 227 KM/H TOP SPEED',
-            'DOUBLE-WISHBONE CHASSIS',
-            'GOOD BRAKES (320MM)',
-            'STRONG ENTHUSIAST RESALE'
+            'Legendary K24Z3 chain-driven 201 HP engine',
+            '8.1 s 0–100 km/h and double-wishbone precision',
+            '1,600 kg braked towing and 465 kg payload',
+            'Quiet ~68 dB cabin with optional ACC and LKAS',
+            'Strong enthusiast resale demand and Euro 5 badge'
           ],
           de: [
-            'LEGENDÄRER K24Z3 SAUGMOTOR',
-            '7,8S 0–100 • 227 KM/H SPITZE',
-            'DOPPELQUERLENKER-FAHRWERK',
-            'STARKE BREMSEN (320MM)',
-            'STARKER WERTERHALT'
+            'Legendärer K24Z3 Ketten-Sauger mit 201 PS',
+            '8,1 s auf 100 km/h und Doppelquerlenker-Präzision',
+            '1.600 kg Anhängelast und 465 kg Zuladung',
+            'Leiser ~68 dB Innenraum mit optionalem ACC/Spurassistent',
+            'Hohe Liebhaber-Nachfrage und Euro-5-Plakette'
           ],
           ru: [
-            'ЛЕГЕНДАРНЫЙ АТМОСФЕРНЫЙ K24Z3',
-            '7,8 С ДО 100 • МАКС. 227 КМ/Ч',
-            'ДВУХРЫЧАЖНАЯ ПОДВЕСКА',
-            'ХОРОШИЕ ТОРМОЗА (320 ММ)',
-            'ОТЛИЧНАЯ ЛИКВИДНОСТЬ'
+            'Легендарный цепной K24Z3 на 201 л.с.',
+            'Разгон 8,1 с до 100 и точная двухрычажка',
+            'Буксировка до 1 600 кг и 465 кг нагрузки',
+            'Тихий салон ~68 дБ с опциональным ACC/LKAS',
+            'Высокий спрос на вторичке и норма Euro 5'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 9.1 L/100KM',
-            'CHECK OIL LEVEL BETWEEN SERVICES',
-            'NARROW 467L SEDAN TRUNK OPENING'
+            'Oil level requires regular checks between services',
+            'Optional 5-speed auto slows sprint to 9.7 s',
+            'Narrow 467 L saloon opening and tight rear headroom',
+            'Firm suspension over sharp joints and 11.4 m circle',
+            'Thirsty 8.8–9.8 L/100 km fuel use and higher tax'
           ],
-          de: ['DURSTIGE 9,1 L/100KM', 'ÖLSTAND REGELMÄSSIG PRÜFEN', 'SCHMALE 467L LIMO-LADELUKE'],
-          ru: ['РАСХОД 9,1 Л/100 КМ', 'КОНТРОЛЬ УРОВНЯ МАСЛА В K24', 'УЗКИЙ ПРОЁМ БАГАЖНИКА (467 Л)']
+          de: [
+            'Ölstand zwischen den Intervallen regelmäßig prüfen',
+            'Optionale 5-Stufen-Automatik verlängert Sprint auf 9,7 s',
+            'Schmale 467-L-Kofferraumluke und knappe Kopffreiheit hinten',
+            'Straffes Fahrwerk auf Querfugen und 11,4 m Wendekreis',
+            'Hoher Verbrauch (8,8–9,8 L/100 km) und höhere Steuer & Versicherung'
+          ],
+          ru: [
+            'Требуется частый контроль уровня масла в K24',
+            'Опциональный 5-АКПП замедляет разгон до 9,7 с',
+            'Узкий проём 467 л и тесновато над головой сзади',
+            'Упругая подвеска на стыках и разворот 11,4 м',
+            'Расход 8,8–9,8 л/100 км и повышенные налоги'
+          ]
         },
         pillarScores: {
           reliabilityQuality: 8.7,
@@ -2051,38 +2071,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '350–380 NM HIGHWAY TORQUE',
-            '5.9 L/100KM ECONOMY',
-            '1,700 KG BRAKED TOWING',
-            'DOUBLE-WISHBONE CHASSIS',
-            'QUIET REFINED N22B DIESEL'
+            'Durable closed-deck N22B chain turbodiesel',
+            'Effortless 350 Nm torque and double-wishbone poise',
+            'Strong 1,700 kg braked towing capacity',
+            'Refined ~68 dB highway cruiser with 1,050 km range',
+            'Frugal 5.8–6.6 L/100km combined diesel economy'
           ],
           de: [
-            '350–380 NM AUTOBAHN-DURCHZUG',
-            '5,9 L/100KM VERBRAUCH',
-            '1.700 KG ANHÄNGELAST',
-            'DOPPELQUERLENKER-FAHRWERK',
-            'LAUFRUHIGER N22B DIESEL'
+            'Standfester N22B Ketten-Turbodiesel (Closed-Deck)',
+            'Souveräne 350 Nm Durchzugskraft und Doppelquerlenker',
+            'Starke 1.700 kg gebremste Anhängelast',
+            'Ruhiger ~68 dB Langstrecken-Gleiter mit 1.050 km Reichweite',
+            'Sparsame 5,8–6,6 L/100 km Realverbrauch'
           ],
           ru: [
-            'МОЩНАЯ ТЯГА 350–380 Н·М',
-            'РАСХОД 5,9 Л/100 КМ',
-            'БУКСИРОВКА ДО 1 700 КГ',
-            'ДВУХРЫЧАЖНАЯ ПОДВЕСКА',
-            'ТИХИЙ ДИЗЕЛЬ N22B'
+            'Крепкий цепной турбодизель N22B (Closed-Deck)',
+            'Уверенная тяга 350 Н·м и точная двухрычажка',
+            'Высокая буксировка прицепа до 1 700 кг',
+            'Тихий ~68 дБ крейсер с запасом хода 1 050 км',
+            'Экономичный реальный расход 5,8–6,6 л/100 км'
           ]
         },
         notableNegatives: {
           en: [
-            'DPF CLOGGING ON SHORT CITY TRIPS',
-            'EXPENSIVE DUAL-MASS FLYWHEEL',
-            'EURO 5 CITY BAN RESTRICTIONS'
+            'DPF clogs quickly on short urban commutes',
+            'Optional 5-speed auto slows sprint to 10.1 s',
+            'Narrow 467 L saloon opening and tight rear headroom',
+            'Firm ride over sharp joints and 11.4 m circle',
+            'Costly dual-mass flywheel and Euro 5 city limits'
           ],
-          de: ['DPF MAG KEINE KURZSTRECKE', 'TEURES ZWEIMASSENSCHWUNGRAD', 'EURO-5-UMWELTZONEN-LIMIT'],
+          de: [
+            'DPF verstopft schnell auf reinen Kurzstrecken',
+            'Optionale 5-Stufen-Automatik bremst Sprint auf 10,1 s',
+            'Schmale 467-L-Kofferraumluke und knappe Kopffreiheit hinten',
+            'Straffe Federung auf Querfugen und 11,4 m Wendekreis',
+            'Teures Zweimassenschwungrad und Euro-5-Fahrverbote'
+          ],
           ru: [
-            'DPF НЕ ЛЮБИТ КОРОТКИЕ ПОЕЗДКИ',
-            'ДОРОГОЙ ДВУХМАССОВЫЙ МАХОВИК',
-            'НОРМЫ EURO 5 ДЛЯ ЦЕНТРА ГОРОДОВ'
+            'Сажевый фильтр DPF забивается на коротких поездках',
+            'Опциональный 5-АКПП замедляет разгон до 10,1 с',
+            'Узкий проём 467 л и тесновато над головой сзади',
+            'Упругая подвеска на стыках и разворот 11,4 м',
+            'Дорогой двухмассовый маховик и ограничения Euro 5'
           ]
         },
         pillarScores: {

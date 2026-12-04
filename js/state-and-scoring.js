@@ -60,7 +60,7 @@ let isHomeView = true;
 let isVehicleView = false;
 let isRankingView = false;
 let rankingBoard = 'overall';
-let rankingBodyFilters = new Set();
+let rankingBodyFilters = new Set(typeof CAR_TYPE_ORDER !== 'undefined' ? CAR_TYPE_ORDER : []);
 let rankingFuelFilters = new Set();
 let rankingGearboxFilter = 'all';
 let rankingMaxPrice = 0;
@@ -1413,7 +1413,10 @@ function switchAppMode(nextMode, opts = {}) {
   if (typeof closeAllMenusAndModals === 'function') closeAllMenusAndModals(true);
   if (typeof expandedPillars !== 'undefined' && expandedPillars.clear) expandedPillars.clear();
   if (typeof vehicleExpandedPillars !== 'undefined' && vehicleExpandedPillars.clear) vehicleExpandedPillars.clear();
-  if (typeof rankingBodyFilters !== 'undefined' && rankingBodyFilters.clear) rankingBodyFilters.clear();
+  if (typeof rankingBodyFilters !== 'undefined' && rankingBodyFilters.clear) {
+    rankingBodyFilters.clear();
+    getActiveCarTypeOrder().forEach((bt) => rankingBodyFilters.add(bt));
+  }
   if (typeof rankingFuelFilters !== 'undefined' && rankingFuelFilters.clear) rankingFuelFilters.clear();
 
   const targetRoster = getActiveRoster();

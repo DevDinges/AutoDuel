@@ -798,7 +798,7 @@ function initClassIndexMenu() {
   }
 
   document.addEventListener('click', (e) => {
-    if (!wrapper.contains(e.target)) {
+    if (!wrapper.contains(e.target) && !e.target.closest('[data-open-weights-cta]')) {
       setPopupOpen(toggleBtn, popover, false);
     }
   });
@@ -1156,7 +1156,7 @@ function initWeightEqualizerMenu() {
   }
 
   document.addEventListener('click', (e) => {
-    if (!wrapper.contains(e.target)) {
+    if (!wrapper.contains(e.target) && !e.target.closest('[data-open-weights-cta]')) {
       setPopupOpen(toggleBtn, popover, false);
     }
   });

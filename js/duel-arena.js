@@ -997,23 +997,40 @@ function renderCarTraitsTray(car, elementId) {
 
   const positivesHtml =
     positives.length > 0
-      ? `<div class="traits-group-row">
+      ? `<div class="traits-section traits-section-pro">
           ${positives
-            .map((trait) => `<span class="value-tag">${trait}</span>`)
+            .map(
+              (trait) =>
+                `<div class="trait-bar trait-bar-pro"><span class="trait-bar-icon" aria-hidden="true">+</span><span class="trait-bar-text">${trait}</span></div>`
+            )
             .join('')}
         </div>`
+      : '';
+
+  const dividerHtml =
+    positives.length > 0 && negatives.length > 0
+      ? '<div class="traits-divider" aria-hidden="true"></div>'
       : '';
 
   const negativesHtml =
     negatives.length > 0
-      ? `<div class="traits-group-row">
+      ? `<div class="traits-section traits-section-con">
           ${negatives
-            .map((trait) => `<span class="value-tag-negative">− ${trait}</span>`)
+            .map(
+              (trait) =>
+                `<div class="trait-bar trait-bar-con"><span class="trait-bar-icon" aria-hidden="true">−</span><span class="trait-bar-text">${trait}</span></div>`
+            )
             .join('')}
         </div>`
       : '';
 
-  container.innerHTML = `${buyerFitBtnHtml}${positivesHtml}${negativesHtml}`;
+  const traitsCardHtml =
+    positives.length > 0 || negatives.length > 0
+      ? `<div class="traits-card traits-card-${side}">${positivesHtml}${dividerHtml}${negativesHtml}</div>`
+      : '';
+
+  container.innerHTML = `${buyerFitBtnHtml}${traitsCardHtml}`;
+  container.scrollTop = 0;
 
   const fitBtn = container.querySelector('[data-buyer-fit-side]');
   if (fitBtn) {
@@ -2766,10 +2783,51 @@ function closeStatDossier(skipHistory = false) {
   popModalHistory('dossier', skipHistory);
 }
 
+let activeTraitsScrollDriver = null;
+let traitsScrollResetTimer = null;
+
+function bindTraitsScrollSync() {
+  const traitsLeft = document.getElementById('traits-left');
+  const traitsRight = document.getElementById('traits-right');
+  if (!traitsLeft || !traitsRight || traitsLeft.dataset.scrollSyncBound === '1') return;
+
+  traitsLeft.dataset.scrollSyncBound = '1';
+  traitsRight.dataset.scrollSyncBound = '1';
+
+  const markDriver = (side) => {
+    activeTraitsScrollDriver = side;
+    if (traitsScrollResetTimer) clearTimeout(traitsScrollResetTimer);
+    traitsScrollResetTimer = setTimeout(() => {
+      activeTraitsScrollDriver = null;
+    }, 140);
+  };
+
+  ['wheel', 'touchstart', 'pointerdown'].forEach((evtName) => {
+    traitsLeft.addEventListener(evtName, () => markDriver('left'), { passive: true });
+    traitsRight.addEventListener(evtName, () => markDriver('right'), { passive: true });
+  });
+
+  const syncPair = (source, target, sourceSide) => {
+    if (activeTraitsScrollDriver && activeTraitsScrollDriver !== sourceSide) return;
+    const srcMax = source.scrollHeight - source.clientHeight;
+    const dstMax = target.scrollHeight - target.clientHeight;
+    if (srcMax <= 0 || dstMax <= 0) return;
+    markDriver(sourceSide);
+    const nextTop = (source.scrollTop / srcMax) * dstMax;
+    if (Math.abs(target.scrollTop - nextTop) >= 1) {
+      target.scrollTop = nextTop;
+    }
+  };
+
+  traitsLeft.addEventListener('scroll', () => syncPair(traitsLeft, traitsRight, 'left'), { passive: true });
+  traitsRight.addEventListener('scroll', () => syncPair(traitsRight, traitsLeft, 'right'), { passive: true });
+}
+
 // Synchronize the height of both car traits trays so the car with fewer lines
 // matches the taller side while letting .car-viewport CSS padding control top spacing:
 // 1. C1/C2 engine bar -> 2. #x watermark -> 3. car picture -> 4. pros/cons.
 function syncCarViewportAlignment() {
+  bindTraitsScrollSync();
   const traitsLeft = document.getElementById('traits-left');
   const traitsRight = document.getElementById('traits-right');
   const viewportLeft = document.querySelector('.viewport-left');

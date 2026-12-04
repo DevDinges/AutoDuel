@@ -92,7 +92,7 @@
    ===================================================== */
 .car-traits-tray {
   width: 100%;
-  max-height: clamp(135px, 21vh, 220px); /* Uses available vertical space between car picture and Car Selection Menu */
+  max-height: clamp(160px, 28vh, 290px); /* Uses available vertical space between car picture and Car Selection Menu */
   overflow-y: auto;
   overflow-x: hidden;
   display: flex;
@@ -100,10 +100,23 @@
   justify-content: flex-start;
   gap: clamp(5px, 0.8vh, 8px);
   margin-top: 4px;
-  padding: 3px 5px 2px 2px;
+  padding: 2px 2px 4px 2px;
   overscroll-behavior: contain;
   z-index: 5;
   flex-shrink: 0;
+}
+
+.viewport-left .car-traits-tray {
+  padding: 2px 5px 4px 2px;
+}
+
+.viewport-right .car-traits-tray {
+  direction: rtl;
+  padding: 2px 2px 4px 5px;
+}
+
+.viewport-right .car-traits-tray > * {
+  direction: ltr;
 }
 
 .car-traits-tray::-webkit-scrollbar {
@@ -246,6 +259,148 @@
   text-transform: uppercase;
   white-space: nowrap;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Framed Compare Arena Pros & Cons Telemetry Card */
+.traits-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 9px 10px;
+  background: var(--stats-card-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+.traits-card-left {
+  border-left: 3px solid var(--p1-accent);
+}
+
+.traits-card-right {
+  border-right: 3px solid var(--p2-accent);
+}
+
+.traits-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.traits-divider {
+  height: 1px;
+  width: 100%;
+  background: var(--row-divider);
+  margin: 2px 0;
+}
+
+.trait-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 5px 9px;
+  border-radius: 3px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.84rem;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.traits-card-right .trait-bar {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.trait-bar-pro {
+  background: rgba(93, 255, 126, 0.11);
+  border: 1px solid rgba(93, 255, 126, 0.24);
+  border-left: 3px solid var(--win-green);
+  color: var(--text-main);
+}
+
+.traits-card-right .trait-bar-pro {
+  border-left: 1px solid rgba(93, 255, 126, 0.24);
+  border-right: 3px solid var(--win-green);
+}
+
+.trait-bar-con {
+  background: rgba(255, 100, 90, 0.11);
+  border: 1px solid rgba(255, 100, 90, 0.24);
+  border-left: 3px solid var(--loss-red);
+  color: var(--loss-red-soft);
+}
+
+.traits-card-right .trait-bar-con {
+  border-left: 1px solid rgba(255, 100, 90, 0.24);
+  border-right: 3px solid var(--loss-red);
+}
+
+.trait-bar-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.trait-bar-pro .trait-bar-icon {
+  background: rgba(93, 255, 126, 0.18);
+  color: var(--win-green);
+}
+
+.trait-bar-con .trait-bar-icon {
+  background: rgba(255, 100, 90, 0.18);
+  color: var(--loss-red);
+}
+
+.trait-bar-text {
+  flex: 1;
+  min-width: 0;
+}
+
+html[data-theme="light"] .traits-card {
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme="light"] .trait-bar-pro {
+  background: rgba(22, 163, 74, 0.1);
+  border-color: rgba(22, 163, 74, 0.26);
+  color: var(--text-main);
+}
+
+html[data-theme="light"] .traits-card-right .trait-bar-pro {
+  border-left-color: rgba(22, 163, 74, 0.26);
+  border-right-color: var(--win-green);
+}
+
+html[data-theme="light"] .trait-bar-pro .trait-bar-icon {
+  background: rgba(22, 163, 74, 0.16);
+  color: var(--win-green);
+}
+
+html[data-theme="light"] .trait-bar-con {
+  background: rgba(220, 38, 38, 0.08);
+  border-color: rgba(220, 38, 38, 0.24);
+  color: var(--loss-red-soft);
+}
+
+html[data-theme="light"] .traits-card-right .trait-bar-con {
+  border-left-color: rgba(220, 38, 38, 0.24);
+  border-right-color: var(--loss-red);
+}
+
+html[data-theme="light"] .trait-bar-con .trait-bar-icon {
+  background: rgba(220, 38, 38, 0.14);
+  color: var(--loss-red);
 }
 
 /* Hover "Expand Full Car" Button inside center viewports (outer bottom corner, opposite In-Depth pill) */

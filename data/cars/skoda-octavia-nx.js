@@ -785,14 +785,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€22,800',
         perkLabel: { en: '360 Nm Tourer • 1,000+ km Range • Wet 7-DSG', de: '360 Nm Gleiter • 1.000+ km Reichweite • Nass-DSG', ru: '360 Н·м для трассы • Запас 1 000+ км • Мокрый DSG' },
         remarkablePositives: {
-          en: ['640 L Combi boot & huge rear legroom', 'Effortless 360 Nm torque & 5.3 L/100km mixed fuel', 'Tough wet-clutch DQ381 7-DSG', '1,600–2,000 kg braked towing capacity'],
-          de: ['640 L Kombi-Kofferraum & riesiger Fond', 'Souveräne 360 Nm & ca. 5,3 L/100km Praxisverbrauch', 'Standfestes Nass-DSG DQ381', '1.600–2.000 kg gebremste Anhängelast'],
-          ru: ['Багажник 640 л и огромный запас места сзади', 'Уверенные 360 Н·м и ~5,3 л/100 км в реальности', 'Крепкий мокрый DSG DQ381', 'Прицеп до 1 600–2 000 кг']
+          en: [
+            'Tough wet-clutch DQ381 7-DSG & 210k km belt',
+            'Effortless 360 Nm torque & 8.6 s sprint',
+            'Class-leading 640 L / 1,700 L Combi boot',
+            'Quiet 67.5 dB cabin & 5-star Euro NCAP',
+            '4.9–5.7 L/100km & strong fleet resale value'
+          ],
+          de: [
+            'Robustes Nass-DSG DQ381 & 210-Tkm-Zahnriemen',
+            'Souveräne 360 Nm Schubkraft & 8,6 s Sprint',
+            'Riesiger 640 L / 1.700 L Kombi-Kofferraum',
+            'Ruhige 67,5 dB Kabine & 5-Sterne Euro NCAP',
+            '4,9–5,7 L/100km & hoher Flotten-Restwert'
+          ],
+          ru: [
+            'Крепкий мокрый DQ381 7-DSG и ремень на 210 тыс. км',
+            'Уверенная тяга 360 Н·м и разгон 8,6 с',
+            'Огромный багажник 640 / 1 700 л',
+            'Тихий салон 67,5 дБ и 5 звёзд Euro NCAP',
+            'Расход 4,9–5,7 л/100 км и высокая ликвидность'
+          ]
         },
         notableNegatives: {
-          en: ['Touchscreen climate controls replace physical dials', 'Twin-dosing AdBlue sensors can fail past 100,000 km', 'Pre-FL 2020–2021 MIB3 infotainment glitches'],
-          de: ['Touch-Klimabedienung statt echter Drehregler', 'Twin-Dosing-AdBlue-Sensorik ab 100 Tkm anfälliger', 'Frühe 2020–2021er MIB3-Software mit Hängern'],
-          ru: ['Сенсорный климат вместо обычных крутилок', 'Датчики AdBlue Twin-Dosing после 100 тыс. км', 'Подвисания ранней мультимедиа MIB3 (2020–2021)']
+          en: [
+            'Twin-Dosing AdBlue & NOx sensors fail past 100k km',
+            'Switchable coolant pump sleeve can stick & overheat',
+            'Comfort-biased chassis dulls cornering agility',
+            'Touchscreen climate sliders & early MIB3 glitches',
+            'Higher diesel tax & 60k km DSG oil service'
+          ],
+          de: [
+            'Twin-Dosing-AdBlue & NOx-Sensoren ab 100 Tkm anfällig',
+            'Schaltbare Wasserpumpe kann klemmen & überhitzen',
+            'Komfortbetontes Fahrwerk dämpft die Kurvenagilität',
+            'Touch-Klimaslider & frühe MIB3-Software-Hänger',
+            'Höhere Dieselsteuer & 60-Tkm-DSG-Ölservice'
+          ],
+          ru: [
+            'Датчики AdBlue Twin-Dosing и NOx сбоят после 100 тыс. км',
+            'Шторка управляемой помпы клинит до перегрева',
+            'Комфортное шасси снижает азарт в поворотах',
+            'Сенсорные ползунки климата и сбои ранней MIB3',
+            'Выше дизельный налог и ТО DSG каждые 60 тыс. км'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TDI evo (150 HP)', de: '2.0 TDI evo (150 PS)', ru: '2.0 TDI evo (150 л.с.)' },
@@ -895,14 +931,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€19,500',
         perkLabel: { en: '4.8 L/100km Fuel Sipper • 2.0L Detuned Longevity', de: '4,8 L/100km Sparmeister • Gedrosselter 2.0L', ru: 'Расход 4,8 л/100 км • Дефорсированный 2.0L' },
         remarkablePositives: {
-          en: ['Lowest real-world fuel use in the lineup (4.4–5.2 L/100km)', 'Full 2.0L displacement detuned to 115 HP for low stress', '640 L Combi boot & 1,500 kg towing'],
-          de: ['Sparsamster Motor der Baureihe (4,4–5,2 L/100km)', 'Großer 2.0L-Block auf schonende 115 PS gedrosselt', '640 L Kofferraum & 1.500 kg Anhängelast'],
-          ru: ['Самый экономичный мотор в линейке (4,4–5,2 л/100 км)', 'Большой блок 2.0 л дефорсирован до 115 л.с.', 'Багажник 640 л и прицеп 1 500 кг']
+          en: [
+            'Detuned 2.0L EA288 evo runs low thermal stress',
+            'Steady 300 Nm mid-range pull & crisp 6-MT',
+            'Huge 640 L boot & 1,500 kg braked towing',
+            'Tight 10.4 m turning circle & 5-star safety',
+            'Lineup-best 4.4–5.2 L/100km & ~940 km range'
+          ],
+          de: [
+            'Gedrosselter 2.0L EA288 evo läuft sehr materialschonend',
+            'Solide 300 Nm Durchzugskraft & exakte 6-Gang-Schaltung',
+            '640 L Kofferraum & 1.500 kg gebremste Anhängelast',
+            'Handlicher 10,4-m-Wendekreis & 5-Sterne-Sicherheit',
+            'Bestwert 4,4–5,2 L/100km & ~940 km Reichweite'
+          ],
+          ru: [
+            'Дефорсированный 2.0L EA288 evo работает с запасом',
+            'Ровная тяга 300 Н·м и чёткая 6-МКПП',
+            'Багажник 640 л и прицеп до 1 500 кг',
+            'Малый разворот 10,4 м и 5 звёзд безопасности',
+            'Лучший расход 4,4–5,2 л/100 км и запас ~940 км'
+          ]
         },
         notableNegatives: {
-          en: ['Modest 10.3 s sprint when loaded on motorways', 'Same Twin-Dosing AdBlue & DPF sensitivity on short trips', 'Touchscreen climate controls'],
-          de: ['Gemächliche 10,3 s Beschleunigung unter voller Beladung', 'Gleiche AdBlue- und DPF-Empfindlichkeit auf Kurzstrecke', 'Touch-Klimabedienung'],
-          ru: ['Спокойный разгон 10,3 с при полной загрузке', 'Те же риски DPF и AdBlue в коротких поездках', 'Сенсорное управление климатом']
+          en: [
+            'AdBlue sensors & DPF dislike short urban hops',
+            'Modest 10.3 s sprint when fully loaded',
+            'Long 4.69 m Combi tail needs rear camera',
+            'Touchscreen climate sliders replace physical dials',
+            '210k km timing belt & coolant pump upkeep'
+          ],
+          de: [
+            'AdBlue-Sensorik & DPF mögen keine Kurzstrecken',
+            'Gemächliche 10,3 s Beschleunigung unter voller Beladung',
+            'Langes 4,69-m-Heck verlangt nach Rückfahrkamera',
+            'Touch-Klimaslider ersetzen klassische Drehregler',
+            '210-Tkm-Zahnriemen & Wasserpumpe als Kostenpunkt'
+          ],
+          ru: [
+            'Датчики AdBlue и DPF не любят короткие поездки',
+            'Скромный разгон 10,3 с при полной загрузке',
+            'Длинная корма 4,69 м требует камеры сзади',
+            'Сенсорные ползунки климата вместо крутилок',
+            'Расходы на ремень ГРМ (210 тыс. км) и помпу'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TDI evo (115 HP)', de: '2.0 TDI evo (115 PS)', ru: '2.0 TDI evo (115 л.с.)' },
@@ -1085,14 +1157,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€21,900',
         perkLabel: { en: '48V Mild-Hybrid Coasting • Refined & Quick', de: '48V-Mildhybrid Segeln • Laufruhig & Flink', ru: 'Мягкий гибрид 48V • Тихий и быстрый' },
         remarkablePositives: {
-          en: ['Refined 150 HP petrol punch with 8.6 s 0–100 km/h', '48V e-TEC mild-hybrid cuts urban fuel use', '640 L Combi practicality & low road tax', 'Warm-up speed suits mixed city/suburban commutes'],
-          de: ['Kultivierter 150-PS-Turbo mit 8,6 s auf 100 km/h', '48V e-TEC Mildhybrid spart Sprit in der Stadt', '640 L Kofferraum & günstige Kfz-Steuer', 'Schneller Warmlauf für gemischte Kurz- & Mittelstrecken'],
-          ru: ['Бодрый и тихий мотор 150 л.с. (8,6 с до 100 км/ч)', 'Система 48V e-TEC экономит топливо в городе', 'Практичность 640 л и умеренный налог', 'Быстрый прогрев удобен зимой']
+          en: [
+            'No AdBlue or diesel DPF; fast winter warm-up',
+            'Refined 150 HP punch & 8.6 s 0–100 km/h',
+            '640 L / 1,700 L boot & 3× ISOFIX points',
+            'Whisper-quiet petrol cabin & 5-star Euro NCAP',
+            '48V coasting trims city fuel & low petrol tax'
+          ],
+          de: [
+            'Ohne AdBlue oder DPF; schneller Warmlauf im Winter',
+            'Kultivierte 150 PS & 8,6 s auf 100 km/h',
+            '640 L / 1.700 L Kofferraum & 3× ISOFIX-Punkte',
+            'Sehr ruhige Benziner-Kabine & 5-Sterne Euro NCAP',
+            '48V-Segeln spart Stadtsprit & niedrige Steuer'
+          ],
+          ru: [
+            'Без AdBlue и сажевого DPF; быстрый прогрев зимой',
+            'Бодрые 150 л.с. и 8,6 с до 100 км/ч',
+            'Багажник 640 / 1 700 л и 3× ISOFIX',
+            'Очень тихий салон и 5 звёзд Euro NCAP',
+            'Накат 48V снижает расход и налог невелик'
+          ]
         },
         notableNegatives: {
-          en: ['Dry-clutch DQ200 7-DSG wears faster in steep stop-and-go', '48V belt starter-generator adds repair complexity', 'Touchscreen climate controls'],
-          de: ['Trockenes DQ200 7-DSG verschleißt am Berg im Stau schneller', '48V-Riemenstartergenerator als zusätzliches Bauteil', 'Touch-Klimabedienung'],
-          ru: ['Сухой робот DQ200 быстрее изнашивается в пробках на подъёмах', '48V стартер-генератор усложняет конструкцию', 'Сенсорный климат-контроль']
+          en: [
+            'Dry-clutch DQ200 wears faster in steep stop-and-go',
+            '48V starter-generator & plastic pump add repair risk',
+            'Light front end lacks AWD traction in wet',
+            'Touchscreen climate sliders & early MIB3 bugs',
+            '5.6–6.4 L/100km trails diesel on long runs'
+          ],
+          de: [
+            'Trockenes DQ200 verschleißt am Berg im Stau schneller',
+            '48V-Startergenerator & Kunststoffpumpe erhöhen Reparaturrisiko',
+            'Leichter Vorderwagen ohne Allrad-Traktion bei Nässe',
+            'Touch-Klimaslider & frühe MIB3-Software-Bugs',
+            '5,6–6,4 L/100km auf Langstrecke höher als Diesel'
+          ],
+          ru: [
+            'Сухой DQ200 быстрее изнашивается в пробках на подъёмах',
+            'Узел 48V и пластиковая помпа повышают риск ремонта',
+            'Лёгкий передок буксует без 4x4 на мокрой дороге',
+            'Сенсорные ползунки климата и баги ранней MIB3',
+            'Расход 5,6–6,4 л/100 км выше дизеля на трассе'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.5 TSI e-TEC (150 HP)', de: '1.5 TSI e-TEC (150 PS)', ru: '1.5 TSI e-TEC (150 л.с.)' },
@@ -1195,14 +1303,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€24,500',
         perkLabel: { en: 'Facelift 4-Cyl Base • Replaces 1.0 TSI', de: 'Facelift-Vierzylinder • Ersetzt 1.0 TSI', ru: '4-цилиндровая база рестайлинга' },
         remarkablePositives: {
-          en: ['Four-cylinder smoothness replacing the 3-cyl 1.0 TSI', 'Updated 2024+ MIB4 infotainment & Euro 6e', '640 L Combi boot & low running costs'],
-          de: ['Laufruhiger Vierzylinder statt Dreizylinder 1.0 TSI', 'Neues MIB4-Infotainment ab 2024 & Euro 6e', '640 L Kofferraum & niedrige Fixkosten'],
-          ru: ['Плавная четвёрка вместо 3-цилиндрового 1.0 TSI', 'Быстрая MIB4 с 2024 года и Euro 6e', 'Багажник 640 л и скромный налог']
+          en: [
+            'Understressed 4-cyl 1.5L replaces 3-cyl 1.0 TSI',
+            'Smooth 220 Nm pull & low-friction MQ281 6-MT',
+            '640 L / 1,700 L boot & limousine rear legroom',
+            '2024+ MIB4 13" screen & lit climate sliders',
+            'Euro 6e compliance & low petrol tax/upkeep'
+          ],
+          de: [
+            'Entspannter 1.5L-Vierzylinder ersetzt 3-Zyl. 1.0 TSI',
+            'Ruhige 220 Nm & reibungsarmes MQ281 6-Gang-Getriebe',
+            '640 L / 1.700 L Kofferraum & riesiger Fond',
+            '2024+ MIB4 13"-Screen & beleuchtete Klimaslider',
+            'Euro 6e & günstige Steuer & Versicherung'
+          ],
+          ru: [
+            'Спокойная четвёрка 1.5 л вместо 3-цилиндрового 1.0 TSI',
+            'Ровная тяга 220 Н·м и лёгкая 6-МКПП MQ281',
+            'Багажник 640 / 1 700 л и огромный задний ряд',
+            'Экран 13" MIB4 (2024+) и подсветка ползунков',
+            'Стандарт Euro 6e и низкие налог с обслуживанием'
+          ]
         },
         notableNegatives: {
-          en: ['Modest 10.6 s acceleration when carrying family cargo', 'Newer 2024+ facelift cars carry higher entry prices', 'Touchscreen climate controls'],
-          de: ['Gemächliche 10,6 s Beschleunigung voll beladen', 'Junge Facelift-Jahrgänge ab 2024 noch teurer', 'Touch-Klimabedienung'],
-          ru: ['Спокойный разгон 10,6 с при полной загрузке', 'Высокая цена свежих рестайлинговых машин', 'Сенсорное управление климатом']
+          en: [
+            'Plastic thermostat housing still prone to seepage',
+            'Modest 10.6 s sprint & 1,300 kg tow limit',
+            'Long 4.69 m tail requires rear parking camera',
+            'Touchscreen sliders still replace physical climate dials',
+            '2024+ facelift models carry higher used prices'
+          ],
+          de: [
+            'Kunststoff-Thermostatgehäuse neigt weiter zum Schwitzen',
+            'Gemächliche 10,6 s Sprintzeit & 1.300 kg Anhängelast',
+            'Langes 4,69-m-Heck braucht Rückfahrkamera',
+            'Touch-Slider ersetzen weiterhin echte Drehregler',
+            'Junge 2024+-Facelifts noch mit höherem Einstiegspreis'
+          ],
+          ru: [
+            'Пластиковый корпус термостата склонен к течам',
+            'Скромный разгон 10,6 с и прицеп до 1 300 кг',
+            'Длинная корма 4,69 м требует камеры сзади',
+            'Сенсорные ползунки всё ещё заменяют крутилки',
+            'Свежие рестайлинги 2024+ стоят дороже на вторичке'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.5 TSI evo2 (115 HP)', de: '1.5 TSI evo2 (115 PS)', ru: '1.5 TSI evo2 (115 л.с.)' },
@@ -1384,14 +1528,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€17,200',
         perkLabel: { en: 'Lowest Entry Price • 5.9 L/100km • No DMF (MT)', de: 'Günstigster Einstieg • 5,9 L/100km • Kein ZMS', ru: 'Самый доступный вход • 5,9 л/100 км • Без ДММ' },
         remarkablePositives: {
-          en: ['Most affordable Octavia IV Combi on the used market', 'Light nose and low 5.5–6.3 L/100km mixed consumption', 'Simple single-clutch MQ200 manual with no DMF'],
-          de: ['Günstigster Octavia IV Combi auf dem Gebrauchtwagenmarkt', 'Leichte Vorderachse und sparsame 5,5–6,3 L/100km', 'Einfaches MQ200-Schaltgetriebe ohne ZMS'],
-          ru: ['Самая доступная Octavia IV на вторичке', 'Лёгкий передок и скромный расход 5,5–6,3 л/100 км', 'Простая механика MQ200 без двухмассового маховика']
+          en: [
+            'Simple MQ200 6-MT with no dual-mass flywheel',
+            'Light nose feels nimble around tight city streets',
+            'Full 640 L / 1,700 L boot & 3× ISOFIX',
+            'Tight 10.4 m turning circle & 5-star safety',
+            'Cheapest entry price (€17,200) & 5.5–6.3 L/100km'
+          ],
+          de: [
+            'Einfaches MQ200 6-Gang-Getriebe ohne ZMS-Verschleißteil',
+            'Leichte Vorderachse wirkt im Stadtverkehr angenehm agil',
+            'Voller 640 L / 1.700 L Kofferraum & 3× ISOFIX',
+            'Handlicher 10,4-m-Wendekreis & 5-Sterne-Sicherheit',
+            'Günstigster Einstieg (17.200 €) & 5,5–6,3 L/100km'
+          ],
+          ru: [
+            'Простая 6-МКПП MQ200 без двухмассового маховика',
+            'Лёгкий передок делает авто юрким в городе',
+            'Полный багажник 640 / 1 700 л и 3× ISOFIX',
+            'Малый разворот 10,4 м и 5 звёзд безопасности',
+            'Минимальная цена (€17 200) и 5,5–6,3 л/100 км'
+          ]
         },
         notableNegatives: {
-          en: ['3-cylinder thrum under hard acceleration', 'Runs out of puff loaded uphill on motorways (10.9 s)', 'Early 2020–2021 MIB3 software glitches'],
-          de: ['Dreizylinder-Klang beim starken Beschleunigen', 'Voll beladen am Berg zäh (10,9 s auf 100 km/h)', 'Frühe MIB3-Software-Probleme (2020–2021)'],
-          ru: ['Характерный звук 3 цилиндров под нагрузкой', 'Слабая тяга при полной загрузке в горку (10,9 с)', 'Сбои ранней мультимедиа MIB3 (2020–2021)']
+          en: [
+            'Early 2020–2021 MIB3 infotainment & eCall glitches',
+            '3-cylinder thrum & sluggish 10.9 s loaded sprint',
+            '1,300 kg towing limit trails 2.0 TDI models',
+            'Touch climate sliders & coarser 3-cyl idle',
+            'Smaller 1.0L works harder on fast motorways'
+          ],
+          de: [
+            'Frühe 2020–2021er MIB3- & eCall-Software-Probleme',
+            'Dreizylinder-Brummen & zähe 10,9 s unter Vollast',
+            '1.300 kg Anhängelast klar unter den 2.0-TDI-Werten',
+            'Touch-Klimaslider & rauerer Dreizylinder-Leerlauf',
+            'Kleiner 1.0L-Motor dreht auf der Autobahn höher'
+          ],
+          ru: [
+            'Сбои ранней мультимедиа MIB3 и модуля eCall (2020–2021)',
+            'Звук 3 цилиндров и вялый разгон 10,9 с с грузом',
+            'Прицеп лишь 1 300 кг против версий 2.0 TDI',
+            'Сенсорный климат и вибрации 3-цилиндрового холостого хода',
+            'Маленький мотор 1.0 л сильнее нагружен на трассе'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.0 TSI evo (110 HP)', de: '1.0 TSI evo (110 PS)', ru: '1.0 TSI evo (110 л.с.)' },
@@ -1559,14 +1739,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€21,800',
         perkLabel: { en: '204 HP Plug-In • ~45 km Real EV Range • Wet 6-DSG', de: '204 PS Plug-In • ~45 km E-Reichweite • Nass-6-DSG', ru: '204 л.с. Plug-In • ~45 км на токе • Мокрый 6-DSG' },
         remarkablePositives: {
-          en: ['Silent 45–55 km daily EV commute when charged at home', '204 HP / 350 Nm combined overtaking punch', 'Multi-link rear axle & very low road tax', 'Strong wet-clutch DQ400e 6-DSG'],
-          de: ['45–55 km rein elektrisch pendeln mit Heim-Wallbox', '204 PS / 350 Nm Systemleistung für flottes Überholen', 'Mehrlenker-Hinterachse & sehr niedrige Steuer', 'Robustes Nass-6-DSG DQ400e'],
-          ru: ['45–55 км по городу на чистой электротяге при зарядке дома', 'Суммарные 204 л.с. и 350 Н·м', 'Многорычажная задняя подвеска и низкий налог', 'Надёжный мокрый робот DQ400e']
+          en: [
+            'Durable wet-clutch DQ400e 6-DSG hybrid gearbox',
+            'Crisp 204 HP / 350 Nm punch (7.8 s)',
+            'Multi-link rear axle & 1,500 kg towing rating',
+            'Whisper-quiet 45–55 km daily EV commuting',
+            '2.5–4.5 L/100km charged & PHEV tax breaks'
+          ],
+          de: [
+            'Robustes Nass-6-DSG DQ400e im Hybrid-Antriebsstrang',
+            'Kräftige 204 PS / 350 Nm Systemleistung (7,8 s)',
+            'Mehrlenker-Hinterachse & 1.500 kg Anhängelast',
+            'Flüsterleise 45–55 km rein elektrisch pendeln',
+            '2,5–4,5 L/100km geladen & PHEV-Steuervorteile'
+          ],
+          ru: [
+            'Выносливый мокрый робот DQ400e 6-DSG',
+            'Бодрый разгон 204 л.с. / 350 Н·м (7,8 с)',
+            'Многорычажка сзади и прицеп до 1 500 кг',
+            'Тихие 45–55 км на электротяге по городу',
+            '2,5–4,5 л/100 км с зарядкой и льготы PHEV'
+          ]
         },
         notableNegatives: {
-          en: ['Boot drops from 640 L to 490 L with higher floor', 'Extra ~200 kg battery mass dulls agility', 'High-voltage battery & coolant valve repairs pricey out of warranty'],
-          de: ['Kofferraum schrumpft von 640 auf 490 L', 'Rund 200 kg Mehrgewicht durch Akku', 'HV-Komponenten außerhalb der Garantie teuer'],
-          ru: ['Багажник уменьшен с 640 до 490 л', 'Лишние ~200 кг веса батареи', 'Ремонт высоковольтной части дорог вне гарантии']
+          en: [
+            'HV coolant valves & charger pricey out of warranty',
+            'Extra ~200 kg battery mass dulls cornering agility',
+            'Boot shrinks from 640 L to 490 L',
+            'Rear brake discs rust from light regen use',
+            '60k km DSG oil service & steeper drop uncharged'
+          ],
+          de: [
+            'HV-Kühlventile & Onboard-Lader außerhalb der Garantie teuer',
+            'Rund 200 kg Akku-Mehrgewicht mindern Kurvenagilität',
+            'Kofferraum schrumpft von 640 auf 490 L',
+            'Hintere Bremsscheiben rosten durch häufiges Rekuperieren',
+            '60-Tkm-DSG-Ölservice & hoher Verbrauch ohne Laden'
+          ],
+          ru: [
+            'Клапаны HV и зарядник дороги без гарантии',
+            'Лишние ~200 кг батареи снижают юркость в поворотах',
+            'Багажник урезан с 640 до 490 л',
+            'Задние тормозные диски ржавеют из-за рекуперации',
+            'ТО DSG раз в 60 тыс. км и провал без розетки'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.4 TSI iV PHEV (204 HP)', de: '1.4 TSI iV Plug-in-Hybrid (204 PS)', ru: '1.4 TSI iV PHEV (204 л.с.)' },
@@ -1657,14 +1873,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€26,500',
         perkLabel: { en: '6.9 s Sprint • Haldex 4x4 • Multi-Link Rear', de: '6,9 s Sprint • Haldex-Allrad • Mehrlenker-HA', ru: '6,9 с до 100 • Полный привод Haldex • Многорычажка' },
         remarkablePositives: {
-          en: ['Effortless 6.9 s sprint & 320 Nm Miller-cycle punch', 'Haldex 4x4 traction & multi-link rear suspension', '640 L Combi space + 1,700 kg towing', 'Durable wet-clutch DQ381 7-DSG'],
-          de: ['Souveräne 6,9 s auf 100 km/h & 320 Nm Schub', 'Haldex-Allrad & feinfühlige Mehrlenker-Hinterachse', '640 L Kofferraum + 1.700 kg Anhängelast', 'Robustes Nass-DSG DQ381'],
-          ru: ['Уверенный разгон 6,9 с и тяга 320 Н·м', 'Полный привод Haldex и многорычажка сзади', 'Багажник 640 л и прицеп 1 700 кг', 'Выносливый мокрый робот DQ381']
+          en: [
+            'Robust wet DQ381 7-DSG handles 320 Nm cleanly',
+            'Rapid 6.9 s sprint & Haldex 4x4 grip',
+            'Full 640 L boot & 1,700 kg braked towing',
+            'Plush multi-link rear ride & 5-star safety',
+            'Scarce 4x4 petrol holds strong Alpine resale'
+          ],
+          de: [
+            'Standfestes Nass-DSG DQ381 verkraftet 320 Nm souverän',
+            'Flotte 6,9 s auf 100 km/h & Haldex-4x4-Traktion',
+            'Volle 640 L Kofferraum & 1.700 kg Anhängelast',
+            'Souveräne Mehrlenker-Hinterachse & 5-Sterne-Sicherheit',
+            'Seltener Allrad-Benziner mit stabilem Restwert'
+          ],
+          ru: [
+            'Крепкий мокрый DQ381 7-DSG уверенно держит 320 Н·м',
+            'Быстрый разгон 6,9 с и зацеп Haldex 4x4',
+            'Полный багажник 640 л и прицеп 1 700 кг',
+            'Плавная многорычажка сзади и 5 звёзд безопасности',
+            'Редкий бензин 4x4 держит отличную цену'
+          ]
         },
         notableNegatives: {
-          en: ['Higher 7.3–8.3 L/100km mixed petrol thirst', 'Requires both DSG and Haldex AWD fluid maintenance', 'EA888 water-pump/thermostat housing seepage risk'],
-          de: ['Höherer Praxisverbrauch von 7,3–8,3 L/100km', 'Zusätzlicher Wartungsaufwand für DSG & Haldex', 'EA888-Thermostatgehäuse neigt zum Schwitzen'],
-          ru: ['Высокий расход 7,3–8,3 л/100 км в реальности', 'Двойное ТО трансмиссии (DSG + Haldex)', 'Возможна течь термостата/помпы EA888']
+          en: [
+            'EA888 plastic water pump & thermostat prone to leaks',
+            'Comfort suspension still leans in hard corners',
+            'Touch climate sliders & early MIB3 software bugs',
+            'Thirsty 7.3–8.3 L/100km mixed petrol consumption',
+            'Dual 60k km DSG + Haldex oil service bills'
+          ],
+          de: [
+            'EA888-Kunststoff-Wasserpumpe & Thermostat neigen zu Lecks',
+            'Komfortfahrwerk neigt sich bei flotter Kurvenfahrt spürbar',
+            'Touch-Klimaslider & frühe MIB3-Software-Bugs',
+            'Hoher Praxisverbrauch von 7,3–8,3 L/100km Super',
+            'Doppelte 60-Tkm-Ölwechsel für DSG & Haldex'
+          ],
+          ru: [
+            'Пластиковая помпа и термостат EA888 склонны к течам',
+            'Комфортная подвеска кренится в резких поворотах',
+            'Сенсорные ползунки климата и баги ранней MIB3',
+            'Высокий реальный расход 7,3–8,3 л/100 км',
+            'Двойные затраты на масло DSG и Haldex (60 тыс. км)'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TSI evo4 4x4 (190 HP)', de: '2.0 TSI evo4 4x4 (190 PS)', ru: '2.0 TSI evo4 4x4 (190 л.с.)' },

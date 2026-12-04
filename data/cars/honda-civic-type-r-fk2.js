@@ -84,7 +84,7 @@ registerAutoDuelVehicle({
       },
       interiorBootSpace: {
         bootVolume: { specs: [{ k: 'bootUpDown', v: '498 L / 1,427 L' }, { k: 'loadSill', v: { en: '~675 mm · Huge Deep Well', de: '~675 mm · Riesiges Unterbodenfach', ru: '~675 мм · Огромная ниша' } }], note: { en: 'Insane 498 L boot — bigger than many compact SUVs.', de: 'Enorme 498 L Kofferraum — größer als bei vielen Kompakt-SUVs.', ru: 'Невероятные 498 литров — больше многих кроссоверов.' } },
-        seatUtility: { specs: [{ k: 'foldingMech', v: { en: '60/40 Split-Fold Rear Bench (No Magic Seats on FK2 Type-R)', de: '60/40 umklappbare Rückbank (Keine Magic Seats im FK2 Type-R)', ru: 'Складывание спинки 60/40 (без Magic Seats на FK2 Type-R)' } }], note: { en: 'FK2 Type-R omits standard Civic Magic Seats for weight saving and rear floor stiffness, while keeping a huge 1,427 L folded bay.', de: 'Der FK2 Type-R verzichtet aus Gewichts- und Steifigkeitsgründen auf Magic Seats, behält aber riesige 1.427 L Ladevolumen.', ru: 'В FK2 Type-R отказались от Magic Seats ради снижения веса и жёсткости кузова, сохранив 1427 л объёма.' } }
+        seatUtility: { specs: [{ k: 'foldingMech', v: { en: '60/40 Split-Fold Rear Bench (No hochklappbare Sitze on FK2 Type-R)', de: '60/40 umklappbare Rückbank (Keine hochklappbare Sitze im FK2 Type-R)', ru: 'Складывание спинки 60/40 (без hochklappbare Sitze на FK2 Type-R)' } }], note: { en: 'FK2 Type-R omits standard Civic hochklappbare Sitze for weight saving and rear floor stiffness, while keeping a huge 1,427 L folded bay.', de: 'Der FK2 Type-R verzichtet aus Gewichts- und Steifigkeitsgründen auf hochklappbare Sitze, behält aber riesige 1.427 L Ladevolumen.', ru: 'В FK2 Type-R отказались от hochklappbare Sitze ради снижения веса и жёсткости кузова, сохранив 1427 л объёма.' } }
       },
       payloadTowing: {
         payloadRoof: { specs: [{ k: 'maxPayload', v: '~390 kg' }, { k: 'roofLoad', v: '0 kg (Not Approved)' }], negative: true, note: { en: 'Strict 4-person homologation (~390 kg) with no roof-rack approval.', de: 'Strikte 4-Sitzer-Zulassung (~390 kg) ohne Dachlast-Freigabe.', ru: 'Строго 4-местная омологация (~390 кг), багажник на крышу не допускается.' } },
@@ -811,48 +811,54 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '5.7S 0–100 • 270 KM/H TOP SPEED',
-            'ROBUST K20C1 TURBO ENGINE',
-            'BIG BREMBO BRAKES (350MM)',
-            'HIGH-GRIP FRONT DIFF',
-            'HUGE 498L HOT-HATCH BOOT'
+            'Forged K20C1 chain turbo built to last',
+            '5.7s 0–100 km/h and 270 km/h top',
+            'Helical LSD and 350 mm Brembo brakes',
+            'Massive 498 L boot beats compact SUVs',
+            'Crisp 6-MT shift and 5-star Euro NCAP',
+            'Strong collector demand holds resale value'
           ],
           de: [
-            '5,7S 0–100 • 270 KM/H SPITZE',
-            'ROBUSTER K20C1 TURBOMOTOR',
-            'GROSSE BREMBO-BREMSEN (350MM)',
-            'TRAKTIONSSTARKE VORDERACHSE',
-            'RIESIGER 498L KOFFERRAUM'
+            'Geschmiedeter K20C1-Ketten-Turbo extrem standfest',
+            '5,7 s auf 100 und 270 km/h Spitze',
+            'Torsen-Sperre und 350-mm-Brembo-Bremsen',
+            'Riesiger 498-L-Kofferraum schlägt Kompakt-SUVs',
+            'Knackige 6-Gang-Schaltung und 5 Sterne NCAP',
+            'Hohe Sammler-Nachfrage hält den Wiederverkauf'
           ],
           ru: [
-            '5,7 С ДО 100 • МАКС. 270 КМ/Ч',
-            'КРЕПКИЙ ТУРБОМОТОР K20C1',
-            'БОЛЬШИЕ ТОРМОЗА BREMBO 350 ММ',
-            'САМОБЛОК НА ПЕРЕДНЕЙ ОСИ',
-            'ОГРОМНЫЙ БАГАЖНИК 498 Л'
+            'Кованый цепной турбомотор K20C1 с запасом',
+            '5,7 с до 100 и макс. 270 км/ч',
+            'Самоблок LSD и тормоза Brembo 350 мм',
+            'Огромный багажник 498 л больше многих кроссоверов',
+            'Эталонная 6-МКПП и 5 звёзд Euro NCAP',
+            'Высокий спрос держит остаточную стоимость'
           ]
         },
         notableNegatives: {
           en: [
-            'IMPAIRED REAR VISIBILITY',
-            'THIRSTY 9.8L/100KM',
-            'STIFF TRACK-TUNED RIDE',
-            'LOW FRONT SPLITTER SCRAPES',
-            '0 KG TOWING (NO TRAILER)'
+            '2nd-gear synchro sensitive when cold',
+            'Front-wheel drive struggles with 400 Nm launches',
+            'Strict 4-seater with 0 kg tow limit',
+            'Stiff +R ride and 73 dB tyre roar',
+            'Large wing blocks rear glass, 12.6 m turn',
+            '8.5–10.5 L fuel and 19-inch tyre costs'
           ],
           de: [
-            'EINGESCHRÄNKTE SICHT NACH HINTEN',
-            'HOHER VERBRAUCH (9,8L/100KM)',
-            'SEHR HARTES SPORTFAHRWERK',
-            'TIEFER FRONT-SPLITTER SETZT AUF',
-            '0 KG ANHÄNGELAST (KEINE AHK)'
+            '2.-Gang-Synchronring im kalten Zustand empfindlich',
+            'Frontantrieb kämpft beim Start mit 400 Nm',
+            'Reiner 4-Sitzer ohne Anhänge- und Dachlast',
+            'Hartes +R-Sportfahrwerk und 73 dB Abrollgeräusch',
+            'Heckflügel nimmt Sicht, großer 12,6-m-Wendekreis',
+            '8,5–10,5 L Verbrauch und teure 19-Zoll-Reifen'
           ],
           ru: [
-            'ОГРАНИЧЕННЫЙ ОБЗОР СЗАДИ',
-            'РАСХОД 9,8 Л/100 КМ',
-            'ЖЁСТКАЯ ТРЕКОВАЯ ПОДВЕСКА',
-            'НИЗКАЯ ГУБА БАМПЕРА ЦЕПЛЯЕТ',
-            '0 КГ БУКСИРОВКА (БЕЗ ТСУ)'
+            'Синхронизатор 2-й передачи нежен на холодную',
+            'Передний привод буксует на старте с 400 Н·м',
+            'Строго 4 места, 0 кг буксировки и крыши',
+            'Жёсткая подвеска +R и 73 дБ шума шин',
+            'Крыло закрывает обзор, разворот 12,6 м',
+            'Расход 8,5–10,5 л и дорогие шины R19'
           ]
         },
         pillarScores: {
@@ -1259,7 +1265,7 @@ registerAutoDuelVehicle({
     defaultGroupKey: 'petrol-turbo',
     verdict: {
       en: 'The FK2 Civic Type R is an uncompromising, track-bred hot hatch that pairs Honda’s **durable K20C1 turbo engine** with a crisp **6-speed manual**. It delivers **ferocious front-axle grip** and Brembo stopping power that embarrasses far pricier sports cars. Underneath the aggressive aero, it still retains genuine five-door hatchback practicality with a 475-litre boot and Magic Seats.\n\nThe trade-off is a **firm, loud daily experience**—especially in +R mode—over broken urban roads. Running costs are also steep, with **19-inch tyres, Brembo brakes**, and insurance sitting well above normal family hatchbacks, alongside occasional 2nd-gear synchro sensitivity. Buy an unmodified example with full service records, and it stands as **one of the most reliable hot hatches** on the market.',
-      de: 'Der Civic Type R (FK2) ist ein kompromissloser Kompaktsportler, der den **standfesten K20C1-Turbomotor** mit einem knackigen **6-Gang-Schaltgetriebe** verbindet. Auf kurvigen Strecken liefert er **enorme Vorderachs-Traktion** und standfeste Brembo-Bremsen auf Sportwagen-Niveau. Unter der auffälligen Karosserie behält er zudem volle Fünftürer-Alltagstauglichkeit mit 475 Liter Kofferraum und Magic Seats bei.\n\nIm Alltag verlangt er dafür ein **straffes Fahrwerk** und präsente Abrollgeräusche, besonders im +R-Modus auf schlechtem Asphalt. Außerdem liegen die Kosten für **19-Zoll-Reifen, Bremsen** und Versicherung deutlich über einem normalen Kompaktwagen, und bei harter Gangart sollte der 2. Gang sauber einrasten. Ein unverbasteltes Exemplar mit lückenloser Wartung zählt zu den **zuverlässigsten Hot Hatches** überhaupt.',
+      de: 'Der Civic Type R (FK2) ist ein kompromissloser Kompaktsportler, der den **standfesten K20C1-Turbomotor** mit einem knackigen **6-Gang-Schaltgetriebe** verbindet. Auf kurvigen Strecken liefert er **enorme Vorderachs-Traktion** und standfeste Brembo-Bremsen auf Sportwagen-Niveau. Unter der auffälligen Karosserie behält er zudem volle Fünftürer-Alltagstauglichkeit mit 475 Liter Kofferraum und hochklappbare Sitze bei.\n\nIm Alltag verlangt er dafür ein **straffes Fahrwerk** und präsente Abrollgeräusche, besonders im +R-Modus auf schlechtem Asphalt. Außerdem liegen die Kosten für **19-Zoll-Reifen, Bremsen** und Versicherung deutlich über einem normalen Kompaktwagen, und bei harter Gangart sollte der 2. Gang sauber einrasten. Ein unverbasteltes Exemplar mit lückenloser Wartung zählt zu den **zuverlässigsten Hot Hatches** überhaupt.',
       ru: 'Civic Type R (FK2) — бескомпромиссный хот-хэтч, сочетающий **выносливый турбомотор K20C1** и эталонную **6-ступенчатую механику**. Он дарит **феноменальный зацеп** передней оси и тормоза Brembo, способные тягаться с гораздо более дорогими спорткарами. При всей внешней агрессии автомобиль сохраняет полноценную практичность пятидверного хэтчбека с 475-литровым багажником и Magic Seats.\n\nРасплата за характер — **жёсткая подвеска** и шум в салоне на неровном асфальте, особенно в режиме +R. Затраты на **19-дюймовые шины, тормоза** и страховку заметно выше, чем у обычных версий, а при осмотре важно проверить чёткость включения 2-й передачи. Немодифицированный экземпляр с прозрачной историей станет **одним из самых надёжных хот-хэтчей** на рынке.'
     },
     engineCosts: {
@@ -1404,7 +1410,7 @@ registerAutoDuelVehicle({
         de: [
           'Die +R-Taste färbt das Cockpit rot, schärft Gas und Lenkung, strafft die Dämpfer um ~30 % und zeigt Ladedruck sowie G-Kräfte.',
           'Tiefe rote Alcantara-Schalensitze und der gefräste Alu-Schaltknauf bieten echten Motorsport-Halt.',
-          'Trotz extremem Sportfahrwerk-Auftritt bleiben 498 L Kofferraum und vier vollwertige Sitze (ohne Magic Seats) voll alltagstauglich.'
+          'Trotz extremem Sportfahrwerk-Auftritt bleiben 498 L Kofferraum und vier vollwertige Sitze (ohne hochklappbare Sitze) voll alltagstauglich.'
         ],
         ru: [
           'Кнопка +R переводит подсветку в красный цвет, обостряет отклик, зажимает амортизаторы на ~30% и выводит телеметрию наддува и перегрузок.',

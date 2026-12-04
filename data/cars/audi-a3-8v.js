@@ -1921,38 +1921,50 @@ registerAutoDuelVehicle({
           de: '✦ Erdgas + Benzin • 200 Nm • 5.2 L/100km',
           ru: '✦ Метан + бензин • 200 Н·м • 5.2 л/100 км'
         },
-        remarkablePositives: {
+                        remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 200 Nm turbo torque & 5.2 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Rock-solid EA288 block and wet 6-DSG',
+            '340 Nm torque, 8.3–8.6 s, optional Quattro',
+            '1,600 kg towing and 535 kg payload',
+            'Multi-link rear poise and ~66 dB quietness',
+            '4.6–5.6 L/100km (~1,020 km) benchmark commuter'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 200 Nm & ca. 5.2 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Sehr solider EA288-Block und nasses 6-DSG',
+            '340 Nm Drehmoment, 8,3–8,6 s, optional Quattro',
+            '1.600 kg Anhängelast und 535 kg Zuladung',
+            'Mehrlenker-Hinterachse und leise ~66 dB',
+            '4,6–5,6 L/100km (~1.020 km) als Langstrecken-Benchmark'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 200 Н·м и расход ~5.2 л/100 км',
-            'Эталонный салон A3 8V'
+            'Крепкий блок EA288 и выносливый мокрый 6-DSG',
+            '340 Н·м момента, 8,3–8,6 с, опция Quattro',
+            'Буксировка 1 600 кг и нагрузка 535 кг',
+            'Задняя многорычажка и тишина ~66 дБ',
+            'Расход 4,6–5,6 л/100 км (~1 020 км) — эталон трассы'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            '1.0/1.2 models use torsion-beam rear'
+            'Switchable water pump and EGR cooler wear',
+            'Wet DSG requires strict 60,000 km oil changes',
+            'Tighter rear room than Golf/Octavia rivals',
+            'Early Euro 6 lacks AdBlue SCR of 35 TDI',
+            'Strong demand keeps used prices high'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Basis-Modelle mit Verbundlenkerachse'
+            'Schaltbare Wasserpumpe und AGR-Kühler als Verschleißteil',
+            'Nasses DSG verlangt pünktlichen 60.000-km-Ölwechsel',
+            'Knapperer Fond als bei Golf oder Octavia',
+            'Frühe Euro-6-Modelle ohne AdBlue-SCR des 35 TDI',
+            'Hohe Nachfrage hält Gebrauchtwagenpreise oben'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади балка на версиях до 125 л.с.'
+            'Управляемая помпа и охладитель EGR изнашиваются',
+            'Мокрый DSG требует замены масла каждые 60 тыс.',
+            'Места сзади меньше, чем у Golf или Octavia',
+            'Ранний Euro 6 ещё без AdBlue SCR версии 35 TDI',
+            'Высокий спрос держит цены на вторичке'
           ]
         },
         specOverrides: {
@@ -2170,38 +2182,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 200 Nm • 5.6 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 200 Н·м • 5.6 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 200 Nm turbo torque & 5.6 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Belt-driven 3-cylinder fixes old EA111 chain flaws',
+            '200 Nm turbo torque delivers 9.9 s sprint',
+            '380 L / 1,220 L boot with dual floor',
+            'Class-leading ~66 dB cabin and 5-star safety',
+            '5.2–6.0 L/100km (~890 km) and lowest tax'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 200 Nm & ca. 5.6 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Zahnriemen-Dreizylinder löst alte EA111-Kettenmängel',
+            '200 Nm Drehmoment sorgen für 9,9 s Sprint',
+            '380 L / 1.220 L Kofferraum mit Ladeboden',
+            'Klassenbester ~66-dB-Innenraum und 5-Sterne-Sicherheit',
+            '5,2–6,0 L/100km (~890 km), niedrigste Steuer'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 200 Н·м и расход ~5.6 л/100 км',
-            'Эталонный салон A3 8V'
+            'Ременной 3-цилиндровый мотор без проблем цепей EA111',
+            '200 Н·м момента обеспечивают разгон за 9,9 с',
+            'Багажник 380 / 1 220 л с двойным полом',
+            'Тихий салон ~66 дБ и 5 звёзд безопасности',
+            'Расход 5,2–6,0 л/100 км (~890 км), минимальный налог'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            '1.0/1.2 models use torsion-beam rear'
+            'Optional dry 7-DSG dislikes heavy stop-and-go',
+            '3-cylinder runs out of breath past 140 km/h',
+            'Tall rear center tunnel cramps middle seat',
+            'Torsion-beam rear axle less plush than multi-link',
+            'Audi badge pricing exceeds Golf 1.0 TSI'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Basis-Modelle mit Verbundlenkerachse'
+            'Optionales trockenes 7-DSG mag keinen Dauerstau',
+            'Dreizylinder wird über 140 km/h spürbar zäher',
+            'Hoher Mitteltunnel engt den mittleren Fondplatz ein',
+            'Verbundlenker-Hinterachse weniger geschmeidig als Mehrlenker',
+            'Audi-Aufpreis deutlich höher als beim Golf 1.0 TSI'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади балка на версиях до 125 л.с.'
+            'Опциональный сухой 7-DSG не любит плотные пробки',
+            'Трёхцилиндровый мотор скисает после 140 км/ч',
+            'Высокий тоннель мешает третьему пассажиру сзади',
+            'Задняя балка проще и жёстче многорычажки',
+            'Цена выше соплатформенного Golf 1.0 TSI'
           ]
         },
         specOverrides: {
@@ -2428,38 +2452,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 175 Nm • 5.9 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 175 Н·м • 5.9 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 175 Nm turbo torque & 5.9 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Belt-driven EA211 cures old 8P chain stretch',
+            '175 Nm at 1,400 rpm feels light-footed',
+            '380 L / 1,220 L boot with 60/40 fold',
+            'Minimalist luxury cabin and ~66 dB quietness',
+            '5.5–6.3 L/100km (~850 km) and low insurance'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 175 Nm & ca. 5.9 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'EA211-Zahnriemen kuriert alte 8P-Kettenlängung',
+            '175 Nm ab 1.400 U/min wirken leichtfüßig',
+            '380 L / 1.220 L Kofferraum mit 60/40-Lehne',
+            'Edles Cockpit und ~66 dB Autobahngeräusch',
+            '5,5–6,3 L/100km (~850 km), günstige Versicherung'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 175 Н·м и расход ~5.9 л/100 км',
-            'Эталонный салон A3 8V'
+            'Ремень EA211 вылечил растяжение цепей старого 8P',
+            '175 Н·м с 1 400 об/мин дарят лёгкий отклик',
+            'Багажник 380 / 1 220 л со спинкой 60/40',
+            'Премиальный минимализм салона и тишина ~66 дБ',
+            'Расход 5,5–6,3 л/100 км (~850 км), низкая страховка'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            '1.0/1.2 models use torsion-beam rear'
+            'Plastic water pump leaks; dry 7-DSG sensitive',
+            '10.3 s sprint and 193 km/h top speed',
+            'Tight rear knee room vs Civic or Octavia',
+            'Torsion-beam rear axle on <122 HP models',
+            'Early 2013 cars often carry Euro 5'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Basis-Modelle mit Verbundlenkerachse'
+            'Kunststoff-Wasserpumpe leckt; trockenes 7-DSG sensibel',
+            '10,3 s Sprint und 193 km/h Spitze',
+            'Knappere Kniefreiheit hinten als im Octavia',
+            'Verbundlenker-Hinterachse bei Modellen unter 122 PS',
+            'Frühe Baujahre 2013 oft nur Euro 5'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади балка на версиях до 125 л.с.'
+            'Течёт пластиковая помпа, капризен сухой 7-DSG',
+            'Разгон 10,3 с и максималка 193 км/ч',
+            'Сзади теснее, чем в Octavia или Civic',
+            'Задняя балка на версиях слабее 122 л.с.',
+            'Ранние авто 2013 года часто с Euro 5'
           ]
         },
         specOverrides: {
@@ -2686,38 +2722,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 175 Nm • 5.8 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 175 Н·м • 5.8 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 175 Nm turbo torque & 5.8 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Updated Euro 6 EA211 belt engine runs cleanly',
+            '9.9 s 0–100 with 175 Nm low-end pull',
+            '1,300 kg towing and 380 L / 1,220 L boot',
+            '5-star Euro NCAP and ~66 dB acoustic glass',
+            '5.4–6.2 L/100km (~860 km) and low tax'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 175 Nm & ca. 5.8 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Überarbeiteter Euro-6-EA211 läuft sauber mit Zahnriemen',
+            '9,9 s 0–100 mit 175 Nm frühem Durchzug',
+            '1.300 kg Anhängelast, 380 L / 1.220 L Kofferraum',
+            '5 Sterne Euro NCAP und ~66 dB Akustikglas',
+            '5,4–6,2 L/100km (~860 km), niedrige Steuer'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 175 Н·м и расход ~5.8 л/100 км',
-            'Эталонный салон A3 8V'
+            'Обновлённый ременной EA211 под нормы Euro 6',
+            'Разгон 9,9 с и тяга 175 Н·м с низов',
+            'Буксировка 1 300 кг и багажник 380–1 220 л',
+            '5 звёзд Euro NCAP и акустическое стекло (~66 дБ)',
+            'Расход 5,4–6,2 л/100 км (~860 км), низкий налог'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            '1.0/1.2 models use torsion-beam rear'
+            'Optional dry 7-DSG and coolant pump wear',
+            'Modest overtaking punch on steep Autobahn hills',
+            'High rear center tunnel limits 5-up comfort',
+            'Simpler torsion-beam rear suspension (<122 HP)',
+            'Used Audi premium over equivalent VW Golf'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Basis-Modelle mit Verbundlenkerachse'
+            'Trockenes 7-DSG und Kühlmittelpumpe als Schwachpunkt',
+            'Wenig Überholreserve an steilen Autobahn-Steigungen',
+            'Hoher Mitteltunnel stört bei fünf Personen',
+            'Einfachere Verbundlenker-Hinterachse unter 122 PS',
+            'Gebrauchtpreis deutlich über vergleichbarem VW Golf'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади балка на версиях до 125 л.с.'
+            'Сухой 7-DSG и пластиковый корпус помпы уязвимы',
+            'Скромный запас тяги на затяжных подъёмах трассы',
+            'Высокий тоннель мешает пятому пассажиру',
+            'Простая задняя балка на версиях до 122 л.с.',
+            'На вторичке заметно дороже аналогичного Golf'
           ]
         },
         specOverrides: {
@@ -2936,38 +2984,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 200 Nm • 6.0 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 200 Н·м • 6.0 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 200 Nm turbo torque & 6.0 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Belt-driven EA211 fixes 8P chain/oil woes',
+            '200 Nm at 1,400 rpm, 9.3 s sprint',
+            '1,400 kg towing and 380 L dual-floor boot',
+            'Unlocks multi-link rear axle (≥122 HP) and ~66 dB',
+            '5.6–6.4 L/100km (~830 km) balanced daily'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 200 Nm & ca. 6.0 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'EA211-Zahnriemen löst alte 8P-Ketten-/Ölprobleme',
+            '200 Nm ab 1.400 U/min, 9,3 s Sprint',
+            '1.400 kg Anhängelast, 380 L Kofferraum',
+            'Mehrlenker-Hinterachse ab 122 PS plus ~66 dB Ruhe',
+            '5,6–6,4 L/100km (~830 km) als runder Allrounder'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 200 Н·м и расход ~6.0 л/100 км',
-            'Эталонный салон A3 8V'
+            'Ременной EA211 без цепных проблем и масложора',
+            '200 Н·м с 1 400 об/мин и разгон 9,3 с',
+            'Буксировка 1 400 кг, багажник 380 л с двойным полом',
+            'Многорычажка сзади (от 122 л.с.) и тишина ~66 дБ',
+            'Сбалансированный расход 5,6–6,4 л/100 км (~830 км)'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            '1.0/1.2 models use torsion-beam rear'
+            'Water-pump housing seepage and turbo actuator stick',
+            'Dry 7-DSG needs smooth traffic creep',
+            'Rear legroom tighter than longer compact estates',
+            'Direct injection builds intake valve carbon',
+            'Higher dealer servicing costs than Seat/Skoda'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Basis-Modelle mit Verbundlenkerachse'
+            'Wasserpumpengehäuse undicht, Turbo-Steller klemmt teils',
+            'Trockenes 7-DSG verlangt gefühlvolles Anfahren',
+            'Fond-Beinfreiheit knapper als bei längeren Kombis',
+            'Direkteinspritzung fördert Verkokung an Einlassventilen',
+            'Höhere Wartungskosten als bei Seat oder Skoda'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади балка на версиях до 125 л.с.'
+            'Подтекает помпа и закисает актуатор турбины',
+            'Сухой 7-DSG требует бережной езды в пробках',
+            'Места сзади меньше, чем у более длинных авто',
+            'Нагар на впускных клапанах от прямого впрыска',
+            'Фирменный сервис дороже, чем у Skoda или Seat'
           ]
         },
         specOverrides: {
@@ -3186,38 +3246,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 250 Nm • 6.1 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 250 Н·м • 6.1 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 250 Nm turbo torque & 6.1 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Reliable EA211 belt architecture with strong internals',
+            '250 Nm at 1,500 rpm, brisk 8.4 s sprint',
+            '1,500 kg towing and 535 kg payload',
+            'Multi-link rear suspension and ~66 dB cabin',
+            '5.7–6.5 L/100km (~820 km) with 2.0-like punch'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 250 Nm & ca. 6.1 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Solider EA211-Zahnriemen-Motor mit robustem Unterbau',
+            '250 Nm ab 1.500 U/min, flotte 8,4 s 0–100',
+            '1.500 kg Anhängelast und 535 kg Zuladung',
+            'Mehrlenker-Hinterachse und ruhiger ~66-dB-Innenraum',
+            '5,7–6,5 L/100km (~820 km) bei starkem Durchzug'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 250 Н·м и расход ~6.1 л/100 км',
-            'Эталонный салон A3 8V'
+            'Надёжный ременной EA211 с крепкой поршневой',
+            '250 Н·м с 1 500 об/мин и бодрые 8,4 с',
+            'Буксировка 1 500 кг и нагрузка 535 кг',
+            'Задняя многорычажка и тихий салон ~66 дБ',
+            'Расход 5,7–6,5 л/100 км (~820 км) при отличной тяге'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Dry 7-DSG sits right at 250 Nm limit',
+            'Plastic thermostat/water pump leaks past 100k km',
+            '380 L boot trails Octavia or Civic',
+            'Base trims lack standard rear camera/AEB',
+            'Audi used prices stay high for clean examples'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Trockenes 7-DSG arbeitet am 250-Nm-Limit',
+            'Kunststoff-Thermostat/Wasserpumpe schwitzt ab 100 Tkm',
+            '380 L Kofferraum kleiner als Octavia oder Civic',
+            'Basismodelle oft ohne Rückfahrkamera oder Notbremsassistent',
+            'Gepflegte Exemplare bleiben gebraucht teuer'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Сухой 7-DSG работает на пределе в 250 Н·м',
+            'Пластиковый термостат/помпа текут после 100 тыс.',
+            'Багажник 380 л меньше, чем у Octavia или Civic',
+            'В базовых версиях часто нет камеры и AEB',
+            'Высокая цена на ухоженные экземпляры'
           ]
         },
         specOverrides: {
@@ -3436,38 +3508,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 250 Nm • 5.9 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 250 Н·м • 5.9 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 250 Nm turbo torque & 5.9 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Mature Euro 6 EA211 with timing belt',
+            '8.2 s 0–100, 220 km/h, 250 Nm torque',
+            '1,500 kg towing and 380 L / 1,220 L boot',
+            'Multi-link poise and ~66 dB acoustic cabin',
+            'Cylinder-on-Demand delivers 5.5–6.3 L/100km'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 250 Nm & ca. 5.9 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Ausgereifter Euro-6-EA211 mit robustem Zahnriemen',
+            '8,2 s 0–100, 220 km/h, 250 Nm Drehmoment',
+            '1.500 kg Anhängelast, 380 L / 1.220 L Kofferraum',
+            'Mehrlenker-Komfort und ~66-dB-Akustikverglasung',
+            'Zylinderabschaltung ermöglicht 5,5–6,3 L/100km'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 250 Н·м и расход ~5.9 л/100 км',
-            'Эталонный салон A3 8V'
+            'Зрелый ременной EA211 с нормами Euro 6',
+            '8,2 с до 100, 220 км/ч, тяга 250 Н·м',
+            'Буксировка 1 500 кг, багажник 380–1 220 л',
+            'Многорычажка и акустическая тишина ~66 дБ',
+            'Отключение цилиндров даёт 5,5–6,3 л/100 км'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Dry 7-DSG still capped at 250 Nm',
+            'COD cam-actuators and water pump add complexity',
+            'Compact rear seat with tall center tunnel',
+            'Subtle 2-cylinder hum under light cruise',
+            'Stronger resale keeps purchase prices elevated'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Trockenes 7-DSG weiter auf 250 Nm begrenzt',
+            'COD-Nockenwellensteller und Wasserpumpe erhöhen Komplexität',
+            'Kompakter Fond mit hohem Mitteltunnel',
+            'Leichtes Zweizylinder-Brummen beim ruhigen Gleiten',
+            'Hoher Werterhalt verteuert den Gebrauchtkauf'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Сухой 7-DSG всё ещё ограничен порогом 250 Н·м',
+            'Актуаторы COD и помпа усложняют конструкцию',
+            'Тесноватый второй ряд с высоким тоннелем',
+            'Лёгкая вибрация в 2-цилиндровом режиме',
+            'Высокая ликвидность держит цены на вторичке'
           ]
         },
         specOverrides: {
@@ -3686,38 +3770,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 250 Nm • 5.8 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 250 Н·м • 5.8 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 250 Nm turbo torque & 5.8 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Refined EA211 evo Miller-cycle belt engine',
+            '250 Nm at 1,500 rpm, 8.2 s sprint',
+            '1,500 kg towing and 535 kg payload',
+            'Multi-link rear axle and ~66 dB quietness',
+            '5.4–6.2 L/100km (~860 km) and Euro 6d-TEMP'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 250 Nm & ca. 5.8 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Moderner EA211-evo-Motor mit Zahnriemen und Miller-Zyklus',
+            '250 Nm ab 1.500 U/min, 8,2 s Sprint',
+            '1.500 kg Anhängelast und 535 kg Zuladung',
+            'Mehrlenker-Hinterachse und ~66 dB Ruhe',
+            '5,4–6,2 L/100km (~860 km) nach Euro 6d-TEMP'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 250 Н·м и расход ~5.8 л/100 км',
-            'Эталонный салон A3 8V'
+            'Современный ременной EA211 evo с циклом Миллера',
+            '250 Н·м с 1 500 об/мин, разгон 8,2 с',
+            'Буксировка 1 500 кг и нагрузка 535 кг',
+            'Многорычажка и тихий салон ~66 дБ',
+            'Расход 5,4–6,2 л/100 км (~860 км), Euro 6d-TEMP'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Early 2017–2018 units had cold-start kangarooing',
+            'Optional dry 7-DSG needs gentle urban use',
+            '380 L boot smaller than class-leading rivals',
+            'OPF filter dislikes exclusively short cold trips',
+            'Late-model 8V values remain relatively steep'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Frühe 2017–2018er neigten zum Kaltstart-Ruckeln',
+            'Optionales trockenes 7-DSG verlangt sanften Stadtbetrieb',
+            '380 L Kofferraum kleiner als bei Klassenriesen',
+            'OPF-Filter mag keine reinen Kalt-Kurzstrecken',
+            'Späte 8V-Baujahre bleiben gebraucht recht teuer'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Ранние авто 2017–2018 гг. дёргались на холодную',
+            'Сухой 7-DSG требует аккуратной езды в городе',
+            'Багажник 380 л скромнее лидеров класса',
+            'Сажевый OPF не любит короткие холодные поездки',
+            'Поздние 8V сохраняют высокую цену на рынке'
           ]
         },
         specOverrides: {
@@ -3920,38 +4016,50 @@ registerAutoDuelVehicle({
           de: '✦ 204 PS / 350 Nm • ~35 km E-Reichweite • Robustes 6-DSG',
           ru: '✦ 204 л.с. / 350 Н·м • ~35 км на токе • Мокрая 6-DSG'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Silent 30–38 km electric city commute',
-            'Combined 204 hp / 350 Nm boost when needed',
-            'Low road tax & tough wet 6-DSG'
+            'Tough wet 6-DSG (DQ400e) handles 350 Nm',
+            '204 HP combined punch, 7.6 s 0–100',
+            '1,400 kg towing despite plug-in hybrid hardware',
+            'Whisper-quiet EV commuting (~30–40 km)',
+            'Low 2.5–4.5 L/100km when charged daily'
           ],
           de: [
-            '30–38 km rein elektrisch pendeln',
-            '204 PS / 350 Nm Systemleistung',
-            'Niedrige Steuer & robustes 6-DSG'
+            'Robustes nasses 6-DSG (DQ400e) hält 350 Nm',
+            '204 PS Systemleistung, 7,6 s 0–100',
+            '1.400 kg Anhängelast trotz Plug-in-Hybrid-Technik',
+            'Flüsterleises E-Pendeln (~30–40 km rein elektrisch)',
+            'Niedrige 2,5–4,5 L/100km bei täglichem Laden'
           ],
           ru: [
-            '30–38 км по городу на чистом токе',
-            'Суммарные 204 л.с. и 350 Н·м',
-            'Низкий налог и крепкая 6-DSG'
+            'Крепкий мокрый 6-DSG (DQ400e) держит 350 Н·м',
+            'Суммарные 204 л.с. и разгон за 7,6 с',
+            'Буксировка 1 400 кг даже с гибридной силовой',
+            'Бесшумный ход на электротяге (~30–40 км)',
+            'Расход 2,5–4,5 л/100 км при ежедневной зарядке'
           ]
         },
         notableNegatives: {
           en: [
-            'Boot drops from 380 L to 280 L',
-            'Extra weight (~1,540 kg) dulls agility',
-            'High-voltage battery/coolant repairs costly out of warranty'
+            'DQ400e mechatronics and HV battery are costly',
+            'Extra hybrid weight blunts cornering agility',
+            'Battery shrinks boot to 280 L and tank to 40 L',
+            'Cold starts fire petrol engine abruptly',
+            '6–7 L/100km once 8.8 kWh battery depletes'
           ],
           de: [
-            'Kofferraum schrumpft auf 280 L',
-            'Höheres Gewicht (~1.540 kg)',
-            'HV-Batterie/Kühlventile außerhalb Garantie teuer'
+            'DQ400e-Mechatronik und Hochvoltakku im Defektfall teuer',
+            'Zusatzgewicht des Hybrids mindert die Kurvenagilität',
+            'Akku schrumpft Kofferraum auf 280 L, Tank auf 40 L',
+            'Benziner springt bei Kälte teils ruppig an',
+            '6–7 L/100km Verbrauch bei leerem 8,8-kWh-Akku'
           ],
           ru: [
-            'Багажник уменьшен до 280 л',
-            'Выше масса (~1540 кг)',
-            'Ремонт высоковольтной части дорог'
+            'Мехатроник DQ400e и высоковольтная батарея дороги',
+            'Лишний вес гибрида снижает азарт в поворотах',
+            'Батарея урезает багажник до 280 л и бак до 40 л',
+            'ДВС подключается с заметным толчком на холодную',
+            'Без заряда батареи (8,8 кВт·ч) ест 6–7 л/100 км'
           ]
         },
         specOverrides: {
@@ -4169,38 +4277,50 @@ registerAutoDuelVehicle({
           de: '✦ Gen3-Kettenmotor • 250 Nm • 7.1 L/100km',
           ru: '✦ Цепной Gen3 • 250 Н·м • 7.1 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Updated Gen3 chain fixes 8P oil consumption',
-            'Smooth 250 Nm turbo torque & 7.1 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'EA888 Gen 3 fixes Gen 2 oil-burning flaws',
+            '6.8–7.2 s 0–100, 232 km/h, optional Quattro',
+            '1,600 kg towing and 535 kg payload',
+            'Multi-link rear axle and ~66 dB refinement',
+            'Cheaper to buy and insure than S3'
           ],
           de: [
-            'Gen3-Motor löst 8P-Ölverbrauch',
-            'Ruhige 250 Nm & ca. 7.1 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'EA888 Gen 3 behebt alten Gen-2-Ölverbrauch',
+            '6,8–7,2 s 0–100, 232 km/h, optional Quattro',
+            '1.600 kg Anhängelast und 535 kg Zuladung',
+            'Mehrlenker-Hinterachse und leiser ~66-dB-Innenraum',
+            'Deutlich günstiger in Kauf und Unterhalt als S3'
           ],
           ru: [
-            'Gen3 решил проблему масложора 8P',
-            'Ровная тяга 250 Н·м и расход ~7.1 л/100 км',
-            'Эталонный салон A3 8V'
+            'EA888 Gen 3 решил проблему масложора Gen 2',
+            'Разгон 6,8–7,2 с, 232 км/ч, опция Quattro',
+            'Буксировка 1 600 кг и нагрузка 535 кг',
+            'Задняя многорычажка и тихий салон ~66 дБ',
+            'Заметно дешевле в покупке и содержании, чем S3'
           ]
         },
         notableNegatives: {
           en: [
-            'Higher fuel & insurance costs',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Plastic water pump/thermostat leaks; FWD uses dry DQ200',
+            'FWD struggles for traction off the line',
+            'Quattro shrinks boot; tight rear center seat',
+            'S-Line trim rides firmly over broken tarmac',
+            '6.7–7.8 L/100km climbs fast in city traffic'
           ],
           de: [
-            'Höherer Verbrauch & Versicherung',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Wasserpumpe/Thermostat undicht; Fronttriebler mit trockenem DQ200',
+            'Frontantrieb ringt beim Anfahren um Traktion',
+            'Quattro verkleinert Kofferraum; enger Mittelsitz hinten',
+            'S-Line-Sportfahrwerk poltert auf schlechten Straßen',
+            '6,7–7,8 L/100km steigen im Stadtverkehr deutlich'
           ],
           ru: [
-            'Выше расход и страховка',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Течёт термостат/помпа; передний привод с сухим DQ200',
+            'Передний привод буксует при резком старте',
+            'Quattro уменьшает багажник; тесный центр сзади',
+            'Жёсткая подвеска S-Line на разбитом асфальте',
+            'Расход 6,7–7,8 л/100 км быстро растёт в пробках'
           ]
         },
         specOverrides: {
@@ -4644,38 +4764,50 @@ registerAutoDuelVehicle({
           de: '✦ Gen3-Kettenmotor • 320 Nm • 7.3 L/100km',
           ru: '✦ Цепной Gen3 • 320 Н·м • 7.3 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Updated Gen3 chain fixes 8P oil consumption',
-            'Smooth 320 Nm turbo torque & 7.3 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Durable EA888 Gen 3B with wet 7-DSG (DQ381)',
+            '6.4–6.7 s 0–100, 320 Nm, 244 km/h',
+            '1,600 kg towing and 5-door practical hatchback',
+            'Multi-link chassis and ~66 dB Autobahn poise',
+            'Strong resale demand for non-S3 flagship'
           ],
           de: [
-            'Gen3-Motor löst 8P-Ölverbrauch',
-            'Ruhige 320 Nm & ca. 7.3 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Haltbarer EA888 Gen 3B mit nassem 7-DSG (DQ381)',
+            '6,4–6,7 s 0–100, 320 Nm, 244 km/h',
+            '1.600 kg Anhängelast im praktischen 5-Türer',
+            'Mehrlenker-Fahrwerk und ~66 dB Autobahn-Ruhe',
+            'Hoher Werterhalt als starkes Modell unterhalb S3'
           ],
           ru: [
-            'Gen3 решил проблему масложора 8P',
-            'Ровная тяга 320 Н·м и расход ~7.3 л/100 км',
-            'Эталонный салон A3 8V'
+            'Надёжный EA888 Gen 3B с мокрым 7-DSG (DQ381)',
+            'Разгон 6,4–6,7 с, 320 Н·м, 244 км/ч',
+            'Буксировка 1 600 кг и практичный 5-дверный кузов',
+            'Многорычажное шасси и тишина ~66 дБ на трассе',
+            'Высокая ликвидность предтоповой версии до S3'
           ]
         },
         notableNegatives: {
           en: [
-            'Higher fuel & insurance costs',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Thermostat housing leaks; wet DSG needs 60k service',
+            'FWD spins wheels easily in wet weather',
+            '380 L boot smaller on optional Quattro',
+            'Firm sports suspension on 18-inch wheels',
+            '6.9–7.9 L/100km and higher insurance/tax'
           ],
           de: [
-            'Höherer Verbrauch & Versicherung',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Thermostatgehäuse schwitzt; nasses DSG braucht 60-Tkm-Service',
+            'Frontantrieb dreht bei Nässe schnell durch',
+            '380 L Kofferraum schrumpft bei optionalem Quattro',
+            'Straffes Sportfahrwerk auf 18-Zoll-Rädern',
+            '6,9–7,9 L/100km sowie höhere Steuer & Versicherung'
           ],
           ru: [
-            'Выше расход и страховка',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Подтекает корпус термостата; мокрой DSG нужно ТО',
+            'Передний привод легко срывается в букс в дождь',
+            'С опциональным Quattro багажник меньше 380 л',
+            'Жёсткий ход на 18-дюймовых дисках',
+            'Расход 6,9–7,9 л/100 км и повышенный налог'
           ]
         },
         specOverrides: {
@@ -5120,38 +5252,50 @@ registerAutoDuelVehicle({
           de: '✦ 250 Nm Common-Rail • 4.5 L/100km • 210 Tkm Riemen',
           ru: '✦ 250 Н·м Common-Rail • 4.5 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '4.5 L/100km-world highway economy',
-            'Strong 250 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            'EA288 cures old EA189 injector/EGR woes',
+            '250 Nm at 1,500 rpm pulls smoothly',
+            '1,500 kg towing and 380 L / 1,220 L boot',
+            'Quiet ~66 dB cabin and 5-star Euro NCAP',
+            '4.2–4.8 L/100km (~1,110 km) and low tax'
           ],
           de: [
-            '4.5 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 250 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            'EA288 behebt alte EA189-Injektor- und AGR-Probleme',
+            '250 Nm ab 1.500 U/min ziehen gleichmäßig',
+            '1.500 kg Anhängelast, 380 L / 1.220 L Kofferraum',
+            'Ruhiger ~66-dB-Innenraum und 5 Sterne Euro NCAP',
+            '4,2–4,8 L/100km (~1.110 km), günstige Steuer'
           ],
           ru: [
-            'Реальный расход 4.5 л/100 км на трассе',
-            'Уверенная тяга 250 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'EA288 избавил от болячек форсунок и EGR прежнего EA189',
+            'Тяга 250 Н·м с 1 500 об/мин уверенна',
+            'Буксировка 1 500 кг и багажник 380–1 220 л',
+            'Тихий салон ~66 дБ и 5 звёзд Euro NCAP',
+            'Расход 4,2–4,8 л/100 км (~1 110 км), малый налог'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Torsion-beam rear on 1.6 TDI'
+            'Dry 7-DSG and switchable water pump need care',
+            '10.7 s 0–100 feels modest above 120 km/h',
+            'Torsion-beam rear axle and tall center tunnel',
+            'Short commutes trigger frequent DPF regens',
+            'Euro 5 rating limits future city access'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Verbundlenkerachse beim 1.6 TDI'
+            'Trockenes 7-DSG und schaltbare Wasserpumpe beachten',
+            '10,7 s 0–100 wirken über 120 km/h zäh',
+            'Verbundlenker-Achse und hoher Mitteltunnel hinten',
+            'Kurzstrecken erzwingen häufige DPF-Regenerationen',
+            'Euro-5-Norm schränkt künftige Innenstadt-Zufahrt ein'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'У 1.6 TDI сзади балка'
+            'Сухой 7-DSG и управляемая помпа требуют внимания',
+            'Разгон 10,7 с скромный выше 120 км/ч',
+            'Задняя балка и высокий центральный тоннель',
+            'Короткие поездки ведут к частым прожигам DPF',
+            'Нормы Euro 5 ограничивают въезд в ряд городов'
           ]
         },
         specOverrides: {
@@ -5378,38 +5522,50 @@ registerAutoDuelVehicle({
           de: '✦ 250 Nm Common-Rail • 4.4 L/100km • 210 Tkm Riemen',
           ru: '✦ 250 Н·м Common-Rail • 4.4 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '4.4 L/100km-world highway economy',
-            'Strong 250 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            '210,000 km timing belt on reliable EA288',
+            '250 Nm low-end torque for effortless cruising',
+            '1,500 kg towing and 535 kg payload',
+            '5-star safety and class-leading ~66 dB cabin',
+            '4.1–4.7 L/100km (~1,140 km) and Euro 6'
           ],
           de: [
-            '4.4 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 250 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            '210.000 km Zahnriemenintervall beim robusten EA288',
+            '250 Nm frühes Drehmoment für entspanntes Gleiten',
+            '1.500 kg Anhängelast und 535 kg Zuladung',
+            '5-Sterne-Sicherheit und leiser ~66-dB-Innenraum',
+            '4,1–4,7 L/100km (~1.140 km) mit Euro 6'
           ],
           ru: [
-            'Реальный расход 4.4 л/100 км на трассе',
-            'Уверенная тяга 250 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'Ремень ГРМ на 210 000 км у надёжного EA288',
+            'Тяга 250 Н·м с низов для спокойной трассы',
+            'Буксировка 1 500 кг и нагрузка 535 кг',
+            '5 звёзд безопасности и тишина ~66 дБ',
+            'Расход 4,1–4,7 л/100 км (~1 140 км) и Euro 6'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Torsion-beam rear on 1.6 TDI'
+            'Optional dry 7-DSG dislikes heavy city jams',
+            '10.5 s sprint lacks 2.0 TDI overtaking punch',
+            'Torsion-beam rear axle (<122 HP) less supple',
+            'DPF and EGR clog on short urban errands',
+            'Higher used price than Seat Leon 1.6 TDI'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Verbundlenkerachse beim 1.6 TDI'
+            'Optionales trockenes 7-DSG leidet im Stadtstau',
+            '10,5 s Sprint ohne die Überholkraft des 2.0 TDI',
+            'Verbundlenker-Achse (<122 PS) weniger geschmeidig',
+            'DPF und AGR verkoken im reinen Kurzstreckenbetrieb',
+            'Gebraucht teurer als ein Seat Leon 1.6 TDI'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'У 1.6 TDI сзади балка'
+            'Сухой 7-DSG не любит плотные городские пробки',
+            'Разгон 10,5 с уступает обгонной тяге 2.0 TDI',
+            'Задняя балка (<122 л.с.) жёстче многорычажки',
+            'DPF и EGR забиваются при коротких поездках',
+            'На вторичке дороже Seat Leon 1.6 TDI'
           ]
         },
         specOverrides: {
@@ -5636,38 +5792,50 @@ registerAutoDuelVehicle({
           de: '✦ 250 Nm Common-Rail • 4.5 L/100km • 210 Tkm Riemen',
           ru: '✦ 250 Н·м Common-Rail • 4.5 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '4.5 L/100km-world highway economy',
-            'Strong 250 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            'Late-series EA288 with 210k timing belt',
+            '250 Nm at 1,500 rpm, 10.2 s sprint',
+            '1,500 kg towing and dual-floor 380 L boot',
+            'Minimalist luxury cabin at ~66 dB',
+            '4.2–4.8 L/100km (~1,110 km) and low tax'
           ],
           de: [
-            '4.5 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 250 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            'Später EA288 mit 210.000-km-Zahnriemenintervall',
+            '250 Nm ab 1.500 U/min, 10,2 s Sprint',
+            '1.500 kg Anhängelast, 380 L Kofferraum',
+            'Edles, minimalistisches Cockpit bei ~66 dB',
+            '4,2–4,8 L/100km (~1.110 km), geringe Steuer'
           ],
           ru: [
-            'Реальный расход 4.5 л/100 км на трассе',
-            'Уверенная тяга 250 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'Поздний EA288 с интервалом ремня 210 тыс. км',
+            '250 Н·м с 1 500 об/мин, разгон 10,2 с',
+            'Буксировка 1 500 кг, багажник 380 л с двойным полом',
+            'Премиальный минимализм салона и тишина ~66 дБ',
+            'Расход 4,2–4,8 л/100 км (~1 110 км), низкий налог'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Torsion-beam rear on 1.6 TDI'
+            'Dry 7-DSG and EGR cooler remain watchpoints',
+            '5-speed/6-speed pace still slower than 2.0 TDI',
+            'Torsion-beam rear axle over sharp potholes',
+            'Diesel needs regular motorway runs for DPF',
+            'Lacks AdBlue SCR of final 30 TDI'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Verbundlenkerachse beim 1.6 TDI'
+            'Trockenes 7-DSG und AGR-Kühler bleiben Schwachstellen',
+            'Durchzug weiter deutlich hinter dem 2.0 TDI',
+            'Verbundlenker-Hinterachse auf scharfen Schlaglöchern',
+            'Diesel braucht regelmäßige Autobahnfahrt für den DPF',
+            'Ohne AdBlue-SCR des späteren 30 TDI'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'У 1.6 TDI сзади балка'
+            'Сухой 7-DSG и охладитель EGR требуют внимания',
+            'Динамика заметно скромнее версии 2.0 TDI',
+            'Задняя балка жёстче на острых ямах',
+            'Дизелю нужен регулярный выезд на трассу для DPF',
+            'Нет системы AdBlue SCR, как у позднего 30 TDI'
           ]
         },
         specOverrides: {
@@ -5894,38 +6062,50 @@ registerAutoDuelVehicle({
           de: '✦ 340 Nm Common-Rail • 4.9 L/100km • 210 Tkm Riemen',
           ru: '✦ 340 Н·м Common-Rail • 4.9 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '4.9 L/100km-world highway economy',
-            'Strong 340 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            'Rock-solid EA288 block and wet 6-DSG',
+            '340 Nm torque, 8.3–8.6 s, optional Quattro',
+            '1,600 kg towing and 535 kg payload',
+            'Multi-link rear poise and ~66 dB quietness',
+            '4.6–5.6 L/100km (~1,020 km) benchmark commuter'
           ],
           de: [
-            '4.9 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 340 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            'Sehr solider EA288-Block und nasses 6-DSG',
+            '340 Nm Drehmoment, 8,3–8,6 s, optional Quattro',
+            '1.600 kg Anhängelast und 535 kg Zuladung',
+            'Mehrlenker-Hinterachse und leise ~66 dB',
+            '4,6–5,6 L/100km (~1.020 km) als Langstrecken-Benchmark'
           ],
           ru: [
-            'Реальный расход 4.9 л/100 км на трассе',
-            'Уверенная тяга 340 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'Крепкий блок EA288 и выносливый мокрый 6-DSG',
+            '340 Н·м момента, 8,3–8,6 с, опция Quattro',
+            'Буксировка 1 600 кг и нагрузка 535 кг',
+            'Задняя многорычажка и тишина ~66 дБ',
+            'Расход 4,6–5,6 л/100 км (~1 020 км) — эталон трассы'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Higher diesel tax'
+            'Switchable water pump and EGR cooler wear',
+            'Wet DSG requires strict 60,000 km oil changes',
+            'Tighter rear room than Golf/Octavia rivals',
+            'Early Euro 6 lacks AdBlue SCR of 35 TDI',
+            'Strong demand keeps used prices high'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Höhere Diesel-Steuer'
+            'Schaltbare Wasserpumpe und AGR-Kühler als Verschleißteil',
+            'Nasses DSG verlangt pünktlichen 60.000-km-Ölwechsel',
+            'Knapperer Fond als bei Golf oder Octavia',
+            'Frühe Euro-6-Modelle ohne AdBlue-SCR des 35 TDI',
+            'Hohe Nachfrage hält Gebrauchtwagenpreise oben'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'Выше дизельный налог'
+            'Управляемая помпа и охладитель EGR изнашиваются',
+            'Мокрый DSG требует замены масла каждые 60 тыс.',
+            'Места сзади меньше, чем у Golf или Octavia',
+            'Ранний Euro 6 ещё без AdBlue SCR версии 35 TDI',
+            'Высокий спрос держит цены на вторичке'
           ]
         },
         specOverrides: {
@@ -6152,38 +6332,50 @@ registerAutoDuelVehicle({
           de: '✦ 380 Nm Common-Rail • 5.4 L/100km • 210 Tkm Riemen',
           ru: '✦ 380 Н·м Common-Rail • 5.4 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '5.4 L/100km-world highway economy',
-            'Strong 380 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            'Wet 6-DSG handles 380 Nm with ease',
+            '6.9–7.3 s 0–100, 234 km/h, Quattro option',
+            'Class-leading 1,800 kg braked towing capacity',
+            'Multi-link chassis and ~66 dB cabin quietness',
+            '5.0–6.2 L/100km (~925 km) for hot-hatch pace'
           ],
           de: [
-            '5.4 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 380 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            'Nasses 6-DSG verkraftet 380 Nm mühelos',
+            '6,9–7,3 s 0–100, 234 km/h, optional Quattro',
+            'Klassenbeste 1.800 kg Anhängelast gebremst',
+            'Mehrlenker-Fahrwerk und ~66 dB Innenraumruhe',
+            '5,0–6,2 L/100km (~925 km) bei Sport-Tempo'
           ],
           ru: [
-            'Реальный расход 5.4 л/100 км на трассе',
-            'Уверенная тяга 380 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'Мокрый 6-DSG легко переваривает 380 Н·м',
+            '6,9–7,3 с до 100, 234 км/ч, опция Quattro',
+            'Лучшая в классе буксировка 1 800 кг',
+            'Многорычажка и тихий салон ~66 дБ',
+            'Расход 5,0–6,2 л/100 км (~925 км) при драйве'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Higher diesel tax'
+            'Early CUNA 184 HP engines burn oil past 120k',
+            'Wet DSG and Haldex Quattro add service bills',
+            'Quattro shrinks boot; tall rear center tunnel',
+            'Firm S-Line suspension on 18-inch alloys',
+            'Higher tax, insurance, and pre-SCR Euro 6'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Höhere Diesel-Steuer'
+            'Frühe 184-PS-CUNA-Motoren brauchen ab 120 Tkm oft Öl',
+            'Nasses DSG und Haldex-Quattro erhöhen Wartungskosten',
+            'Quattro verkleinert Kofferraum; hoher Mitteltunnel',
+            'Straffes S-Line-Sportfahrwerk mit 18-Zoll-Rädern',
+            'Höhere Steuer & Versicherung, noch ohne SCR'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'Выше дизельный налог'
+            'Ранние 184-сильные CUNA склонны к расходу масла',
+            'Мокрый DSG и муфта Haldex удорожают сервис',
+            'Quattro урезает багажник; высокий тоннель',
+            'Жёсткая подвеска S-Line на 18-х колёсах',
+            'Выше налог и страховка, нет AdBlue SCR'
           ]
         },
         specOverrides: {
@@ -6394,38 +6586,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 200 Nm • 5.7 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 200 Н·м • 5.7 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 200 Nm turbo torque & 5.7 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Mature WLTP 1.0 TFSI belt engine',
+            '200 Nm torque delivers crisp 9.9 s sprint',
+            '380 L / 1,220 L boot with dual floor',
+            '5-star safety and ~66 dB acoustic cabin',
+            '5.3–6.1 L/100km (~875 km) and Euro 6d-TEMP'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 200 Nm & ca. 5.7 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Ausgereifter WLTP-1.0-TFSI mit Zahnriemen',
+            '200 Nm sorgen für spritzigen 9,9-s-Sprint',
+            '380 L / 1.220 L Kofferraum mit Ladeboden',
+            '5-Sterne-Sicherheit und ~66 dB Akustik-Innenraum',
+            '5,3–6,1 L/100km (~875 km) mit Euro 6d-TEMP'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 200 Н·м и расход ~5.7 л/100 км',
-            'Эталонный салон A3 8V'
+            'Зрелый ременной 1.0 TFSI стандарта WLTP',
+            '200 Н·м обеспечивают живой разгон за 9,9 с',
+            'Багажник 380 / 1 220 л с двойным полом',
+            '5 звёзд безопасности и тишина ~66 дБ',
+            'Расход 5,3–6,1 л/100 км (~875 км), Euro 6d-TEMP'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            '1.0/1.2 models use torsion-beam rear'
+            'Optional dry 7-DSG wears faster in jams',
+            '3-cylinder feels strained above 140 km/h',
+            'Torsion-beam rear axle (<122 HP) less plush',
+            'OPF particulate filter dislikes short cold trips',
+            'Late-model Audi prices remain steep used'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Basis-Modelle mit Verbundlenkerachse'
+            'Optionales trockenes 7-DSG verschleißt im Stau schneller',
+            'Dreizylinder wirkt über 140 km/h angestrengter',
+            'Verbundlenker-Achse (<122 PS) weniger geschmeidig',
+            'OPF-Partikelfilter mag keine reinen Kalt-Kurzstrecken',
+            'Späte Audi-Baujahre bleiben gebraucht recht teuer'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади балка на версиях до 125 л.с.'
+            'Опциональный сухой 7-DSG быстрее изнашивается в пробках',
+            'Трёхцилиндровый мотор тускнеет после 140 км/ч',
+            'Задняя балка (<122 л.с.) жёстче многорычажки',
+            'Сажевый OPF не любит короткие холодные поездки',
+            'Свежие годы выпуска дороги на вторичном рынке'
           ]
         },
         specOverrides: {
@@ -6866,38 +7070,50 @@ registerAutoDuelVehicle({
           de: '✦ Erdgas + Benzin • 200 Nm • 5.1 L/100km',
           ru: '✦ Метан + бензин • 200 Н·м • 5.1 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 200 Nm turbo torque & 5.1 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Modern 1.5L EA211 evo CNG belt engine',
+            '200 Nm at 1,400 rpm, 9.4 s sprint',
+            '380 L chassis tech with 5-star Euro NCAP',
+            'Quiet ~66 dB cabin and clean Euro 6d-TEMP',
+            'Ultra-cheap ~3.5 kg/100km CNG fuel bills'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 200 Nm & ca. 5.1 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Moderner 1,5-L-EA211-evo-Erdgasmotor mit Zahnriemen',
+            '200 Nm ab 1.400 U/min, 9,4 s Sprint',
+            'Moderne MQB-Technik mit 5 Sternen Euro NCAP',
+            'Leiser ~66-dB-Innenraum und sauberes Euro 6d-TEMP',
+            'Extrem günstige ~3,5 kg/100km CNG-Kosten'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 200 Н·м и расход ~5.1 л/100 км',
-            'Эталонный салон A3 8V'
+            'Современный ременной 1.5 EA211 evo на метане',
+            '200 Н·м с 1 400 об/мин и разгон 9,4 с',
+            'Платформа MQB и 5 звёзд Euro NCAP',
+            'Тихий салон ~66 дБ и чистый Euro 6d-TEMP',
+            'Сверхнизкие затраты ~3,5 кг/100 км на метане'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Dry 7-DSG and CNG valves add complexity',
+            'Tiny 9 L petrol reserve (~490 km CNG range)',
+            'CNG tanks shrink boot down to 280 L',
+            'Multi-link comfort offset by heavier rear tanks',
+            'Sparse CNG refueling stations outside main corridors'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Trockenes 7-DSG und Gasventile erhöhen Komplexität',
+            'Winziger 9-L-Benzin-Nottank (~490 km CNG-Reichweite)',
+            'CNG-Tanks verkleinern den Kofferraum auf 280 L',
+            'Schwere Gastanks im Heck belasten das Fahrwerk',
+            'Dünnes CNG-Tankstellennetz abseits großer Routen'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Сухой 7-DSG и газовая арматура усложняют сервис',
+            'Крошечный бензобак 9 л (~490 км на газе)',
+            'Газовые баллоны сжимают багажник до 280 л',
+            'Тяжёлые баллоны сзади нагружают подвеску',
+            'Мало метановых АЗС вдали от магистралей'
           ]
         },
         specOverrides: {
@@ -7115,38 +7331,50 @@ registerAutoDuelVehicle({
           de: '✦ Zahnriemen-Motor (ohne 8P-Kettenproblem) • 250 Nm • 5.9 L/100km',
           ru: '✦ Ремень ГРМ (без проблем цепи 8P) • 250 Н·м • 5.9 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Belt-driven EA211 solves 8P timing-chain issues',
-            'Smooth 250 Nm turbo torque & 5.9 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Updated 1.5L EA211 evo with timing belt',
+            '250 Nm at 1,500 rpm, 8.2 s sprint',
+            '1,500 kg towing and 380 L / 1,220 L boot',
+            'Multi-link rear axle and ~66 dB cabin',
+            '5.5–6.3 L/100km (~850 km), Euro 6d-TEMP OPF'
           ],
           de: [
-            'Zahnriemen-EA211 löst 8P-Kettenprobleme',
-            'Ruhige 250 Nm & ca. 5.9 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Überarbeiteter 1,5-L-EA211-evo mit Zahnriemen',
+            '250 Nm ab 1.500 U/min, 8,2 s Sprint',
+            '1.500 kg Anhängelast, 380 L / 1.220 L Kofferraum',
+            'Mehrlenker-Hinterachse und ~66-dB-Innenraum',
+            '5,5–6,3 L/100km (~850 km), Euro 6d-TEMP'
           ],
           ru: [
-            'Ременной EA211 избавлен от проблем цепи 8P',
-            'Ровная тяга 250 Н·м и расход ~5.9 л/100 км',
-            'Эталонный салон A3 8V'
+            'Обновлённый 1.5 EA211 evo с ремнём ГРМ',
+            '250 Н·м с 1 500 об/мин, разгон 8,2 с',
+            'Буксировка 1 500 кг, багажник 380–1 220 л',
+            'Задняя многорычажка и тихий салон ~66 дБ',
+            'Расход 5,5–6,3 л/100 км (~850 км), Euro 6d-TEMP'
           ]
         },
         notableNegatives: {
           en: [
-            '7-speed dry DSG needs smooth-shift check',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Dry 7-DSG capped at 250 Nm; water pump leaks',
+            'Manual lacks 2.0-class low-end surge',
+            'Compact rear legroom and tall center tunnel',
+            'OPF filter dislikes constant short cold trips',
+            'Late 8V facelift holds steep used pricing'
           ],
           de: [
-            '7-Gang-Trocken-DSG auf Ruckeln prüfen',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Trockenes 7-DSG bei 250 Nm am Limit; Wasserpumpe schwitzt',
+            'Handschalter ohne die Druckwelle des 2.0 TFSI',
+            'Knappe Rückbank und hoher Mitteltunnel',
+            'OPF mag keine ständigen Kalt-Kurzstrecken',
+            'Spätes 8V-Facelift bleibt gebraucht preisintensiv'
           ],
           ru: [
-            'Проверить сухую 7-DSG в пробках',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Сухой 7-DSG на лимите 250 Н·м; подтекает помпа',
+            'На низах нет напора старшего 2.0 TFSI',
+            'Тесноватый второй ряд и высокий тоннель',
+            'OPF не любит постоянные короткие холодные поездки',
+            'Рестайлинг 8V остаётся дорогим на вторичке'
           ]
         },
         specOverrides: {
@@ -7348,38 +7576,50 @@ registerAutoDuelVehicle({
           de: '✦ Gen3-Kettenmotor • 320 Nm • 7.4 L/100km',
           ru: '✦ Цепной Gen3 • 320 Н·м • 7.4 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Updated Gen3 chain fixes 8P oil consumption',
-            'Smooth 320 Nm turbo torque & 7.4 L/100km economy',
-            'Class-leading 8V interior & refinement'
+            'Final-edition EA888 Gen 3B + wet 7-DSG',
+            '6.8 s 0–100, 320 Nm, 242 km/h',
+            '1,600 kg towing with 5-door practicality',
+            'Multi-link suspension and ~66 dB luxury cabin',
+            'Euro 6d-TEMP compliant with strong resale'
           ],
           de: [
-            'Gen3-Motor löst 8P-Ölverbrauch',
-            'Ruhige 320 Nm & ca. 7.4 L/100km Verbrauch',
-            'Top-Innenraum & hohe Wertstabilität'
+            'Ausgereifter EA888 Gen 3B mit nassem 7-DSG',
+            '6,8 s 0–100, 320 Nm, 242 km/h',
+            '1.600 kg Anhängelast im praktischen 5-Türer',
+            'Mehrlenker-Fahrwerk und leises ~66-dB-Cockpit',
+            'Sauberes Euro 6d-TEMP mit starkem Werterhalt'
           ],
           ru: [
-            'Gen3 решил проблему масложора 8P',
-            'Ровная тяга 320 Н·м и расход ~7.4 л/100 км',
-            'Эталонный салон A3 8V'
+            'Доработанный EA888 Gen 3B и мокрый 7-DSG',
+            'Разгон 6,8 с, 320 Н·м, максималка 242 км/ч',
+            'Буксировка 1 600 кг и удобный 5-дверный кузов',
+            'Многорычажка и тихий премиум-салон ~66 дБ',
+            'Нормы Euro 6d-TEMP и высокая ликвидность'
           ]
         },
         notableNegatives: {
           en: [
-            'Higher fuel & insurance costs',
-            'Plastic water-pump / thermostat housing leaks over time',
-            'Tighter rear space than Golf'
+            'Plastic thermostat housing and wet DSG oil service',
+            'Front-drive variants spin tires on wet tarmac',
+            'Optional Quattro shrinks boot below 380 L',
+            'OPF exhaust mutes sound; firm S-Line ride',
+            '7.0–7.8 L/100km (~675 km) and higher tax'
           ],
           de: [
-            'Höherer Verbrauch & Versicherung',
-            'Kunststoff-Wasserpumpe/-Thermostat im Alter undicht',
-            'Fond enger als im Golf'
+            'Kunststoff-Thermostatgehäuse und DSG-Ölservice alle 60 Tkm',
+            'Fronttriebler verlieren bei Nässe rasch Traktion',
+            'Optionaler Quattro schrumpft Kofferraum unter 380 L',
+            'OPF dämpft Klang; straffes S-Line-Sportfahrwerk',
+            '7,0–7,8 L/100km (~675 km) und höhere Steuer'
           ],
           ru: [
-            'Выше расход и страховка',
-            'Пластиковый корпус помпы/термостата со временем течёт',
-            'Сзади теснее Golf'
+            'Пластиковый термостат и сервис мокрой DSG (60 тыс.)',
+            'Передний привод буксует на мокром асфальте',
+            'С Quattro багажник меньше стандартных 380 л',
+            'OPF глушит звук, а S-Line жёстко проходит ямы',
+            'Расход 7,0–7,8 л/100 км (~675 км) и налог'
           ]
         },
         specOverrides: {
@@ -7800,38 +8040,50 @@ registerAutoDuelVehicle({
           de: '✦ 204 PS / 350 Nm • ~35 km E-Reichweite • Robustes 6-DSG',
           ru: '✦ 204 л.с. / 350 Н·м • ~35 км на токе • Мокрая 6-DSG'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Silent 30–38 km electric city commute',
-            'Combined 204 hp / 350 Nm boost when needed',
-            'Low road tax & tough wet 6-DSG'
+            'Wet 6-DSG (DQ400e) handles 350 Nm reliably',
+            '204 HP combined output, 7.6 s sprint',
+            '1,400 kg towing capability for a PHEV',
+            'Silent ~35–42 km electric commuting at ~66 dB',
+            '2.5–4.5 L/100km when charged daily, Euro 6d-TEMP'
           ],
           de: [
-            '30–38 km rein elektrisch pendeln',
-            '204 PS / 350 Nm Systemleistung',
-            'Niedrige Steuer & robustes 6-DSG'
+            'Nasses 6-DSG (DQ400e) verkraftet 350 Nm zuverlässig',
+            '204 PS Systemleistung, 7,6 s Sprint',
+            '1.400 kg Anhängelast für einen Plug-in-Hybrid',
+            'Leises ~35–42 km E-Pendeln im ~66-dB-Innenraum',
+            '2,5–4,5 L/100km bei täglichem Laden, Euro 6d-TEMP'
           ],
           ru: [
-            '30–38 км по городу на чистом токе',
-            'Суммарные 204 л.с. и 350 Н·м',
-            'Низкий налог и крепкая 6-DSG'
+            'Мокрый 6-DSG (DQ400e) надёжно держит 350 Н·м',
+            '204 л.с. суммарно и разгон за 7,6 с',
+            'Буксировка 1 400 кг — редкость для PHEV',
+            'Бесшумный ход ~35–42 км на электротяге',
+            'Расход 2,5–4,5 л/100 км с зарядкой, Euro 6d-TEMP'
           ]
         },
         notableNegatives: {
           en: [
-            'Boot drops from 380 L to 280 L',
-            'Extra weight (~1,540 kg) dulls agility',
-            'High-voltage battery/coolant repairs costly out of warranty'
+            'Complex HV battery and DQ400e repair risks',
+            'Heavy battery pack dulls front-end agility',
+            'Boot shrinks to 280 L; 40 L tank',
+            'Abrupt petrol kick-in on cold mornings',
+            'Thirsty ~6.5 L/100km when battery runs flat'
           ],
           de: [
-            'Kofferraum schrumpft auf 280 L',
-            'Höheres Gewicht (~1.540 kg)',
-            'HV-Batterie/Kühlventile außerhalb Garantie teuer'
+            'Komplexer Hochvoltakku und DQ400e-Reparaturkosten',
+            'Hohes Akkugewicht mindert die Einlenk-Agilität',
+            'Kofferraum schrumpft auf 280 L; nur 40-L-Tank',
+            'Ruppiges Anspringen des Benziners bei Kälte',
+            'Durstige ~6,5 L/100km mit leerem Akku'
           ],
           ru: [
-            'Багажник уменьшен до 280 л',
-            'Выше масса (~1540 кг)',
-            'Ремонт высоковольтной части дорог'
+            'Сложный ремонт высоковольтной батареи и DQ400e',
+            'Тяжёлый аккумулятор снижает остроту руля',
+            'Багажник урезан до 280 л, бак всего 40 л',
+            'Резкое подключение ДВС в холодное утро',
+            'Расход ~6,5 л/100 км при разряженной батарее'
           ]
         },
         specOverrides: {
@@ -8049,38 +8301,50 @@ registerAutoDuelVehicle({
           de: '✦ 250 Nm Common-Rail • 4.6 L/100km • 210 Tkm Riemen',
           ru: '✦ 250 Н·м Common-Rail • 4.6 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '4.6 L/100km-world highway economy',
-            'Strong 250 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            'Future-proof Euro 6d-TEMP AdBlue EA288 diesel',
+            '250 Nm at 1,500 rpm cruises effortlessly',
+            '1,500 kg towing and 380 L / 1,220 L boot',
+            'Quiet ~66 dB cabin and 5-star safety',
+            '4.3–4.9 L/100km (~1,085 km) and low tax'
           ],
           de: [
-            '4.6 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 250 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            'Zukunftssicherer Euro-6d-TEMP-EA288-Diesel mit AdBlue',
+            '250 Nm ab 1.500 U/min gleiten mühelos',
+            '1.500 kg Anhängelast, 380 L / 1.220 L Kofferraum',
+            'Leiser ~66-dB-Innenraum und 5-Sterne-Sicherheit',
+            '4,3–4,9 L/100km (~1.085 km), niedrige Steuer'
           ],
           ru: [
-            'Реальный расход 4.6 л/100 км на трассе',
-            'Уверенная тяга 250 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'Чистый дизель EA288 с AdBlue под Euro 6d-TEMP',
+            'Тяга 250 Н·м с 1 500 об/мин ровная на трассе',
+            'Буксировка 1 500 кг, багажник 380–1 220 л',
+            'Тихий салон ~66 дБ и 5 звёзд безопасности',
+            'Расход 4,3–4,9 л/100 км (~1 085 км), низкий налог'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Torsion-beam rear on 1.6 TDI'
+            'AdBlue SCR dosing unit and dry 7-DSG watchpoints',
+            '10.4 s 0–100 lacks brisk highway punch',
+            'Torsion-beam rear axle (<122 HP) firmer over bumps',
+            'DPF still needs regular highway runs',
+            'Late 8V diesels carry high used premiums'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Verbundlenkerachse beim 1.6 TDI'
+            'AdBlue-SCR-Dosierung und trockenes 7-DSG beachten',
+            '10,4 s 0–100 ohne schnellen Autobahn-Durchzug',
+            'Verbundlenker-Achse (<122 PS) auf Stößen straffer',
+            'DPF braucht weiterhin regelmäßige Autobahnfahrten',
+            'Späte 8V-Diesel bleiben gebraucht recht teuer'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'У 1.6 TDI сзади балка'
+            'Форсунка AdBlue SCR и сухой 7-DSG требуют контроля',
+            'Разгон 10,4 с не даёт запаса на обгонах',
+            'Задняя балка (<122 л.с.) жёстче на неровностях',
+            'Сажевый фильтр DPF требует выездов на трассу',
+            'Поздние дизели 8V дороги на вторичном рынке'
           ]
         },
         specOverrides: {
@@ -8525,38 +8789,50 @@ registerAutoDuelVehicle({
           de: '✦ 340 Nm Common-Rail • 5.0 L/100km • 210 Tkm Riemen',
           ru: '✦ 340 Н·м Common-Rail • 5.0 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '5.0 L/100km-world highway economy',
-            'Strong 340 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            'Mature AdBlue EA288 with wet 7-DSG',
+            '340 Nm torque, 8.0–8.1 s, Quattro option',
+            '1,600 kg towing and 535 kg payload',
+            'Multi-link rear axle and ~66 dB cabin',
+            '4.7–5.7 L/100km (~1,000 km) and Euro 6d-TEMP'
           ],
           de: [
-            '5.0 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 340 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            'Ausgereifter AdBlue-EA288 mit nassem 7-DSG',
+            '340 Nm Drehmoment, 8,0–8,1 s, optional Quattro',
+            '1.600 kg Anhängelast und 535 kg Zuladung',
+            'Mehrlenker-Hinterachse und leiser ~66-dB-Innenraum',
+            '4,7–5,7 L/100km (~1.000 km) mit Euro 6d-TEMP'
           ],
           ru: [
-            'Реальный расход 5.0 л/100 км на трассе',
-            'Уверенная тяга 340 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'Доработанный AdBlue EA288 с мокрым 7-DSG',
+            'Тяга 340 Н·м, разгон 8,0–8,1 с, опция Quattro',
+            'Буксировка 1 600 кг и нагрузка 535 кг',
+            'Задняя многорычажка и тихий салон ~66 дБ',
+            'Расход 4,7–5,7 л/100 км (~1 000 км), Euro 6d-TEMP'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Higher diesel tax'
+            'AdBlue SCR sensors and water pump can fail',
+            'Wet DSG needs 60,000 km fluid servicing',
+            'Rear center seat cramped by tall tunnel',
+            'Short city trips risk DPF regeneration warnings',
+            'Premium pricing over older Euro 6 2.0 TDI'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Höhere Diesel-Steuer'
+            'AdBlue-SCR-Sensoren und Wasserpumpe können ausfallen',
+            'Nasses DSG braucht 60.000-km-Ölservice',
+            'Mittlerer Rücksitz durch hohen Tunnel eingeengt',
+            'Kurzstrecken bergen Risiko für DPF-Warnmeldungen',
+            'Spürbarer Aufpreis gegenüber älterem Euro-6-2.0-TDI'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'Выше дизельный налог'
+            'Датчики AdBlue SCR и помпа могут потребовать замены',
+            'Мокрый DSG требует замены масла раз в 60 тыс.',
+            'Среднее место сзади стеснено высоким тоннелем',
+            'Короткие поездки провоцируют ошибки по DPF',
+            'Заметно дороже дорестайлинговых 2.0 TDI Euro 6'
           ]
         },
         specOverrides: {
@@ -8758,38 +9034,50 @@ registerAutoDuelVehicle({
           de: '✦ 380 Nm Common-Rail • 5.5 L/100km • 210 Tkm Riemen',
           ru: '✦ 380 Н·м Common-Rail • 5.5 л/100 км • Ремень 210 тыс.'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '5.5 L/100km-world highway economy',
-            'Strong 380 Nm torque & quiet MQB isolation',
-            '210,000 km timing belt interval'
+            'Revised DJGA fixes CUNA oil-burn; wet 7-DSG',
+            '380 Nm surge, 6.9 s 0–100, standard Quattro',
+            '1,800 kg towing and 5-door Sportback utility',
+            'Multi-link chassis and ~66 dB Autobahn refinement',
+            '5.1–5.9 L/100km (~910 km) and Euro 6d-TEMP'
           ],
           de: [
-            '5.5 L/100km realer Langstrecken-Verbrauch',
-            'Kräftige 380 Nm & ruhige Dämmung',
-            '210.000 km Zahnriemen-Intervall'
+            'Überarbeiteter DJGA ohne CUNA-Öldurst; nasses 7-DSG',
+            '380 Nm Schub, 6,9 s 0–100, Serien-Quattro',
+            '1.800 kg Anhängelast im praktischen Sportback',
+            'Mehrlenker-Fahrwerk und leise ~66 dB Autobahndämmung',
+            '5,1–5,9 L/100km (~910 km) mit Euro 6d-TEMP'
           ],
           ru: [
-            'Реальный расход 5.5 л/100 км на трассе',
-            'Уверенная тяга 380 Н·м и отличная шумоизоляция',
-            'Ремень ГРМ ходит 210 000 км'
+            'Обновлённый DJGA без масложора CUNA; мокрый 7-DSG',
+            '380 Н·м, разгон 6,9 с, полный привод Quattro',
+            'Буксировка 1 800 кг и 5-дверный кузов',
+            'Многорычажка и тихий ход ~66 дБ на трассе',
+            'Расход 5,1–5,9 л/100 км (~910 км), Euro 6d-TEMP'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR & DPF/AdBlue need regular highway runs',
-            'Water pump can weep before 150,000 km',
-            'Higher diesel tax'
+            'AdBlue SCR, DSG, and Haldex add upkeep',
+            'Front-heavy nose feels less playful than 2.0 TFSI',
+            'Quattro shrinks boot below 380 L',
+            'Firm S-Line suspension over rough city streets',
+            'High purchase price, tax, and insurance'
           ],
           de: [
-            'AGR & DPF/AdBlue brauchen Langstrecke',
-            'Wasserpumpe teils vor 150.000 km undicht',
-            'Höhere Diesel-Steuer'
+            'AdBlue-SCR, DSG und Haldex erhöhen Servicekosten',
+            'Kopflastige Front weniger verspielt als 2.0 TFSI',
+            'Quattro verkleinert Kofferraum unter 380 L',
+            'Straffes S-Line-Sportfahrwerk in der Stadt hart',
+            'Hoher Kaufpreis sowie teure Steuer & Versicherung'
           ],
           ru: [
-            'EGR и DPF/AdBlue требуют трассовых пробегов',
-            'Помпа может подтекать до 150 тыс. км',
-            'Выше дизельный налог'
+            'AdBlue SCR, DSG и Haldex повышают стоимость ТО',
+            'Тяжёлый дизельный нос менее игрив, чем 2.0 TFSI',
+            'Quattro уменьшает багажник меньше 380 л',
+            'Жёсткая подвеска S-Line на городских неровностях',
+            'Высокая цена покупки, налог и страховка'
           ]
         },
         specOverrides: {
@@ -9239,7 +9527,7 @@ registerAutoDuelVehicle({
           de: [
             { source: 'TÜV-Report', value: 'Top 10 % (MQB)', note: 'Riesensprung gegenüber dem 8P; Zahnriemen-EA211 mit sehr geringer Mängelquote' },
             { source: 'ADAC Pannenstatistik', value: 'Sehr zuverlässig', note: 'Ketten- und Ölverbrauchsprobleme gelöst; Wasserpumpe und DQ200 prüfen' },
-            { source: 'WhatCar? Umfrage', value: '95,1 % Zuverlässigkeit', note: 'Als 6-Gang-Schalter gehört der 1.4/1.5 TFSI zu den solidesten Premium-Kompakten' }
+            { source: 'WhatCar? Umfrage', value: '95,1 % Zuverlässigkeit', note: 'Als 6-Gang-Schalter gehört der 1.4/1.5 TFSI zu den solidesten Premium-Kompaktwagen' }
           ],
           ru: [
             { source: 'Отчёт TÜV', value: 'Топ-10% (MQB)', note: 'Большой шаг вперёд по сравнению с 8P; ременные моторы EA211 крайне редко подводят' },

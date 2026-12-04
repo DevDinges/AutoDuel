@@ -253,14 +253,50 @@ registerAutoDuelVehicle({
         estUsedPrice: '€10,500',
         perkLabel: { en: 'Proven NA Simplicity • Low Service Bills', de: 'Robuster Sauger • Günstige Wartung', ru: 'Надёжный атмосферник • Недорогое ТО' },
         remarkablePositives: {
-          en: ['Proven naturally aspirated engine', 'Comfortable everyday suspension'],
-          de: ['Bewährter Sauger ohne Turbo-Risiko', 'Komfortables Alltagsfahrwerk'],
-          ru: ['Простой атмосферный мотор', 'Комфортная подвеска для города']
+          en: [
+            'Proven naturally aspirated engine with timing chain',
+            'Predictable handling and crisp 6-speed manual',
+            'Practical 410 L boot with 60/40 folding rear bench',
+            'Comfortable everyday suspension and clear sightlines',
+            'Low tax, insurance, and simple routine servicing'
+          ],
+          de: [
+            'Bewährter Sauger mit langlebiger Steuerkette',
+            'Berechenbares Handling und präzises 6-Gang-Getriebe',
+            'Praktischer 410-L-Kofferraum mit 60/40-Rückbank',
+            'Komfortables Alltagsfahrwerk und gute Rundumsicht',
+            'Günstige Steuer & Versicherung sowie einfache Wartung'
+          ],
+          ru: [
+            'Проверенный цепной атмосферный мотор без турбины',
+            'Предсказуемая управляемость и чёткая 6-ст. механика',
+            'Практичный багажник 410 л со спинкой 60/40',
+            'Комфортная подвеска на каждый день и хороший обзор',
+            'Низкие налоги, страховка и недорогое плановое ТО'
+          ]
         },
         notableNegatives: {
-          en: ['Modest highway overtaking punch'],
-          de: ['Zurückhaltender Durchzug auf der Autobahn'],
-          ru: ['Спокойная динамика на трассе']
+          en: [
+            'Modest low-rev torque requires downshifts on hills',
+            'Noticeable wind noise above 130 km/h on motorway',
+            'Tight rear knee room for taller adult passengers',
+            'Firm rear axle thumps over sharp urban speed bumps',
+            'Sluggish 10.6s sprint hurts overtaking confidence'
+          ],
+          de: [
+            'Mäßiges Drehmoment erfordert Zurückschalten am Berg',
+            'Hörbare Windgeräusche oberhalb von 130 km/h',
+            'Knappe Kniefreiheit im Fond für große Erwachsene',
+            'Straffe Hinterachse poltert über kurze Querfugen',
+            'Träge 10,6 s auf 100 km/h kosten Überhol-Reserven'
+          ],
+          ru: [
+            'Скромная тяга на низах требует пониженных передач',
+            'Заметный шум ветра на скорости выше 130 км/ч',
+            'Тесновато в коленях сзади для высоких пассажиров',
+            'Жёсткая задняя ось заметно проходит стыки в городе',
+            'Разгон 10,6 с ограничивает запас при обгонах'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.6L I4 Naturally Aspirated', de: '1.6L Reihenvierzylinder Sauger', ru: '1.6L R4 Атмосферный' },

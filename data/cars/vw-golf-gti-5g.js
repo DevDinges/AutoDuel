@@ -477,14 +477,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€14,600',
         perkLabel: { en: '380 Nm Pull · ~5.4 L/100km · 1,600 kg Towing', de: '380 Nm · ca. 5,4 L/100km · 1.600 kg Zuglast', ru: '380 Н·м · ~5,4 л/100 км · Прицеп 1 600 кг' },
         remarkablePositives: {
-          en: ['5.0–5.8 L/100km-world highway economy', 'Strong 380 Nm torque with GTI chassis styling', '210,000 km timing belt & 1,600 kg towing'],
-          de: ['5,0–5,8 L/100km realer Autobahnverbrauch', 'Kräftige 380 Nm im GTI-Kleid', '210.000 km Zahnriemen & 1.600 kg Anhängelast'],
-          ru: ['Реальный расход 5,0–5,8 л/100 км на трассе', 'Мощные 380 Н·м и шасси GTI', 'Ремень ГРМ на 210 тыс. км и прицеп 1 600 кг']
+          en: ['210,000 km timing belt & wet 6/7-DSG options', 'Effortless 380 Nm torque & 7.5 s autobahn pace', 'Full 380 L / 1,270 L boot & 1,600 kg towing', 'Tartan GTI seats, quiet cruise & 5★ safety', '5.0–5.8 L/100km (~925 km range) & strong resale'],
+          de: ['210.000-km-Zahnriemen & robuste 6/7-DSG', 'Mühelose 380 Nm & 7,5 s Autobahn-Durchzug', 'Voller 380 L Kofferraum & 1.600 kg Anhängelast', 'Karo-Sportsitze, leiser Reisekomfort & 5★ Schutz', '5,0–5,8 L/100km (~925 km) & hoher Restwert'],
+          ru: ['Ремень ГРМ 210 тыс. км и мокрые 6/7-DSG', 'Уверенные 380 Н·м и 7,5 с до 100 на трассе', 'Багажник 380 / 1 270 л и прицеп 1 600 кг', 'Клетчатые сиденья GTI, тишина и 5★ Euro NCAP', 'Расход 5,0–5,8 л/100 км (~925 км) и спрос']
         },
         notableNegatives: {
-          en: ['Pre-2016 CUNA units can consume oil past 150,000 km', 'DPF & EGR suffer on short city-only commutes', 'Higher diesel road tax'],
-          de: ['Frühe CUNA vor 2016 teils mit Ölverbrauch ab 150 Tkm', 'DPF & AGR leiden auf reiner Kurzstrecke', 'Höhere Diesel-Kfz-Steuer'],
-          ru: ['Ранние CUNA до 2016 г. склонны к расходу масла после 150 тыс. км', 'DPF и EGR не любят коротких городских поездок', 'Выше дизельный налог']
+          en: ['Pre-2016 CUNA units can burn oil past 150k km', 'Heavier diesel nose dulls GTI turn-in agility', 'Raised centre tunnel cramps rear middle passenger', 'Soundaktor fake exhaust & firm GTD suspension', 'Higher diesel road tax & DPF/EGR city risk'],
+          de: ['Frühe CUNA vor 2016 teils mit Ölverbrauch ab 150 Tkm', 'Schwerere Diesel-Front lenkt träger ein als GTI', 'Hoher Mitteltunnel engt Fond-Mitte ein', 'Künstlicher Soundaktor & straffes Sportfahrwerk', 'Höhere Diesel-Steuer & DPF/AGR-Kurzstreckenrisiko'],
+          ru: ['Ранние CUNA до 2016 г. склонны к масложору', 'Тяжёлый дизельный нос менее остр, чем GTI', 'Высокий тоннель мешает среднему пассажиру', 'Искусственный звук Soundaktor и жёсткая подвеска', 'Выше налог на дизель и риск DPF/EGR в городе']
         },
         specOverrides: {
           engineName: { en: 'GTD 2.0 TDI (184 HP)', de: 'GTD 2.0 TDI (184 PS)', ru: 'GTD 2.0 TDI (184 л.с.)' },
@@ -549,14 +549,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€15,200',
         perkLabel: { en: '204 HP / 350 Nm · ~35 km Real EV Range · Low Tax', de: '204 PS / 350 Nm · ~35 km E-Reichweite · Niedrige Steuer', ru: '204 л.с. / 350 Н·м · ~35 км на токе · Низкий налог' },
         remarkablePositives: {
-          en: ['Silent 30–38 km pure-electric daily commuting', 'Instant 350 Nm combined GTE boost & wet 6-DSG', 'Low road tax & blue-tartan GTI cabin feel'],
-          de: ['30–38 km leises E-Pendeln im Alltag', 'Sofortige 350 Nm Systemleistung & nasses 6-DSG', 'Niedrige Steuer & blaues Karo-Interieur'],
-          ru: ['30–38 км по городу на чистом электроприводе', 'Мгновенные 350 Н·м и крепкая мокрая 6-DSG', 'Низкий налог и синий клетчатый салон']
+          en: ['Wet DQ400e 6-DSG & proven 1.4 TSI hybrid', 'Instant 350 Nm e-boost hits 100 km/h in 7.6 s', '5-door cabin with 1,500 kg braked towing', 'Silent 30–38 km pure-EV commute & blue tartan', '2.5–4.5 L/100km (charged) & very low road tax'],
+          de: ['Nasses DQ400e-6-DSG & bewährter 1.4-TSI-Hybrid', 'Sofortige 350 Nm Systemkraft in 7,6 s auf 100', '5-Türer-Kabine mit 1.500 kg Anhängelast', 'Leise 30–38 km E-Pendeln & blaues Karo-Interieur', '2,5–4,5 L/100km (geladen) & niedrige Steuer'],
+          ru: ['Мокрая 6-DSG DQ400e и надёжный гибрид 1.4 TSI', 'Мгновенные 350 Н·м и 7,6 с до 100 км/ч', '5-дверный кузов и прицеп до 1 500 кг', 'Тихие 30–38 км на электротяге и синяя клетка', 'Расход 2,5–4,5 л/100 км и минимальный налог']
         },
         notableNegatives: {
-          en: ['Boot drops from 380 L to 272 L due to HV battery', 'Extra ~1,520 kg kerb weight dulls cornering agility', 'Out-of-warranty HV battery / coolant valve repairs costly'],
-          de: ['Kofferraum schrumpft auf 272 L durch HV-Akku', 'Höheres Gewicht (~1.520 kg) dämpft Agilität', 'HV-Akku-/Kühlventil-Reparatur außerhalb Garantie teuer'],
-          ru: ['Багажник уменьшен до 272 л из-за батареи', 'Масса ~1 520 кг снижает остроту в поворотах', 'Ремонт высоковольтной части вне гарантии дорог']
+          en: ['Out-of-warranty HV battery & valve repairs costly', 'Heavy ~1,520 kg kerb weight dulls corner agility', 'Boot shrinks from 380 L to 272 L for battery', 'Brake-pedal regen transition feels artificial', 'Dual petrol + hybrid upkeep adds complexity'],
+          de: ['HV-Akku-/Kühlventil-Reparatur ohne Garantie teuer', 'Hohe ~1.520 kg Leergewicht dämpfen Kurvenagilität', 'Kofferraum schrumpft durch Akku auf 272 L', 'Übergang zwischen Rekuperation & Bremse unnatürlich', 'Doppelte Benzin-/Hybrid-Wartung erhöht Aufwand'],
+          ru: ['Ремонт батареи HV и клапанов без гарантии дорог', 'Масса ~1 520 кг снижает остроту в поворотах', 'Багажник уменьшен до 272 л из-за батареи', 'Переход рекуперации в тормоза ощущается', 'Двойное ТО ДВС и гибрида усложняет сервис']
         },
         specOverrides: {
           engineName: { en: 'GTE 1.4 TSI PHEV (204 HP)', de: 'GTE 1.4 TSI Plug-in-Hybrid (204 PS)', ru: 'GTE 1.4 TSI PHEV (204 л.с.)' },
@@ -632,14 +632,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€16,400',
         perkLabel: { en: 'EA888 Gen3 · Dual Injection · Pure Daily Hot Hatch', de: 'EA888 Gen3 · Dual-Einspritzung · Reiner Alltags-GTI', ru: 'EA888 Gen3 · Двойной впрыск · Эталонный GTI' },
         remarkablePositives: {
-          en: ['EA888 Gen3 dual injection keeps intake valves cleaner', 'Refined 5-door comfort with 6.4–6.5 s sprint', 'Strong enthusiast resale & abundant OEM parts'],
-          de: ['EA888 Gen3 Dual-Einspritzung reduziert Verkokung', 'Hoher Alltagskomfort bei 6,4–6,5 s auf 100', 'Starker Werterhalt & riesiges Teileangebot'],
-          ru: ['EA888 Gen3 с двойным впрыском меньше закоксовывается', 'Комфорт 5-дверного хэтча и разгон 6,4–6,5 с', 'Высокая ликвидность и доступные запчасти']
+          en: ['EA888 Gen3 dual injection cuts intake carbon', '350 Nm from 1,500 rpm & 6.4–6.5 s sprint', 'Practical 380 L / 1,270 L boot & 1,600 kg tow', 'Refined daily ride, Clark tartan & 5★ safety', '€16,400 sweet-spot entry & strong resale'],
+          de: ['EA888 Gen3 Dual-Einspritzung mindert Verkokung', '350 Nm ab 1.500/min & 6,4–6,5 s auf 100', 'Praktischer 380 L Kofferraum & 1.600 kg Anhängelast', 'Alltagstauglicher Komfort, Karo-Sitze & 5★ Schutz', 'Attraktiver 16.400-€-Einstieg & top Werterhalt'],
+          ru: ['EA888 Gen3 с двойным впрыском снижает нагар', '350 Н·м с 1 500 об/мин и разгон 6,4–6,5 с', 'Практичный багажник 380 л и прицеп 1 600 кг', 'Комфортная подвеска, клетка Clark и 5★ защиты', 'Оптимальный вход €16 400 и высокая ликвидность']
         },
         notableNegatives: {
-          en: ['Plastic water pump / thermostat housing leaks around 80–130k km', 'Open front diff (XDS+ brake-based) lacks VAQ corner-exit bite', 'High insurance & tempting target for previous-owner tuning'],
-          de: ['Kunststoff-Wasserpumpe/-Thermostat oft bei 80–130 Tkm undicht', 'Offenes Differenzial (XDS+) ohne mechanische VAQ-Sperre', 'Hohe Versicherung & oft getunte Vorbesitzer-Autos'],
-          ru: ['Пластиковый корпус термостата/помпы течёт на 80–130 тыс. км', 'Электронная имитация XDS+ уступает блокировке VAQ в поворотах', 'Дорогая страховка и много машин после чип-тюнинга']
+          en: ['Plastic water pump leaks at 80–130k km', 'Open XDS+ diff lacks VAQ corner-exit bite', 'Rear middle seat tight over centre tunnel', '18/19-inch tyres transmit roar on coarse tarmac', 'High insurance & many tuned used examples'],
+          de: ['Kunststoff-Wasserpumpe leckt oft bei 80–130 Tkm', 'Offenes Diff (XDS+) ohne echte VAQ-Sperre', 'Mittelsitz hinten durch Tunnel eingeschränkt', '18/19-Zöller rollen auf Rauasphalt lauter ab', 'Hohe Steuer & Versicherung; oft getunte Vorbesitzer'],
+          ru: ['Пластиковая помпа течёт на 80–130 тыс. км', 'Имитация XDS+ уступает механической VAQ', 'Заднее среднее место тесное из-за тоннеля', 'Шины 18/19" шумят на крупнозернистом асфальте', 'Дорогая страховка и много машин после чипа']
         },
         specOverrides: {
           engineName: { en: 'GTI 2.0 TSI (220/230 HP)', de: 'GTI 2.0 TSI (220/230 PS)', ru: 'GTI 2.0 TSI (220/230 л.с.)' },
@@ -790,14 +790,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€20,800',
         perkLabel: { en: 'VAQ Electro-Mech LSD · 340 mm Brakes · Wet 7-DSG (7.5)', de: 'VAQ-Vorderachssperre · 340-mm-Bremse · Nass-7-DSG (7.5)', ru: 'Блокировка VAQ · Тормоза 340 мм · Мокрый 7-DSG (7.5)' },
         remarkablePositives: {
-          en: ['VAQ electro-mechanical front LSD transforms corner-exit traction', 'Upgraded 340 mm front & 310 mm vented rear brakes', 'Mk7.5 adds refined wet 7-DSG (DQ381) & Virtual Cockpit'],
-          de: ['Mechanische VAQ-Sperre sorgt für enorme Traktion am Kurvenausgang', 'Große 340-mm-Bremsanlage vorn & 310 mm innenbelüftet hinten', 'Facelift 7.5 bietet nasses 7-DSG (DQ381) & Digital Cockpit'],
-          ru: ['Механическая блокировка VAQ кардинально улучшает выход из поворотов', 'Усиленные тормоза 340 мм спереди и 310 мм вентилируемые сзади', 'В рестайлинге 7.5 добавили мокрый 7-DSG (DQ381) и цифровую приборку']
+          en: ['Revised Mk7.5 EA888 Gen3 & wet 7-DSG (DQ381)', 'VAQ e-LSD & 340 mm brakes transform corner exit', 'Full 380 L / 1,270 L boot & 1,600 kg towing', 'Mk7.5 Digital Cockpit, Front Assist & daily comfort', 'Strong Mk7.5 resale & 7.5–8.5 L/100km burn'],
+          de: ['Überarbeiteter Facelift-EA888 & nasses 7-DSG', 'VAQ-Sperre & 340-mm-Bremse für top Traktion', 'Voller 380 L Kofferraum & 1.600 kg Anhängelast', 'Digital Cockpit, Front Assist & Alltagskomfort', 'Hoher Restwert & faire 7,5–8,5 L/100km'],
+          ru: ['Обновлённый EA888 Gen3 и мокрый 7-DSG (DQ381)', 'Блокировка VAQ и тормоза 340 мм в поворотах', 'Полноценный багажник 380 л и прицеп 1 600 кг', 'Цифровая приборка, Front Assist и комфорт', 'Высокая ликвидность и расход 7,5–8,5 л/100 км']
         },
         notableNegatives: {
-          en: ['VAQ differential fluid requires dedicated 3-year / 50k km service', 'Plastic thermostat/water-pump housing remains a common leak point', 'Higher used-market price premium over base GTI'],
-          de: ['VAQ-Differenzialsperre braucht alle 3 Jahre / 50 Tkm eigenen Ölwechsel', 'Kunststoff-Thermostatgehäuse bleibt typische Leckstelle', 'Deutlicher Preisaufschlag gegenüber Basis-GTI'],
-          ru: ['Блокировка VAQ требует отдельной замены масла раз в 3 года / 50 тыс. км', 'Пластиковый корпус термостата остаётся слабым местом', 'Заметная доплата на вторичке относительно обычного GTI']
+          en: ['Plastic thermostat housing remains a leak point', 'Manual clutch slips quickly if tuned past 370 Nm', '50 L tank limits motorway range to ~625 km', 'Firm Performance ride on 19-inch optional wheels', '€20,800+ premium plus 3-year VAQ fluid service'],
+          de: ['Kunststoff-Thermostatgehäuse bleibt Leckstelle', 'Schaltgetriebe-Kupplung rutscht über 370 Nm schnell', '50-L-Tank begrenzt Autobahnetappen auf ~625 km', 'Straffes Sportfahrwerk auf optionalen 19-Zöllern', 'Ab 20.800 € teurer plus 3-Jahres-VAQ-Service'],
+          ru: ['Пластиковый термостат остаётся слабым местом', 'Сцепление МКПП буксует при тюнинге сверх 370 Н·м', 'Бак 50 л ограничивает запас хода (~625 км)', 'Жёсткий ход на опциональных 19-дюймовых дисках', 'Цена €20 800+ и отдельный сервис VAQ раз в 3 года']
         },
         specOverrides: {
           engineName: { en: 'GTI Performance 2.0 TSI (230/245 HP)', de: 'GTI Performance 2.0 TSI (230/245 PS)', ru: 'GTI Performance 2.0 TSI (230/245 л.с.)' },
@@ -948,14 +948,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€25,900',
         perkLabel: { en: 'IS38 Turbo (290 HP Overboost) · Real Downforce Aero · VAQ LSD', de: 'IS38-Turbo (290 PS Overboost) · Echte Aero · VAQ-Sperre', ru: 'Турбина IS38 (290 л.с. Overboost) · Аэродинамика · VAQ' },
         remarkablePositives: {
-          en: ['Golf R IS38 turbo with 10-sec 290 HP / 380 Nm overboost', 'Functional front bumper & two-piece rear spoiler cut lift', 'Strong collector appreciation (especially with Recaro buckets)'],
-          de: ['Golf-R-IS38-Lader mit 290 PS / 380 Nm Overboost für 10 s', 'Funktionale Frontschürze & zweigeteilter Dachspoiler', 'Starker Sammlerwert (besonders mit Schalensitzen)'],
-          ru: ['Турбина IS38 от Golf R с кратковременным бустом 290 л.с. / 380 Н·м', 'Реальная аэродинамика с двухсекционным спойлером', 'Отличный коллекционный спрос (особенно с ковшами)']
+          en: ['Reinforced Golf R internals & IS38 turbo headroom', '290 HP overboost, VAQ LSD & real downforce aero', 'Retains full 5-seat cabin & 380 L / 1,270 L boot', 'Alcantara wheel & optional Recaro bucket seats', 'Strong 40th-anniversary collector appreciation'],
+          de: ['Verstärkte Golf-R-Technik & IS38-Turboreserve', '290 PS Overboost, VAQ-Sperre & echte Aero', 'Voller 5-Sitzer mit 380 L / 1.270 L Kofferraum', 'Alcantara-Lenkrad & optionale Recaro-Schalen', 'Starker Sammlerwert zum 40. GTI-Jubiläum'],
+          ru: ['Усиленное железо Golf R и запас турбины IS38', '290 л.с. Overboost, VAQ и реальная аэродинамика', 'Полноценный 5-местный салон и багажник 380 л', 'Руль в алькантаре и опциональные ковши Recaro', 'Отличный рост коллекционной ценности']
         },
         notableNegatives: {
-          en: ['Higher used-market prices approach Mk7.5 Golf R territory', 'Firm suspension & Alcantara wheel wear require clean care', 'Thermostat housing & VAQ diff servicing still apply'],
-          de: ['Gebrauchtpreise liegen teils auf Golf-R-Niveau', 'Straffes Fahrwerk & Alcantara-Lenkrad brauchen Pflege', 'Thermostatgehäuse & VAQ-Service bleiben Pflicht'],
-          ru: ['Цена на вторичке сопоставима с полноприводным Golf R', 'Жёсткая подвеска и руль в алькантаре требуют ухода', 'Те же регламенты по термостату и блокировке VAQ']
+          en: ['Plastic thermostat housing leaks at 80–130k km', 'FWD traction struggles in wet launches vs. Golf R', '50 L tank (~600 km) & tow hitch rarely fitted', 'Firm suspension & fast-wearing Alcantara wheel', '€25,900+ used prices overlap Mk7.5 Golf R'],
+          de: ['Kunststoff-Thermostatgehäuse leckt bei 80–130 Tkm', 'Frontantrieb bei Nässe traktionsschwächer als R', '50-L-Tank (~600 km) & kaum mit AHK zu finden', 'Straffes Sportfahrwerk & empfindliches Alcantara', 'Gebrauchtpreise ab 25.900 € auf Golf-R-Niveau'],
+          ru: ['Пластиковый термостат течёт к 80–130 тыс. км', 'Передний привод буксует в дождь в отличие от R', 'Бак 50 л (~600 км) и фаркоп почти не ставят', 'Жёсткая подвеска и быстрый износ алькантары', 'Цены €25 900+ пересекаются с Mk7.5 Golf R']
         },
         specOverrides: {
           engineName: { en: 'GTI Clubsport 2.0 TSI (265/290 HP)', de: 'GTI Clubsport 2.0 TSI (265/290 PS)', ru: 'GTI Clubsport 2.0 TSI (265/290 л.с.)' },
@@ -1094,14 +1094,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€29,400',
         perkLabel: { en: 'Permanent 290 HP · Wet 7-DSG · Extra Radiators · Perforated 340 mm', de: 'Dauerhaft 290 PS · Nass-7-DSG · Zusatzkühler · Gelochte 340-mm-Bremse', ru: 'Постоянные 290 л.с. · Мокрый 7-DSG · Доп. радиаторы · Перфор. 340 мм' },
         remarkablePositives: {
-          en: ['Full-time 290 HP / 380 Nm IS38 tune with Golf R extra radiators', 'Standard wet 7-DSG (DQ381), VAQ LSD, and perforated 340 mm discs', 'Blue-chip Mk7.5 collector value (optional Akrapovic titanium exhaust)'],
-          de: ['Dauerhafte 290 PS / 380 Nm mit Zusatzkühlern wie im Golf R', 'Serienmäßiges 7-Gang-DSG (DQ381), VAQ-Sperre & gelochte Scheiben', 'Sehr hohe Wertstabilität (optional mit Akrapovic-Titananlage)'],
-          ru: ['Постоянные 290 л.с. / 380 Н·м и доп. радиаторы как у Golf R', 'Мокрый 7-DSG (DQ381), блокировка VAQ и перфорированные тормоза 340 мм', 'Максимальная сохранность цены (опц. титановый выхлоп Akrapovic)']
+          en: ['Golf R extra radiators & tough DQ381 wet 7-DSG', 'Full-time 290 HP, 5.6 s sprint & 260 km/h top', 'Full 5-door practicality with 380 L / 1,270 L boot', 'Digital Cockpit, perforated 340 mm discs & DCC', 'Blue-chip finale collector status holds value'],
+          de: ['Golf-R-Zusatzkühler & robustes DQ381-7-DSG', 'Dauerhafte 290 PS, 5,6 s & 260 km/h Spitze', 'Voller 5-Türer mit 380 L / 1.270 L Kofferraum', 'Digital Cockpit, gelochte 340-mm-Scheiben & DCC', 'Gesuchtes Mk7.5-Finale mit top Wertstabilität'],
+          ru: ['Доп. радиаторы Golf R и крепкий мокрый 7-DSG', 'Постоянные 290 л.с., 5,6 с и 260 км/ч макс.', 'Полноценный 5-дверный хэтч и багажник 380 л', 'Цифровая приборка, перфор. 340 мм диски и DCC', 'Статус финала Mk7.5 отлично держит цену']
         },
         notableNegatives: {
-          en: ['OPF particulate filter mutes exhaust tone vs. non-OPF Clubsport', 'High ~€29k used entry price overlaps Golf R Mk7.5', '19" optional wheels & low-profile tyres ride firmly on bad roads'],
-          de: ['OPF-Filter dämpft Auspuffklang gegenüber Clubsport ohne OPF', 'Hoher Gebrauchtpreis um 29.000 € auf Golf-R-Niveau', '19-Zoll-Reifen rollen auf schlechten Straßen straff ab'],
-          ru: ['Сажевый фильтр OPF приглушает звук выхлопа', 'Высокая цена на вторичке (~€29 тыс.) на уровне Golf R', 'Жёсткая отработка неровностей на 19-дюймовых шинах']
+          en: ['Plastic thermostat housing still prone to leaks', 'OPF particulate filter mutes exhaust vs. Clubsport', '50 L tank (~610 km) & wide turning on 19s', '19-inch low-profile tyres ride firmly on bad roads', 'Steep ~€29,400 entry & high insurance/tyre bills'],
+          de: ['Kunststoff-Thermostatgehäuse bleibt anfällig', 'OPF-Filter dämpft Klang gegenüber Clubsport', '50-L-Tank (~610 km) & großer Wendekreis auf 19"', '19-Zoll-Reifen rollen auf schlechten Straßen hart ab', 'Hoher Einstieg um 29.400 € & teure Reifen'],
+          ru: ['Пластиковый термостат остаётся склонным к течи', 'Фильтр OPF глушит выхлоп по сравнению с Clubsport', 'Бак 50 л (~610 км) и крупный разворот на 19"', 'Жёсткая отработка ям на низкопрофильных 19" шинах', 'Высокий порог ~€29 400 и дорогие шины/КАСКО']
         },
         specOverrides: {
           engineName: { en: 'GTI TCR 2.0 TSI (290 HP)', de: 'GTI TCR 2.0 TSI (290 PS)', ru: 'GTI TCR 2.0 TSI (290 л.с.)' },
@@ -1240,14 +1240,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€46,500',
         perkLabel: { en: 'Nürburgring Record Edition · −30 kg Rear-Seat Delete · 310 HP', de: 'Nürburgring-Rekordmodell · −30 kg ohne Rückbank · 310 PS', ru: 'Рекордсмен Нюрбургринга · Без заднего ряда · 310 л.с.' },
         remarkablePositives: {
-          en: ['Pure 400-unit numbered collector icon with Nürburgring FWD pedigree', '310 HP / 380 Nm manual-only powertrain & aluminium front subframe (−30 kg)', 'Appreciating investment value above original MSRP'],
-          de: ['Streng auf 400 Stück limitiertes Sammlerstück mit Nürburgring-Rekord-Genen', '310 PS / 380 Nm Handschalter & Alu-Vorderachsträger (−30 kg)', 'Wertzuwachs deutlich über dem ehemaligen Neupreis'],
-          ru: ['Коллекционный тираж 400 экземпляров с историей Нюрбургринга', '310 л.с. / 380 Н·м только на механике и алюминиевый подрамник (−30 кг)', 'Рыночная цена уже выше стоимости нового авто']
+          en: ['Robust CJXG R-spec block & MQ350 6-speed manual', '310 HP, −30 kg alloy subframe & Nürburgring setup', '550 L flat 2-seat rear cargo bay', 'Standard Recaro buckets & Alcantara cockpit', '400-unit numbered icon appreciating past MSRP'],
+          de: ['Standfester CJXG-R-Motor & MQ350 6-Gang-Schalter', '310 PS, Alu-Vorderachsträger (−30 kg) & Ring-Setup', '550 L ebener Laderaum ohne Rücksitzbank', 'Serien-Recaro-Schalen & Alcantara-Motorsport-Cockpit', '400er-Sammlerstück mit Wertzuwachs über Neupreis'],
+          ru: ['Крепкий мотор CJXG от R и механика MQ350', '310 л.с., −30 кг алюминиевый подрамник и трек-шасси', 'Ровный грузовой отсек 550 л без задних кресел', 'Штатные ковши Recaro и салон в алькантаре', 'Тираж 400 шт. уже дороже цены нового авто']
         },
         notableNegatives: {
-          en: ['Rear seats deleted completely (strict 2-seater, zero ISOFIX)', 'Zero approved towing or roof-rack load (0 kg)', 'Stiff track-tuned suspension & semi-slick tyres compromise wet/urban comfort'],
-          de: ['Keine Rückbank (reiner 2-Sitzer ohne ISOFIX)', 'Keine Anhänge- oder Dachlast zugelassen (0 kg)', 'Harte Abstimmung & Semislicks fordern Komfort-Kompromisse'],
-          ru: ['Полностью удалён задний диван (строго 2 места, без ISOFIX)', 'Запрещена буксировка и багажник на крышу (0 кг)', 'Жёсткая трековая подвеска и полуслики не для плохих дорог']
+          en: ['Plastic thermostat ages; track use wears clutch', 'FWD 310 HP needs warm semi-slicks to launch', 'Rear seats deleted (strict 2-seater, 0 ISOFIX, 0 tow)', 'Stiff track suspension & semi-slicks hurt wet ride', '€46,500+ collector pricing & costly track wear'],
+          de: ['Kunststoff-Thermostat altert; Rennstrecke fordert Kupplung', '310 PS Frontantrieb braucht warme Semislicks', 'Keine Rückbank (reiner 2-Sitzer, 0 ISOFIX, 0 kg Anhängelast)', 'Hartes Sportfahrwerk & Semislicks bei Nässe heikel', 'Sammlerpreis ab 46.500 € & teurer Verschleiß'],
+          ru: ['Пластиковый термостат стареет; трек грузит сцепление', '310 л.с. на переднем приводе требуют прогретых полусликов', 'Удалён задний диван (строго 2 места, без ISOFIX и прицепа)', 'Жёсткая подвеска и полуслики не для дождя и ям', 'Коллекционная цена €46 500+ и дорогие расходники']
         },
         specOverrides: {
           engineName: { en: 'GTI Clubsport S 2.0 TSI (310 HP)', de: 'GTI Clubsport S 2.0 TSI (310 PS)', ru: 'GTI Clubsport S 2.0 TSI (310 л.с.)' },
@@ -1411,14 +1411,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€26,400',
         perkLabel: { en: 'Haldex 4Motion AWD · 4.6 s 0–100 · Quad Exhausts', de: 'Haldex-Allrad · 4,6 s auf 100 · 4-Rohr-Optik', ru: 'Полный привод 4Motion · 4,6 с до 100 · 4 патрубка' },
         remarkablePositives: {
-          en: ['Blistering 4.6 s (7-DSG) all-weather Haldex 4Motion traction', 'Discreet sleeper styling with genuine 5-door practicality', 'Tough EA888 Gen3 IS38 powertrain & strong resale value'],
-          de: ['Brutale 4,6 s (7-DSG) dank Haldex-Allrad bei jedem Wetter', 'Dezenter Sleeper mit voller 5-Türer-Alltagstauglichkeit', 'Robuster EA888 Gen3 IS38 & hoher Werterhalt'],
-          ru: ['Ураганный разгон 4,6 с (7-DSG) в любую погоду с 4Motion', 'Сдержанный облик и полноценный 5-дверный кузов', 'Крепкий мотор EA888 Gen3 IS38 и высокая ликвидность']
+          en: ['Reinforced EA888 Gen3 IS38 block & wet 6/7-DSG', 'Blistering 4.6 s 0–100 & all-weather 4Motion grip', 'Discreet 5-door family cabin with 2× ISOFIX', 'Refined daily cruiser with adaptive DCC option', 'Strong sleeper resale & huge OEM parts support'],
+          de: ['Robuster EA888 Gen3 IS38 & nasse 6/7-DSG', 'Brutale 4,6 s auf 100 & Allrad-Traktion bei jedem Wetter', 'Dezenter 5-Türer mit familientauglichem Fond & 2× ISOFIX', 'Komfortabler Alltagssportler mit optionalem DCC', 'Hoher Werterhalt & riesiges Ersatzteil-Angebot'],
+          ru: ['Усиленный EA888 Gen3 IS38 и мокрые 6/7-DSG', 'Ураганные 4,6 с до 100 и всепогодный 4Motion', 'Сдержанный 5-дверный кузов с 2× ISOFIX', 'Комфортный крейсер на каждый день с опцией DCC', 'Высокая ликвидность и море запчастей']
         },
         notableNegatives: {
-          en: ['Haldex AWD + bevel box need dedicated fluid services every 3 yrs / 50k km', 'Boot shrinks slightly to 343 L and fuel averages 8.2–9.2 L/100km', 'High insurance & many examples have suffered unrecorded tuning'],
-          de: ['Haldex-Kupplung & Winkelgetriebe brauchen alle 3 Jahre / 50 Tkm Ölservice', 'Kofferraum auf 343 L verkleinert; real 8,2–9,2 L Verbrauch', 'Hohe Versicherung & viele gechippte Exemplare auf dem Markt'],
-          ru: ['Муфта Haldex и угловой редуктор требуют отдельного ТО каждые 3 года / 50 тыс. км', 'Багажник 343 л, а реальный расход 8,2–9,2 л/100 км', 'Высокая страховка и много машин после чип-тюнинга']
+          en: ['Haldex Gen5 pump gauze clogs without 3-yr fluid', 'Manual clutch slips under tunes; many cars chipped', 'Boot shrinks to 343 L (Haldex) & 0 kg towing', 'Quad-exhaust drone & firm 19-inch Cadiz/Pretoria ride', '8.2–9.5 L/100km burn, high tax & AWD servicing'],
+          de: ['Haldex-Gen5-Sieb verstopft ohne 3-Jahres-Ölservice', 'Schaltgetriebe-Kupplung rutscht bei Tuning; oft gechippt', 'Kofferraum auf 343 L verkleinert & 0 kg Anhängelast', 'Vierrohr-Dröhnen & straffe 19-Zoll-Abrollhärte', '8,2–9,5 L/100km, hohe Steuer & Allrad-Wartung'],
+          ru: ['Сетка насоса Haldex Gen5 забивается без ТО раз в 3 года', 'Сцепление МКПП не держит чип; много доработанных авто', 'Багажник 343 л (Haldex) и запрет на прицеп (0 кг)', 'Гул 4-трубного выхлопа и жёсткий ход на 19" дисках', 'Расход 8,2–9,5 л/100 км, высокий налог и ТО 4Motion']
         },
         specOverrides: {
           engineName: { en: 'Golf R 2.0 TSI 4Motion (300/310 HP)', de: 'Golf R 2.0 TSI 4Motion (300/310 PS)', ru: 'Golf R 2.0 TSI 4Motion (300/310 л.с.)' },
@@ -1571,14 +1571,14 @@ registerAutoDuelVehicle({
         estUsedPrice: '€38,900',
         perkLabel: { en: 'Official VW/ABT 360 HP / 460 Nm · 265 km/h · 220 Units', de: 'Werks-ABT 360 PS / 460 Nm · 265 km/h · 220 Stück', ru: 'Заводской ABT 360 л.с. / 460 Н·м · 265 км/ч · 220 шт.' },
         remarkablePositives: {
-          en: ['Official VW Switzerland / ABT 360 HP / 460 Nm factory-warranted special', '4.7 s 0–100 (pre-FL 6-DSG) & 265 km/h uncapped autobahn pace', 'Ultra-rare 220-unit collector status (165 hatch + 55 Variant)'],
-          de: ['Offizielles VW-Schweiz/ABT-Sondermodell mit 360 PS / 460 Nm ab Werk', '4,7 s auf 100 (Vor-Facelift 6-DSG) & 265 km/h offen mit Allrad', 'Extrem seltene 220er Serie mit hohem Sammlerwert'],
-          ru: ['Официальная спецверсия VW Швейцария / ABT на 360 л.с. / 460 Н·м', '4,7 с до 100 (дорест. 6-DSG) и 265 км/ч без ограничителя', 'Коллекционный тираж 220 штук']
+          en: ['Factory-warranted VW Switzerland / ABT 360 HP tune', '460 Nm AWD punch: 4.7 s 0–100 & 265 km/h uncapped', 'Full 5-seat hatchback utility (plus 55 Variants)', 'High-spec Swiss trim with standard DCC & Alcantara', 'Ultra-rare 220-unit collector status preserves value'],
+          de: ['Offizielles VW-Schweiz/ABT-Modell mit 360 PS ab Werk', '460 Nm Allrad-Schub: 4,7 s & 265 km/h offen', 'Volle 5-Sitzer-Alltagstauglichkeit (auch 55 Variant)', 'Top Schweizer Ausstattung samt DCC & Alcantara', 'Extrem seltene 220er Serie mit hohem Sammlerwert'],
+          ru: ['Заводская спецверсия VW Швейцария / ABT на 360 л.с.', '460 Н·м и 4Motion: 4,7 с до 100 и 265 км/ч без лимита', 'Полноценный 5-местный хэтчбек (плюс 55 универсалов)', 'Богатая комплектация с DCC и алькантарой', 'Редкий тираж 220 шт. отлично сохраняет цену']
         },
         notableNegatives: {
-          en: ['460 Nm places heavy thermal & clutch load on DQ250 / MQ350 driveline', 'Scarce 220-unit supply mostly concentrated in Switzerland', 'High fuel burn (8.8–9.8 L/100km), tax, and 98+ RON fuel requirement'],
-          de: ['460 Nm belasten DQ250 / MQ350 Kupplung & Lader deutlich stärker', 'Extrem kleines 220-Stück-Angebot (meist Schweiz)', 'Hoher Verbrauch (8,8–9,8 L), Versicherung & 98-Oktan-Pflicht'],
-          ru: ['460 Н·м дают повышенную нагрузку на сцепление DQ250 / MQ350', 'Очень редкий тираж 220 шт., в основном на рынке Швейцарии', 'Расход 8,8–9,8 л/100 км, налог и строгий 98-й бензин']
+          en: ['460 Nm stresses IS38 turbo, clutch & Haldex pump', 'Uses older 6-DSG (DQ250) instead of later 7-DSG', 'Reduced 343 L Haldex boot & 0 kg braked towing', 'Firm 19-inch ride & audible drone under load', '8.8–9.8 L/100km (98 RON), high tax & Swiss supply'],
+          de: ['460 Nm belasten IS38-Lader, Kupplung & Haldex stark', 'Nutzt noch älteres 6-DSG (DQ250) statt 7-DSG', 'Nur 343 L Allrad-Kofferraum & 0 kg Anhängelast', 'Straffe 19-Zöller & hörbares Dröhnen unter Last', '8,8–9,8 L/100km (98 Oktan), hohe Steuer & selten'],
+          ru: ['460 Н·м сильно грузят турбину IS38, сцепление и Haldex', 'Стоит прежняя 6-DSG (DQ250) вместо более новой 7-DSG', 'Багажник 343 л (Haldex) и запрет на прицеп (0 кг)', 'Жёсткий ход на 19" дисках и гул под нагрузкой', 'Расход 8,8–9,8 л (АИ-98), высокий налог и редкость']
         },
         specOverrides: {
           engineName: { en: 'Golf R360S ABT 2.0 TSI (360 HP)', de: 'Golf R360S ABT 2.0 TSI (360 PS)', ru: 'Golf R360S ABT 2.0 TSI (360 л.с.)' },

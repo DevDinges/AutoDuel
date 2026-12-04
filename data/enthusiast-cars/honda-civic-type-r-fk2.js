@@ -119,14 +119,56 @@ registerAutoDuelEnthusiastVehicle({
         rarityLabel: { en: 'Future Classic', de: 'Sammler-Ikone', ru: 'Будущая классика' },
         perkLabel: { en: 'Dual-Axis Strut · Helical LSD · 350mm Brembo', de: 'Dual-Axis-Achse · Torsen-Sperre · Brembo', ru: 'Ось Dual-Axis · Блокировка LSD · Brembo' },
         remarkablePositives: {
-          en: ['Benchmark FWD grip', '350mm Brembo 4-pot', '560+ HP K20C1 headroom'],
-          de: ['Referenz-Vorderachs-Grip', '350mm Brembo 4-Kolben', '560+ PS K20C1-Potenzial'],
-          ru: ['Эталонный зацеп FWD', '350мм Brembo 4-поршня', 'Потенциал K20C1 560+ л.с.']
+          en: [
+            '5.7s 0–100 km/h and 270 km/h unrestricted',
+            'Dual-Axis strut and helical LSD grip',
+            '350 mm Brembo 4-pot brakes with ducts',
+            'K20C1 block scales past 560 HP Stage 4',
+            'Piston oil jets resist hard lapping heat',
+            '498 L boot and strong collector resale'
+          ],
+          de: [
+            '5,7 s auf 100 und freie 270 km/h Spitze',
+            'Dual-Axis-Achse und mechanische Torsen-Sperre',
+            '350-mm-Brembo-4-Kolben mit Bremsenkühlung',
+            'K20C1-Block trägt bis 560 PS im Stage 4',
+            'Kolbenbodenkühlung schützt bei harter Kurvenhatz',
+            '498 L Kofferraum und starker Sammlerwert'
+          ],
+          ru: [
+            '5,7 с до 100 и честные 270 км/ч',
+            'Ось Dual-Axis и механический самоблок LSD',
+            '350-мм Brembo 4-поршня со штатным обдувом',
+            'Блок K20C1 держит до 560+ л.с. на Stage 4',
+            'Маслофорсунки поршней держат нагрузку на кольце',
+            'Багажник 498 л и высокая ликвидность'
+          ]
         },
         notableNegatives: {
-          en: ['Stiff daily ride in +R', '2nd-gear synchro sensitivity'],
-          de: ['Straffes Fahrwerk im +R-Modus', '2.-Gang-Synchronring empfindlich'],
-          ru: ['Жёсткая подвеска в +R', 'Чувствительный синхронизатор 2-й']
+          en: [
+            'FWD wheelspin limits standing 0–60 launches',
+            'Brutally stiff +R dampers on rough tarmac',
+            'Stock clutch slips above 520 Nm torque',
+            '2nd-gear synchro sensitive and heat soak',
+            'Costly 235/35 R19 tyres and 350 mm discs',
+            '73 dB cabin noise and 12.6 m turning circle'
+          ],
+          de: [
+            'Frontantrieb verliert beim Start etwas Traktion',
+            'Brutal straffes +R-Sportfahrwerk auf Bodenwellen',
+            'Serienkupplung rutscht ab etwa 520 Nm Drehmoment',
+            '2.-Gang-Synchronring empfindlich und Ladeluft-Hitze',
+            'Teure 235/35-R19-Reifen und 350-mm-Scheiben',
+            '73 dB Innenraumlautstärke und 12,6 m Wendekreis'
+          ],
+          ru: [
+            'Передний привод буксует на старте с места',
+            'Очень жёсткие амортизаторы +R на неровностях',
+            'Сток-сцепление сдаётся после 520 Н·м момента',
+            'Нежный синхронизатор 2-й и нагрев интеркулера',
+            'Дорогие шины 235/35 R19 и диски 350 мм',
+            'Шум в салоне 73 дБ и разворот 12,6 м'
+          ]
         },
         tuningStages: [
           {

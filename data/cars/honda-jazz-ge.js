@@ -30,7 +30,7 @@ registerAutoDuelVehicle({
       rearRoom: { en: 'Huge for Subcompact', de: 'Riesig für Kleinwagen', ru: 'Огромно для B-класса' },
       isofixEntry: { en: '✓ 2× ISOFIX · Tall Doors', de: '✓ 2× ISOFIX · Hohe Türen', ru: '✓ 2× ISOFIX · Высокие двери' },
       bootVolume: '399 L / 1,321 L',
-      seatUtility: { en: '✓ Magic Seats (Fold-Up)', de: '✓ Magic Seats (Hochklapp.)', ru: '✓ Magic Seats (складные)' },
+      seatUtility: { en: '✓ hochklappbare Sitze (Fold-Up)', de: '✓ hochklappbare Sitze (Hochklapp.)', ru: '✓ hochklappbare Sitze (складные)' },
       payloadRoof: '410 kg · 50 kg',
       driveline: 'FWD',
       chassisFeel: { en: 'Zippy · Easy Urban', de: 'Wendig · Leicht', ru: 'Юркое · Лёгкое' },
@@ -66,7 +66,7 @@ registerAutoDuelVehicle({
       },
       interiorBootSpace: {
         bootVolume: { specs: [{ k: 'bootUpDown', v: '399 L / 1,321 L (300 L IMA)' }, { k: 'loadSill', v: { en: '~605 mm (Ultra-Low Sill)', de: '~605 mm (Extrem niedrige Ladekante)', ru: '~605 мм (очень низкий порог)' } }], note: { en: '399 L boot beats even the larger Toyota Auris!', de: '399 L Kofferraum schlagen sogar den größeren Toyota Auris!', ru: 'Багажник 399 л больше, чем у более крупного Toyota Auris!' } },
-        seatUtility: { specs: [{ k: 'foldingMech', v: { en: '✓ Honda Magic Seats (Cinema Fold-Up + Flat Floor)', de: '✓ Honda Magic Seats (Hochklappbar + Ebener Boden)', ru: '✓ Honda Magic Seats (подъём + ровный пол)' } }], note: { en: 'Swallows tall plants, washing machines, and bicycles inside a sub-4m hatchback.', de: 'Schluckt Fahrräder, Pflanzen und Umzugskartons auf unter 4 Metern Länge.', ru: 'Вмещает велосипеды, высокие растения и коробки в 3.9-метровом кузове.' } }
+        seatUtility: { specs: [{ k: 'foldingMech', v: { en: '✓ Honda hochklappbare Sitze (Cinema Fold-Up + Flat Floor)', de: '✓ Honda hochklappbare Sitze (Hochklappbar + Ebener Boden)', ru: '✓ Honda hochklappbare Sitze (подъём + ровный пол)' } }], note: { en: 'Swallows tall plants, washing machines, and bicycles inside a sub-4m hatchback.', de: 'Schluckt Fahrräder, Pflanzen und Umzugskartons auf unter 4 Metern Länge.', ru: 'Вмещает велосипеды, высокие растения и коробки в 3.9-метровом кузове.' } }
       },
       payloadTowing: {
         payloadRoof: { specs: [{ k: 'maxPayload', v: '~410 kg' }, { k: 'roofLoad', v: '50 kg' }], note: { en: 'Generous payload for a lightweight subcompact.', de: 'Gute Zuladung für einen leichten Kleinwagen.', ru: 'Хорошая загрузка для лёгкого субкомпакта.' } },
@@ -87,7 +87,7 @@ registerAutoDuelVehicle({
       cards: {
         jazzMagicSpace: {
           en: 'You want maximum space in a tiny footprint: Flip-up Magic Seats and a 399 L boot outclass cars a full size larger.',
-          de: 'Du willst ein Raumwunder auf Kleinwagen-Fläche: Die hochklappbaren Magic Seats und 399 L Kofferraum schlagen größere Autos.',
+          de: 'Du willst ein Raumwunder auf Kleinwagen-Fläche: Die hochklappbaren hochklappbare Sitze und 399 L Kofferraum schlagen größere Autos.',
           ru: 'Тебе нужен максимум места при минимуме габаритов: Складные сиденья Magic Seats и багажник 399 л превосходят машины классом выше.'
         },
         jazzCityReliability: {
@@ -1181,47 +1181,53 @@ registerAutoDuelVehicle({
         estUsedPrice: '€5,800',
         perkLabel: {
           en: '✦ 399L Boot + Magic Seats • Bulletproof L12B1 Chain NA • 5.6 L/100km',
-          de: '✦ 399L Kofferraum + Magic Seats • Unverwüstlicher L12B1 • 5,6 L/100km',
+          de: '✦ 399L Kofferraum + hochklappbare Sitze • Unverwüstlicher L12B1 • 5,6 L/100km',
           ru: '✦ Багажник 399 л + Magic Seats • Вечный L12B1 • 5,6 л/100 км'
         },
         remarkablePositives: {
           en: [
-            'MAGIC SEATS (1,321L CARGO)',
-            '399L CLASS-LEADING SUBCOMPACT BOOT',
-            'BULLETPROOF L12B1 CHAIN ENGINE',
-            '5.6 L/100KM ECONOMY',
-            '9.8M TIGHT TURNING CIRCLE'
+            'Bulletproof L12B1 chain-driven 1.2L i-VTEC engine',
+            'Featherweight urban agility and ~37.0 m braking',
+            '399 L boot and flip-up Magic Seats',
+            'Panoramic visibility and tight 9.8 m circle',
+            '5.5–6.1 L/100 km economy and minimal tax'
           ],
           de: [
-            'MAGIC SEATS (1.321L LADERAUM)',
-            '399L RIESIGER KLEINWAGEN-KOFFERRAUM',
-            'UNVERWÜSTLICHER L12B1 KETTENMOTOR',
-            '5,6 L/100KM VERBRAUCH',
-            '9,8M WENDEKREIS IN DER STADT'
+            'Robuster L12B1 1.2L i-VTEC Ketten-Sauger',
+            'Federleichtes Stadt-Handling und ~37,0 m Bremsweg',
+            '399-L-Kofferraum und hochklappbare Sitze',
+            'Panorama-Rundumsicht und enger 9,8 m Wendekreis',
+            'Sparsame 5,5–6,1 L/100 km und niedrige Steuer & Versicherung'
           ],
           ru: [
-            'ТРАНСФОРМАЦИЯ MAGIC SEATS (1 321 Л)',
-            'ОГРОМНЫЙ БАГАЖНИК 399 Л В КЛАССЕ',
-            'ВЕЧНЫЙ ЦЕПНОЙ ДВИГАТЕЛЬ L12B1',
-            'РАСХОД 5,6 Л/100 КМ',
-            'МАЛЫЙ РАДИУС РАЗВОРОТА 9,8 М'
+            'Надёжный цепной атмосферник L12B1 1.2L i-VTEC',
+            'Лёгкая городская юркость и торможение ~37,0 м',
+            'Багажник 399 л и складные сиденья Magic Seats',
+            'Панорамная обзорность и разворот 9,8 м',
+            'Расход 5,5–6,1 л/100 км и минимальный налог'
           ]
         },
         notableNegatives: {
           en: [
-            'MODEST 12.6S 0–100 HIGHWAY PACE',
-            'HIGH-REVVING ON AUTOBAHN INCLINES',
-            'NOISY AT HIGHWAY SPEEDS'
+            'Valve clearance check required every 40,000 km',
+            'Modest 114 Nm torque and 12.6 s sprint',
+            '50 kg roof load and 1,000 kg towing limit',
+            'Firm ride on 16" wheels and ~72 dB noise',
+            'Short 5th gear raises 130+ km/h fuel use'
           ],
           de: [
-            'GEMÄCHLICHE 12,6S 0–100 AUF DER BAHN',
-            'HOHE DREHZAHLEN BEI 130 KM/H',
-            'LAUT BEI AUTOBAHN-TEMPO'
+            'Ventilspielkontrolle alle 40.000 km erforderlich',
+            'Mäßige 114 Nm Drehmoment und 12,6 s Sprint',
+            'Nur 50 kg Dachlast und 1.000 kg Anhängelast',
+            'Straff auf 16-Zoll-Felgen und ~72 dB Autobahngeräusch',
+            'Kurzer 5. Gang erhöht Verbrauch ab 130 km/h'
           ],
           ru: [
-            'СПОКОЙНЫЙ РАЗГОН 12,6 С ДО 100',
-            'ВЫСОКИЕ ОБОРОТЫ НА ТРАССЕ',
-            'ШУМНОВАТ НА ВЫСОКОЙ СКОРОСТИ'
+            'Регулировка клапанов каждые 40 000 км',
+            'Скромная тяга 114 Н·м и разгон 12,6 с',
+            'Нагрузка на крышу 50 кг и прицеп 1 000 кг',
+            'Жёстковат на 16" дисках и шум ~72 дБ',
+            'Короткая 5-я передача повышает расход на трассе'
           ]
         },
         pillarScores: {
@@ -1523,9 +1529,9 @@ registerAutoDuelVehicle({
           interiorBootSpace: {
             score: 6.8,
             badges: {
-              en: ['399L Boot + 1,321L Max', 'Fold-Up Magic Seats'],
-              de: ['399L Kofferraum (1.321L Max)', 'Geniale Magic Seats'],
-              ru: ['Багажник 399 л (до 1 321 л)', 'Сиденья Magic Seats']
+              en: ['399L Boot + 1,321L Max', 'Fold-Up hochklappbare Sitze'],
+              de: ['399L Kofferraum (1.321L Max)', 'Geniale hochklappbare Sitze'],
+              ru: ['Багажник 399 л (до 1 321 л)', 'Сиденья hochklappbare Sitze']
             }
           },
           payloadTowing: {
@@ -1674,44 +1680,54 @@ registerAutoDuelVehicle({
         estUsedPrice: '€6,500',
         perkLabel: {
           en: '✦ Magic Seats + 399L Boot • Bulletproof L13Z1 Chain NA • 5.8 L/100km',
-          de: '✦ Magic Seats + 399L Kofferraum • Robuster L13Z1 • 5,8 L/100km',
+          de: '✦ hochklappbare Sitze + 399L Kofferraum • Robuster L13Z1 • 5,8 L/100km',
           ru: '✦ Magic Seats + Багажник 399 л • Вечный L13Z1 • 5,8 л/100 км'
         },
         remarkablePositives: {
           en: [
-            'MAGIC SEATS (1,321L CARGO)',
-            '399L CLASS-LEADING SUBCOMPACT BOOT',
-            'BULLETPROOF L13Z1 CHAIN ENGINE',
-            '5.8 L/100KM ECONOMY',
-            '9.8M TIGHT TURNING CIRCLE'
+            'Bulletproof L13Z1 chain-driven 1.3L i-VTEC engine',
+            'Peppy city response with optional CVT auto',
+            '399 L boot and flip-up Magic Seats',
+            'Panoramic visibility and tight 9.8 m circle',
+            '5.6–6.2 L/100 km economy and low tax'
           ],
           de: [
-            'MAGIC SEATS (1.321L LADERAUM)',
-            '399L RIESIGER KLEINWAGEN-KOFFERRAUM',
-            'UNVERWÜSTLICHER L13Z1 KETTENMOTOR',
-            '5,8 L/100KM VERBRAUCH',
-            '9,8M WENDEKREIS IN DER STADT'
+            'Robuster L13Z1 1.3L i-VTEC Ketten-Sauger',
+            'Spritzig in der Stadt mit optionalem CVT-Getriebe',
+            '399-L-Kofferraum und hochklappbare Sitze',
+            'Panorama-Rundumsicht und enger 9,8 m Wendekreis',
+            'Sparsame 5,6–6,2 L/100 km und niedrige Steuer & Versicherung'
           ],
           ru: [
-            'ТРАНСФОРМАЦИЯ MAGIC SEATS (1 321 Л)',
-            'ОГРОМНЫЙ БАГАЖНИК 399 Л В КЛАССЕ',
-            'ВЕЧНЫЙ ЦЕПНОЙ ДВИГАТЕЛЬ L13Z1',
-            'РАСХОД 5,8 Л/100 КМ',
-            'МАЛЫЙ РАДИУС РАЗВОРОТА 9,8 М'
+            'Надёжный цепной атмосферник L13Z1 1.3L i-VTEC',
+            'Бодрый отклик в городе и опциональный CVT',
+            'Багажник 399 л и складные сиденья Magic Seats',
+            'Панорамная обзорность и разворот 9,8 м',
+            'Расход 5,6–6,2 л/100 км и низкий налог'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGH-REVVING FOR HIGHWAY PASSES',
-            'FIRMER LOW-SPEED RIDE ON 16" WHEELS',
-            'NOISY AT HIGHWAY SPEEDS'
+            'CVT fluid changes critical every 40,000 km',
+            '127 Nm torque needs revs on highways',
+            '50 kg roof load and 1,000 kg tow cap',
+            'Firm ride on 16" wheels and ~72 dB noise',
+            'Strong used demand keeps resale prices firm'
           ],
           de: [
-            'BRAUCHT DREHZAHL BEIM ÜBERHOLEN',
-            'MIT 16"-FELGEN ETWAS STRAFF',
-            'LAUT BEI AUTOBAHN-TEMPO'
+            'CVT-Ölwechsel alle 40.000 km zwingend nötig',
+            '127 Nm Drehmoment brauchen Drehzahl auf der Autobahn',
+            'Nur 50 kg Dachlast und 1.000 kg Anhängelast',
+            'Straff auf 16-Zoll-Felgen und ~72 dB Autobahngeräusch',
+            'Hohe Nachfrage hält Gebrauchtwagenpreise stabil hoch'
           ],
-          ru: ['НУЖНО КРУТИТЬ ПРИ ОБГОНАХ', 'ПЛОТНАЯ ПОДВЕСКА НА R16', 'ШУМНОВАТ НА ВЫСОКОЙ СКОРОСТИ']
+          ru: [
+            'Важна замена масла в вариаторе каждые 40 000 км',
+            'Тяга 127 Н·м требует оборотов на трассе',
+            'Нагрузка на крышу 50 кг и прицеп 1 000 кг',
+            'Жёстковат на 16" дисках и шум ~72 дБ',
+            'Высокий спрос держит высокие цены на вторичке'
+          ]
         },
         pillarScores: {
           reliabilityQuality: 8.9,
@@ -2012,9 +2028,9 @@ registerAutoDuelVehicle({
           interiorBootSpace: {
             score: 6.8,
             badges: {
-              en: ['399L Boot + 1,321L Max', 'Fold-Up Magic Seats'],
-              de: ['399L Kofferraum (1.321L Max)', 'Geniale Magic Seats'],
-              ru: ['Багажник 399 л (до 1 321 л)', 'Сиденья Magic Seats']
+              en: ['399L Boot + 1,321L Max', 'Fold-Up hochklappbare Sitze'],
+              de: ['399L Kofferraum (1.321L Max)', 'Geniale hochklappbare Sitze'],
+              ru: ['Багажник 399 л (до 1 321 л)', 'Сиденья hochklappbare Sitze']
             }
           },
           payloadTowing: {
@@ -2138,48 +2154,54 @@ registerAutoDuelVehicle({
         },
         estUsedPrice: '€7,200',
         perkLabel: {
-          en: '✦ Efficient (4.8 L/100km) City Economy • CVT Auto • Magic Seats Retained',
-          de: '✦ 4,8 L/100km Stadtverbrauch • CVT-Automatik • Magic Seats bleiben',
-          ru: '✦ Расход 4,8 л/100 км • Вариатор CVT • Сохранены Magic Seats'
+          en: '✦ Efficient (4.8 L/100km) City Economy • CVT Auto • hochklappbare Sitze Retained',
+          de: '✦ 4,8 L/100km Stadtverbrauch • CVT-Automatik • hochklappbare Sitze bleiben',
+          ru: '✦ Расход 4,8 л/100 км • Вариатор CVT • Сохранены hochklappbare Sitze'
         },
         remarkablePositives: {
           en: [
-            'EFFICIENT 4.8 L/100KM',
-            'SMOOTH CVT CITY DRIVING',
-            'MAGIC SEATS STILL FOLD FLAT',
-            'SIMPLE MILD-HYBRID ARCHITECTURE',
-            '104 G/KM LOW CO2 TAX'
+            'Simple IMA mild-hybrid with chain-driven 1.3L',
+            'Smooth 167 Nm city e-boost and CVT',
+            'Magic Seats still fold completely flat',
+            'Panoramic visibility and tight 9.8 m circle',
+            'Frugal 4.6–5.3 L/100 km and 104 g/km CO2'
           ],
           de: [
-            'SPARSAM: 4,8 L/100KM',
-            'SANFTE CVT-STADTAUTOMATIK',
-            'MAGIC SEATS BLEIBEN ERHALTEN',
-            'ROBUSTES IMA-HYBRIDSYSTEM',
-            '104 G/KM NIEDRIGE KFZ-STEUER'
+            'Simples IMA-Mild-Hybridsystem mit Ketten-1.3L',
+            'Sanfter 167-Nm-E-Schub in der Stadt mit CVT',
+            'Hochklappbare Sitze bleiben voll erhalten',
+            'Panorama-Rundumsicht und enger 9,8 m Wendekreis',
+            'Sparsame 4,6–5,3 L/100 km und 104 g/km CO2'
           ],
           ru: [
-            'РАСХОД 4,8 Л/100 КМ В ГОРОДЕ',
-            'ПЛАВНЫЙ ВАРИАТОР CVT',
-            'СОХРАНЕНЫ СИДЕНЬЯ MAGIC SEATS',
-            'ПРОСТАЯ СХЕМА ГИБРИДА IMA',
-            'НИЗКИЙ ВЫБРОС 104 Г/КМ CO2'
+            'Простой мягкий гибрид IMA с цепным 1.3L',
+            'Плавный электроподхват 167 Н·м и вариатор CVT',
+            'Сохранены складные сиденья Magic Seats',
+            'Панорамная обзорность и разворот 9,8 м',
+            'Расход 4,6–5,3 л/100 км и 104 г/км CO2'
           ]
         },
         notableNegatives: {
           en: [
-            'SMALLER 300L BOOT (IMA BATTERY)',
-            '0 KG TOWING RATING (NO TRAILER)',
-            'AGED NIMH PACK NEEDS HEALTH CHECK'
+            'Aging NiMH battery pack needs health check',
+            '12.1 s sprint and unhurried highway passing',
+            'Smaller 300 L boot and 0 kg towing',
+            'Firm city ride and ~72 dB highway noise',
+            'Battery replacement cuts into long-term savings'
           ],
           de: [
-            'KLEINERER 300L KOFFERRAUM (AKKU)',
-            '0 KG ANHÄNGELAST (KEIN HÄNGER)',
-            'NIMH-HYBRIDAKKU PRÜFEN LASSEN'
+            'Alternder NiMH-Hybridakku erfordert Zustandscheck',
+            '12,1 s Sprint und gemächliche Autobahn-Überholmanöver',
+            'Kleinerer 300-L-Kofferraum und 0 kg Anhängelast',
+            'Straff in der Stadt und ~72 dB auf der Autobahn',
+            'Ein Akkutausch schmälert die langfristige Ersparnis'
           ],
           ru: [
-            'МЕНЬШИЙ БАГАЖНИК 300 Л (АКБ)',
-            'БУКСИРОВКА ПРИЦЕПА ЗАПРЕЩЕНА',
-            'ПРОВЕРИТЬ СОСТОЯНИЕ БАТАРЕИ NIMH'
+            'Стареющая батарея NiMH требует диагностики',
+            'Разгон 12,1 с и спокойные обгоны на трассе',
+            'Багажник меньше (300 л) и запрещена буксировка',
+            'Плотная подвеска и ~72 дБ на трассе',
+            'Замена батареи снижает долгосрочную выгоду'
           ]
         },
         pillarScores: {
@@ -2478,9 +2500,9 @@ registerAutoDuelVehicle({
           interiorBootSpace: {
             score: 6.0,
             badges: {
-              en: ['300L Boot (Battery Under Floor)', 'Magic Seats Retained'],
-              de: ['300L Kofferraum (Akku unter Boden)', 'Magic Seats erhalten'],
-              ru: ['Багажник 300 л (АКБ под полом)', 'Magic Seats сохранены']
+              en: ['300L Boot (Battery Under Floor)', 'hochklappbare Sitze Retained'],
+              de: ['300L Kofferraum (Akku unter Boden)', 'hochklappbare Sitze erhalten'],
+              ru: ['Багажник 300 л (АКБ под полом)', 'hochklappbare Sitze сохранены']
             }
           },
           payloadTowing: {
@@ -2630,7 +2652,7 @@ registerAutoDuelVehicle({
     defaultGroupKey: 'petrol-na',
     verdict: {
       en: 'The Honda Jazz (GE) is a **masterclass in urban packaging**, squeezing a 379-litre boot and tall **Magic Seats** into a sub-four-metre footprint. Its naturally aspirated 1.2 and 1.4 i-VTEC engines are **famously frugal**, simple to service, and nearly immune to expensive failures when oil changes are kept regular. Light controls and huge glasshouse visibility make tight city parking effortless.\n\nCompromises are straightforward: **modest motorway acceleration**, noticeable wind and road noise above 110 km/h, and hard interior plastics. Winter-driven examples also require careful **sill and arch rust checks**, and the rare automated I-SHIFT gearbox is best avoided in favour of the slick manual or later CVT. For city commuting or ultra-low running costs, very few small cars rival its **reliability-to-space ratio**.',
-      de: 'Der Honda Jazz (GE) ist ein **Raumwunder unter vier Metern** und kombiniert einen 379-Liter-Kofferraum mit den extrem variablen **Magic Seats**. Seine einfachen Saugmotoren mit 1,2 und 1,4 Litern laufen **sparsam und anspruchslos** und kennen bei regelmäßigen Ölwechseln kaum teure Defekte. Leichtgängige Bedienung und die hervorragende Rundumsicht machen das Rangieren in engen Städten zum Kinderspiel.\n\nAuf der Autobahn spürt man jedoch die **bescheidene Durchzugskraft**, deutliche Windgeräusche oberhalb von 110 km/h und schlichte Hartplastik-Verkleidungen. Bei Winterfahrzeugen lohnt zudem ein genauer Blick auf **Rost an Schwellern und Radläufen**, und statt des ruckeligen I-SHIFT-Getriebes empfiehlt sich der Handschalter oder das spätere CVT. Für Stadtverkehr und minimale Unterhaltskosten ist das **Verhältnis aus Platz und Zuverlässigkeit** kaum zu schlagen.',
+      de: 'Der Honda Jazz (GE) ist ein **Raumwunder unter vier Metern** und kombiniert einen 379-Liter-Kofferraum mit den extrem variablen **hochklappbare Sitze**. Seine einfachen Saugmotoren mit 1,2 und 1,4 Litern laufen **sparsam und anspruchslos** und kennen bei regelmäßigen Ölwechseln kaum teure Defekte. Leichtgängige Bedienung und die hervorragende Rundumsicht machen das Rangieren in engen Städten zum Kinderspiel.\n\nAuf der Autobahn spürt man jedoch die **bescheidene Durchzugskraft**, deutliche Windgeräusche oberhalb von 110 km/h und schlichte Hartplastik-Verkleidungen. Bei Winterfahrzeugen lohnt zudem ein genauer Blick auf **Rost an Schwellern und Radläufen**, und statt des ruckeligen I-SHIFT-Getriebes empfiehlt sich der Handschalter oder das spätere CVT. Für Stadtverkehr und minimale Unterhaltskosten ist das **Verhältnis aus Platz und Zuverlässigkeit** kaum zu schlagen.',
       ru: 'Honda Jazz (GE) — **эталон городской компоновки**: при длине менее четырёх метров он вмещает 379-литровый багажник и сверхпрактичные **сиденья Magic Seats**. Простые атмосферники 1.2 и 1.4 i-VTEC отличаются **низким расходом и живучестью** при регулярной замене масла. Лёгкий руль и отличная обзорность делают маневрирование и парковку в тесных дворах предельно простыми.\n\nКомпромиссы ожидаемы: **скромная динамика на трассе**, заметный шум после 110 км/ч и жёсткий пластик салона. Машины из регионов с реагентами нужно осматривать на **коррозию порогов и арок**, а робота I-SHIFT лучше избегать в пользу механики или более позднего вариатора. Для города и минимальных затрат на содержание мало кто сравнится с ним по **надёжности и вместительности**.'
     },
     engineCosts: {
@@ -2805,13 +2827,13 @@ registerAutoDuelVehicle({
           isSweetSpot: false,
           summary: {
             en: 'Bare-bones city spec with Magic Seats intact, but steel wheels and often no A/C on early cars.',
-            de: 'Schlichtes Basismodell mit Magic Seats, aber Stahlfelgen und teils ohne Klimaanlage bei frühen Baujahren.',
+            de: 'Schlichtes Basismodell mit hochklappbare Sitze, aber Stahlfelgen und teils ohne Klimaanlage bei frühen Baujahren.',
             ru: 'Базовая городская версия с креслами Magic Seats, но на штамповках и иногда без кондиционера.'
           },
           highlights: {
             en: ['Honda Magic Seats & VSA stability control', '15" steel wheels & basic CD radio', 'Manual windows rear on earliest base cars'],
-            de: ['Honda Magic Seats & VSA-Stabilitätsprogramm', '15"-Stahlfelgen & Basis-CD-Radio', 'Teils manuelle Fensterheber hinten'],
-            ru: ['Кресла Magic Seats и система VSA', 'Штампованные диски 15" и CD-магнитола', 'На ранних версиях сзади вёсла']
+            de: ['Honda hochklappbare Sitze & VSA-Stabilitätsprogramm', '15"-Stahlfelgen & Basis-CD-Radio', 'Teils manuelle Fensterheber hinten'],
+            ru: ['Кресла hochklappbare Sitze и система VSA', 'Штампованные диски 15" и CD-магнитола', 'На ранних версиях сзади вёсла']
           }
         },
         {
@@ -2924,7 +2946,7 @@ registerAutoDuelVehicle({
         de: [
           'Hohe Sitzposition und riesige Glasflächen bieten erstklassige Stadt-Rundumsicht und bequemen Einstieg.',
           'Doppel-Handschuhfach (oben gekühlt) und zehn Getränkehalter bieten außergewöhnlich viele Alltagslösungen.',
-          'Magic Seats lassen sich flach umlegen oder hochklappen — 399 L Kofferraum (300 L IMA) bis 1.321 L Ladevolumen.'
+          'hochklappbare Sitze lassen sich flach umlegen oder hochklappen — 399 L Kofferraum (300 L IMA) bis 1.321 L Ladevolumen.'
         ],
         ru: [
           'Высокая посадка и огромная площадь остекления дают образцовый круговой обзор и удобный вход.',
@@ -2935,7 +2957,7 @@ registerAutoDuelVehicle({
       cabinByPowertrain: {
         hybrid: {
           en: '1.3 IMA Hybrid swaps standard gauges for blue-glowing Eco Assist dials with an IMA Charge/Assist bar, adds an ECON mode button and paddle-shift CVT lever, and houses the 0.6 kWh battery beneath the boot floor (300 L boot vs. 399 L, Magic Seats unchanged).',
-          de: 'Der 1.3 IMA Hybrid besitzt blau leuchtende Eco-Assist-Instrumente mit Lade-/Assistenzanzeige, ECON-Taste, CVT-Wählhebel mit Schaltwippen und den 0,6-kWh-Akku unter dem Ladeboden (300 L statt 399 L Kofferraum, Magic Seats bleiben voll nutzbar).',
+          de: 'Der 1.3 IMA Hybrid besitzt blau leuchtende Eco-Assist-Instrumente mit Lade-/Assistenzanzeige, ECON-Taste, CVT-Wählhebel mit Schaltwippen und den 0,6-kWh-Akku unter dem Ladeboden (300 L statt 399 L Kofferraum, hochklappbare Sitze bleiben voll nutzbar).',
           ru: 'Гибрид 1.3 IMA отличается синей подсветкой приборов Eco Assist со шкалой заряда, кнопкой ECON, селектором CVT с подрулевыми лепестками и батареей под полом (багажник 300 л вместо 399 л при сохранённых Magic Seats).'
         },
         conventional: {

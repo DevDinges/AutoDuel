@@ -2201,38 +2201,50 @@ registerAutoDuelVehicle({
           de: '✦ Niedrige Steuer • Spritzig in der Stadt • Frühe Steuerkette prüfen',
           ru: '✦ Низкий налог • Тяга в городе • Проверить цепь ГРМ'
         },
-        remarkablePositives: {
+                        remarkablePositives: {
           en: [
-            'Low fuel consumption in city driving',
-            'Light front nose improves turn-in',
-            'Cheap insurance & tax bracket'
+            '6-speed manual shifts crisply and reliably',
+            '175 Nm turbo torque feels brisk in town',
+            'Compact 4.29 m length with 10.7 m turning',
+            'Quiet ~68 dB cabin with soft-touch trim',
+            '5.8–6.6 L/100km economy and low tax'
           ],
           de: [
-            'Sparsam im Stadtverkehr',
-            'Leichte Vorderachse für agiles Einlenken',
-            'Günstige Steuer- & Versicherungsklasse'
+            '6-Gang-Schaltgetriebe schaltet exakt und robust',
+            '175 Nm Turbodrehmoment wirken spritzig in der Stadt',
+            'Kompakte 4,29 m Länge mit 10,7 m Wendekreis',
+            'Ruhiger ~68-dB-Innenraum mit Soft-Touch-Cockpit',
+            '5,8–6,6 L/100km Verbrauch und niedrige Steuer'
           ],
           ru: [
-            'Экономичен в городе',
-            'Лёгкий передок улучшает управляемость',
-            'Низкий налог и страховка'
+            'Чёткая и надёжная 6-ступенчатая механика',
+            'Турбо-тяга 175 Н·м бодра в городе',
+            'Компактная длина 4,29 м и разворот 10,7 м',
+            'Тихий салон (~68 дБ) с мягким пластиком',
+            'Расход 5,8–6,6 л/100 км и низкий налог'
           ]
         },
         notableNegatives: {
           en: [
-            'Known early timing chain stretch',
-            'Optional 7-speed dry DSG needs care',
-            'Runs out of puff above 130 km/h'
+            'EA111 simplex timing chain stretches early',
+            'Optional 7-speed dry DSG wears clutches',
+            '10.6 s sprint fades above 130 km/h',
+            '370 L boot and snug rear legroom',
+            '4-star 2003 Euro NCAP and dated RNS-E'
           ],
           de: [
-            'Bekannte Probleme mit gelängter Steuerkette',
-            '7-Gang-Trocken-DSG teils ruckelig',
-            'Über 130 km/h wenig Reserven'
+            'EA111-Simplex-Steuerkette längt sich früh',
+            'Optionales trockenes 7-DSG verschleißt Kupplungen',
+            '10,6 s Sprint lässt über 130 km/h nach',
+            '370 L Kofferraum und knappe Fond-Beinfreiheit',
+            '4 Sterne Euro NCAP 2003 und altes RNS-E'
           ],
           ru: [
-            'Риск растяжения цепи ГРМ на ранних авто',
-            'Сухая 7-DSG требует внимания',
-            'Слабоват на трассе выше 130 км/ч'
+            'Тонкая цепь ГРМ EA111 рано растягивается',
+            'Сухой 7-DSG быстрее изнашивает сцепления',
+            'Разгон 10,6 с скисает после 130 км/ч',
+            'Багажник 370 л и тесноватый второй ряд',
+            '4 звезды Euro NCAP 2003 и старая RNS-E'
           ]
         },
         specOverrides: {
@@ -2676,38 +2688,50 @@ registerAutoDuelVehicle({
           de: '✦ Single-Turbo (kein Kompressor) • 200 Nm • Ruhiger Alltagsmotor',
           ru: '✦ Один турбокомпрессор • 200 Н·м • Удачнее Twincharger'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Simpler single-turbo than 160 hp Twincharger',
-            'Refined & quiet in daily driving',
-            '200 Nm makes city & B-roads effortless'
+            'Single-turbo CAXC avoids twincharger failures',
+            '200 Nm from 1,500 rpm, 9.4 s sprint',
+            '1,200 kg towing and 60/40 split fold',
+            'Multi-link rear poise with ~68 dB cabin',
+            '6.2–7.0 L/100km (~830 km range) and low tax'
           ],
           de: [
-            'Ohne anfälligen Kompressor (nur Turbo)',
-            'Sehr ruhiger, kultivierter Lauf',
-            '200 Nm sorgen für entspannten Durchzug'
+            'Mono-Turbo CAXC vermeidet Twincharger-Schäden',
+            '200 Nm ab 1.500 U/min, 9,4 s Sprint',
+            '1.200 kg Anhängelast und 60/40-Rückbank',
+            'Mehrlenker-Hinterachse mit ruhigem ~68-dB-Innenraum',
+            '6,2–7,0 L/100km (~830 km Reichweite), geringe Steuer'
           ],
           ru: [
-            'Нет проблемного компрессора (только турбина)',
-            'Тихий и эластичный в городе',
-            '200 Н·м с низов'
+            'Моно-турбо CAXC без проблем Twincharger',
+            '200 Н·м с 1 500 об/мин, разгон 9,4 с',
+            'Буксировка 1 200 кг и спинка 60/40',
+            'Задняя многорычажка и тишина ~68 дБ',
+            'Расход 6,2–7,0 л/100 км (~830 км запас хода)'
           ]
         },
         notableNegatives: {
           en: [
-            'Timing chain stretch still possible',
-            '7-DSG dry clutch wear in city traffic',
-            'Turbo wastegate rattle on high mileage'
+            'EA111 simplex chain still needs replacement proof',
+            'Optional dry 7-DSG dislikes heavy traffic',
+            'Tight rear knee room and tall tunnel',
+            'Peeling soft-touch trim on older switches',
+            'Direct-injection intake valves build carbon'
           ],
           de: [
-            'Steuerkettenlängung weiterhin möglich',
-            '7-Gang-Trocken-DSG im Stadtstau anfällig',
-            'Wastegate-Rasseln bei hoher Laufleistung'
+            'EA111-Simplex-Kette braucht Nachweis über Tausch',
+            'Optionales trockenes 7-DSG leidet im Stau',
+            'Knappe Kniefreiheit hinten und hoher Tunnel',
+            'Abblätternder Softlack an älteren Schaltern',
+            'Direkteinspritzung verkokt die Einlassventile'
           ],
           ru: [
-            'Цепь ГРМ всё ещё требует контроля',
-            'Сухая 7-DSG изнашивается в пробках',
-            'Люфт калитки вестгейта к 150 тыс. км'
+            'Цепь EA111 требует подтверждённой замены',
+            'Опциональный сухой 7-DSG не любит пробки',
+            'Тесный задний ряд и высокий тоннель',
+            'Софт-тач на кнопках облазит с возрастом',
+            'Нагар на впускных клапанах от прямого впрыска'
           ]
         },
         specOverrides: {
@@ -3134,38 +3158,50 @@ registerAutoDuelVehicle({
           de: '✦ Kein Turbo • Keine Direkteinspritzung • Extrem langlebig',
           ru: '✦ Без турбины • Распределённый впрыск • Легендарный ресурс'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Simplest, most reliable petrol engine in A3 8P',
-            'Cheap parts & easy timing belt service',
-            'Tolerates short city trips effortlessly'
+            'Bulletproof 8V belt engine without turbo or DI',
+            'Predictable linear throttle for city commutes',
+            '370 L / 1,100 L boot with ISOFIX',
+            'Quiet ~68 dB cabin and physical controls',
+            'Lowest repair bills and cheap tax bracket'
           ],
           de: [
-            'Zuverlässigster Benzinmotor im A3 8P',
-            'Sehr günstige Ersatzteile & Zahnriemen',
-            'Ideal für Kurzstrecken'
+            'Unverwüstlicher 8V-Riemen-Sauger ohne Turbo/DI',
+            'Berechenbares Ansprechverhalten für den Stadtverkehr',
+            '370 L / 1.100 L Kofferraum mit ISOFIX',
+            'Ruhiger ~68-dB-Innenraum mit echten Tasten',
+            'Niedrigste Reparaturkosten und günstige Steuer'
           ],
           ru: [
-            'Самый надёжный бензиновый мотор A3 8P',
-            'Дешёвые запчасти и простой ремень ГРМ',
-            'Не боится коротких поездок'
+            'Неубиваемый 8V-атмосферник без турбины и DI',
+            'Ровный линейный отклик для города',
+            'Багажник 370 / 1 100 л и ISOFIX',
+            'Тихий салон ~68 дБ и физические кнопки',
+            'Минимальные счета за сервис и низкий налог'
           ]
         },
         notableNegatives: {
           en: [
-            'Modest 102 hp performance',
-            'Short 5-speed gearing (loud at 130 km/h)',
-            'Higher fuel use than 1.2/1.4 TFSI'
+            'Short-geared 5-MT drones at 130 km/h',
+            '11.9 s 0–100 and modest 148 Nm torque',
+            'Tight rear legroom and tall floor tunnel',
+            '4-star 2003 Euro NCAP and dated infotainment',
+            '7.2–8.0 L/100km thirstier than turbo rivals'
           ],
           de: [
-            'Gemütliche Fahrleistungen (102 PS)',
-            'Kurzes 5-Gang-Getriebe auf Autobahn laut',
-            'Höherer Verbrauch als TFSI'
+            'Kurz übersetztes 5-Gang-Getriebe dröhnt bei 130 km/h',
+            '11,9 s 0–100 und magere 148 Nm Drehmoment',
+            'Knappe Beinfreiheit hinten und hoher Tunnel',
+            '4 Sterne Euro NCAP 2003, veraltetes Infotainment',
+            '7,2–8,0 L/100km durstiger als Turbomotoren'
           ],
           ru: [
-            'Скромная динамика (102 л.с.)',
-            'Короткая 5-МКПП — шумноват на трассе',
-            'Расход выше, чем у TFSI'
+            'Короткая 5-МКПП шумит на 130 км/ч',
+            'Разгон 11,9 с и скромные 148 Н·м',
+            'Тесный задний диван и высокий тоннель',
+            '4 звезды Euro NCAP 2003, устаревшая мультимедиа',
+            'Расход 7,2–8,0 л/100 км выше турбо-версий'
           ]
         },
         specOverrides: {
@@ -3583,34 +3619,50 @@ registerAutoDuelVehicle({
           de: '✦ 6-Gang-Getriebe • Drehfreudig • Kette & NOx-Sensor prüfen',
           ru: '✦ 6-ст. МКПП • Крутильный 16V • Цепь и датчик NOx'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '6-speed manual quieter on highway than 1.6 MPI',
-            'Clean throttle response',
-            'Decent mid-range once revved'
+            'No turbocharger or intercooler hoses to fail',
+            '6-speed manual cruises quieter than 1.6 MPI',
+            '1,200 kg braked towing and 540 kg payload',
+            'Solid galvanized body and soft-touch cabin',
+            'Low insurance tier and affordable used entry'
           ],
           de: [
-            '6-Gang-Getriebe ruhiger als 1.6 MPI',
-            'Direktes Ansprechverhalten',
-            'Drehfreudig im oberen Bereich'
+            'Kein Turbolader oder Ladeluftschläuche als Risiko',
+            '6-Gang-Schalter reist ruhiger als 1.6 MPI',
+            '1.200 kg Anhängelast und 540 kg Zuladung',
+            'Solide verzinkte Karosserie und Soft-Touch-Cockpit',
+            'Günstige Versicherungsklasse und fairer Kaufpreis'
           ],
-          ru: ['6-МКПП тише на трассе, чем 1.6 MPI', 'Отзывчивая педаль газа', 'Неплохо крутится']
+          ru: [
+            'Нет турбины и патрубков наддува',
+            '6-МКПП тише на трассе, чем 1.6 MPI',
+            'Буксировка 1 200 кг и нагрузка 540 кг',
+            'Крепкий оцинкованный кузов и мягкий салон',
+            'Низкая страховка и доступная цена на вторичке'
+          ]
         },
         notableNegatives: {
           en: [
-            'Timing chain rattle & tensioner issues',
-            'Expensive NOx sensor & carbon buildup',
-            'Prefers 98 RON fuel; 1.6 MPI is more reliable'
+            'Early timing chain tensioners and NOx sensors fail',
+            '10.9 s sprint needs 4,000 rpm for 155 Nm',
+            '370 L boot and tight rear legroom',
+            'Peeling switch trim and dated RNS-E screen',
+            'Direct injection builds intake carbon over time'
           ],
           de: [
-            'Steuerketten-Probleme beim Kaltstart',
-            'Teurer NOx-Sensor & Verkokung',
-            'Empfiehlt Super Plus; 1.6 MPI robuster'
+            'Frühe Kettenspanner und NOx-Sensoren anfällig',
+            '10,9 s Sprint braucht 4.000 U/min für 155 Nm',
+            '370 L Kofferraum und knappe Rückbank',
+            'Abblätternder Softlack und altes RNS-E-Display',
+            'Direkteinspritzung führt langfristig zu Ventilverkokung'
           ],
           ru: [
-            'Проблемы с цепью ГРМ',
-            'Дорогой датчик NOx и нагар на клапанах',
-            'Просит АИ-98; 1.6 MPI надёжнее'
+            'Ранние натяжители цепи и датчики NOx капризны',
+            '10,9 с до 100 требуют крутить до 4 000 об/мин',
+            'Багажник 370 л и тесноватый второй ряд',
+            'Облазящие кнопки и устаревший экран RNS-E',
+            'Прямой впрыск накапливает нагар на клапанах'
           ]
         },
         specOverrides: {
@@ -4054,38 +4106,50 @@ registerAutoDuelVehicle({
           de: '⚠ Hohes Ölverbrauchs-Risiko (2008–2011) • Kräftige 250 Nm',
           ru: '⚠ Риск сильного масложора (2008–2011) • Тяга 250 Н·м'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Strong, smooth 160 hp / 250 Nm punch',
-            'Refined cruising & effortless overtaking',
-            'Available with Quattro AWD'
+            '6-speed manual handles 250 Nm cleanly',
+            '7.7 s 0–100 and 222 km/h Autobahn pace',
+            '1,400 kg towing capacity and 60/40 fold',
+            'Refined ~68 dB cabin with firm poise',
+            'Strong used performance per euro spent'
           ],
           de: [
-            'Kräftige, kultivierte 160 PS / 250 Nm',
-            'Souveräner Autobahn-Durchzug',
-            'Optional mit Quattro-Allrad'
+            '6-Gang-Schalter verkraftet 250 Nm souverän',
+            '7,7 s 0–100 und 222 km/h Autobahntempo',
+            '1.400 kg Anhängelast und 60/40-Rückbank',
+            'Ruhiger ~68-dB-Innenraum mit sattem Fahrwerk',
+            'Starke Fahrleistungen pro investiertem Euro'
           ],
           ru: [
-            'Бодрая и ровная тяга 160 л.с. / 250 Н·м',
-            'Лёгкие обгоны на трассе',
-            'Доступен полный привод Quattro'
+            '6-МКПП уверенно держит 250 Н·м',
+            'Разгон 7,7 с и 222 км/ч на трассе',
+            'Буксировка 1 400 кг и спинка 60/40',
+            'Тихий салон ~68 дБ и собранная подвеска',
+            'Много динамики за свою цену на вторичке'
           ]
         },
         notableNegatives: {
           en: [
-            'Notorious piston ring oil consumption (2008–2011)',
-            'Timing chain tensioner failure risk',
-            'Expensive rebuild if piston rings not fixed'
+            'EA888 Gen 2 piston rings burn heavy oil',
+            'Weak timing chain tensioner risks valve damage',
+            'Optional 7-speed dry DSG is torque-limited',
+            '370 L boot and snug rear legroom',
+            '7.4–8.2 L/100km plus costly engine rebuilds'
           ],
           de: [
-            'Bekannter massiver Ölverbrauch durch Kolbenringe',
-            'Steuerkettenspanner-Ausfallrisiko',
-            'Teure Motorüberholung ohne Nachbesserung'
+            'EA888-Gen-2-Kolbenringe sorgen für hohen Ölverbrauch',
+            'Schwacher Kettenspanner riskiert teuren Motorschaden',
+            'Optionales trockenes 7-DSG am Drehmomentlimit',
+            '370 L Kofferraum und knappe Rückbank',
+            '7,4–8,2 L/100km plus teure Motorrevisionen'
           ],
           ru: [
-            'Известный масложор из-за поршневых колец',
-            'Риск отказа натяжителя цепи ГРМ',
-            'Дорогой капремонт без замены поршневой'
+            'Кольца EA888 Gen 2 склонны к масложору',
+            'Слабый натяжитель цепи грозит встречей клапанов',
+            'Сухой 7-DSG работает на пределе момента',
+            'Багажник 370 л и тесноватый второй ряд',
+            'Расход 7,4–8,2 л/100 км и дорогой капремонт'
           ]
         },
         specOverrides: {
@@ -4540,34 +4604,50 @@ registerAutoDuelVehicle({
           de: '✦ Kein Turbo • Wandler-Automatik möglich • Braucht Super Plus',
           ru: '✦ Без турбины • Классический 6-АКПП • Любит АИ-98'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'No turbocharger complexity',
-            'Available with reliable Aisin 6-speed torque-converter auto',
-            'Linear naturally aspirated feel'
+            'No turbocharger and robust 6-speed Aisin option',
+            '9.1 s 0–100 with smooth 200 Nm delivery',
+            '1,400 kg braked towing and 540 kg payload',
+            'Best-in-class soft-touch cabin and multi-link ride',
+            'Lower entry price than 2.0 TFSI models'
           ],
           de: [
-            'Kein Turbolader-Risiko',
-            'Solide 6-Gang-Wandlerautomatik verfügbar',
-            'Lineare Leistungsentfaltung'
+            'Kein Turbolader, solide 6-Gang-Aisin-Automatik',
+            '9,1 s 0–100 mit gleichmäßigen 200 Nm',
+            '1.400 kg Anhängelast und 540 kg Zuladung',
+            'Klassenbeste Haptik und ruhige Mehrlenker-Achse',
+            'Günstigerer Einstiegspreis als der 2.0 TFSI'
           ],
-          ru: ['Нет турбины', 'Надёжный 6-ст. классический автомат Aisin', 'Ровная линейная тяга']
+          ru: [
+            'Без турбины, надёжный 6-ступенчатый автомат Aisin',
+            'Разгон 9,1 с и ровная тяга 200 Н·м',
+            'Буксировка 1 400 кг и нагрузка 540 кг',
+            'Эталонный мягкий салон и задняя многорычажка',
+            'Дешевле при покупке, чем 2.0 TFSI'
+          ]
         },
         notableNegatives: {
           en: [
-            'Cam follower & intake carbon buildup',
-            'NOx sensor & EGR issues on early cars',
-            'Feels flat low down vs 1.4/2.0 TFSI'
+            'Cam-follower chain rattle and NOx sensor faults',
+            'Needs 3,500 rpm for torque; 6-AT feels sluggish',
+            '370 L boot and tall rear center tunnel',
+            '4-star 2003 Euro NCAP and peeling switch trim',
+            '7.8–8.6 L/100km (~670 km range) feels thirsty'
           ],
           de: [
-            'Hochdruckpumpen-Stößel & Verkokung',
-            'NOx-Sensor & AGR oft defekt',
-            'Untenrum träger als TFSI-Turbos'
+            'Steuerketten-Rasseln am Nockenwellenversteller, NOx-Sensoren',
+            'Braucht 3.500 U/min für Kraft; 6-AT wirkt träge',
+            '370 L Kofferraum und hoher Mitteltunnel hinten',
+            '4 Sterne Euro NCAP 2003, abblätternder Softlack',
+            '7,8–8,6 L/100km (~670 km Reichweite) recht durstig'
           ],
           ru: [
-            'Износ толкателя ТНВД и нагар на клапанах',
-            'Ошибки по датчику NOx и EGR',
-            'Снизу уступает турбомоторам'
+            'Шумит межвальная цепь, сбоят датчики NOx',
+            'Тяга с 3 500 об/мин, 6-АКПП задумчива',
+            'Багажник 370 л и высокий центральный тоннель',
+            '4 звезды Euro NCAP 2003, стирается софт-тач',
+            'Расход 7,8–8,6 л/100 км (~670 км запас хода)'
           ]
         },
         specOverrides: {
@@ -4997,38 +5077,50 @@ registerAutoDuelVehicle({
           de: '✦ Golf-GTI-Motor • Nasses 6-DSG / Quattro • Öl/Stößel prüfen',
           ru: '✦ Мотор от Golf GTI • Мокрая 6-DSG / Quattro • Контроль масла/ТНВД'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '200 hp / 280 Nm hot-hatch pace in discreet clothes',
-            'Wet 6-speed DSG is much tougher than 7-DSG',
-            'Available with Quattro AWD'
+            'Tough wet 6-DSG (DQ250) handles 280 Nm',
+            '6.9 s 0–100, 238 km/h, optional Quattro',
+            '1,400 kg towing with 5-door Sportback utility',
+            'Firm, planted German chassis and ~68 dB cabin',
+            'Strong resale demand for clean unmolested cars'
           ],
           de: [
-            '200 PS / 280 Nm im dezenten Kleid',
-            'Nasses 6-Gang-DSG deutlich haltbarer',
-            'Mit Quattro-Allrad erhältlich'
+            'Robustes nasses 6-DSG (DQ250) verkraftet 280 Nm',
+            '6,9 s 0–100, 238 km/h, optional Quattro',
+            '1.400 kg Anhängelast im praktischen 5-Türer',
+            'Straffes, sattes Fahrwerk und ruhiger ~68-dB-Innenraum',
+            'Hohe Nachfrage nach gepflegten Originalexemplaren'
           ],
           ru: [
-            'Динамика хот-хэтча (200 л.с. / 280 Н·м)',
-            'Мокрая 6-DSG намного крепче сухой',
-            'Есть версии с Quattro'
+            'Крепкий мокрый 6-DSG (DQ250) держит 280 Н·м',
+            '6,9 с до 100, 238 км/ч, опциональный Quattro',
+            'Буксировка 1 400 кг и 5-дверный кузов',
+            'Собранное шасси и тихий салон ~68 дБ',
+            'Высокий спрос на ухоженные авто без тюнинга'
           ]
         },
         notableNegatives: {
           en: [
-            'Early belt engines: cam follower wear; late chain engines: oil consumption',
-            'High-mileage timing chain tensioner risk (2008+)',
-            'Thirsty under boost (8.5–10 L/100km)'
+            'EA113 cam follower, PCV, or EA888 oil burn',
+            'Wet 6-DSG needs strict 60,000 km oil service',
+            'Quattro shrinks boot from 370 L to 302 L',
+            'Firm S-Line suspension jars over sharp bumps',
+            '8.4–9.4 L/100km and higher tax & insurance'
           ],
           de: [
-            'Früh: Pumpenstößel; Spät (2008+): Ölverbrauch & Kette',
-            'Steuerkettenspanner ab 2008 prüfen',
-            'Bei flottem Tempo 8,5–10 L/100km'
+            'EA113-Becherstößel/PCV oder EA888-Ölverbrauch beachten',
+            'Nasses 6-DSG verlangt strikten 60.000-km-Ölwechsel',
+            'Quattro verkleinert den Kofferraum auf 302 L',
+            'Straffes S-Line-Fahrwerk poltert über Querfugen',
+            '8,4–9,4 L/100km sowie höhere Steuer & Versicherung'
           ],
           ru: [
-            'Ранние: толкатель ТНВД; поздние (2008+): масложор и цепь',
-            'Натяжитель цепи требует проверки',
-            'Расход под нагрузкой 8,5–10 л'
+            'Толкатель ТНВД на EA113 или масложор EA888',
+            'Мокрому 6-DSG нужно масло каждые 60 000 км',
+            'Quattro урезает багажник с 370 до 302 л',
+            'Жёсткая подвеска S-Line трясёт на стыках',
+            'Расход 8,4–9,4 л/100 км и повышенный налог'
           ]
         },
         specOverrides: {
@@ -5458,38 +5550,50 @@ registerAutoDuelVehicle({
           de: '✦ 4,5 L/100km Verbrauch • Injektoren & AGR-Kühler prüfen',
           ru: '✦ Расход 4,5 л/100 км • Проверить форсунки и EGR'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Very low fuel consumption (~4.5 L/100km)',
-            'Quiet common-rail refinement vs old 1.9 TDI',
-            'Low tax & insurance'
+            'Proven belt-driven EA189 bottom end',
+            '230 Nm at 1,500 rpm feels steady',
+            '1,300 kg towing and 370 L boot',
+            'Quiet ~68 dB cabin with good visibility',
+            '4.3–4.9 L/100km (~1,195 km range), low tax'
           ],
           de: [
-            'Sehr niedriger Verbrauch (~4,5 L/100km)',
-            'Laufruhiger als der alte 1.9 TDI',
-            'Günstige Steuer & Versicherung'
+            'Bewährter EA189-Rumpfmotor mit Zahnriemen',
+            '230 Nm bei 1.500 U/min ziehen gleichmäßig',
+            '1.300 kg Anhängelast und 370 L Kofferraum',
+            'Ruhiger ~68-dB-Innenraum mit guter Rundumsicht',
+            '4,3–4,9 L/100km (~1.195 km Reichweite), wenig Steuer'
           ],
           ru: [
-            'Очень низкий расход (~4,5 л/100 км)',
-            'Тише старого 1.9 TDI',
-            'Низкие налоги и страховка'
+            'Надёжный ременной низ двигателя EA189',
+            '230 Н·м при 1 500 об/мин тянут ровно',
+            'Буксировка 1 300 кг и багажник 370 л',
+            'Тихий салон ~68 дБ и хороший обзор',
+            'Расход 4,3–4,9 л/100 км (~1 195 км), низкий налог'
           ]
         },
         notableNegatives: {
           en: [
-            'Modest 90 hp / 5-speed gearing',
-            'Siemens/Continental piezo injectors can fail',
-            'EGR cooler replacement is labor-heavy'
+            'EGR cooler and Continental injectors are costly',
+            '12.2 s 0–100 and 5-MT only, no automatic',
+            'Tight rear legroom and tall floor tunnel',
+            'Short commutes clog DPF rapidly',
+            'Euro 5 diesel faces urban zone bans'
           ],
           de: [
-            'Bescheidene 90 PS mit 5-Gang-Getriebe',
-            'Piezo-Injektoren anfällig',
-            'AGR-Kühler-Tausch aufwendig'
+            'AGR-Kühler und Continental-Injektoren sind teuer',
+            '12,2 s 0–100, nur 5-Gang-Schalter, keine Automatik',
+            'Knappe Rückbank und hoher Mitteltunnel',
+            'Kurzstrecken setzen den DPF schnell zu',
+            'Euro-5-Diesel von Innenstadt-Fahrverboten betroffen'
           ],
           ru: [
-            'Скромные 90 л.с. и 5-МКПП',
-            'Капризные пьезофорсунки Siemens',
-            'Дорогая замена радиатора EGR'
+            'Дорогие в замене охладитель EGR и форсунки',
+            'Разгон 12,2 с, только 5-МКПП без автомата',
+            'Тесный задний ряд и высокий тоннель',
+            'Короткие поездки быстро забивают сажевый DPF',
+            'Дизель Euro 5 ограничен в ряде экозон'
           ]
         },
         specOverrides: {
@@ -5927,38 +6031,50 @@ registerAutoDuelVehicle({
           de: '✦ 4,5 L/100km • 250 Nm • Injektoren, AGR & 7-DSG prüfen',
           ru: '✦ 4,5 л/100 км • 250 Н·м • Форсунки, EGR и 7-DSG'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            '250 Nm gives solid everyday pull',
-            '4.4–4.9 L/100km-world economy',
-            'Refined Euro 5 common-rail'
+            'Solid EA189 block with 210k timing belt',
+            '250 Nm at 1,500 rpm pulls hills cleanly',
+            '1,400 kg towing and 540 kg payload',
+            'Refined ~68 dB cabin with soft-touch dash',
+            '4.4–5.0 L/100km (~1,170 km range) and low tax'
           ],
           de: [
-            '250 Nm sorgen für guten Alltags-Durchzug',
-            '4,4–Sparsam (4,9 L/100km)',
-            'Kultivierter Euro-5-Common-Rail'
+            'Solider EA189-Block mit 210.000-km-Zahnriemen',
+            '250 Nm ab 1.500 U/min meistern Steigungen gut',
+            '1.400 kg Anhängelast und 540 kg Zuladung',
+            'Ruhiger ~68-dB-Innenraum mit Soft-Touch-Cockpit',
+            '4,4–5,0 L/100km (~1.170 km Reichweite), wenig Steuer'
           ],
           ru: [
-            '250 Н·м для уверенной езды',
-            'Реальный расход 4,4–4,9 л/100 км',
-            'Тихий дизель Евро-5'
+            'Крепкий блок EA189 с ремнём на 210 тыс. км',
+            '250 Н·м с 1 500 об/мин уверенны на подъёмах',
+            'Буксировка 1 400 кг и нагрузка 540 кг',
+            'Тихий салон ~68 дБ и мягкая панель',
+            'Расход 4,4–5,0 л/100 км (~1 170 км) и малый налог'
           ]
         },
         notableNegatives: {
           en: [
-            'Same piezo injector & EGR cooler risk as 90 hp',
-            '5-speed manual lacks a 6th gear on Autobahn',
-            '7-DSG dry clutch wears faster in traffic'
+            'EGR valve/cooler and Siemens piezo injectors fail',
+            'Optional 7-speed dry DSG needs clutch care',
+            '11.4 s sprint lags behind 2.0 TDI',
+            '370 L boot and snug rear seat room',
+            'Euro 5 DPF dislikes short city trips'
           ],
           de: [
-            'Gleiches Injektor- & AGR-Risiko wie 90 PS',
-            '5-Gang-Schalter fehlt 6. Gang auf Autobahn',
-            '7-Gang-Trocken-DSG im Stau anfällig'
+            'AGR-Ventil/-Kühler und Piezo-Injektoren anfällig',
+            'Optionales trockenes 7-DSG braucht Kupplungspflege',
+            '11,4 s Sprint deutlich träger als 2.0 TDI',
+            '370 L Kofferraum und knappe Fond-Beinfreiheit',
+            'Euro-5-DPF verträgt keine reinen Kurzstrecken'
           ],
           ru: [
-            'Те же риски по форсункам и EGR',
-            '5-МКПП не хватает 6-й передачи на трассе',
-            'Сухая 7-DSG чувствительна к пробкам'
+            'Капризные клапан EGR и пьезофорсунки Siemens',
+            'Сухой 7-DSG требует контроля сцеплений',
+            'Разгон 11,4 с заметно медленнее 2.0 TDI',
+            'Багажник 370 л и тесноватый второй ряд',
+            'Сажевый фильтр Euro 5 не любит короткий город'
           ]
         },
         specOverrides: {
@@ -6401,38 +6517,50 @@ registerAutoDuelVehicle({
           de: '✦ Legendärer 1.9 PD • Nasses 6-DSG • 2007–08 Pleuellager prüfen',
           ru: '✦ Легендарный 1.9 PD • Мокрая 6-DSG • Вкладыши на 2007–08'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Legendary 400,000+ km Pumpe-Düse durability',
-            'Punchy 250 Nm & ~5.0 L/100km economy',
-            'Wet 6-DSG is far tougher than 7-DSG'
+            'Legendary 1.9 TDI longevity (400,000+ km)',
+            '250 Nm low-end grunt and tough wet 6-DSG',
+            '1,400 kg braked towing and 540 kg payload',
+            'Solid switchgear and 10.7 m turning circle',
+            '4.7–5.5 L/100km (~1,080 km range), cheap parts'
           ],
           de: [
-            'Legendäre 400.000+ km Pumpe-Düse-Haltbarkeit',
-            'Kräftige 250 Nm & ~5,0 L/100km',
-            'Nasses 6-DSG sehr robust'
+            'Legendäre 1.9-TDI-Haltbarkeit über 400.000 km',
+            '250 Nm Durchzug untenrum, robustes nasses 6-DSG',
+            '1.400 kg Anhängelast und 540 kg Zuladung',
+            'Solide Schalter und handliche 10,7 m Wendekreis',
+            '4,7–5,5 L/100km (~1.080 km), günstige Ersatzteile'
           ],
           ru: [
-            'Легендарный ресурс 400 000+ км',
-            'Бодрые 250 Н·м и ~5 л/100 км',
-            'Крепкая мокрая 6-DSG'
+            'Легендарный ресурс 1.9 TDI за 400 000+ км',
+            'Тяга 250 Н·м с низов и крепкий 6-DSG',
+            'Буксировка 1 400 кг и нагрузка 540 кг',
+            'Добротные кнопки и разворот 10,7 м',
+            'Расход 4,7–5,5 л/100 км (~1 080 км), доступные запчасти'
           ]
         },
         notableNegatives: {
           en: [
-            'Loud, clattery diesel soundtrack',
-            '2007–2008 BXE code needs conrod bearing check',
-            'Euro 4 only (urban diesel bans)'
+            'BXE conrod bearings risk failure (2006–2008)',
+            '11.4 s sprint and 187 km/h top speed',
+            '370 L boot and tight rear legroom',
+            'Gruff Pumpe-Düse clatter on cold mornings',
+            'Euro 4 diesel restricted in many city zones'
           ],
           de: [
-            'Rauer, lauter Pumpe-Düse-Klang',
-            'Baujahr 2007–08 (BXE) Pleuellager prüfen',
-            'Nur Euro 4 (Fahrverbote in Umweltzonen)'
+            'BXE-Pleuellager (2006–2008) mit Schadensrisiko',
+            '11,4 s Sprint und 187 km/h Höchstgeschwindigkeit',
+            '370 L Kofferraum und knapper Fond',
+            'Rauer Pumpe-Düse-Klang bei Kaltstarts',
+            'Euro-4-Diesel in vielen Umweltzonen ausgesperrt'
           ],
           ru: [
-            'Шумный тракторный звук насос-форсунок',
-            'На версиях 2007–08 проверить шатунные вкладыши',
-            'Только Евро-4'
+            'У кода BXE (2006–2008) риск проворота вкладышей',
+            'Разгон 11,4 с и максималка 187 км/ч',
+            'Багажник 370 л и тесноватый второй ряд',
+            'Громкий стрекот насос-форсунок на холодную',
+            'Дизель Euro 4 не пускают во многие экозоны'
           ]
         },
         specOverrides: {
@@ -6867,34 +6995,50 @@ registerAutoDuelVehicle({
           de: '⚠ Frühe 2003–05 Zylinderkopf-Rissgefahr • Starke 320 Nm',
           ru: '⚠ Риск трещин ГБЦ на 2003–05 • Мощные 320 Н·м'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Strong 320 Nm mid-range punch',
-            '6-speed manual & wet 6-DSG available',
-            '5.5 L/100km economy'
+            'Tough 6-MT and wet 6-DSG handle 320 Nm',
+            'Punchy 320 Nm mid-range and 9.5 s sprint',
+            '1,500 kg towing and optional Quattro traction',
+            'Quiet ~68 dB cruise once warmed up',
+            '5.2–6.0 L/100km (~980 km range), low price'
           ],
           de: [
-            'Kräftige 320 Nm Durchzugskraft',
-            '6-Gang & nasses 6-DSG verfügbar',
-            'Sparsam (5,5 L/100km)'
+            'Robuste 6-Gang-Schalter und nasses 6-DSG (320 Nm)',
+            'Kräftige 320 Nm Zwischenspurt-Power, 9,5 s Sprint',
+            '1.500 kg Anhängelast, optional mit Quattro',
+            'Warmgefahren ruhiger ~68-dB-Autobahnlauf',
+            '5,2–6,0 L/100km (~980 km), günstiger Kaufpreis'
           ],
-          ru: ['Мощная тяга 320 Н·м', '6-МКПП и мокрая 6-DSG', 'Реальный расход 5,5 л/100 км']
+          ru: [
+            'Крепкие 6-МКПП и мокрый 6-DSG на 320 Н·м',
+            'Мощный подхват 320 Н·м и 9,5 с до 100',
+            'Буксировка 1 500 кг, опциональный Quattro',
+            'Тихий ход ~68 дБ на трассе после прогрева',
+            'Расход 5,2–6,0 л/100 км (~980 км), низкая цена'
+          ]
         },
         notableNegatives: {
           en: [
-            '2003–2005 16V heads prone to porous cracking',
-            'Oil pump hex-shaft wear on later PD',
-            'Harsh PD noise; 2008+ CR is much better'
+            'Pre-2007 BKD heads crack; hex-shaft wears',
+            'Wet 6-DSG and DMF add maintenance cost',
+            'Quattro cuts boot from 370 L to 302 L',
+            'Loud Pumpe-Düse clatter under cold load',
+            'Euro 4 emission rating restricts urban entry'
           ],
           de: [
-            '2003–2005 Köpfe anfällig für Haarrisse',
-            'Ölpumpen-Mitnehmer-Verschleiß',
-            'Rauer Klang; 2008+ CR deutlich besser'
+            'BKD-Köpfe vor 2007 reißen; Ölpumpen-Mitnehmer verschleißt',
+            'Nasses 6-DSG und ZMS erhöhen Wartungskosten',
+            'Quattro schrumpft Kofferraum von 370 auf 302 L',
+            'Lauter Pumpe-Düse-Klang unter Last kalt',
+            'Euro-4-Einstufung sperrt viele Innenstädte'
           ],
           ru: [
-            'ГБЦ 2003–2005 склонны к трещинам',
-            'Износ шестигранника маслонасоса',
-            'Шумный; рестайлинг CR (2008+) намного лучше'
+            'Трещины ГБЦ BKD до 2007 г. и износ шестигранника',
+            'Мокрый 6-DSG и двухмассовый маховик дороги в ТО',
+            'Quattro урезает багажник с 370 до 302 л',
+            'Шумный дизельный звук PD на холодную',
+            'Стандарт Euro 4 ограничивает въезд в города'
           ]
         },
         specOverrides: {
@@ -7346,38 +7490,50 @@ registerAutoDuelVehicle({
           de: '✦ Bester A3-8P-Motor • Ruhiger Common-Rail • Starkes 6-DSG',
           ru: '✦ Лучший мотор A3 8P • Тихий Common-Rail • Мокрая 6-DSG'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Fixes PD head cracks & noise — smooth, quiet Common Rail',
-            'Effortless 320 Nm + 5.2 L/100km highway economy',
-            'Pairs with tough 6-MT or wet 6-DSG'
+            'Common-Rail fixes old PD head/hex-shaft flaws',
+            '9.1 s 0–100 with smooth 320 Nm surge',
+            '1,600 kg towing and optional Quattro grip',
+            'Far quieter CR clatter inside ~68 dB cabin',
+            '5.0–5.8 L/100km (~1,020 km range) sweet spot'
           ],
           de: [
-            'Behebt PD-Probleme — sehr ruhiger Common-Rail',
-            'Souveräne 320 Nm bei ~5,2 L/100km',
-            'Robustes 6-Gang oder nasses 6-DSG'
+            'Common-Rail behebt alte PD-Kopf- und Mitnehmermängel',
+            '9,1 s 0–100 mit geschmeidigen 320 Nm',
+            '1.600 kg Anhängelast und optionaler Quattro',
+            'Deutlich leiserer CR-Lauf im ~68-dB-Innenraum',
+            '5,0–5,8 L/100km (~1.020 km) als Preis-Leistungs-Tipp'
           ],
           ru: [
-            'Нет проблем PD с ГБЦ — тихий Common-Rail',
-            'Отличные 320 Н·м и ~5,2 л/100 км по трассе',
-            'Надёжная 6-МКПП и мокрая 6-DSG'
+            'Common-Rail избавил от болезней ГБЦ старых PD',
+            'Разгон 9,1 с и плавные 320 Н·м',
+            'Буксировка 1 600 кг и опция Quattro',
+            'Заметно тише PD в салоне (~68 дБ)',
+            'Расход 5,0–5,8 л/100 км (~1 020 км) — оптимум'
           ]
         },
         notableNegatives: {
           en: [
-            'Watch EGR valve & DPF on city-only cars',
-            'Early 2008–09 oil-pump hex drive check at 200k km',
-            'Higher road tax in Euro 5 diesel markets'
+            'CP4 fuel pump dislikes contaminated diesel',
+            'Wet 6-DSG requires 60,000 km fluid changes',
+            'Quattro reduces boot space to 302 L',
+            'Peeling soft-touch trim and dated infotainment',
+            'Euro 5 diesel faces some city restrictions'
           ],
           de: [
-            'AGR & DPF bei reiner Kurzstrecke prüfen',
-            'Ölpumpen-Mitnehmer bei 2008–09 ab 200 Tkm prüfen',
-            'Höhere Diesel-Kfz-Steuer'
+            'CP4-Hochdruckpumpe verträgt keinen schlechten Diesel',
+            'Nasses 6-DSG braucht 60.000-km-Ölwechsel',
+            'Quattro reduziert den Kofferraum auf 302 L',
+            'Abblätternder Softlack und altes Infotainment',
+            'Euro-5-Diesel unterliegt teils Fahrverboten'
           ],
           ru: [
-            'EGR и DPF не любят короткие городские поездки',
-            'На ранних 2008–09 проверить шестигранник маслонасоса',
-            'Дизельный налог выше бензинового'
+            'ТНВД CP4 чувствителен к качеству солярки',
+            'Мокрый 6-DSG требует замены масла раз в 60 тыс.',
+            'Quattro уменьшает багажник до 302 л',
+            'Стирается софт-тач и устарела мультимедиа',
+            'Дизель Euro 5 попадает под часть ограничений'
           ]
         },
         specOverrides: {
@@ -7821,30 +7977,50 @@ registerAutoDuelVehicle({
           de: '⚠ Anfällige Siemens-Piezo-PD-Elemente • Starke 350 Nm',
           ru: '⚠ Капризные пьезо-НФ Siemens • Мощные 350 Н·м'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Fierce 350 Nm mid-range punch',
-            '6-speed manual & wet 6-DSG',
-            'Available with Quattro AWD'
+            'Robust 6-MT and wet 6-DSG gearbox pairing',
+            '350 Nm torque, 8.2 s sprint, 222 km/h',
+            '1,600 kg towing and optional Quattro traction',
+            'Multi-link chassis stays composed at speed',
+            '5.7–6.5 L/100km (~900 km) for strong pace'
           ],
-          de: ['Brachiale 350 Nm Durchzugskraft', '6-Gang & nasses 6-DSG', 'Mit Quattro erhältlich'],
-          ru: ['Мощнейший подхват 350 Н·м', '6-МКПП и мокрая 6-DSG', 'Есть версии с Quattro']
+          de: [
+            'Robuste 6-Gang-Schalter und nasses 6-DSG',
+            '350 Nm Drehmoment, 8,2 s Sprint, 222 km/h',
+            '1.600 kg Anhängelast, optional mit Quattro',
+            'Mehrlenker-Fahrwerk bleibt bei Tempo sehr ruhig',
+            '5,7–6,5 L/100km (~900 km) bei starker Leistung'
+          ],
+          ru: [
+            'Выносливая связка 6-МКПП и мокрого 6-DSG',
+            'Тяга 350 Н·м, разгон 8,2 с и 222 км/ч',
+            'Буксировка 1 600 кг, опциональный Quattro',
+            'Многорычажка стабильна на высоких скоростях',
+            'Расход 5,7–6,5 л/100 км (~900 км) при отличной тяге'
+          ]
         },
         notableNegatives: {
           en: [
-            'Siemens piezo PD injectors fail (recall check essential)',
-            'Early DPF clogs easily on short trips',
-            '2008+ 170 hp CR is vastly better'
+            'Siemens piezo injectors and oil-pump hex wear',
+            'Early PPD DPF clogs easily in city use',
+            'Quattro shrinks boot down to 302 L',
+            'Harsh Pumpe-Düse clatter and firm S-Line ride',
+            'Euro 4 rating plus costly DMF/injector bills'
           ],
           de: [
-            'Siemens-Piezo-Elemente anfällig (Rückruf prüfen)',
-            'Früher DPF verstopft auf Kurzstrecke',
-            'Ab 2008 ist der 170-PS-CR klar besser'
+            'Siemens-Piezo-Injektoren und Ölpumpen-Mitnehmer anfällig',
+            'Früher DPF verstopft im Stadtverkehr schnell',
+            'Quattro schrumpft Kofferraum auf 302 L',
+            'Rauer Pumpe-Düse-Lauf und straffes S-Line-Fahrwerk',
+            'Euro 4 sowie teure ZMS- und Injektorkosten'
           ],
           ru: [
-            'Пьезо-насос-форсунки Siemens часто отказывают',
+            'Капризные пьезофорсунки Siemens и шестигранник',
             'Ранний DPF быстро забивается в городе',
-            'Рестайлинг CR (2008+) намного надёжнее'
+            'Quattro урезает багажник до 302 л',
+            'Жёсткий звук PD и тряская подвеска S-Line',
+            'Euro 4 и дорогие форсунки с маховиком'
           ]
         },
         specOverrides: {
@@ -8296,38 +8472,50 @@ registerAutoDuelVehicle({
           de: '✦ 170 PS / 350 Nm Common-Rail • Starkes 6-DSG • 5,5 L/100km',
           ru: '✦ 170 л.с. / 350 Н·м Common-Rail • Мокрая 6-DSG • 5,5 л/100 км'
         },
-        remarkablePositives: {
+                remarkablePositives: {
           en: [
-            'Fixes PD injector issues with smooth Common Rail',
-            '350 Nm + 8.2 s 0–100 km/h pace',
-            '5.5 L/100km economy even at Autobahn speed'
+            'Common-Rail solves old PD piezo-injector failures',
+            '350 Nm surge, 8.2 s sprint, 224 km/h',
+            '1,600 kg towing and optional Quattro grip',
+            'Smooth CR refinement inside ~68 dB cabin',
+            '5.3–6.1 L/100km (~965 km) highway express'
           ],
           de: [
-            'Behebt PD-Probleme dank Common-Rail',
-            '350 Nm & 8,2 s auf 100 km/h',
-            '5,5 L/100km selbst bei flottem Tempo'
+            'Common-Rail löst alte PD-Piezo-Injektorprobleme',
+            '350 Nm Schub, 8,2 s Sprint, 224 km/h',
+            '1.600 kg Anhängelast, optional mit Quattro',
+            'Kultivierter CR-Lauf im ruhigen ~68-dB-Innenraum',
+            '5,3–6,1 L/100km (~965 km) für schnelle Langstrecken'
           ],
           ru: [
-            'Common-Rail без проблем старых форсунок PD',
-            '350 Н·м и 8,2 с до 100 км/ч',
-            'Расход ~5,5 л/100 км даже на трассе'
+            'Common-Rail решил проблему пьезофорсунок PD',
+            'Тяга 350 Н·м, разгон 8,2 с и 224 км/ч',
+            'Буксировка 1 600 кг и опциональный Quattro',
+            'Плавный и тихий ход в салоне (~68 дБ)',
+            'Расход 5,3–6,1 л/100 км (~965 км) для трассы'
           ]
         },
         notableNegatives: {
           en: [
-            'EGR cooler & swirl flaps at high mileage',
-            'Higher insurance than 140 hp TDI',
-            'Front tires wear fast on FWD without Quattro'
+            'EGR cooler, DPF, and CP4 pump need care',
+            'Wet 6-DSG needs strict 60k fluid service',
+            'Quattro cuts boot from 370 L to 302 L',
+            'Tight rear seat and dated RNS-E tech',
+            'Higher insurance/tax and Euro 5 zone limits'
           ],
           de: [
-            'AGR-Kühler & Saugrohrklappen im Alter',
-            'Teurere Versicherung als 140 PS',
-            'Vorderreifen ohne Quattro stärker belastet'
+            'AGR-Kühler, DPF und CP4-Pumpe brauchen Aufmerksamkeit',
+            'Nasses 6-DSG verlangt strikten 60.000-km-Service',
+            'Quattro reduziert Kofferraum von 370 auf 302 L',
+            'Enge Rückbank und veraltetes RNS-E-System',
+            'Höhere Steuer & Versicherung sowie Euro-5-Limits'
           ],
           ru: [
-            'Охладитель EGR и заслонки к 180 тыс. км',
-            'Страховка выше, чем у 140 л.с.',
-            'На переднем приводе быстрее стираются шины'
+            'EGR, сажевый DPF и насос CP4 требуют внимания',
+            'Мокрый 6-DSG требует замены масла каждые 60 тыс.',
+            'Quattro уменьшает багажник с 370 до 302 л',
+            'Тесный второй ряд и устаревшая RNS-E',
+            'Выше налог/страховка и ограничения Euro 5'
           ]
         },
         specOverrides: {

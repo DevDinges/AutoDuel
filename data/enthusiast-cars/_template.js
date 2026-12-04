@@ -71,14 +71,50 @@ registerAutoDuelEnthusiastVehicle({
         rarityLabel: { en: 'Collector Favorite', de: 'Enthusiasten-Liebling', ru: 'Выбор энтузиастов' },
         perkLabel: { en: 'Mechanical LSD · High-Revving Turbo', de: 'Mechanische Sperre · Drehfreudiger Turbo', ru: 'Блокировка LSD · Крутильный турбо' },
         remarkablePositives: {
-          en: ['Sharp turn-in', 'Strong Stage 1–3 headroom', 'Mechanical LSD'],
-          de: ['Präzises Einlenken', 'Starkes Stage-1–3-Potenzial', 'Mechanische Sperre'],
-          ru: ['Острый вход в поворот', 'Большой запас Stage 1–3', 'Механическая блокировка']
+          en: [
+            'Sharp turn-in and communicative steering feedback',
+            'Strong Stage 1–3 tuning headroom on stock internals',
+            'Mechanical limited-slip differential puts power down cleanly',
+            'Supportive sport bucket seats with everyday ergonomics',
+            'Strong aftermarket parts supply and community support'
+          ],
+          de: [
+            'Präzises Einlenken und direkte Lenkungsrückmeldung',
+            'Starkes Stage-1–3-Potenzial mit Serien-Innereien',
+            'Mechanische Differenzialsperre für maximale Traktion',
+            'Haltstarke Sportschalensitze mit guter Alltagsergonomie',
+            'Großes Teileangebot und starke Tuning-Community'
+          ],
+          ru: [
+            'Острый вход в поворот и информативный руль',
+            'Большой запас под Stage 1–3 на стоковом железе',
+            'Механическая блокировка уверенно реализует тягу',
+            'Цепкие спортивные кресла с удобной посадкой',
+            'Огромный выбор тюнинга и запчастей на рынке'
+          ]
         },
         notableNegatives: {
-          en: ['Firm daily ride', 'Higher tyre & brake wear'],
-          de: ['Straffe Abstimmung im Alltag', 'Höherer Reifen- & Bremsverschleiß'],
-          ru: ['Жёсткая подвеска в городе', 'Повышенный износ шин и тормозов']
+          en: [
+            'Firm suspension compromises comfort on broken city roads',
+            'High front tyre and brake pad wear on track days',
+            'Oil and coolant temps climb fast under sustained lapping',
+            'Tighter rear boot practicality than standard hatchback',
+            'Steeper insurance, fuel, and consumable running costs'
+          ],
+          de: [
+            'Straffes Sportfahrwerk mindert Komfort auf schlechten Straßen',
+            'Hoher Reifen- und Bremsbelagverschleiß auf der Rennstrecke',
+            'Öl- und Wassertemperatur steigen bei Trackdays schnell an',
+            'Eingeschränkte Alltagsnutzung durch straffe Auslegung',
+            'Höhere Kosten für Versicherung, Kraftstoff und Verschleiß'
+          ],
+          ru: [
+            'Жёсткая подвеска снижает комфорт на разбитом асфальте',
+            'Быстрый износ передних шин и колодок на трек-днях',
+            'Температуры масла и антифриза растут под нагрузкой',
+            'Меньше практичности, чем у обычного хэтчбека',
+            'Повышенные траты на страховку, топливо и расходники'
+          ]
         },
         tuningStages: [
           {

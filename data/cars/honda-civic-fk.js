@@ -101,7 +101,7 @@ registerAutoDuelVehicle({
         },
         seatUtility: {
           specs: [
-            { k: 'foldingMech', v: { en: '✓ Honda Magic Seats (Cinema Fold-Up + Flat Fold)', de: '✓ Honda Magic Seats (Kinositz-Klappung + Ebener Boden)', ru: '✓ Honda Magic Seats (вертикальный подъём + ровный пол)' } }
+            { k: 'foldingMech', v: { en: '✓ Honda hochklappbare Sitze (Cinema Fold-Up + Flat Fold)', de: '✓ Honda hochklappbare Sitze (Kinositz-Klappung + Ebener Boden)', ru: '✓ Honda hochklappbare Sitze (вертикальный подъём + ровный пол)' } }
           ],
           note: { en: 'Rear seat cushions flip up like cinema seats so you can stand tall bikes or plants right behind the front seats.', de: 'Sitzflächen klappen wie Kinositze hoch — perfekt für hohe Pflanzen, Fahrräder oder Kartons.', ru: 'Подушки заднего дивана поднимаются вертикально для перевозки высоких грузов и велосипедов.' }
         }
@@ -172,7 +172,7 @@ registerAutoDuelVehicle({
       rearRoom: { en: 'Generous', de: 'Großzügig', ru: 'Просторно' },
       isofixEntry: { en: '✓ 2× ISOFIX · Wide', de: '✓ 2× ISOFIX · Breit', ru: '✓ 2× ISOFIX · Широкий' },
       bootVolume: '477 L / 1,378 L',
-      seatUtility: { en: '✓ Magic Seats (Fold-Up)', de: '✓ Magic Seats (Hochklapp.)', ru: '✓ Magic Seats (складные)' },
+      seatUtility: { en: '✓ hochklappbare Sitze (Fold-Up)', de: '✓ hochklappbare Sitze (Hochklapp.)', ru: '✓ hochklappbare Sitze (складные)' },
       payloadRoof: '475 kg · 75 kg',
       driveline: 'FWD',
       chassisFeel: { en: 'Direct / Agile', de: 'Direkt / Agil', ru: 'Острое / Азартное' },
@@ -186,7 +186,7 @@ registerAutoDuelVehicle({
       cards: {
         civicSpaceUtility: {
           en: 'You haul bulky items in a compact footprint: Honda Magic Seats and the 477 L boot swallow bikes, boxes, and strollers with ease.',
-          de: 'Du transportierst oft sperrige Dinge im Kompaktformat: Hondas Magic Seats und der 477-L-Kofferraum schlucken Fahrräder, Kartons und Kinderwagen mühelos.',
+          de: 'Du transportierst oft sperrige Dinge im Kompaktformat: Hondas hochklappbare Sitze und der 477-L-Kofferraum schlucken Fahrräder, Kartons und Kinderwagen mühelos.',
           ru: 'Ты часто возишь объёмные грузы в компактном кузове: Сиденья Magic Seats и багажник 477 л легко вмещают велосипеды, коробки и коляски.'
         },
         civicReliableVtec: {
@@ -1170,40 +1170,56 @@ registerAutoDuelVehicle({
         estUsedPrice: '€8,900',
         perkLabel: {
           en: '✦ 477L Class-Leading Boot • Fold-Up Magic Seats',
-          de: '✦ 477L Klassenbester Kofferraum • Magic Seats',
+          de: '✦ 477L Klassenbester Kofferraum • hochklappbare Sitze',
           ru: '✦ Лучший багажник 477 л • Сиденья Magic Seats'
         },
         remarkablePositives: {
           en: [
-            'CLASS-LEADING 477L BOOT',
-            'FOLD-UP MAGIC SEATS',
-            'BULLETPROOF 1.8L NA VTEC',
-            '1,400 KG BRAKED TOWING'
+            'Bulletproof R18 timing-chain petrol, no turbo or DMF',
+            'Crisp 6-speed manual and eager high-rev pull',
+            'Class-leading 477L boot with fold-up Magic Seats',
+            '1,400 kg braked towing rating for a compact hatch',
+            '5-star Euro NCAP safety with strong resale demand',
+            'Simple port injection keeps servicing cheap'
           ],
           de: [
-            'KLASSENBESTE 477L KOFFERRAUM',
-            'HOCHKLAPPBARE MAGIC SEATS',
-            'UNZERSTÖRBARER 1.8L SAUGMOTOR',
-            '1.400 KG GEBREMSTE ANHÄNGELAST'
+            'Unverwüstlicher R18-Ketten-Sauger ohne Turbo oder ZMS',
+            'Knackiges 6-Gang-Schaltgetriebe, drehfreudig obenraus',
+            'Klassenbester 477-L-Kofferraum mit hochklappbare Sitze',
+            '1.400 kg gebremste Anhängelast für einen Kompaktwagen',
+            '5 Sterne im Euro-NCAP und stabile Wiederverkaufspreise',
+            'Einfache Saugrohreinspritzung hält Wartung günstig'
           ],
           ru: [
-            'ЛУЧШИЙ В КЛАССЕ БАГАЖНИК 477 Л',
-            'СКЛАДНЫЕ СИДЕНЬЯ MAGIC SEATS',
-            'НЕУБИВАЕМЫЙ АТМОСФЕРНИК 1.8 i-VTEC',
-            'БУКСИРОВКА ДО 1 400 КГ'
+            'Неубиваемый цепной R18 без турбины и двухмассового маховика',
+            'Чёткая 6-ст. механика и бодрый подхват на верхах',
+            'Лучший в классе багажник 477 л и сиденья Magic Seats',
+            'Буксировка до 1 400 кг с тормозами для хэтчбека',
+            '5 звёзд Euro NCAP и высокий спрос на вторичке',
+            'Простой распределённый впрыск удешевляет сервис'
           ]
         },
         notableNegatives: {
-          en: ['IMPAIRED REAR VISIBILITY', 'THIRSTIER IN URBAN TRAFFIC', 'FIRMER CITY RIDE'],
+          en: [
+            'Modest 174 Nm torque needs downshifts on hills',
+            'Split rear spoiler cuts rearward visibility',
+            'Firm rear torsion-beam ride over urban potholes',
+            'Noticeable tyre roar on coarse motorway tarmac',
+            'Thirstier 7.8–8.5 L/100km in stop-start traffic'
+          ],
           de: [
-            'EINGESCHRÄNKTE SICHT NACH HINTEN',
-            'HÖHERER STADTVERBRAUCH',
-            'STRAFFERES FAHRWERK IN DER STADT'
+            'Mäßige 174 Nm verlangen am Berg häufiges Zurückschalten',
+            'Geteilter Heckspoiler schränkt Sicht nach hinten ein',
+            'Straffe Verbundlenkerachse poltert auf Stadtschlaglöchern',
+            'Deutliches Abrollgeräusch auf rauem Autobahnasphalt',
+            'Im Stop-and-go-Verkehr 7,8–8,5 L/100km durstiger'
           ],
           ru: [
-            'ОГРАНИЧЕННЫЙ ОБЗОР СЗАДИ',
-            'ПОВЫШЕННЫЙ РАСХОД В ПРОБКАХ',
-            'БОЛЕЕ ЖЁСТКАЯ ПОДВЕСКА В ГОРОДЕ'
+            'Скромные 174 Н·м требуют пониженной передачи на подъёмах',
+            'Разделённый спойлером обзор назад ограничен',
+            'Упругая задняя балка жёстко отрабатывает ямы в городе',
+            'Заметный шум шин на шершавом асфальте трассы',
+            'Повышенный расход 7,8–8,5 л/100 км в пробках'
           ]
         },
         pillarScores: {
@@ -1502,17 +1518,17 @@ registerAutoDuelVehicle({
           passengerSpaceErgonomics: {
             score: 7.9,
             badges: {
-              en: ['Good Knee Room + Magic Seats', 'Sloping Roof Tight Above 1.88 m'],
-              de: ['Guter Knieraum + Magic Seats', 'Dachlinie knapp ab 1,88 m'],
-              ru: ['Много места в ногах + Magic Seats', 'Скос крыши давит высоким']
+              en: ['Good Knee Room + hochklappbare Sitze', 'Sloping Roof Tight Above 1.88 m'],
+              de: ['Guter Knieraum + hochklappbare Sitze', 'Dachlinie knapp ab 1,88 m'],
+              ru: ['Много места в ногах + hochklappbare Sitze', 'Скос крыши давит высоким']
             }
           },
           interiorBootSpace: {
             score: 7.6,
             badges: {
-              en: ['477L Boot (1,378L Max)', 'Fold-Up Magic Seats'],
-              de: ['477L Kofferraum (1.378L Max)', 'Magic Seats Rückbank'],
-              ru: ['Багажник 477–1 378 л', 'Сиденья Magic Seats']
+              en: ['477L Boot (1,378L Max)', 'Fold-Up hochklappbare Sitze'],
+              de: ['477L Kofferraum (1.378L Max)', 'hochklappbare Sitze Rückbank'],
+              ru: ['Багажник 477–1 378 л', 'Сиденья hochklappbare Sitze']
             }
           },
           payloadTowing: {
@@ -1648,51 +1664,54 @@ registerAutoDuelVehicle({
         },
         estUsedPrice: '€7,400',
         perkLabel: {
-          en: '✦ Bulletproof 1.4 i-VTEC • 477L Boot & Magic Seats • Low Running Costs',
-          de: '✦ Unverwüstlicher 1.4 i-VTEC • 477L Kofferraum & Magic Seats',
-          ru: '✦ Надёжный 1.4 i-VTEC • Багажник 477 л и сиденья Magic Seats'
+          en: '✦ Bulletproof 1.4 i-VTEC • 477L Boot & hochklappbare Sitze • Low Running Costs',
+          de: '✦ Unverwüstlicher 1.4 i-VTEC • 477L Kofferraum & hochklappbare Sitze',
+          ru: '✦ Надёжный 1.4 i-VTEC • Багажник 477 л и сиденья hochklappbare Sitze'
         },
         remarkablePositives: {
           en: [
-            'BULLETPROOF 1.4 CHAIN NA',
-            '477L BOOT & MAGIC SEATS',
-            'LOWEST CIVIC TAX & INS.',
-            'LIGHT 1,180 KG AGILITY',
-            '1,200 KG BRAKED TOWING'
+            'Rock-solid L13 timing-chain engine, minimal wear items',
+            'Light 1,180 kg kerb weight gives nimble city handling',
+            'Class-leading 477L boot with fold-up hochklappbare Sitze',
+            '5-star Euro NCAP structure with durable cabin switchgear',
+            'Lowest tax, insurance, and service bills in lineup'
           ],
           de: [
-            'ROBUSTER 1.4 KETTENMOTOR',
-            '477L KOFFERRAUM & MAGIC SEATS',
-            'NIEDRIGSTE STEUER & VERSICHERUNG',
-            'LEICHTE 1.180 KG AGILITÄT',
-            '1.200 KG ANHÄNGELAST'
+            'Felsfester L13-Kettenmotor mit minimalem Verschleißrisiko',
+            'Leichte 1.180 kg Leergewicht sorgen für wendiges Handling',
+            'Klassenbester 477-L-Kofferraum mit hochklappbare Sitze',
+            '5 Sterne im Euro-NCAP und robuste Innenraum-Schalter',
+            'Niedrigste Steuer-, Versicherungs- und Wartungskosten'
           ],
           ru: [
-            'НАДЁЖНЫЙ ЦЕПНОЙ 1.4 NA',
-            'БАГАЖНИК 477 Л + MAGIC SEATS',
-            'НИЗКИЙ НАЛОГ И СТРАХОВКА',
-            'ЛЁГКИЙ КУЗОВ (1 180 КГ)',
-            'БУКСИРОВКА ДО 1 200 КГ'
+            'Простой цепной мотор L13 с минимумом слабых мест',
+            'Лёгкий вес 1 180 кг даёт живую управляемость в городе',
+            'Лучший в классе багажник 477 л и сиденья Magic Seats',
+            '5 звёзд Euro NCAP и износостойкая фурнитура салона',
+            'Минимальные налоги, страховка и траты на ТО'
           ]
         },
         notableNegatives: {
           en: [
-            'SLOW 13.4S 0–100 KM/H',
-            'NEEDS FREQUENT DOWNSHIFTS',
-            'IMPAIRED REAR VISIBILITY',
-            'FIRMER CITY RIDE'
+            'Sluggish 13.4s 0–100 km/h sprint with 127 Nm torque',
+            'Needs frequent downshifts for highway overtakes',
+            'Split rear spoiler cuts rearward visibility',
+            'Firm rear torsion-beam ride on broken tarmac',
+            'Lower 1,200 kg towing cap and slower resale demand'
           ],
           de: [
-            'TRÄGE 13,4S 0–100 KM/H',
-            'WENIG DURCHZUG AM BERG',
-            'EINGESCHRÄNKTE SICHT NACH HINTEN',
-            'STRAFFERES STADTFAHRWERK'
+            'Zähe 13,4 s auf 100 km/h bei nur 127 Nm Drehmoment',
+            'Erfordert häufiges Herunterschalten beim Überholen',
+            'Geteilter Heckspoiler schränkt Sicht nach hinten ein',
+            'Straffe Verbundlenkerachse auf rauen Stadtstraßen',
+            'Nur 1.200 kg Anhängelast und ruhigere Nachfrage'
           ],
           ru: [
-            'РАЗГОН 13,4 С ДО 100',
-            'СЛАБАЯ ТЯГА ПОД НАГРУЗКОЙ',
-            'ОГРАНИЧЕННЫЙ ОБЗОР СЗАДИ',
-            'ЖЁСТКАЯ ПОДВЕСКА В ГОРОДЕ'
+            'Вялый разгон 13,4 с до 100 км/ч при 127 Н·м тяги',
+            'Требует частых переключений при обгонах на трассе',
+            'Разделённый спойлером обзор назад ограничен',
+            'Жёсткая задняя балка на разбитом асфальте',
+            'Меньше тяга (1 200 кг) и спокойный спрос на вторичке'
           ]
         },
         pillarScores: {
@@ -1991,17 +2010,17 @@ registerAutoDuelVehicle({
           passengerSpaceErgonomics: {
             score: 7.9,
             badges: {
-              en: ['Good Knee Room + Magic Seats', 'Sloping Roof Tight Above 1.88 m'],
-              de: ['Guter Knieraum + Magic Seats', 'Dachlinie knapp ab 1,88 m'],
-              ru: ['Много места в ногах + Magic Seats', 'Скос крыши давит высоким']
+              en: ['Good Knee Room + hochklappbare Sitze', 'Sloping Roof Tight Above 1.88 m'],
+              de: ['Guter Knieraum + hochklappbare Sitze', 'Dachlinie knapp ab 1,88 m'],
+              ru: ['Много места в ногах + hochklappbare Sitze', 'Скос крыши давит высоким']
             }
           },
           interiorBootSpace: {
             score: 7.6,
             badges: {
-              en: ['477L Boot (1,378L Max)', 'Fold-Up Magic Seats'],
-              de: ['477L Kofferraum (1.378L Max)', 'Magic Seats Rückbank'],
-              ru: ['Багажник 477–1 378 л', 'Сиденья Magic Seats']
+              en: ['477L Boot (1,378L Max)', 'Fold-Up hochklappbare Sitze'],
+              de: ['477L Kofferraum (1.378L Max)', 'hochklappbare Sitze Rückbank'],
+              ru: ['Багажник 477–1 378 л', 'Сиденья hochklappbare Sitze']
             }
           },
           payloadTowing: {
@@ -2140,45 +2159,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'EFFICIENT 4.3 L/100KM',
-            '1,100+ KM TANK RANGE',
-            '300 NM TORQUE (N16A1)',
-            '477L BOOT & MAGIC SEATS',
-            '1,400 KG BRAKED TOWING'
+            'Proven aluminium N16A1 diesel with timing chain',
+            'Punchy 300 Nm mid-range torque for effortless passing',
+            'Class-leading 477L boot with fold-up hochklappbare Sitze',
+            '5-star Euro NCAP safety and long-haul seat comfort',
+            'Ultra-frugal 4.3 L/100km and 1,100+ km tank range'
           ],
           de: [
-            'SPARSAM: 4,3 L/100KM',
-            '1.100+ KM TANKREICHWEITE',
-            '300 NM ALU-DIESEL (N16A1)',
-            '477L KOFFERRAUM & MAGIC SEATS',
-            '1.400 KG ANHÄNGELAST'
+            'Bewährter N16A1-Aludiesel mit langlebiger Steuerkette',
+            'Kräftige 300 Nm Durchzugskraft für souveräne Überholmanöver',
+            'Klassenbester 477-L-Kofferraum mit hochklappbare Sitze',
+            '5 Sterne im Euro-NCAP und langstreckentaugliche Sitze',
+            'Sparsame 4,3 L/100km und über 1.100 km Reichweite'
           ],
           ru: [
-            'РАСХОД 4,3 Л/100 КМ',
-            'ЗАПАС ХОДА 1 100+ КМ',
-            'ТЯГА 300 Н·М (N16A1)',
-            'БАГАЖНИК 477 Л + MAGIC SEATS',
-            'БУКСИРОВКА ДО 1 400 КГ'
+            'Надёжный алюминиевый дизель N16A1 с цепным приводом',
+            'Бодрая тяга 300 Н·м в середине для лёгких обгонов',
+            'Лучший в классе багажник 477 л и сиденья Magic Seats',
+            '5 звёзд Euro NCAP и удобные кресла для трассы',
+            'Расход 4,3 л/100 км и запас хода свыше 1 100 км'
           ]
         },
         notableNegatives: {
           en: [
-            'DPF DISLIKES SHORT TRIPS',
-            'EURO 5 CITY RESTRICTIONS',
-            'IMPAIRED REAR VISIBILITY',
-            'FIRMER CITY RIDE'
+            'DPF clogs quickly on short urban commutes',
+            'No automatic gearbox option in this generation',
+            'Split rear spoiler cuts rearward visibility',
+            'Firm low-speed ride and audible diesel clatter cold',
+            'Euro 5 diesel faces inner-city LEZ restrictions'
           ],
           de: [
-            'DPF MAG KEINE KURZSTRECKE',
-            'EURO-5-UMWELTZONEN',
-            'EINGESCHRÄNKTE SICHT NACH HINTEN',
-            'STRAFFERES STADTFAHRWERK'
+            'DPF verstopft schnell bei kurzen Stadtfahrten',
+            'In dieser Generation keine Automatik-Option verfügbar',
+            'Geteilter Heckspoiler schränkt Sicht nach hinten ein',
+            'Straffes Abrollen und hörbares Diesel-Nageln kalt',
+            'Euro-5-Diesel von städtischen Umweltzonen betroffen'
           ],
           ru: [
-            'DPF НЕ ЛЮБИТ ПРОБКИ',
-            'ОГРАНИЧЕНИЯ ЕВРО-5 В ЕС',
-            'ОГРАНИЧЕННЫЙ ОБЗОР СЗАДИ',
-            'ЖЁСТКАЯ ПОДВЕСКА В ГОРОДЕ'
+            'Сажевый фильтр DPF быстро забивается на коротких поездках',
+            'Для этого поколения не предлагался автомат',
+            'Разделённый спойлером обзор назад ограничен',
+            'Жёстковатый ход на кочках и дизельный рокот на холодную',
+            'Дизель Евро-5 подпадает под ограничения экозон ЕС'
           ]
         },
         pillarScores: {
@@ -2478,17 +2500,17 @@ registerAutoDuelVehicle({
           passengerSpaceErgonomics: {
             score: 7.9,
             badges: {
-              en: ['Good Knee Room + Magic Seats', 'Sloping Roof Tight Above 1.88 m'],
-              de: ['Guter Knieraum + Magic Seats', 'Dachlinie knapp ab 1,88 m'],
-              ru: ['Много места в ногах + Magic Seats', 'Скос крыши давит высоким']
+              en: ['Good Knee Room + hochklappbare Sitze', 'Sloping Roof Tight Above 1.88 m'],
+              de: ['Guter Knieraum + hochklappbare Sitze', 'Dachlinie knapp ab 1,88 m'],
+              ru: ['Много места в ногах + hochklappbare Sitze', 'Скос крыши давит высоким']
             }
           },
           interiorBootSpace: {
             score: 7.6,
             badges: {
-              en: ['477L Boot (1,378L Max)', 'Fold-Up Magic Seats'],
-              de: ['477L Kofferraum (1.378L Max)', 'Magic Seats Rückbank'],
-              ru: ['Багажник 477–1 378 л', 'Сиденья Magic Seats']
+              en: ['477L Boot (1,378L Max)', 'Fold-Up hochklappbare Sitze'],
+              de: ['477L Kofferraum (1.378L Max)', 'hochklappbare Sitze Rückbank'],
+              ru: ['Багажник 477–1 378 л', 'Сиденья hochklappbare Sitze']
             }
           },
           payloadTowing: {
@@ -2622,57 +2644,54 @@ registerAutoDuelVehicle({
         },
         estUsedPrice: '€8,400',
         perkLabel: {
-          en: '✦ 350 Nm Torque • 5.1 L/100km • 477L Boot & Magic Seats',
+          en: '✦ 350 Nm Torque • 5.1 L/100km • 477L Boot & hochklappbare Sitze',
           de: '✦ 350 Nm Drehmoment • 5,1 L/100km • 477L Kofferraum',
           ru: '✦ 350 Н·м тяги • 5,1 л/100 км • Багажник 477 л'
         },
         remarkablePositives: {
           en: [
-            '350 NM HIGHWAY TORQUE',
-            'EFFICIENT 5.1 L/100KM',
-            'CLASS-LEADING 477L BOOT',
-            'FOLD-UP MAGIC SEATS',
-            '1,500 KG BRAKED TOWING',
-            'TOUGH N22B4 ALU DIESEL'
+            'Tough N22B4 timing-chain diesel built for high mileage',
+            'Effortless 350 Nm surge and 8.5s motorway pace',
+            'Class-leading 477L boot with fold-up hochklappbare Sitze',
+            '1,500 kg braked towing capacity for a hatchback',
+            'Strong 5.1 L/100km economy for 2.2L displacement'
           ],
           de: [
-            '350 NM AUTOBAHN-DURCHZUG',
-            'SPARSAM: 5,1 L/100KM',
-            '477L KOFFERRAUM',
-            'HOCHKLAPPBARE MAGIC SEATS',
-            '1.500 KG ANHÄNGELAST',
-            'ROBUSTER N22B4 DIESEL'
+            'Robuster N22B4-Kettendiesel für sehr hohe Laufleistungen',
+            'Souveräne 350 Nm Schubkraft und 8,5 s Sprintvermögen',
+            'Klassenbester 477-L-Kofferraum mit hochklappbare Sitze',
+            '1.500 kg gebremste Anhängelast für einen Kompaktwagen',
+            'Starke 5,1 L/100km Sparsamkeit trotz 2,2 L Hubraum'
           ],
           ru: [
-            'ТЯГА 350 Н·М НА ТРАССЕ',
-            'РАСХОД 5,1 Л/100 КМ',
-            'БАГАЖНИК 477 Л',
-            'СИДЕНЬЯ MAGIC SEATS',
-            'БУКСИРОВКА ДО 1 500 КГ',
-            'НАДЁЖНЫЙ ДИЗЕЛЬ N22B4'
+            'Выносливый цепной дизель N22B4 с большим ресурсом',
+            'Уверенный подхват 350 Н·м и разгон 8,5 с до 100 км/ч',
+            'Лучший в классе багажник 477 л и сиденья Magic Seats',
+            'Буксировка до 1 500 кг с тормозами для хэтчбека',
+            'Экономичные 5,1 л/100 км для объёма 2,2 литра'
           ]
         },
         notableNegatives: {
           en: [
-            'DPF DISLIKES SHORT TRIPS',
-            'HIGH 2.2L DIESEL ROAD TAX',
-            'EURO 5 CITY RESTRICTIONS',
-            'IMPAIRED REAR VISIBILITY',
-            'FIRMER CITY RIDE'
+            'Heavy 350 Nm torque wears clutch and DMF faster',
+            'Heavier nose makes front end less agile than 1.8',
+            'Split rear spoiler cuts rearward visibility',
+            'Firm city ride with noticeable diesel rumble',
+            'High 2.2L diesel road tax and Euro 5 zone limits'
           ],
           de: [
-            'DPF MAG KEINE KURZSTRECKE',
-            'HÖHERE 2.2L KFZ-STEUER',
-            'EURO-5-UMWELTZONEN',
-            'EINGESCHRÄNKTE SICHT NACH HINTEN',
-            'STRAFFERES STADTFAHRWERK'
+            'Hohe 350 Nm belasten Kupplung und ZMS spürbar stärker',
+            'Schwerere Front lenkt weniger agil ein als der 1.8',
+            'Geteilter Heckspoiler schränkt Sicht nach hinten ein',
+            'Straffes Stadtfahrwerk mit spürbarem Dieselbrummen',
+            'Hohe 2,2-L-Dieselsteuer und Euro-5-Zonenlimits'
           ],
           ru: [
-            'DPF НЕ ЛЮБИТ ПРОБКИ',
-            'ВЫШЕ НАЛОГ (2.2 ДИЗЕЛЬ)',
-            'ОГРАНИЧЕНИЯ ЕВРО-5 В ЕС',
-            'ОГРАНИЧЕННЫЙ ОБЗОР СЗАДИ',
-            'ЖЁСТКАЯ ПОДВЕСКА В ГОРОДЕ'
+            'Высокий момент 350 Н·м ускоряет износ сцепления и маховика',
+            'Тяжёлый передок рулится менее остро, чем у версии 1.8',
+            'Разделённый спойлером обзор назад ограничен',
+            'Жёсткая городская подвеска и заметный гул дизеля',
+            'Высокий налог за 2.2 дизель и ограничения Евро-5'
           ]
         },
         pillarScores: {
@@ -2969,17 +2988,17 @@ registerAutoDuelVehicle({
           passengerSpaceErgonomics: {
             score: 7.9,
             badges: {
-              en: ['Good Knee Room + Magic Seats', 'Sloping Roof Tight Above 1.88 m'],
-              de: ['Guter Knieraum + Magic Seats', 'Dachlinie knapp ab 1,88 m'],
-              ru: ['Много места в ногах + Magic Seats', 'Скос крыши давит высоким']
+              en: ['Good Knee Room + hochklappbare Sitze', 'Sloping Roof Tight Above 1.88 m'],
+              de: ['Guter Knieraum + hochklappbare Sitze', 'Dachlinie knapp ab 1,88 m'],
+              ru: ['Много места в ногах + hochklappbare Sitze', 'Скос крыши давит высоким']
             }
           },
           interiorBootSpace: {
             score: 7.6,
             badges: {
-              en: ['477L Boot (1,378L Max)', 'Fold-Up Magic Seats'],
-              de: ['477L Kofferraum (1.378L Max)', 'Magic Seats Rückbank'],
-              ru: ['Багажник 477–1 378 л', 'Сиденья Magic Seats']
+              en: ['477L Boot (1,378L Max)', 'Fold-Up hochklappbare Sitze'],
+              de: ['477L Kofferraum (1.378L Max)', 'hochklappbare Sitze Rückbank'],
+              ru: ['Багажник 477–1 378 л', 'Сиденья hochklappbare Sitze']
             }
           },
           payloadTowing: {
@@ -3093,7 +3112,7 @@ registerAutoDuelVehicle({
     defaultGroupKey: 'petrol-na',
     verdict: {
       en: 'The ninth-generation Honda Civic (FK) trades sharp exterior drama for **remarkable everyday cleverness**, led by its huge 477-litre boot and fold-up rear **Magic Seats**. Mechanically it is a standout in the used compact segment, offering **proven durability** across its core lineup. The naturally aspirated 1.8 i-VTEC petrol and frugal 1.6 i-DTEC diesel avoid the timing-chain and carbon headaches common to many turbo rivals.\n\nDownsides include a **busy, firm ride** over rough city tarmac and **thick rear pillars** that make parking sensors or a camera worthwhile. Early infotainment feels dated, and the 1.4 i-VTEC feels modest once loaded for motorway climbs. If practicality and low-risk ownership beat badge prestige, the **Civic 1.8 i-VTEC** is hard to fault.',
-      de: 'Der Honda Civic der neunten Generation (FK) überzeugt weniger durch Konventionen als durch **enorme Alltagstauglichkeit** mit 477 Liter Kofferraum und den variablen **Magic Seats** im Fond. Mechanisch gehört er zur absoluten Spitze seiner Klasse und punktet mit **hoher Langzeithaltbarkeit**. Sowohl der 1.8 i-VTEC Sauger als auch der sparsame 1.6 i-DTEC Diesel bleiben frei von typischen Turbo-Benziner-Schwächen.\n\nAbstriche gibt es beim **etwas trockenen Abrollkomfort** auf schlechten Straßen sowie der **eingeschränkten Sicht** durch die breiten hinteren Säulen. Zudem wirkt das frühe Infotainment heute betagt, und der kleine 1.4 i-VTEC ist auf der Autobahn spürbar gefordert. Wer maximalen Nutzwert und sorgenfreie Technik sucht, trifft mit dem **1.8 i-VTEC** eine hervorragende Wahl.',
+      de: 'Der Honda Civic der neunten Generation (FK) überzeugt weniger durch Konventionen als durch **enorme Alltagstauglichkeit** mit 477 Liter Kofferraum und den variablen **hochklappbare Sitze** im Fond. Mechanisch gehört er zur absoluten Spitze seiner Klasse und punktet mit **hoher Langzeithaltbarkeit**. Sowohl der 1.8 i-VTEC Sauger als auch der sparsame 1.6 i-DTEC Diesel bleiben frei von typischen Turbo-Benziner-Schwächen.\n\nAbstriche gibt es beim **etwas trockenen Abrollkomfort** auf schlechten Straßen sowie der **eingeschränkten Sicht** durch die breiten hinteren Säulen. Zudem wirkt das frühe Infotainment heute betagt, und der kleine 1.4 i-VTEC ist auf der Autobahn spürbar gefordert. Wer maximalen Nutzwert und sorgenfreie Technik sucht, trifft mit dem **1.8 i-VTEC** eine hervorragende Wahl.',
       ru: 'Honda Civic девятого поколения (FK) подкупает **продуманной практичностью**: огромный 477-литровый багажник и складные сиденья **Magic Seats** делают его лидером класса по трансформации. По механике это один из самых надёжных компактных хэтчбеков на рынке с **большим запасом ресурса**. Атмосферный 1.8 i-VTEC и экономичный дизель 1.6 i-DTEC избавлены от типичных болячек турбобензинов.\n\nК минусам относятся **жестковатая подвеска** на плохих дорогах и **ограниченный обзор назад** из-за широких стоек, где выручают парктроники или камера. Мультимедиа ранних лет уже устарела, а базовому 1.4 i-VTEC не хватает тяги на загруженной трассе. Если практичность и предсказуемость содержания важнее статуса марки, **Civic 1.8 i-VTEC** — отличный вариант.'
     },
     engineCosts: {
@@ -3129,7 +3148,7 @@ registerAutoDuelVehicle({
             'Look along the top windscreen edge and tailgate seams for stone-chip surface rust or water ingress in the boot well.'
           ],
           de: [
-            'Klapp- und Einrastmechanik der Magic Seats, Heckklappendämpfer sowie Tür- und Kofferraumdichtungen prüfen.',
+            'Klapp- und Einrastmechanik der hochklappbare Sitze, Heckklappendämpfer sowie Tür- und Kofferraumdichtungen prüfen.',
             'Kupplungsdruckpunkt und sauberes, kratzfreies Schalten in den 2. und 3. Gang bei warmem Getriebe testen.',
             'Sofortige Kühlleistung der Klimaanlage prüfen (Relais der Magnetkupplung altert gelegentlich).',
             'Windschutzscheiben-Oberkante und Heckklappendichtung auf Steinschlagrost oder Feuchtigkeit in der Reserveradmulde prüfen.'
@@ -3269,13 +3288,13 @@ registerAutoDuelVehicle({
           isSweetSpot: false,
           summary: {
             en: 'Entry trim keeping Honda Magic Seats and safety basics, but with manual A/C and basic wheels.',
-            de: 'Basismodell mit Magic Seats und solider Sicherheit, aber manueller Klimaanlage und schlichten Rädern.',
+            de: 'Basismodell mit hochklappbare Sitze und solider Sicherheit, aber manueller Klimaanlage und schlichten Rädern.',
             ru: 'Базовая версия с фирменными креслами Magic Seats, но ручным кондиционером и простым оснащением.'
           },
           highlights: {
             en: ['Honda Magic Seats & 4-wheel disc brakes', '16" alloys & LED daytime running lights', 'Manual A/C & basic audio'],
-            de: ['Honda Magic Seats & 4x Scheibenbremsen', '16"-Alus & LED-Tagfahrlicht', 'Manuelle Klimaanlage & Basis-Radio'],
-            ru: ['Кресла-трансформеры Magic Seats', 'Диски 16" и светодиодные ДХО', 'Кондиционер и базовое аудио']
+            de: ['Honda hochklappbare Sitze & 4x Scheibenbremsen', '16"-Alus & LED-Tagfahrlicht', 'Manuelle Klimaanlage & Basis-Radio'],
+            ru: ['Кресла-трансформеры hochklappbare Sitze', 'Диски 16" и светодиодные ДХО', 'Кондиционер и базовое аудио']
           }
         },
         {
@@ -3369,7 +3388,7 @@ registerAutoDuelVehicle({
         ],
         de: [
           'Zweistöckiges Cockpit legt den digitalen Tacho fast wie ein Head-up-Display direkt ins Blickfeld.',
-          'Mittiger Kraftstofftank ermöglicht hochklappbare Magic Seats und einen riesigen 477-Liter-Kofferraum.',
+          'Mittiger Kraftstofftank ermöglicht hochklappbare Sitze und einen riesigen 477-Liter-Kofferraum.',
           'Der Spoilerbalken teilt die Heckscheibe — Versionen mit Rückfahrkamera und Sensoren sind im Alltag Gold wert.'
         ],
         ru: [

@@ -6,10 +6,10 @@ registerAutoDuelVehicle({
     carType: 'sedan',
     gridOrder: 20,
     popularity: 7,
-    gridLabel: 'CUPRA Leon ST',
+    gridLabel: 'Cupra Leon ST',
     yearMake: '2020-2026 CUPRA',
     shortTitle: 'LEON ST (KL)',
-    fullName: '2020-2026 CUPRA Leon Sportstourer (KL)',
+    fullName: '2020-2026 Cupra Leon Sportstourer (KL)',
     rarityClass: 'rarity-epic',
     rarityLabel: { en: 'SPORT WAGON', de: 'SPORTKOMBI', ru: 'СПОРТ-УНИВЕРСАЛ' },
     drivetrain: 'FWD',
@@ -21,7 +21,7 @@ registerAutoDuelVehicle({
       suspensionWear: '@suspTorsion',
       starterAlternator: '@starter12v',
       electronicsRisk: '@elecMod',
-      rideTuning: { en: 'Sporty -15 mm CUPRA Chassis', de: 'Straffes -15-mm-CUPRA-Fahrwerk', ru: 'Спортивное шасси -15 мм CUPRA' },
+      rideTuning: { en: 'Sporty -15 mm Cupra Chassis', de: 'Straffes -15-mm-Cupra-Fahrwerk', ru: 'Спортивное шасси -15 мм Cupra' },
       highwayNoise: { en: '~68.0 dB · Firm Sporty Cruiser', de: '~68,0 dB · Straffer Gleiter', ru: '~68,0 дБ · Упругий круизер' },
       cabinMaterials: { en: 'Copper Trim · Sport Bucket Seats', de: 'Kupfer-Akzente · Sportsitze', ru: 'Медный декор · Спорт-кресла' },
       controls: { en: '10–12.9" Touch + Steering Satellites', de: '10–12,9" Touch + Lenkradtasten', ru: '10–12,9" экран + кнопки на руле' },
@@ -75,7 +75,7 @@ registerAutoDuelVehicle({
         rideTuning: {
           specs: [
             { k: 'damperSetup', v: { en: '-15 mm Sport Springs (Torsion <190 HP / Multi-Link ≥190 HP & PHEV)', de: '-15 mm Sportfahrwerk (Verbundlenker / Mehrlenker ≥190 PS & PHEV)', ru: 'Спорт-пружины -15 мм (балка / многорычажка ≥190 л.с. и PHEV)' } },
-            { k: 'seatSupport', v: { en: 'CUPRA Bucket Sport Seats · Strong Lateral Bolsters', de: 'CUPRA-Sportschalensitze · Starker Seitenhalt', ru: 'Ковши CUPRA · Развитая боковая поддержка' } }
+            { k: 'seatSupport', v: { en: 'Cupra Bucket Sport Seats · Strong Lateral Bolsters', de: 'Cupra-Sportschalensitze · Starker Seitenhalt', ru: 'Ковши Cupra · Развитая боковая поддержка' } }
           ],
           note: { en: 'Firmer and sharper than an Octavia Combi; optional DCC adaptive dampers soften rough urban cobbles nicely.', de: 'Straffer und direkter als ein Octavia Combi; mit optionalem DCC deutlich geschmeidiger auf Kopfsteinpflaster.', ru: 'Жёстче и острее, чем Octavia Combi; опциональные амортизаторы DCC делают ход мягче на неровностях.' }
         },
@@ -246,8 +246,8 @@ registerAutoDuelVehicle({
     buyerFitGroups: {
       'etsi-150': {
         summary: {
-          en: 'The balanced everyday CUPRA Sportstourer: sharp styling, 620 L boot, 48V mild-hybrid coasting, and accessible upkeep.',
-          de: 'Der vernünftige Sportkombi: scharfe CUPRA-Optik, 620 L Kofferraum, 48V-Segeln und überschaubare Kosten.',
+          en: 'The balanced everyday Cupra Sportstourer: sharp styling, 620 L boot, 48V mild-hybrid coasting, and accessible upkeep.',
+          de: 'Der vernünftige Sportkombi: scharfe Cupra-Optik, 620 L Kofferraum, 48V-Segeln und überschaubare Kosten.',
           ru: 'Сбалансированный спорт-универсал: яркий дизайн, багажник 620 л, мягкий гибрид 48V и умеренное содержание.'
         },
         ideal: ['cupraSportWagonStyle', 'cupraEtsiAllRound', 'globalPetrolCityZones'],
@@ -255,7 +255,7 @@ registerAutoDuelVehicle({
       },
       'tdi-evo': {
         summary: {
-          en: 'Sharp-looking motorway commuter combining CUPRA bucket seats and 620 L boot with 360 Nm diesel economy and wet 7-DSG.',
+          en: 'Sharp-looking motorway commuter combining Cupra bucket seats and 620 L boot with 360 Nm diesel economy and wet 7-DSG.',
           de: 'Sportlicher Langstrecken-Kombi mit 620 L Platz, 360 Nm Durchzug, rund 5,4 L/100km Verbrauch und nassem 7-DSG.',
           ru: 'Спортивный универсал для трассы: 620 л, тяга 360 Н·м, низкий расход дизеля и надёжный мокрый 7-DSG.'
         },
@@ -335,7 +335,7 @@ registerAutoDuelVehicle({
       interiorQualityFeatures: {
         en: {
           headline: 'Copper-Accented Sport Cabin — Great Bucket Seats, Touch Sliders Take Habit',
-          strengths: ['Standard CUPRA sport seats, copper stitching, and wrap-around ambient lighting feel special.'],
+          strengths: ['Standard Cupra sport seats, copper stitching, and wrap-around ambient lighting feel special.'],
           watchouts: ['Pre-facelift climate sliders lack backlighting at night; gloss-black console trim scratches easily.'],
           beforeYouBuy: ['Inspect bucket seat side bolsters for entry wear and verify all ambient LEDs and USB-C ports work.']
         },
@@ -347,7 +347,7 @@ registerAutoDuelVehicle({
         },
         ru: {
           headline: 'Спортивный салон с медью — отличные ковши, сенсорный климат',
-          strengths: ['Базовые спорт-кресла CUPRA, медная прострочка и круговая подсветка создают яркую атмосферу.'],
+          strengths: ['Базовые спорт-кресла Cupra, медная прострочка и круговая подсветка создают яркую атмосферу.'],
           watchouts: ['На дорестайлинге ползунки климата не подсвечиваются ночью; глянец на консоли легко царапается.'],
           beforeYouBuy: ['Оцените состояние боковин водительского ковша и проверьте работу подсветки и разъёмов USB-C.']
         }
@@ -651,14 +651,56 @@ registerAutoDuelVehicle({
         estUsedPrice: '€26,400',
         perkLabel: { en: '48V eTSI Coasting • 620 L Sport Wagon • Sharp Chassis', de: '48V-eTSI-Segeln • 620 L Sportkombi • Agiles Fahrwerk', ru: 'Накат 48V eTSI • Багажник 620 л • Острое шасси' },
         remarkablePositives: {
-          en: ['620 L Sportstourer boot with sharp CUPRA styling & bucket seats', '48V eTSI mild-hybrid coasting cuts mixed fuel use', 'Agile progressive steering & -15 mm sport chassis', 'Affordable road tax & insurance vs. VZ models'],
-          de: ['620 L Sportkombi-Kofferraum mit scharfer CUPRA-Optik & Schalensitzen', '48V-eTSI-Segelfunktion senkt den Praxisverbrauch', 'Direkte Progressivlenkung & -15-mm-Sportfahrwerk', 'Günstige Steuer & Versicherung im Vergleich zum VZ'],
-          ru: ['Багажник 620 л, яркий дизайн CUPRA и спортивные ковши', 'Система 48V eTSI экономит топливо в смешанном цикле', 'Острый прогрессивный руль и шасси -15 мм', 'Умеренный налог и страховка на фоне версий VZ']
+          en: [
+            'No DPF or AdBlue, galvanized MQB Evo',
+            '8.9s 0–100 and progressive steering feel',
+            '620 L / 1,600 L boot, 1,500 kg tow',
+            '5-star Euro NCAP and bolstered sport buckets',
+            '48V coasting yields 5.8–6.6 L/100km',
+            'Low road tax and strong private resale'
+          ],
+          de: [
+            'Ohne DPF und AdBlue, verzinkter MQB Evo',
+            '8,9 s auf 100 und direkte Progressivlenkung',
+            '620 L / 1.600 L Kofferraum, 1.500 kg Zuglast',
+            '5 Sterne Euro NCAP und straffe Sportsitze',
+            '48V-Segelfunktion senkt Verbrauch auf 5,8–6,6 L',
+            'Günstige Steuer & Versicherung, hoher Wiederverkauf'
+          ],
+          ru: [
+            'Без DPF и AdBlue, оцинкованный MQB Evo',
+            '8,9 с до 100 и острый прогрессивный руль',
+            'Багажник 620 / 1600 л и прицеп 1 500 кг',
+            '5 звёзд Euro NCAP и цепкие спорт-ковши',
+            'Накат 48V снижает расход до 5,8–6,6 л',
+            'Низкий налог и высокий спрос на вторичке'
+          ]
         },
         notableNegatives: {
-          en: ['Dry-clutch DQ200 7-DSG wears faster in heavy stop-and-go hills', 'Pre-facelift climate touch sliders are unlit at night', 'Firmer -15 mm ride than Octavia or Golf'],
-          de: ['Trockenes DQ200 7-DSG am Berg im Stau stärker gefordert', 'Vor-Facelift-Touchslider nachts unbeleuchtet', 'Straffere Abstimmung als Octavia oder Golf'],
-          ru: ['Сухой робот DQ200 быстрее устаёт в заторах на подъёмах', 'На дорестайлинге ползунки климата не подсвечиваются', 'Подвеска жёстче, чем у Octavia или Golf']
+          en: [
+            'Dry DQ200 7-DSG dislikes steep hill traffic',
+            'Plastic thermostat housing seepage past 90k km',
+            'Torsion-beam rear and 250 Nm DSG cap',
+            'Sleek tailgate reduces tall-cargo vertical height',
+            'Pre-facelift MIB3 freezes and unlit sliders',
+            '120k–170k km dry clutch pack replacement'
+          ],
+          de: [
+            'Trockenes DQ200-DSG leidet im Bergstau',
+            'Thermostatgehäuse neigt ab 90.000 km zum Leck',
+            'Verbundlenker-Hinterachse und 250-Nm-Limit im DSG',
+            'Schräge Heckklappe kostet Höhe für Sperriges',
+            'Vor-Facelift-MIB3 hängt, Touch-Slider unbeleuchtet',
+            'DQ200-Kupplungswechsel bei 120.000–170.000 km'
+          ],
+          ru: [
+            'Сухой робот DQ200 не любит пробки на подъёмах',
+            'Пластиковый термостат течёт после 90 тыс. км',
+            'Задняя балка и лимит DSG 250 Н·м',
+            'Покатая крышка багажника режет высоту проёма',
+            'Ранняя MIB3 тормозит, ползунки без подсветки',
+            'Замена сцепления DQ200 на 120–170 тыс. км'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.5 eTSI (150 HP)', de: '1.5 eTSI (150 PS)', ru: '1.5 eTSI (150 л.с.)' },
@@ -747,14 +789,56 @@ registerAutoDuelVehicle({
         estUsedPrice: '€27,800',
         perkLabel: { en: '360 Nm Tourer • 900+ km Range • Tough Wet 7-DSG', de: '360 Nm Gleiter • 900+ km Reichweite • Robustes Nass-DSG', ru: '360 Н·м для трассы • Запас 900+ км • Мокрый DSG' },
         remarkablePositives: {
-          en: ['360 Nm diesel torque & 5.0–5.8 L/100km mixed consumption', 'Tough wet-clutch DQ381 7-DSG instead of dry DQ200', 'Full 620 L Sportstourer boot & 1,600 kg towing'],
-          de: ['Kräftige 360 Nm & sparsame 5,0–5,8 L/100km im Alltag', 'Robustes Nass-DSG DQ381 statt trockenem DQ200', 'Volle 620 L Kofferraum & 1.600 kg Anhängelast'],
-          ru: ['Тяга 360 Н·м и экономичные 5,0–5,8 л/100 км в жизни', 'Надёжный мокрый DSG DQ381 вместо сухого DQ200', 'Полный багажник 620 л и прицеп 1 600 кг']
+          en: [
+            'Tough wet-clutch DQ381 7-DSG gearbox',
+            '360 Nm diesel torque and 216 km/h top',
+            'Full 620 L boot and 1,600 kg towing',
+            '5-star safety and composed motorway cruising',
+            '5.0–5.8 L/100km and ~925 km tank range',
+            'Strong fleet and private diesel resale'
+          ],
+          de: [
+            'Robustes Nasskupplungs-DSG DQ381 statt Trocken-DSG',
+            'Kräftige 360 Nm Drehmoment und 216 km/h Spitze',
+            'Volle 620 L Kofferraum und 1.600 kg Zuglast',
+            '5 Sterne Sicherheit und ruhiger Autobahn-Lauf',
+            '5,0–5,8 L/100km und rund 925 km Reichweite',
+            'Starke Nachfrage bei Vielfahrern und Privatkäufern'
+          ],
+          ru: [
+            'Выносливый мокрый робот DSG DQ381',
+            'Момент 360 Н·м и макс. 216 км/ч',
+            'Полные 620 л багажника и прицеп 1 600 кг',
+            '5 звёзд безопасности и спокойный ход по трассе',
+            '5,0–5,8 л/100 км и запас хода ~925 км',
+            'Высокий спрос у трассовых покупателей'
+          ]
         },
         notableNegatives: {
-          en: ['Twin-dosing AdBlue sensors & DPF dislike short urban hops', 'Higher diesel road tax than 1.5 eTSI', 'Firmer -15 mm sport suspension over rough roads'],
-          de: ['AdBlue-Sensorik & DPF nicht für reine Kurzstrecke geeignet', 'Höhere Kfz-Steuer als beim 1.5 eTSI', 'Strafferes -15-mm-Fahrwerk auf schlechten Straßen'],
-          ru: ['Системы AdBlue и DPF не любят короткие городские поездки', 'Выше налог по сравнению с 1.5 eTSI', 'Жёстковатая подвеска -15 мм на плохом асфальте']
+          en: [
+            'Twin-dosing AdBlue sensors and DPF dislike cities',
+            'Torsion-beam rear and 8.9s 0–100 pace',
+            'Sloping rear glass limits boxy load height',
+            'Firm -15 mm ride and touch climate controls',
+            'Higher diesel tax and 60k DSG oil',
+            '€42,900 MSRP and costly SCR repairs'
+          ],
+          de: [
+            'AdBlue-Sensorik und DPF mögen keine Kurzstrecken',
+            'Verbundlenker-Hinterachse und 8,9 s auf 100',
+            'Schräge Heckscheibe begrenzt kantige Ladehöhe',
+            'Straffes -15-mm-Sportfahrwerk und Touch-Klima',
+            'Höhere Steuer & Versicherung plus 60-Tkm-DSG-Öl',
+            '42.900 € Neupreis und teure SCR-Reparaturen'
+          ],
+          ru: [
+            'Датчики AdBlue и DPF не любят короткие поездки',
+            'Задняя балка и разгон 8,9 с до 100',
+            'Покатое заднее стекло ограничивает высоту груза',
+            'Жёсткая подвеска -15 мм и сенсорный климат',
+            'Выше дизельный налог и ТО DSG каждые 60 тыс.',
+            'Высокая цена и дорогой ремонт системы SCR'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TDI evo (150 HP)', de: '2.0 TDI evo (150 PS)', ru: '2.0 TDI evo (150 л.с.)' },
@@ -843,14 +927,56 @@ registerAutoDuelVehicle({
         estUsedPrice: '€35,800',
         perkLabel: { en: '95–110 km EV Range • 50 kW DC Fast Charge • Multi-Link Rear', de: '95–110 km E-Reichweite • 50-kW-DC-Laden • Mehrlenker-HA', ru: '95–110 км на токе • Быстрая зарядка 50 кВт • Многорычажка' },
         remarkablePositives: {
-          en: ['25.8 kWh battery delivers 95–110 km mixed EV range', '50 kW DC fast charging & 11 kW AC charging', 'Multi-link rear suspension & 1,700 kg towing', 'Whisper-quiet EV commuting with CUPRA styling'],
-          de: ['25,8-kWh-Akku ermöglicht 95–110 km E-Reichweite im Alltag', '50-kW-DC-Schnellladen & 11-kW-AC-Laden', 'Mehrlenker-Hinterachse & 1.700 kg Anhängelast', 'Lautloses Pendeln im sportlichen CUPRA-Kleid'],
-          ru: ['Батарея 25,8 кВт·ч даёт 95–110 км на электротяге', 'Быстрая зарядка DC 50 кВт и AC 11 кВт', 'Многорычажная задняя подвеска и прицеп 1 700 кг', 'Бесшумный ход в городе в кузове CUPRA']
+          en: [
+            'Wet DQ400e 6-DSG and 2024+ MIB4 screen',
+            '204 HP hybrid hits 100 in 7.9s',
+            'Multi-link rear and 1,700 kg PHEV towing',
+            'Silent EV commuting and lit 2024+ sliders',
+            '95–110 km EV range, 50 kW DC charge',
+            '1.6–3.4 L/100km charged and PHEV tax breaks'
+          ],
+          de: [
+            'Nasses DQ400e-6-DSG und stabileres MIB4 ab 2024',
+            '204 PS Hybrid sprintet in 7,9 s auf 100',
+            'Mehrlenker-Hinterachse und 1.700 kg Anhängelast',
+            'Flüsterleises E-Pendeln und beleuchtete Slider 2024+',
+            '95–110 km E-Reichweite und 50-kW-DC-Schnellladen',
+            '1,6–3,4 L/100km geladen plus PHEV-Steuervorteil'
+          ],
+          ru: [
+            'Мокрый DQ400e 6-DSG и стабильная MIB4 2024+',
+            'Гибрид 204 л.с. разгоняется за 7,9 с',
+            'Задняя многорычажка и прицеп 1 700 кг',
+            'Бесшумный ход на токе и подсветка климата',
+            '95–110 км на токе и быстрая зарядка 50 кВт',
+            '1,6–3,4 л/100 км с зарядкой и льготы PHEV'
+          ]
         },
         notableNegatives: {
-          en: ['Boot drops from 620 L to 470 L with raised floor', 'Extra ~240 kg battery mass softens turn-in agility', 'Complex HV battery & cooling valves out of warranty'],
-          de: ['Kofferraum sinkt von 620 auf 470 Liter', 'Rund 240 kg Akku-Mehrgewicht dämpfen die Agilität', 'Komplexe HV-Technik außerhalb der Garantie teuer'],
-          ru: ['Багажник уменьшен с 620 до 470 л', 'Лишние ~240 кг веса снижают остроту реакций', 'Сложная высоковольтная часть дорога вне гарантии']
+          en: [
+            'Complex HV cooling valves and charger modules',
+            'Extra 240 kg battery blunts turn-in agility',
+            'Boot shrinks from 620 L to 470 L',
+            'Regen braking corrodes rear discs early',
+            '€46,900 MSRP and 60k km DSG service',
+            'Fuel use climbs sharply if never plugged'
+          ],
+          de: [
+            'Komplexe HV-Kühlventile und Lademodule außerhalb Garantie',
+            'Rund 240 kg Akku-Mehrgewicht dämpfen die Agilität',
+            'Kofferraum schrumpft von 620 auf 470 Liter',
+            'Rekuperation lässt hintere Bremsscheiben früh rosten',
+            '46.900 € Neupreis und 60-Tkm-DSG-Ölwechsel',
+            'Ohne Nachladen steigt der Benzinverbrauch deutlich'
+          ],
+          ru: [
+            'Сложные клапаны HV и модуль зарядки 50 кВт',
+            'Лишние 240 кг батареи притупляют остроту руля',
+            'Багажник уменьшен с 620 до 470 литров',
+            'Рекуперация приводит к коррозии задних дисков',
+            'Цена €46 900 и масло DSG каждые 60 тыс.',
+            'Без регулярной зарядки расход заметно растёт'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.5 e-Hybrid PHEV (204 HP)', de: '1.5 e-Hybrid Plug-in-Hybrid (204 PS)', ru: '1.5 e-Hybrid PHEV (204 л.с.)' },
@@ -872,7 +998,7 @@ registerAutoDuelVehicle({
           buildQualityRust: { score: 8.3, badges: { en: ['Galvanized MQB Evo', 'Multi-Link Rear Axle'], de: ['Verzinkter MQB Evo', 'Mehrlenker-HA'], ru: ['Оцинкованный MQB Evo', 'Многорычажка'] } },
           electronicsReliability: { score: 7.4, badges: { en: ['2024+ MIB4 12.9"', 'HV + 50 kW DC Bus'], de: ['2024+ MIB4 12,9"', 'HV- & 50-kW-Technik'], ru: ['MIB4 12,9" с 2024', 'Сложная HV-сеть'] } },
           rideNoiseComfort: { score: 8.5, badges: { en: ['Silent EV Commuting', 'Multi-Link Rear'], de: ['Flüsterleise im E-Modus', 'Mehrlenkerachse'], ru: ['Бесшумный режим EV', 'Многорычажка сзади'] } },
-          interiorQualityFeatures: { score: 8.5, badges: { en: ['2024+ Lit Sliders', 'Copper Bucket Seats'], de: ['2024+ Beleuchtete Slider', 'Kupfer-Sportsitze'], ru: ['Подсветка климата 2024+', 'Ковши CUPRA'] } },
+          interiorQualityFeatures: { score: 8.5, badges: { en: ['2024+ Lit Sliders', 'Copper Bucket Seats'], de: ['2024+ Beleuchtete Slider', 'Kupfer-Sportsitze'], ru: ['Подсветка климата 2024+', 'Ковши Cupra'] } },
           visibilityManeuverability: { score: 7.7, badges: { en: ['10.5m Turning Circle', 'Narrow 1.80m Width'], de: ['10,5m Wendekreis', 'Schlanke 1,80m Breite'], ru: ['Разворот 10,5м', 'Ширина 1,80м'] } },
           safetyProtection: { score: 9.1, badges: { en: ['5★ Euro NCAP (2020)', '2024+ Matrix LED Opt.'], de: ['5★ Euro NCAP (2020)', '2024+ Matrix-LED opt.'], ru: ['5★ Euro NCAP (2020)', 'Матричные фары 2024+'] } },
           passengerSpaceErgonomics: { score: 8.8, badges: { en: ['Generous Rear Kneeroom', '3× ISOFIX Points'], de: ['Viel Kniefreiheit hinten', '3× ISOFIX'], ru: ['Хороший запас в коленях', '3× ISOFIX'] } },
@@ -941,14 +1067,56 @@ registerAutoDuelVehicle({
         estUsedPrice: '€23,900',
         perkLabel: { en: 'Affordable Used PHEV • 45–55 km EV • Multi-Link Rear', de: 'Günstiger Gebraucht-PHEV • 45–55 km EV • Mehrlenker-HA', ru: 'Доступный гибрид • 45–55 км на токе • Многорычажка' },
         remarkablePositives: {
-          en: ['Attractive used pricing for 204 HP / 350 Nm CUPRA performance', 'Silent 45–55 km daily EV commute when charged at home', 'Multi-link rear axle & tough wet 6-DSG'],
-          de: ['Attraktiver Gebrauchtpreis für 204 PS / 350 Nm CUPRA-Vortrieb', '45–55 km rein elektrisch pendeln mit Heim-Wallbox', 'Mehrlenker-Hinterachse & robustes Nass-6-DSG'],
-          ru: ['Выгодная цена на вторичке за 204 л.с. и 350 Н·м', '45–55 км по городу на электротяге при зарядке дома', 'Многорычажка сзади и мокрый робот 6-DSG']
+          en: [
+            'Tough wet DQ400e 6-DSG and multi-link rear',
+            '204 HP / 350 Nm hits 100 in 7.7s',
+            '1,500 kg towing and 3× ISOFIX mounts',
+            'Whisper-quiet 45–55 km daily EV commutes',
+            'Attractive €23,900 used PHEV entry price',
+            '2.5–4.5 L/100km charged with low PHEV tax'
+          ],
+          de: [
+            'Robustes Nass-6-DSG DQ400e und Mehrlenker-Hinterachse',
+            '204 PS / 350 Nm sprinten in 7,7 s',
+            '1.500 kg Anhängelast und 3× ISOFIX im Fond',
+            '45–55 km flüsterleise elektrisch zur Arbeit pendeln',
+            'Attraktiver Gebrauchtpreis ab 23.900 € für 204 PS',
+            '2,5–4,5 L/100km geladen plus niedrige PHEV-Steuer'
+          ],
+          ru: [
+            'Надёжный мокрый DQ400e и задняя многорычажка',
+            '204 л.с. и 350 Н·м, разгон 7,7 с',
+            'Прицеп 1 500 кг и 3 крепления ISOFIX',
+            'Тихие поездки 45–55 км на электротяге',
+            'Выгодная цена €23 900 на вторичке за 204 л.с.',
+            '2,5–4,5 л/100 км с зарядкой и низкий налог'
+          ]
         },
         notableNegatives: {
-          en: ['Boot drops from 620 L to 470 L without spare wheel well', 'No DC fast charging (3.6 kW AC max, ~3.5 hrs)', 'Pre-facelift MIB3 software glitches on 2021–2022 cars'],
-          de: ['Kofferraum auf 470 Liter verkleinert', 'Kein DC-Schnellladen (max. 3,6 kW AC, ca. 3,5 Std.)', 'Vor-Facelift-MIB3-Hänger bei 2021–2022er Modellen'],
-          ru: ['Багажник уменьшен до 470 л без подполья', 'Нет быстрой зарядки (только 3,6 кВт AC, ~3,5 часа)', 'Подвисания ранней MIB3 на машинах 2021–2022 гг.']
+          en: [
+            'Pre-facelift MIB3 freezes on 2021–2022 cars',
+            'Extra battery weight softens cornering sharpness',
+            'Boot shrinks to 470 L, no spare well',
+            'Unlit pre-facelift climate touch sliders at night',
+            'No DC fast charge, 3.6 kW AC takes 3.5h',
+            'Smaller 12.8 kWh pack and 60k DSG oil'
+          ],
+          de: [
+            'Vor-Facelift-MIB3-Aussetzer bei 2021–2022er Modellen',
+            'Akku-Mehrgewicht nimmt etwas Schärfe in Kurven',
+            'Kofferraum auf 470 L verkleinert ohne Unterbodenfach',
+            'Unbeleuchtete Klima-Touchslider bei Nacht im Vor-Facelift',
+            'Kein DC-Schnellladen, 3,6 kW AC dauert 3,5 Std.',
+            'Kleinerer 12,8-kWh-Akku plus 60-Tkm-DSG-Ölwechsel'
+          ],
+          ru: [
+            'Подвисания ранней MIB3 на авто 2021–2022 гг.',
+            'Лишний вес батареи снижает азарт в поворотах',
+            'Багажник урезан до 470 л без подполья',
+            'Неподсвеченные ползунки климата ночью в доресте',
+            'Нет быстрой зарядки, 3,6 кВт AC за 3,5 часа',
+            'Батарея 12,8 кВт·ч и ТО DSG каждые 60 тыс.'
+          ]
         },
         specOverrides: {
           engineName: { en: '1.4 e-Hybrid PHEV (204 HP)', de: '1.4 e-Hybrid Plug-in-Hybrid (204 PS)', ru: '1.4 e-Hybrid PHEV (204 л.с.)' },
@@ -1039,14 +1207,56 @@ registerAutoDuelVehicle({
         estUsedPrice: '€27,400',
         perkLabel: { en: '7.5 s Sprint • Wet 7-DSG • Multi-Link Rear • 620 L Boot', de: '7,5 s Sprint • Nass-7-DSG • Mehrlenker-HA • 620 L', ru: '7,5 с до 100 • Мокрый 7-DSG • Многорычажка • 620 л' },
         remarkablePositives: {
-          en: ['Punchy 7.5 s sprint & 320 Nm without VZ insurance rates', 'Upgrades to multi-link rear suspension & wet DQ381 7-DSG', 'Full 620 L Sportstourer boot & 1,600 kg towing'],
-          de: ['Flotte 7,5 s auf 100 km/h & 320 Nm ohne VZ-Tarife', 'Serienmäßige Mehrlenker-HA & robustes Nass-DSG DQ381', 'Volle 620 L Kofferraum & 1.600 kg Anhängelast'],
-          ru: ['Бодрые 7,5 с до сотни и 320 Н·м без высоких тарифов VZ', 'Многорычажная задняя подвеска и мокрый DSG DQ381', 'Полные 620 л багажника и прицеп 1 600 кг']
+          en: [
+            'Tough wet DQ381 7-DSG, no 48V/HV complexity',
+            '7.5s 0–100 and 229 km/h with 320 Nm',
+            'Full 620 L boot and 1,600 kg towing',
+            'Multi-link rear suspension improves ride comfort',
+            'Strong 190 HP punch without VZ insurance',
+            'High private demand keeps resale strong'
+          ],
+          de: [
+            'Robustes Nass-DSG DQ381 ohne 48V-/HV-Technik',
+            '7,5 s auf 100 und 229 km/h mit 320 Nm',
+            'Volle 620 L Kofferraum und 1.600 kg Zuglast',
+            'Serienmäßige Mehrlenker-Hinterachse steigert den Komfort',
+            'Starker 190-PS-Antritt ohne teure VZ-Tarife',
+            'Hohe Privatnachfrage hält den Wiederverkauf stabil'
+          ],
+          ru: [
+            'Крепкий мокрый DSG DQ381 без систем 48V/HV',
+            '7,5 с до 100 и 229 км/ч при 320 Н·м',
+            'Полные 620 л багажника и прицеп 1 600 кг',
+            'Многорычажная задняя подвеска повышает комфорт',
+            'Бодрая динамика 190 л.с. без тарифов VZ',
+            'Высокий спрос на 2.0 TSI держит цену'
+          ]
         },
         notableNegatives: {
-          en: ['6.9–7.9 L/100km petrol consumption', 'EA888 plastic water-pump/thermostat housing seepage risk', 'Higher road tax and insurance than 1.5 eTSI'],
-          de: ['6,9–7,9 L/100km Praxisverbrauch', 'EA888-Thermostatgehäuse neigt zum Schwitzen', 'Höhere Steuer & Versicherung als beim 1.5 eTSI'],
-          ru: ['Расход 6,9–7,9 л/100 км', 'Риск течи пластикового термостата/помпы EA888', 'Выше налог и страховка по сравнению с 1.5 eTSI']
+          en: [
+            'EA888 plastic water-pump housing seepage risk',
+            'PCV oil separator and intake carbon past 130k',
+            'FWD traction struggles in wet hard launches',
+            'Pre-facelift touch climate sliders lack night light',
+            '6.9–7.9 L/100km petrol burn on ~50 L tank',
+            'Higher 2.0L tax and 60–80k DSG fluid'
+          ],
+          de: [
+            'EA888-Kunststoff-Wasserpumpe neigt zum Leck',
+            'Kurbelgehäuseentlüftung und Einlass-Verkokung ab 130 Tkm',
+            'Frontantrieb verliert bei Nässe etwas Traktion',
+            'Vor-Facelift-Touchslider für Klima bleiben nachts dunkel',
+            '6,9–7,9 L/100km Verbrauch bei 50-Liter-Tank',
+            'Höhere 2.0L-Steuer & Versicherung plus DSG-Ölwechsel'
+          ],
+          ru: [
+            'Риск течи пластиковой помпы и термостата EA888',
+            'Маслоотделитель ВКГ и нагар после 130 тыс. км',
+            'Передний привод буксует на мокром старте',
+            'Дорестовые ползунки климата не светятся ночью',
+            'Расход 6,9–7,9 л/100 км при баке 50 л',
+            'Выше налог за 2.0 л и ТО DSG раз в 60–80 тыс.'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TSI evo4 (190 HP)', de: '2.0 TSI evo4 (190 PS)', ru: '2.0 TSI evo4 (190 л.с.)' },
@@ -1136,14 +1346,56 @@ registerAutoDuelVehicle({
         estUsedPrice: '€35,400',
         perkLabel: { en: '6.7 s Sprint • 4Drive AWD • Multi-Link Rear • 2024+ Facelift', de: '6,7 s Sprint • 4Drive Allrad • Mehrlenker-HA • Facelift', ru: '6,7 с до 100 • 4Drive 4x4 • Многорычажка • Рестайлинг' },
         remarkablePositives: {
-          en: ['Quick 6.7 s 0–100 km/h with Haldex 4Drive all-weather grip', '2024+ facelift MIB4 12.9" screen & shark-nose styling', 'Multi-link rear suspension & tough wet DQ381 7-DSG', 'Full 620 L Sportstourer boot & 1,700 kg towing'],
-          de: ['Flotte 6,7 s auf 100 km/h dank sicherem Haldex-4Drive-Allrad', 'Facelift ab 2024 mit 12,9"-MIB4-Screen & Shark-Nose-Front', 'Mehrlenker-HA & robustes Nass-DSG DQ381', 'Volle 620 L Kofferraum & 1.700 kg Anhängelast'],
-          ru: ['Быстрые 6,7 с до 100 км/ч и полный привод Haldex 4Drive', 'Рестайлинг 2024+ с экраном MIB4 12,9" и новым дизайном', 'Многорычажка и выносливый мокрый DSG DQ381', 'Полные 620 л багажника и прицеп 1 700 кг']
+          en: [
+            'Wet DQ381 7-DSG and updated 2024+ MIB4',
+            '6.7s 0–100 km/h with Haldex 4Drive grip',
+            'Full 620 L boot and 1,700 kg towing',
+            'Multi-link rear and 2024+ lit climate sliders',
+            'Near-VZ pace below full VZ insurance tier',
+            'Rare AWD Sportstourer holds strong resale'
+          ],
+          de: [
+            'Nasses DQ381-7-DSG und stabiles MIB4 ab 2024',
+            '6,7 s auf 100 dank Haldex-4Drive-Allradgrip',
+            'Volle 620 L Kofferraum und 1.700 kg Zuglast',
+            'Mehrlenker-Hinterachse und beleuchtete Slider ab 2024',
+            'Fast VZ-Tempo unterhalb teurer VZ-Versicherungsstufen',
+            'Gesuchter Allrad-Sportkombi mit starkem Wiederverkauf'
+          ],
+          ru: [
+            'Мокрый DQ381 7-DSG и обновлённая MIB4 2024+',
+            '6,7 с до 100 км/ч с полным приводом 4Drive',
+            'Полные 620 л багажника и прицеп 1 700 кг',
+            'Многорычажка и подсвеченные ползунки 2024+',
+            'Динамика близкая к VZ при меньшей страховке',
+            'Редкий полноприводный универсал высоко ценится'
+          ]
         },
         notableNegatives: {
-          en: ['7.5–8.5 L/100km mixed petrol thirst', 'Requires both DSG and Haldex 4Drive fluid servicing', 'Higher purchase price, tax, and insurance than FWD models'],
-          de: ['7,5–8,5 L/100km Praxisverbrauch', 'Zusätzlicher Serviceaufwand für DSG & Haldex-Allrad', 'Höhere Kauf-, Steuer- & Versicherungskosten als FWD'],
-          ru: ['Расход 7,5–8,5 л/100 км в смешанном цикле', 'Двойное ТО трансмиссии (DSG + Haldex)', 'Дороже при покупке, по налогу и страховке, чем FWD']
+          en: [
+            'EA888 water-pump seepage and intake carbon risk',
+            'AWD weight limits 229 km/h top speed',
+            'Sloping tailgate reduces tall boxy cargo clearance',
+            'Firm -15 mm suspension and 18–19" tyre roar',
+            '7.5–8.5 L/100km petrol thirst (~685 km range)',
+            '€46,200 MSRP plus DSG and Haldex oil services'
+          ],
+          de: [
+            'EA888-Wasserpumpenleck und Einlass-Verkokung möglich',
+            'Allrad-Mehrgewicht begrenzt Spitze auf 229 km/h',
+            'Schräge Heckklappe schränkt hohe Sperrgut-Ladung ein',
+            'Straffes -15-mm-Sportfahrwerk und 18–19"-Abrollgeräusch',
+            '7,5–8,5 L/100km Verbrauch (~685 km Reichweite)',
+            '46.200 € Neupreis plus DSG- und Haldex-Ölservice'
+          ],
+          ru: [
+            'Риск течи помпы EA888 и нагара на впуске',
+            'Масса полного привода ограничивает макс. 229 км/ч',
+            'Покатая крышка багажника режет высоту проёма',
+            'Жёсткое шасси -15 мм и шум 18–19" шин',
+            'Расход 7,5–8,5 л/100 км (~685 км на баке)',
+            'Цена €46 200 плюс двойное ТО DSG и Haldex'
+          ]
         },
         specOverrides: {
           engineName: { en: '2.0 TSI evo4 4Drive (204 HP)', de: '2.0 TSI evo4 4Drive (204 PS)', ru: '2.0 TSI evo4 4Drive (204 л.с.)' },
@@ -1165,7 +1417,7 @@ registerAutoDuelVehicle({
           buildQualityRust: { score: 8.3, badges: { en: ['Galvanized MQB Evo', 'Multi-Link Rear Axle'], de: ['Verzinkter MQB Evo', 'Mehrlenker-HA'], ru: ['Оцинкованный MQB Evo', 'Многорычажка'] } },
           electronicsReliability: { score: 7.8, badges: { en: ['2024+ MIB4 12.9"', 'AWD + Travel Assist'], de: ['2024+ MIB4 12,9"', 'Allrad + Assistenz'], ru: ['MIB4 12,9" с 2024', '4x4 + Ассистенты'] } },
           rideNoiseComfort: { score: 8.2, badges: { en: ['Multi-Link Rear Ride', 'Quiet Petrol Cruiser'], de: ['Mehrlenker-Komfort', 'Ruhiger Benziner'], ru: ['Комфорт многорычажки', 'Тихий бензин'] } },
-          interiorQualityFeatures: { score: 8.5, badges: { en: ['2024+ Lit Sliders', 'Copper Bucket Seats'], de: ['2024+ Beleuchtete Slider', 'Kupfer-Sportsitze'], ru: ['Подсветка климата 2024+', 'Ковши CUPRA'] } },
+          interiorQualityFeatures: { score: 8.5, badges: { en: ['2024+ Lit Sliders', 'Copper Bucket Seats'], de: ['2024+ Beleuchtete Slider', 'Kupfer-Sportsitze'], ru: ['Подсветка климата 2024+', 'Ковши Cupra'] } },
           visibilityManeuverability: { score: 7.7, badges: { en: ['10.5m Turning Circle', 'Narrow 1.80m Width'], de: ['10,5m Wendekreis', 'Schlanke 1,80m Breite'], ru: ['Разворот 10,5м', 'Ширина 1,80м'] } },
           safetyProtection: { score: 9.1, badges: { en: ['5★ Euro NCAP (2020)', '4Drive All-Weather Grip'], de: ['5★ Euro NCAP (2020)', 'Allrad-Traktion'], ru: ['5★ Euro NCAP (2020)', 'Полный привод 4Drive'] } },
           passengerSpaceErgonomics: { score: 8.8, badges: { en: ['Generous Rear Kneeroom', '3× ISOFIX Points'], de: ['Viel Kniefreiheit hinten', '3× ISOFIX'], ru: ['Хороший запас в коленях', '3× ISOFIX'] } },
@@ -1239,9 +1491,9 @@ registerAutoDuelVehicle({
     defaultEngineId: '1.5-etsi-150',
     defaultGroupKey: 'etsi-150',
     verdict: {
-      en: 'The **CUPRA Leon Sportstourer (KL)** brings genuine **sport-wagon attitude** to the practical MQB Evo family estate formula, pairing a **620 L boot** with copper-stitched bucket seats, progressive steering, and a lowered **-15 mm chassis**. In everyday **1.5 eTSI (150 HP)** trim, it delivers sharp styling and 48V mild-hybrid economy without VZ insurance or fuel bills.\n\nBuyers looking for effortless all-weather pace should look at the **2024+ Facelift 2.0 TSI 204 4Drive** (`6.7 s`) or the **1.5 e-Hybrid (204 HP)** with **95–110 km EV range** and **50 kW DC charging**. Avoid unpatched **2020–2022 MIB3** infotainment software and verify **DQ200/DQ381 DSG** health on higher-mileage examples.',
-      de: 'Der **CUPRA Leon Sportstourer (KL)** bringt echte **Sportkombi-Dynamik** ins praktische MQB-Evo-Format: **620 Liter Kofferraum** treffen auf serienmäßige Schalensitze, Progressivlenkung und ein **-15-mm-Sportfahrwerk**. Als **1.5 eTSI (150 PS)** bietet er markanten Auftritt und 48V-Sparsamkeit ohne teure VZ-Unterhaltskosten.\n\nWer mehr Reserven sucht, greift zum **2024+ Facelift 2.0 TSI 204 4Drive** (`6,7 s`) oder zum neuen **1.5 e-Hybrid (204 PS)** mit **95–110 km E-Reichweite** und **50-kW-DC-Laden**. Frühe **2020–2022er MIB3-Systeme** sollten per Update stabilisiert sein; bei höheren Laufleistungen lohnt der Blick auf **DSG-Kupplung** bzw. Ölwechsel.',
-      ru: '**CUPRA Leon Sportstourer (KL)** сочетает **характер спорт-универсала** с полноценной семейной практичностью платформы MQB Evo: багажник **620 л**, спортивные ковши с медной прострочкой, острый руль и шасси **-15 мм**. Базовый **1.5 eTSI (150 л.с.)** дарит яркий облик и экономичность 48V без дорогих счетов старших версий VZ.\n\nДля быстрой и всепогодной езды отлично подойдёт рестайлинговый **2.0 TSI 204 4Drive** (`6,7 с`) или **1.5 e-Hybrid (204 л.с.)** с ходом **95–110 км** на токе и зарядкой **50 кВт**. На ранних машинах **2020–2022 гг.** проверяйте обновления **MIB3** и плавность работы коробок **DSG**.'
+      en: 'The **Cupra Leon Sportstourer (KL)** brings genuine **sport-wagon attitude** to the practical MQB Evo family estate formula, pairing a **620 L boot** with copper-stitched bucket seats, progressive steering, and a lowered **-15 mm chassis**. In everyday **1.5 eTSI (150 HP)** trim, it delivers sharp styling and 48V mild-hybrid economy without VZ insurance or fuel bills.\n\nBuyers looking for effortless all-weather pace should look at the **2024+ Facelift 2.0 TSI 204 4Drive** (`6.7 s`) or the **1.5 e-Hybrid (204 HP)** with **95–110 km EV range** and **50 kW DC charging**. Avoid unpatched **2020–2022 MIB3** infotainment software and verify **DQ200/DQ381 DSG** health on higher-mileage examples.',
+      de: 'Der **Cupra Leon Sportstourer (KL)** bringt echte **Sportkombi-Dynamik** ins praktische MQB-Evo-Format: **620 Liter Kofferraum** treffen auf serienmäßige Schalensitze, Progressivlenkung und ein **-15-mm-Sportfahrwerk**. Als **1.5 eTSI (150 PS)** bietet er markanten Auftritt und 48V-Sparsamkeit ohne teure VZ-Unterhaltskosten.\n\nWer mehr Reserven sucht, greift zum **2024+ Facelift 2.0 TSI 204 4Drive** (`6,7 s`) oder zum neuen **1.5 e-Hybrid (204 PS)** mit **95–110 km E-Reichweite** und **50-kW-DC-Laden**. Frühe **2020–2022er MIB3-Systeme** sollten per Update stabilisiert sein; bei höheren Laufleistungen lohnt der Blick auf **DSG-Kupplung** bzw. Ölwechsel.',
+      ru: '**Cupra Leon Sportstourer (KL)** сочетает **характер спорт-универсала** с полноценной семейной практичностью платформы MQB Evo: багажник **620 л**, спортивные ковши с медной прострочкой, острый руль и шасси **-15 мм**. Базовый **1.5 eTSI (150 л.с.)** дарит яркий облик и экономичность 48V без дорогих счетов старших версий VZ.\n\nДля быстрой и всепогодной езды отлично подойдёт рестайлинговый **2.0 TSI 204 4Drive** (`6,7 с`) или **1.5 e-Hybrid (204 л.с.)** с ходом **95–110 км** на токе и зарядкой **50 кВт**. На ранних машинах **2020–2022 гг.** проверяйте обновления **MIB3** и плавность работы коробок **DSG**.'
     },
     engineCosts: {
       '1.5-etsi-150': { group: 'etsi-150', avgFuelL100: 6.2, fuelPrice: 1.74, tax: 118, ins: 660, service: 340 },
@@ -1288,7 +1540,7 @@ registerAutoDuelVehicle({
           ]
         },
         savingsNote: {
-          en: '1.5 eTSI saves €350–€650/year on tax, insurance, and fuel over 2.0 TSI models while keeping identical CUPRA looks.',
+          en: '1.5 eTSI saves €350–€650/year on tax, insurance, and fuel over 2.0 TSI models while keeping identical Cupra looks.',
           de: 'Der 1.5 eTSI spart jährlich 350–650 € bei Steuer, Versicherung & Sprit gegenüber dem 2.0 TSI bei gleicher Optik.',
           ru: '1.5 eTSI экономит €350–650 в год на налогах, страховке и топливе по сравнению с 2.0 TSI.'
         },
@@ -1304,9 +1556,9 @@ registerAutoDuelVehicle({
             ru: '2023–2024 1.5 eTSI Edge/Design (до 45 тыс. км, €25 500–29 500).'
           },
           outlook3to5yr: {
-            en: 'Strong retention (~€17,500–€20,500 in 3–5 yrs) thanks to CUPRA brand desirability.',
-            de: 'Hohe Wertstabilität (ca. 17.500–20.500 € in 3–5 Jahren) durch starkes CUPRA-Image.',
-            ru: 'Высокая остаточная стоимость (€17 500–20 500 через 3–5 лет) за счёт имиджа CUPRA.'
+            en: 'Strong retention (~€17,500–€20,500 in 3–5 yrs) thanks to Cupra brand desirability.',
+            de: 'Hohe Wertstabilität (ca. 17.500–20.500 € in 3–5 Jahren) durch starkes Cupra-Image.',
+            ru: 'Высокая остаточная стоимость (€17 500–20 500 через 3–5 лет) за счёт имиджа Cupra.'
           }
         },
         watchoutExtra: {
@@ -1578,11 +1830,11 @@ registerAutoDuelVehicle({
           id: 'base-leon',
           tierClass: 'tier-2',
           tier: { en: 'Base', de: 'Basis', ru: 'Базовая' },
-          name: { en: 'CUPRA Leon', de: 'CUPRA Leon', ru: 'CUPRA Leon' },
+          name: { en: 'Cupra Leon', de: 'Cupra Leon', ru: 'Cupra Leon' },
           delta: { en: '-€1,500 – €2,400', de: '-1.500 – 2.400 €', ru: '-€1 500 – €2 400' },
           isSweetSpot: false,
-          summary: { en: 'Generous base spec: 18" alloys, CUPRA sport seats, 3-zone Climatronic, Digital Cockpit & LED headlights.', de: 'Starke Basis: 18"-Alus, CUPRA-Sportsitze, 3-Zonen-Climatronic, Digital Cockpit & LED-Scheinwerfer.', ru: 'Богатая база: диски 18", ковши CUPRA, 3-зонный климат, цифровая приборка и LED-фары.' },
-          highlights: { en: ['18" CUPRA Alloys', '3-Zone Climate', 'Sport Bucket Seats'], de: ['18"-CUPRA-Felgen', '3-Zonen-Climatronic', 'CUPRA-Sportsitze'], ru: ['Диски 18" CUPRA', '3-зонный климат', 'Ковши CUPRA'] }
+          summary: { en: 'Generous base spec: 18" alloys, Cupra sport seats, 3-zone Climatronic, Digital Cockpit & LED headlights.', de: 'Starke Basis: 18"-Alus, Cupra-Sportsitze, 3-Zonen-Climatronic, Digital Cockpit & LED-Scheinwerfer.', ru: 'Богатая база: диски 18", ковши Cupra, 3-зонный климат, цифровая приборка и LED-фары.' },
+          highlights: { en: ['18" Cupra Alloys', '3-Zone Climate', 'Sport Bucket Seats'], de: ['18"-Cupra-Felgen', '3-Zonen-Climatronic', 'Cupra-Sportsitze'], ru: ['Диски 18" Cupra', '3-зонный климат', 'Ковши Cupra'] }
         },
         {
           id: 'edge-design',
@@ -1617,7 +1869,7 @@ registerAutoDuelVehicle({
       ],
       matrix: [
         { feature: { en: '3-Zone Climatronic & Digital Cockpit', de: '3-Zonen-Climatronic & Digital Cockpit', ru: '3-зонный климат и цифровая приборка' }, vals: ['std', 'std', 'std', 'std'] },
-        { feature: { en: '18–19" CUPRA Alloy Wheels', de: '18–19"-CUPRA-Alufelgen', ru: 'Литые диски 18–19" CUPRA' }, vals: ['std', 'std', 'std', 'std'] },
+        { feature: { en: '18–19" Cupra Alloy Wheels', de: '18–19"-Cupra-Alufelgen', ru: 'Литые диски 18–19" Cupra' }, vals: ['std', 'std', 'std', 'std'] },
         { feature: { en: 'KESSY Keyless + Rear Camera', de: 'KESSY Schlüssellos + Kamera', ru: 'Бесключевой доступ + камера' }, vals: ['opt', 'std', 'std', 'std'] },
         { feature: { en: 'Heated Front Seats & Wheel', de: 'Sitz- & Lenkradheizung vorn', ru: 'Подогрев кресел и руля' }, vals: ['opt', 'std', 'std', 'std'] },
         { feature: { en: 'Ambient Wrap-Around Lighting', de: 'Umlaufendes Ambientelicht', ru: 'Контурная LED-подсветка' }, vals: ['opt', 'std', 'std', 'std'] },
@@ -1627,15 +1879,15 @@ registerAutoDuelVehicle({
       ],
       interiorNotes: {
         en: [
-          'Standard CUPRA bucket seats with copper contrast stitching and wrap-around ambient LED strip across the dash and doors.',
+          'Standard Cupra bucket seats with copper contrast stitching and wrap-around ambient LED strip across the dash and doors.',
           '2024+ facelift replaces pre-FL materials with recycled Dinamica microfibre options and a larger 12.9" MIB4 central screen.'
         ],
         de: [
-          'Serienmäßige CUPRA-Sportsitze mit Kupfer-Nähten und umlaufender Ambientebeleuchtung in Cockpit und Türen.',
+          'Serienmäßige Cupra-Sportsitze mit Kupfer-Nähten und umlaufender Ambientebeleuchtung in Cockpit und Türen.',
           'Ab Facelift 2024 mit nachhaltigen Dinamica-Mikrofaser-Bezügen und größerem 12,9"-MIB4-Display.'
         ],
         ru: [
-          'Базовые ковши CUPRA с медной строчкой и круговая подсветка по всей передней панели и дверям.',
+          'Базовые ковши Cupra с медной строчкой и круговая подсветка по всей передней панели и дверям.',
           'С рестайлинга 2024 года доступны обивка из микрофибры Dinamica и большой экран 12,9" MIB4.'
         ]
       },
@@ -1658,17 +1910,17 @@ registerAutoDuelVehicle({
       },
       faceliftUpgrades: {
         en: [
-          '2024+ Facelift brought the aggressive shark-nose front, hood-mounted copper badge, 3-triangle Matrix LED headlights, and illuminated rear CUPRA logo.',
+          '2024+ Facelift brought the aggressive shark-nose front, hood-mounted copper badge, 3-triangle Matrix LED headlights, and illuminated rear Cupra logo.',
           'New 12.9" MIB4 infotainment system with illuminated climate touch sliders and optional 390 W Sennheiser sound system.',
           'Introduced the 25.8 kWh 1.5 e-Hybrid (95–110 km EV + 50 kW DC fast charging) and the 204 HP 2.0 TSI 4Drive AWD model.'
         ],
         de: [
-          'Facelift 2024+ brachte die markante Shark-Nose-Front, Dreiecks-Matrix-LED-Scheinwerfer und das beleuchtete CUPRA-Logo im Heck-Leuchtband.',
+          'Facelift 2024+ brachte die markante Shark-Nose-Front, Dreiecks-Matrix-LED-Scheinwerfer und das beleuchtete Cupra-Logo im Heck-Leuchtband.',
           'Neues 12,9"-MIB4-Infotainment mit beleuchteten Klima-Slidern und optionalem 390-W-Sennheiser-Soundsystem.',
           'Neu im Programm: 1.5 e-Hybrid (25,8 kWh, 95–110 km EV & 50-kW-DC) sowie der 204 PS 2.0 TSI 4Drive Allrad.'
         ],
         ru: [
-          'Рестайлинг 2024+ принёс «акулий нос», эмблему на капоте, фары с тремя треугольниками и подсвеченный логотип CUPRA сзади.',
+          'Рестайлинг 2024+ принёс «акулий нос», эмблему на капоте, фары с тремя треугольниками и подсвеченный логотип Cupra сзади.',
           'Новая мультимедиа MIB4 12,9" с подсветкой ползунков климата и опциональная акустика Sennheiser 390 Вт.',
           'Появились гибрид 1.5 e-Hybrid (25,8 кВт·ч, 95–110 км на токе, DC 50 кВт) и полноприводный 2.0 TSI 204 4Drive.'
         ]

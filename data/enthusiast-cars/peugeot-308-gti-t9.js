@@ -102,14 +102,56 @@ registerAutoDuelEnthusiastVehicle({
         rarityLabel: { en: 'Sleeper Hero', de: 'Geheimtipp', ru: 'Скрытый хит' },
         perkLabel: { en: '1,205 kg · Torsen LSD · 380mm Alcons', de: '1.205 kg · Torsen-Sperre · 380mm Alcon', ru: '1205 кг · Torsen · 380мм Alcon' },
         remarkablePositives: {
-          en: ['1,205 kg featherweight', 'Torsen LSD + 380mm Alcons', 'Supple B-road ride'],
-          de: ['Nur 1.205 kg leicht', 'Torsen-Sperre + 380mm Alcon', 'Feinfühlige Landstraßen-Abstimmung'],
-          ru: ['Лёгкий вес 1205 кг', 'Самоблок Torsen + Alcon 380мм', 'Отличный баланс для серпантина']
+          en: [
+            '1,205 kg kerb weight and 6.0s 0–100',
+            'Torsen LSD and nimble Peugeot Sport chassis',
+            '380 mm two-piece Alcon 4-pot brakes',
+            'Stage 1 ECU adds 28 HP and 60 Nm',
+            'Forged Mahle pistons with factory oil cooler',
+            'Supple B-road ride and 420 L boot'
+          ],
+          de: [
+            '1.205 kg Leergewicht und 6,0 s auf 100',
+            'Torsen-Sperre und agiles Peugeot-Sport-Fahrwerk',
+            'Zweiteilige 380-mm-Alcon-4-Kolben-Bremse',
+            'Stage-1-Software bringt 300 PS und 390 Nm',
+            'Mahle-Schmiedekolben samt eigenem Ölkühler',
+            'Feinfühlig auf Landstraßen, 420 L Kofferraum'
+          ],
+          ru: [
+            'Масса 1 205 кг и 6,0 с до 100 км/ч',
+            'Самоблок Torsen и острое шасси Peugeot Sport',
+            'Составные 380-мм тормоза Alcon 4-поршня',
+            'Прошивка Stage 1 даёт 300 л.с. и 390 Н·м',
+            'Кованые поршни Mahle и штатный маслокулер',
+            'Комфорт на серпантине и багажник 420 л'
+          ]
         },
         notableNegatives: {
-          en: ['Expensive 380mm Alcon rotors', 'Lower 1.6L tuning ceiling'],
-          de: ['Teure 380mm-Alcon-Scheiben', 'Begrenztes 1.6L-Tuning-Limit'],
-          ru: ['Дорогие диски Alcon 380мм', 'Меньший потолок тюнинга 1.6л']
+          en: [
+            '1.6L loses top-end punch above 160 km/h',
+            'Tiny i-Cockpit wheel obscures instrument dials',
+            '1.6L rods and clutch cap torque at 430 Nm',
+            'Intake carbon buildup and seizing Alcon pistons',
+            'Costly 380 mm Alcon rotors and 19-inch tyres',
+            'Touchscreen-only climate and tight rear legroom'
+          ],
+          de: [
+            '1,6-Liter-Motor verliert über 160 km/h Luft',
+            'Kleines i-Cockpit-Lenkrad verdeckt den Tacho',
+            '1,6L-Pleuel und Kupplung begrenzen bei 430 Nm',
+            'Einlass-Verkokung und festfressende Alcon-Kolben',
+            'Teure 380-mm-Alcon-Scheiben und 19-Zoll-Reifen',
+            'Klima nur per Touchscreen und knapper Fond'
+          ],
+          ru: [
+            'Мотор 1.6 сдувается на высокой скорости за 160',
+            'Маленький руль i-Cockpit перекрывает приборы',
+            'Шатуны 1.6 и сцепление держат до 430 Н·м',
+            'Нагар на клапанах и закисание поршней Alcon',
+            'Дорогие роторы Alcon 380 мм и шины R19',
+            'Климат только с экрана и тесный задний ряд'
+          ]
         },
         tuningStages: [
           {

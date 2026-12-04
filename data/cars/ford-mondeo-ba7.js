@@ -1804,45 +1804,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT',
-            'SHARP MONDEO STEERING',
-            '7.7 L/100KM ECONOMY',
-            '1,600 KG BRAKED TOWING'
+            'Sharp Mondeo chassis with communicative steering',
+            '240 Nm turbo pull and 9.3s 0–100 km/h sprint',
+            'Huge 550L boot and wide rear passenger legroom',
+            'Composed motorway cruiser with 5-star Euro NCAP',
+            '1,600 kg braked towing and lower 1.6L road tax'
           ],
           de: [
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT',
-            'PRÄZISE MONDEO-LENKUNG',
-            '7,7 L/100KM VERBRAUCH',
-            '1.600 KG ANHÄNGELAST'
+            'Präzises Mondeo-Fahrwerk mit direkter Lenkung',
+            '240 Nm Turboschub und 9,3 s auf 100 km/h',
+            'Riesiger 550-L-Kofferraum und viel Beinfreiheit im Fond',
+            'Ruhiger Autobahngleiter mit 5 Sternen im Euro-NCAP',
+            '1.600 kg Anhängelast bei niedriger 1,6-L-Steuer'
           ],
           ru: [
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ',
-            'ОСТРОЕ РУЛЕВОЕ УПРАВЛЕНИЕ',
-            'РАСХОД 7,7 Л/100 КМ',
-            'БУКСИРОВКА ДО 1 600 КГ'
+            'Отточенное шасси Mondeo с информативным рулём',
+            'Тяга турбомотора 240 Н·м и 9,3 с до 100 км/ч',
+            'Огромный багажник 550 л и просторный задний ряд',
+            'Тихий круизер для трассы с 5 звёздами Euro NCAP',
+            'Буксировка 1 600 кг при невысоком налоге за 1.6 л'
           ]
         },
         notableNegatives: {
           en: [
-            'COOLANT & HEAD GASKET RISK',
-            'VALVE CARBON BUILDUP RISK',
-            'NARROW BOOT OPENING (4-DOOR SEDAN)',
-            'WIDE 11.4M TURNING CIRCLE'
+            'Cooling hose & head gasket overheat risk (needs recall)',
+            'Direct-injection intake valves build up carbon',
+            'Narrow boot aperture on 4-door sedan body',
+            'Wide 11.4m turning circle in tight city garages',
+            'Real-world 7.7–8.3 L/100km thirst when pushed'
           ],
           de: [
-            'KÜHLMITTEL- & ZYLINDERKOPF-RISIKO',
-            'VERKOKUNG DER EINLASSVENTILE',
-            'SCHMALE LADELUKE (4-TÜRER-LIMO)',
-            'GROSSER 11,4M WENDEKREIS'
+            'Kühlschlauch- & Kopfdichtungs-Risiko (Rückruf prüfen)',
+            'Einlassventile verkoken durch Direkteinspritzung',
+            'Schmale Ladeluke bei der 4-türigen Stufenheck-Limousine',
+            'Großer 11,4-m-Wendekreis in engen Parkhäusern',
+            'Reale 7,7–8,3 L/100km Verbrauch bei zügiger Fahrt'
           ],
           ru: [
-            'РИСК ПЕРЕГРЕВА И ПРОКЛАДКИ ГБЦ',
-            'НАГАР НА ВПУСКНЫХ КЛАПАНАХ',
-            'УЗКИЙ ПРОЁМ (ТОЛЬКО У СЕДАНА)',
-            'БОЛЬШОЙ РАЗВОРОТ 11,4 М'
+            'Риск перегрева из-за шлангов и прокладки ГБЦ',
+            'Нагар на впускных клапанах прямого впрыска',
+            'Узкий погрузочный проём у 4-дверного седана',
+            'Большой радиус разворота 11,4 м в тесных дворах',
+            'Реальный расход 7,7–8,3 л/100 км при активной езде'
           ]
         },
         pillarScores: {
@@ -2284,45 +2287,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'SIMPLE NO-TURBO ENGINE',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT',
-            'SHARP MONDEO STEERING',
-            'THIRSTY 8.0 L/100KM'
+            'Simple naturally aspirated port-injected petrol, no turbo',
+            'Sharp Mondeo steering and balanced chassis',
+            'Huge 550L boot and generous rear legroom',
+            '5-star Euro NCAP safety with quiet cabin insulation',
+            'Low purchase price and cheap routine maintenance'
           ],
           de: [
-            'EINFACHER SAUGMOTOR OHNE TURBO',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT',
-            'PRÄZISE MONDEO-LENKUNG',
-            'DURSTIG: 8,0 L/100KM'
+            'Einfacher Saugmotor mit Saugrohreinspritzung ohne Turbo',
+            'Präzise Mondeo-Lenkung und ausgewogenes Fahrwerk',
+            'Riesiger 550-L-Kofferraum und viel Platz im Fond',
+            '5 Sterne im Euro-NCAP und ruhige Geräuschdämmung',
+            'Günstiger Einstiegspreis und niedrige Wartungskosten'
           ],
           ru: [
-            'ПРОСТОЙ АТМОСФЕРНИК БЕЗ ТУРБИНЫ',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ',
-            'ОСТРОЕ РУЛЕВОЕ УПРАВЛЕНИЕ',
-            'РАСХОД 8,0 Л/100 КМ'
+            'Простой атмосферник с распределённым впрыском без турбины',
+            'Точный руль Mondeo и сбалансированное шасси',
+            'Огромный багажник 550 л и простор на заднем ряду',
+            '5 звёзд Euro NCAP и хорошая шумоизоляция салона',
+            'Низкая цена покупки и дешёвое базовое ТО'
           ]
         },
         notableNegatives: {
           en: [
-            'WEAK 160 NM FOR 1.5-TON WEIGHT',
-            '5-SPEED MANUAL (HIGH REVS)',
-            'NARROW BOOT OPENING (4-DOOR SEDAN)',
-            'WIDE 11.4M TURNING CIRCLE'
+            'Timing belt + water pump interval every 160,000 km',
+            'Weak 160 Nm torque feels strained at 1.5 tonnes',
+            '5-speed manual spins high revs at motorway speed',
+            'Narrow boot opening on 4-door sedan and 11.4m turn',
+            '8.0–8.5 L/100km thirst despite modest acceleration'
           ],
           de: [
-            'SCHWACHE 160 NM FÜR 1,5 TONNEN',
-            'NUR 5 GÄNGE (HOHE DREHZAHL)',
-            'SCHMALE LADELUKE (4-TÜRER-LIMO)',
-            'GROSSER 11,4M WENDEKREIS'
+            'Zahnriemen- und Wasserpumpen-Wechsel alle 160.000 km',
+            'Schwache 160 Nm wirken mit 1,5 Tonnen überfordert',
+            '5-Gang-Getriebe dreht auf der Autobahn unnötig hoch',
+            'Schmale Limo-Ladeluke und großer 11,4-m-Wendekreis',
+            '8,0–8,5 L/100km Verbrauch trotz mäßiger Fahrleistungen'
           ],
           ru: [
-            'СЛАБЫЕ 160 Н·М НА 1,5 ТОННЫ',
-            '5-СТ. МКПП (ВЫСОКИЕ ОБОРОТЫ)',
-            'УЗКИЙ ПРОЁМ (ТОЛЬКО У СЕДАНА)',
-            'БОЛЬШОЙ РАЗВОРОТ 11,4 М'
+            'Ремень ГРМ и помпа требуют замены каждые 160 тыс. км',
+            'Слабые 160 Н·м с трудом тянут массу в 1,5 тонны',
+            '5-ст. механика держит высокие обороты на трассе',
+            'Узкий проём седана и большой разворот 11,4 м',
+            'Расход 8,0–8,5 л/100 км при скромной динамике'
           ]
         },
         pillarScores: {
@@ -2756,45 +2762,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'BULLETPROOF 2.0 NA ENGINE',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT',
-            'SHARP MONDEO STEERING',
-            '1,600 KG BRAKED TOWING'
+            'Bulletproof Duratec timing-chain petrol, no turbo or DI',
+            'Sharp Mondeo steering and 1,600 kg braked towing',
+            'Huge 550L boot and spacious family rear cabin',
+            '5-star Euro NCAP safety with long-haul seat comfort',
+            'Lowest repair risk among Mk4 petrol engines'
           ],
           de: [
-            'UNZERSTÖRBARER 2.0 SAUGMOTOR',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT',
-            'PRÄZISE MONDEO-LENKUNG',
-            '1.600 KG ANHÄNGELAST'
+            'Unverwüstlicher Duratec-Ketten-Sauger ohne Turbo/DI',
+            'Präzise Mondeo-Lenkung und 1.600 kg Anhängelast',
+            'Riesiger 550-L-Kofferraum und viel Platz im Fond',
+            '5 Sterne im Euro-NCAP und langstreckentaugliche Sitze',
+            'Geringstes Reparaturrisiko aller Mk4-Benzinmotoren'
           ],
           ru: [
-            'НЕУБИВАЕМЫЙ МОТОР 2.0',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ',
-            'ОСТРОЕ РУЛЕВОЕ УПРАВЛЕНИЕ',
-            'БУКСИРОВКА ДО 1 600 КГ'
+            'Неубиваемый цепной Duratec без турбины и прямого впрыска',
+            'Острый руль Mondeo и буксировка до 1 600 кг',
+            'Огромный багажник 550 л и просторный задний ряд',
+            '5 звёзд Euro NCAP и удобные кресла для дальних поездок',
+            'Самый низкий риск поломок среди бензиновых Mk4'
           ]
         },
         notableNegatives: {
           en: [
-            '5-SPEED MANUAL (HIGH REVS)',
-            'THIRSTY 8.6 L/100KM',
-            'NARROW BOOT OPENING (4-DOOR SEDAN)',
-            'WIDE 11.4M TURNING CIRCLE'
+            'Intake swirl flaps and PCV hose age above 150k km',
+            '5-speed manual spins loudly at 130 km/h',
+            'Narrow 4-door sedan boot opening and 11.4m turn',
+            'Harder lower-dash plastics than VW Passat rivals',
+            'Thirsty 8.6 L/100km combined fuel consumption'
           ],
           de: [
-            'NUR 5 GÄNGE (HOHE DREHZAHL)',
-            'DURSTIG: 8,6 L/100KM',
-            'SCHMALE LADELUKE (4-TÜRER-LIMO)',
-            'GROSSER 11,4M WENDEKREIS'
+            'Drallklappen und KGE-Schläuche altern ab 150.000 km',
+            '5-Gang-Getriebe dreht bei 130 km/h recht laut',
+            'Schmale Limo-Ladeluke und großer 11,4-m-Wendekreis',
+            'Hartplastik im unteren Cockpitbereich sichtbar',
+            'Durstige 8,6 L/100km Durchschnittsverbrauch'
           ],
           ru: [
-            '5-СТ. МКПП (ВЫСОКИЕ ОБОРОТЫ)',
-            'РАСХОД 8,6 Л/100 КМ',
-            'УЗКИЙ ПРОЁМ (ТОЛЬКО У СЕДАНА)',
-            'БОЛЬШОЙ РАЗВОРОТ 11,4 М'
+            'Вихревые заслонки и шланг ВКГ изнашиваются после 150 тыс. км',
+            '5-ст. механика шумно держит обороты на 130 км/ч',
+            'Узкий проём 4-дверного седана и разворот 11,4 м',
+            'Жёсткий пластик в нижней части передней панели',
+            'Высокий средний расход 8,6 л/100 км'
           ]
         },
         pillarScores: {
@@ -3224,45 +3233,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'FAST 203 HP TURBO',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT',
-            '1,800 KG BRAKED TOWING',
-            'SHARP MONDEO STEERING'
+            'Strong 203 HP turbo with 7.9s 0–100 km/h pace',
+            'Sharp Mondeo chassis handles power cleanly',
+            'Huge 550L boot and 1,800 kg braked towing',
+            'Quiet, stable autobahn cruiser with 5-star safety',
+            'High-spec Titanium trims are strong used value'
           ],
           de: [
-            'SCHNELLER 203 PS TURBO',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT',
-            '1.800 KG ANHÄNGELAST',
-            'PRÄZISE MONDEO-LENKUNG'
+            'Kräftiger 203-PS-Turbo mit 7,9 s auf 100 km/h',
+            'Präzises Mondeo-Fahrwerk setzt die Leistung sauber um',
+            'Riesiger 550-L-Kofferraum und 1.800 kg Anhängelast',
+            'Ruhiger Autobahngleiter mit 5 Sternen im Euro-NCAP',
+            'Gut ausgestattete Titanium-Modelle bieten viel fürs Geld'
           ],
           ru: [
-            'БЫСТРЫЙ ТУРБО 203 Л.С.',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ',
-            'БУКСИРОВКА ДО 1 800 КГ',
-            'ОСТРОЕ РУЛЕВОЕ УПРАВЛЕНИЕ'
+            'Мощный турбо 203 л.с. и разгон 7,9 с до 100 км/ч',
+            'Собранное шасси Mondeo уверенно реализует тягу',
+            'Огромный багажник 550 л и буксировка до 1 800 кг',
+            'Тихий круизер для трассы с 5 звёздами Euro NCAP',
+            'Богатые версии Titanium выгодны на вторичном рынке'
           ]
         },
         notableNegatives: {
           en: [
-            'RISKY POWERSHIFT AUTO',
-            'THIRSTY 9.2L/100KM',
-            'VALVE CARBON BUILDUP RISK',
-            'WIDE 11.4M TURNING CIRCLE'
+            'Mandatory PowerShift wet-DCT risks €3k+ repairs',
+            'Direct-injection intake valves and exhaust manifold crack',
+            'Wide 11.4m turning circle in tight urban parking',
+            'Firm 18-inch alloy wheel ride over broken roads',
+            'Thirsty 9.2 L/100km petrol thirst and higher tax'
           ],
           de: [
-            'ANFÄLLIGES POWERSHIFT-GETRIEBE',
-            'HOHER VERBRAUCH (9,2L/100KM)',
-            'VERKOKUNG DER EINLASSVENTILE',
-            'GROSSER 11,4M WENDEKREIS'
+            'Zwingendes PowerShift-DSG birgt 3.000+ € Reparaturrisiko',
+            'Einlassventile verkoken; Abgaskrümmer kann reißen',
+            'Großer 11,4-m-Wendekreis beim engen Einparken',
+            'Straffes Abrollen auf 18-Zoll-Rädern auf Flickenteppichen',
+            'Hoher Verbrauch (9,2 L/100km) und höhere Steuer'
           ],
           ru: [
-            'КАПРИЗНЫЙ РОБОТ POWERSHIFT',
-            'ВЫСОКИЙ РАСХОД 9,2 Л/100 КМ',
-            'НАГАР НА ВПУСКНЫХ КЛАПАНАХ',
-            'БОЛЬШОЙ РАЗВОРОТ 11,4 М'
+            'Обязательный робот PowerShift грозит ремонтом от 3 тыс. €',
+            'Нагар на клапанах и риск трещин выпускного коллектора',
+            'Большой разворот 11,4 м в тесных паркингах',
+            'Жёстковатый ход на 18-дюймовых дисках по ямам',
+            'Высокий расход 9,2 л/100 км и повышенный налог'
           ]
         },
         pillarScores: {
@@ -3703,45 +3715,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'FAST 240 HP FLAGSHIP TURBO',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT',
-            '1,800 KG BRAKED TOWING',
-            'SHARP MONDEO STEERING'
+            'Flagship 240 HP turbo hits 246 km/h effortlessly',
+            'Sharp Mondeo steering and high-speed stability',
+            'Huge 550L boot and 1,800 kg braked towing',
+            'Quiet motorway cabin with 5-star Euro NCAP safety',
+            'Cheaper to buy used than equivalent BMW or Audi'
           ],
           de: [
-            'SCHNELLER 240 PS TOP-TURBO',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT',
-            '1.800 KG ANHÄNGELAST',
-            'PRÄZISE MONDEO-LENKUNG'
+            'Top-Turbo mit 240 PS erreicht mühelos 246 km/h',
+            'Präzise Mondeo-Lenkung und hohe Fahrstabilität',
+            'Riesiger 550-L-Kofferraum und 1.800 kg Anhängelast',
+            'Ruhiges Langstreckencockpit mit 5 Sternen im Euro-NCAP',
+            'Deutlich günstiger als vergleichbare BMW oder Audi'
           ],
           ru: [
-            'БЫСТРЫЙ ТОП-ТУРБО 240 Л.С.',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ',
-            'БУКСИРОВКА ДО 1 800 КГ',
-            'ОСТРОЕ РУЛЕВОЕ УПРАВЛЕНИЕ'
+            'Флагманский турбо 240 л.с. легко набирает 246 км/ч',
+            'Точный руль Mondeo и высокая стабильность на скорости',
+            'Огромный багажник 550 л и буксировка до 1 800 кг',
+            'Тихий салон на трассе и 5 звёзд Euro NCAP',
+            'Дешевле на вторичке, чем сопоставимые BMW или Audi'
           ]
         },
         notableNegatives: {
           en: [
-            'RISKY POWERSHIFT AUTO',
-            'THIRSTY 9.8L/100KM',
-            'VALVE CARBON BUILDUP RISK',
-            'WIDE 11.4M TURNING CIRCLE'
+            'PowerShift wet-DCT needs strict 60k km oil changes',
+            'Intake valve carbon and cracked exhaust manifold risk',
+            'Wide 11.4m turning circle and 4.84m parking length',
+            'Front tyres and brakes wear fast with 340 Nm',
+            'Heavy 9.8 L/100km fuel appetite and steeper tax'
           ],
           de: [
-            'ANFÄLLIGES POWERSHIFT-GETRIEBE',
-            'HOHER VERBRAUCH (9,8L/100KM)',
-            'VERKOKUNG DER EINLASSVENTILE',
-            'GROSSER 11,4M WENDEKREIS'
+            'PowerShift-Getriebe verlangt strikte 60.000-km-Ölwechsel',
+            'Einlassventile verkoken; Abgaskrümmer-Rissrisiko',
+            'Großer 11,4-m-Wendekreis und 4,84 m Parklänge',
+            'Vorderreifen und Bremsen verschleißen bei 340 Nm rasch',
+            'Hoher Verbrauch (9,8 L/100km) und teurere Unterhaltskosten'
           ],
           ru: [
-            'КАПРИЗНЫЙ РОБОТ POWERSHIFT',
-            'ВЫСОКИЙ РАСХОД 9,8 Л/100 КМ',
-            'НАГАР НА ВПУСКНЫХ КЛАПАНАХ',
-            'БОЛЬШОЙ РАЗВОРОТ 11,4 М'
+            'Робот PowerShift требует строгого ТО каждые 60 тыс. км',
+            'Нагар на клапанах и риск трещин выпускного коллектора',
+            'Разворот 11,4 м и длина 4,84 м в тесном городе',
+            'Передние шины и тормоза быстро устают от 340 Н·м',
+            'Высокий аппетит 9,8 л/100 км и заметный налог'
           ]
         },
         pillarScores: {
@@ -4185,45 +4200,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'DURABLE 6-SPEED AUTO',
-            'BULLETPROOF 2.3 NA ENGINE',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT',
-            '1,600 KG BRAKED TOWING'
+            'Bulletproof 2.3L chain NA paired with Aisin 6-speed auto',
+            'Smooth, relaxed motorway cruising with 161 HP',
+            'Huge 550L boot and 1,600 kg braked towing',
+            '5-star Euro NCAP safety with generous rear legroom',
+            'Zero turbo, DPF, or PowerShift repair headaches'
           ],
           de: [
-            'ROBUSTE 6-GANG-AUTOMATIK',
-            'UNZERSTÖRBARER 2.3 SAUGMOTOR',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT',
-            '1.600 KG ANHÄNGELAST'
+            'Unverwüstlicher 2,3-L-Ketten-Sauger mit Aisin-6-Gang-Automatik',
+            'Souveränes, ruhiges Autobahncruisen mit 161 PS',
+            'Riesiger 550-L-Kofferraum und 1.600 kg Anhängelast',
+            '5 Sterne im Euro-NCAP und großzügiger Fond',
+            'Keine Turbo-, DPF- oder PowerShift-Reparaturfallen'
           ],
           ru: [
-            'НАДЁЖНЫЙ 6-СТ. АВТОМАТ AISIN',
-            'НЕУБИВАЕМЫЙ МОТОР 2.3',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ',
-            'БУКСИРОВКА ДО 1 600 КГ'
+            'Неубиваемый цепной 2.3 с надёжным 6-ст. автоматом Aisin',
+            'Плавный и спокойный ход на трассе (161 л.с.)',
+            'Огромный багажник 550 л и буксировка до 1 600 кг',
+            '5 звёзд Euro NCAP и просторный задний диван',
+            'Никаких проблем с турбиной, DPF или роботом PowerShift'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 10.2L/100KM',
-            'PRE-FACELIFT ONLY (TO 2010)',
-            'HIGH CO2 TAX (223G)',
-            'WIDE 11.4M TURNING CIRCLE'
+            'Pre-facelift only (2007–2010), older cabin tech',
+            'Modest 10.5s 0–100 km/h despite 2.3L displacement',
+            'Wide 11.4m turning circle and narrow sedan aperture',
+            'Heavier front end feels less sharp in corners',
+            'Thirsty 10.2 L/100km and high 223 g/km CO2 tax'
           ],
           de: [
-            'HOHER VERBRAUCH (10,2L/100KM)',
-            'NUR VORFACELIFT (BIS 04/2010)',
-            'HOHE CO2-STEUER (223G)',
-            'GROSSER 11,4M WENDEKREIS'
+            'Nur Vorfacelift (2007–2010) mit älterer Infotainment-Technik',
+            'Nur 10,5 s auf 100 km/h trotz 2,3 Liter Hubraum',
+            'Großer 11,4-m-Wendekreis und schmale Limo-Ladeluke',
+            'Schwerere Front wirkt in Kurven etwas kopflastiger',
+            'Durstige 10,2 L/100km und hohe 223-g-CO2-Steuer'
           ],
           ru: [
-            'БОЛЬШОЙ РАСХОД 10,2 Л/100 КМ',
-            'ТОЛЬКО ДОРЕСТАЙЛ (ДО 04/2010)',
-            'ВЫСОКИЙ НАЛОГ (223 Г CO2)',
-            'БОЛЬШОЙ РАЗВОРОТ 11,4 М'
+            'Только дорестайлинг (2007–2010) с устаревшей мультимедиа',
+            'Спокойный разгон 10,5 с до 100 км/ч при объёме 2,3 л',
+            'Большой разворот 11,4 м и узкий проём седана',
+            'Тяжёлый передок чуть менее охотно заходит в повороты',
+            'Высокий расход 10,2 л/100 км и налог (223 г CO2)'
           ]
         },
         pillarScores: {
@@ -4659,45 +4677,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'ICONIC 5-CYLINDER SOUND',
-            '7.5S 0–100 • 245 KM/H',
-            'DURABLE ENGINE FROM VOLVO',
-            'HUGE 550L SEDAN BOOT',
-            '1,800 KG BRAKED TOWING'
+            'Charismatic Volvo-sourced 2.5L 5-cylinder turbo',
+            'Thrilling 7.5s 0–100 km/h and 245 km/h top speed',
+            'Huge 550L boot and 1,800 kg braked towing',
+            'Composed, quiet cruiser with 5-star Euro NCAP safety',
+            'Enthusiast collector appeal keeps resale values firm'
           ],
           de: [
-            'LEGENDÄRER 5-ZYLINDER-SOUND',
-            '7,5S 0–100 • 245 KM/H',
-            'ROBUSTER MOTOR VON VOLVO',
-            'RIESIGER 550L KOFFERRAUM',
-            '1.800 KG ANHÄNGELAST'
+            'Charakterstarker Volvo-2,5-L-Fünfzylinder-Turbo',
+            'Starke 7,5 s auf 100 km/h und 245 km/h Spitze',
+            'Riesiger 550-L-Kofferraum und 1.800 kg Anhängelast',
+            'Souveräner Gleiter mit 5 Sternen im Euro-NCAP',
+            'Liebhaber-Potenzial sorgt für stabile Preise'
           ],
           ru: [
-            'КУЛЬТОВЫЙ ЗВУК 5 ЦИЛИНДРОВ',
-            '7,5 С ДО 100 • МАКС. 245 КМ/Ч',
-            'НАДЁЖНЫЙ ДВИГАТЕЛЬ ОТ VOLVO',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'БУКСИРОВКА ДО 1 800 КГ'
+            'Харизматичный 5-цилиндровый турбомотор от Volvo',
+            'Быстрый разгон 7,5 с до 100 км/ч и макс. 245 км/ч',
+            'Огромный багажник 550 л и буксировка до 1 800 кг',
+            'Собранный ход на трассе и 5 звёзд Euro NCAP',
+            'Редкая фанатская версия хорошо держит цену'
           ]
         },
         notableNegatives: {
           en: [
-            'THIRSTY 10.8L/100KM',
-            'HIGH CO2 TAX (222G)',
-            'PRE-FACELIFT ONLY (TO 2010)',
-            'PCV OIL TRAP & HOSE WEAR'
+            'PCV oil-trap membrane, timing belt, and hose wear',
+            'Heavy 5-cylinder nose adds understeer at the limit',
+            'Pre-facelift only (to 2010) with older cabin tech',
+            'Wide 11.4m turning circle and narrow sedan aperture',
+            'Thirsty 10.8 L/100km and high 222 g/km CO2 tax'
           ],
           de: [
-            'HOHER VERBRAUCH (10,8L/100KM)',
-            'HOHE CO2-STEUER (222G)',
-            'NUR VORFACELIFT (BIS 11/2010)',
-            'KURBELGEHÄUSE-ENTLÜFTUNG (PCV)'
+            'KGE-Membran (PCV), Zahnriemen und Schläuche beachten',
+            'Schwerer Fünfzylinder schiebt im Grenzbereich über die Front',
+            'Nur Vorfacelift (bis 2010) mit älterem Infotainment',
+            'Großer 11,4-m-Wendekreis und schmale Limo-Ladeluke',
+            'Durstige 10,8 L/100km und hohe 222-g-CO2-Steuer'
           ],
           ru: [
-            'БОЛЬШОЙ РАСХОД 10,8 Л/100 КМ',
-            'ВЫСОКИЙ НАЛОГ (222 Г CO2)',
-            'ТОЛЬКО ДОРЕСТАЙЛ (ДО 11/2010)',
-            'ВКГ (МАСЛОУЛОВИТЕЛЬ) И ШЛАНГИ'
+            'Мембрана ВКГ (PCV), ремень ГРМ и шланги требуют внимания',
+            'Тяжёлый передок склонен к сносу в предельных поворотах',
+            'Только дорестайлинг (до 2010) с устаревшим салоном',
+            'Большой разворот 11,4 м и узкий проём седана',
+            'Расход 10,8 л/100 км и высокий налог (222 г CO2)'
           ]
         },
         pillarScores: {
@@ -5134,45 +5155,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'EFFICIENT 5.4 L/100KM',
-            'LOW 1.6L DIESEL TAX',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT',
-            'SHARP MONDEO STEERING'
+            'Sharp Mondeo steering and predictable handling',
+            'Huge 550L boot and wide rear passenger legroom',
+            'Quiet, comfortable motorway cruiser (5-star NCAP)',
+            'Frugal 5.4 L/100km economy with 1,200+ km range',
+            'Low 1.6L diesel tax and affordable used prices'
           ],
           de: [
-            'SPARSAM: 5,4 L/100KM',
-            'GÜNSTIGE 1.6L DIESEL-STEUER',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT',
-            'PRÄZISE MONDEO-LENKUNG'
+            'Präzise Mondeo-Lenkung und sicheres Fahrverhalten',
+            'Riesiger 550-L-Kofferraum und viel Platz im Fond',
+            'Ruhiger Autobahngleiter mit 5 Sternen im Euro-NCAP',
+            'Sparsame 5,4 L/100km und über 1.200 km Reichweite',
+            'Niedrige 1,6-L-Dieselsteuer und günstige Kaufpreise'
           ],
           ru: [
-            'РАСХОД 5,4 Л/100 КМ',
-            'НИЗКИЙ НАЛОГ НА 1.6 ДИЗЕЛЬ',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ',
-            'ОСТРОЕ РУЛЕВОЕ УПРАВЛЕНИЕ'
+            'Точный руль Mondeo и предсказуемая управляемость',
+            'Огромный багажник 550 л и просторный задний ряд',
+            'Тихий круизер для трассы с 5 звёздами Euro NCAP',
+            'Экономичный расход 5,4 л/100 км и запас хода 1 200+ км',
+            'Низкий налог за 1.6 дизель и доступная цена'
           ]
         },
         notableNegatives: {
           en: [
-            'SLOW 11.9S 0–100 ACCEL',
-            'CLOGGED DPF ON SHORT TRIPS',
-            'INJECTOR SEAL & TURBO WEAR',
-            'NARROW BOOT OPENING (4-DOOR SEDAN)'
+            'Injector copper seals, carbon sludge, and turbo wear',
+            'Sluggish 11.9s 0–100 km/h sprint when fully loaded',
+            'Narrow 4-door sedan boot opening and 11.4m turn',
+            'DPF clogs quickly on short urban commutes',
+            'Euro 5 diesel faces inner-city LEZ restrictions'
           ],
           de: [
-            'TRÄGE 11,9S 0–100 BESCHL.',
-            'DPF-VERSTOPFUNG IM KURZSTRECKEN-BETRIEB',
-            'INJEKTORDICHTUNGEN & TURBO-VERSCHLEISS',
-            'SCHMALE LADELUKE (4-TÜRER-LIMO)'
+            'Injektordichtungen, Ölkohle und Turbolader-Verschleiß',
+            'Zähe 11,9 s auf 100 km/h bei voller Beladung',
+            'Schmale Limo-Ladeluke und großer 11,4-m-Wendekreis',
+            'DPF verstopft schnell bei kurzen Stadtfahrten',
+            'Euro-5-Diesel von städtischen Umweltzonen betroffen'
           ],
           ru: [
-            'МЕДЛЕННЫЙ РАЗГОН 11,9 С ДО 100',
-            'САЖЕВЫЙ ФИЛЬТР НЕ ЛЮБИТ ГОРОД',
-            'РИСК ПО ФОРСУНКАМ И ТУРБИНЕ',
-            'УЗКИЙ ПРОЁМ (ТОЛЬКО У СЕДАНА)'
+            'Медные шайбы форсунок, нагар и износ турбины',
+            'Медленный разгон 11,9 с до 100 км/ч при полной загрузке',
+            'Узкий проём 4-дверного седана и разворот 11,4 м',
+            'Сажевый фильтр DPF быстро забивается в городе',
+            'Дизель Евро-5 подпадает под ограничения экозон ЕС'
           ]
         },
         pillarScores: {
@@ -5601,45 +5625,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'TOUGH CAST-IRON BLOCK',
-            '6.3 L/100KM ECONOMY',
-            'OFTEN NO DPF CLOGGING (2007)',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT'
+            'Tough cast-iron Lynx block; 2007 cars often lack DPF',
+            'Punchy 320 Nm mid-range torque for overtaking',
+            'Huge 550L boot and 1,600 kg braked towing',
+            'Sharp Mondeo steering with 5-star Euro NCAP safety',
+            'Solid 6.3 L/100km economy and cheap entry price'
           ],
           de: [
-            'ROBUSTER GUSS-MOTORBLOCK',
-            '6,3 L/100KM VERBRAUCH',
-            'OFT OHNE DPF-PROBLEME (2007)',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT'
+            'Robuster Lynx-Gussblock; Baujahr 2007 oft ohne DPF',
+            'Kräftige 320 Nm Durchzugskraft zum Überholen',
+            'Riesiger 550-L-Kofferraum und 1.600 kg Anhängelast',
+            'Präzise Mondeo-Lenkung mit 5 Sternen im Euro-NCAP',
+            'Solide 6,3 L/100km Verbrauch und günstiger Preis'
           ],
           ru: [
-            'КРЕПКИЙ ЧУГУННЫЙ БЛОК',
-            'РАСХОД 6,3 Л/100 КМ',
-            'ЧАСТО БЕЗ САЖЕВОГО (2007)',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ'
+            'Крепкий чугунный блок Lynx; машины 2007 года часто без DPF',
+            'Уверенная тяга 320 Н·м в середине для обгонов',
+            'Огромный багажник 550 л и буксировка до 1 600 кг',
+            'Точный руль Mondeo и 5 звёзд Euro NCAP',
+            'Хороший расход 6,3 л/100 км и низкая цена входа'
           ]
         },
         notableNegatives: {
           en: [
-            'NOISIER & ROUGHER DIESEL',
-            'WET TIMING BELT RISK',
-            'PRE-FACELIFT ONLY (2007)',
-            'NARROW BOOT OPENING (4-DOOR SEDAN)'
+            'Wet lower timing belt-in-oil needs costly replacement',
+            'Old-school turbo lag below 1,750 rpm',
+            'Narrow 4-door sedan boot opening and 11.4m turn',
+            'Noisier, rougher diesel clatter than 2.0 TDCi',
+            'Euro 4 emission rating faces strict city bans'
           ],
           de: [
-            'RAUER & LAUTER DIESEL-LAUF',
-            'NASSER ZAHNRIEMEN (ÖLBAD)',
-            'NUR FRÜHES BAUJAHR (2007)',
-            'SCHMALE LADELUKE (4-TÜRER-LIMO)'
+            'Nasser unterer Zahnriemen im Ölbad erfordert teuren Wechsel',
+            'Spürbares Turboloch unterhalb von 1.750 U/min',
+            'Schmale Limo-Ladeluke und großer 11,4-m-Wendekreis',
+            'Rauer und lauter im Lauf als der 2.0 TDCi',
+            'Euro-4-Norm von strengen städtischen Fahrverboten betroffen'
           ],
           ru: [
-            'ШУМНЫЙ И ЖЁСТКИЙ В РАБОТЕ',
-            'РИСК МОКРОГО РЕМНЯ В МАСЛЕ',
-            'ТОЛЬКО РАННИЙ 2007 ГОД',
-            'УЗКИЙ ПРОЁМ (ТОЛЬКО У СЕДАНА)'
+            'Мокрый нижний ремень ГРМ в масле требует дорогой замены',
+            'Заметная турбояма на оборотах ниже 1 750 об/мин',
+            'Узкий проём 4-дверного седана и разворот 11,4 м',
+            'Более шумный и жёсткий в работе, чем 2.0 TDCi',
+            'Стандарт Евро-4 ограничен во многих городах ЕС'
           ]
         },
         pillarScores: {
@@ -6110,45 +6137,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'PROVEN 400K+ KM DIESEL',
-            '6.4 L/100KM ECONOMY',
-            '1,800 KG BRAKED TOWING',
-            'HUGE 550L SEDAN BOOT',
-            'HIGHWAY CRUISER COMFORT'
+            'Proven PSA DW10 diesel routinely exceeds 400k km',
+            'Strong 320–340 Nm torque with sharp Mondeo steering',
+            'Huge 550L boot and 1,800 kg braked towing',
+            'Quiet, refined autobahn cruiser with 5-star safety',
+            '6.4 L/100km economy and strong parts availability'
           ],
           de: [
-            'BEWÄHRTER 400.000-KM-DIESEL',
-            '6,4 L/100KM VERBRAUCH',
-            '1.800 KG ANHÄNGELAST',
-            'RIESIGER 550L KOFFERRAUM',
-            'HOHER LANGSTRECKEN-KOMFORT'
+            'Bewährter PSA-DW10-Diesel schafft oft 400.000+ km',
+            'Kräftige 320–340 Nm mit präziser Mondeo-Lenkung',
+            'Riesiger 550-L-Kofferraum und 1.800 kg Anhängelast',
+            'Ruhiger, kultivierter Autobahngleiter mit 5 Sternen',
+            '6,4 L/100km Verbrauch und günstige Ersatzteillage'
           ],
           ru: [
-            'РЕСУРСНЫЙ ДИЗЕЛЬ 400+ ТЫС. КМ',
-            'РАСХОД 6,4 Л/100 КМ',
-            'БУКСИРОВКА ДО 1 800 КГ',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'КОМФОРТ НА ДАЛЬНИХ ТРАССАХ'
+            'Надёжный дизель PSA DW10 ходит по 400+ тыс. км',
+            'Уверенная тяга 320–340 Н·м и точный руль Mondeo',
+            'Огромный багажник 550 л и буксировка до 1 800 кг',
+            'Тихий комфортный круизер с 5 звёздами Euro NCAP',
+            'Расход 6,4 л/100 км и недорогие запчасти'
           ]
         },
         notableNegatives: {
           en: [
-            'AVOID NEGLECTED POWERSHIFT',
-            'EGR & DPF ON SHORT TRIPS',
-            'NARROW BOOT OPENING (4-DOOR SEDAN)',
-            'WIDE 11.4M TURNING CIRCLE'
+            'Avoid neglected PowerShift autos without 60k fluid logs',
+            'EGR valve and DPF clog on frequent short trips',
+            'Narrow 4-door sedan boot opening and 11.4m turn',
+            'Lower cabin plastics age faster than VW rivals',
+            'Euro 4/5 diesel faces inner-city LEZ restrictions'
           ],
           de: [
-            'UNGEPFLEGTES POWERSHIFT MEIDEN',
-            'AGR & DPF AUF KURZSTRECKEN',
-            'SCHMALE LADELUKE (4-TÜRER-LIMO)',
-            'GROSSER 11,4M WENDEKREIS'
+            'Ungepflegte PowerShift-DSG ohne 60.000-km-Ölwechsel meiden',
+            'AGR-Ventil und DPF verkoken bei häufiger Kurzstrecke',
+            'Schmale Limo-Ladeluke und großer 11,4-m-Wendekreis',
+            'Untere Cockpit-Kunststoffe altern schneller als bei VW',
+            'Euro-4/5-Diesel von städtischen Umweltzonen betroffen'
           ],
           ru: [
-            'ОСТОРОЖНО С РОБОТОМ POWERSHIFT',
-            'ЕГР И САЖЕВЫЙ В ГОРОДЕ',
-            'УЗКИЙ ПРОЁМ (ТОЛЬКО У СЕДАНА)',
-            'БОЛЬШОЙ РАЗВОРОТ 11,4 М'
+            'Осторожно с PowerShift без замен масла раз в 60 тыс. км',
+            'ЕГР и сажевый фильтр DPF забиваются в городе',
+            'Узкий проём 4-дверного седана и разворот 11,4 м',
+            'Нижний пластик салона стареет быстрее, чем у VW',
+            'Дизели Евро-4/5 ограничены в экозонах городов ЕС'
           ]
         },
         pillarScores: {
@@ -6604,45 +6634,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'MASSIVE 420 NM TORQUE',
-            '2,000 KG BRAKED TOWING',
-            '7.2 L/100KM ECONOMY',
-            'HUGE 550L SEDAN BOOT',
-            'RELIABLE AISIN 6-AT OPTION'
+            'Durable PSA DW12 diesel with reliable Aisin 6-AT option',
+            'Massive 420 Nm surge and 8.1s motorway pace',
+            'Huge 550L boot and class-leading 2,000 kg towing',
+            'Composed, quiet autobahn cruiser with 5-star safety',
+            'Strong 7.2 L/100km economy for 200 HP torque'
           ],
           de: [
-            'GEWALTIGE 420 NM DREHMOMENT',
-            'BIS 2.000 KG ANHÄNGELAST',
-            '7,2 L/100KM VERBRAUCH',
-            'RIESIGER 550L KOFFERRAUM',
-            'ROBUSTE AISIN-6-AUTOMATIK'
+            'Robuster PSA-DW12-Diesel mit zuverlässiger Aisin-6-Automatik',
+            'Gewaltige 420 Nm Schubkraft und 8,1 s Sprintvermögen',
+            'Riesiger 550-L-Kofferraum und 2.000 kg Anhängelast',
+            'Ruhiger Autobahngleiter mit 5 Sternen im Euro-NCAP',
+            'Starke 7,2 L/100km Verbrauch für bis zu 200 PS'
           ],
           ru: [
-            'МОЩНЕЙШАЯ ТЯГА 420 Н·М',
-            'БУКСИРОВКА ДО 2 000 КГ',
-            'РАСХОД 7,2 Л/100 КМ',
-            'ОГРОМНЫЙ БАГАЖНИК 550 Л',
-            'НАДЁЖНЫЙ АВТОМАТ AISIN'
+            'Выносливый дизель PSA DW12 с надёжным 6-ст. автоматом Aisin',
+            'Мощнейшая тяга 420 Н·м и разгон 8,1 с до 100 км/ч',
+            'Огромный багажник 550 л и буксировка до 2 000 кг',
+            'Тихий круизер для трассы с 5 звёздами Euro NCAP',
+            'Расход 7,2 л/100 км при тяге до 200 л.с.'
           ]
         },
         notableNegatives: {
           en: [
-            'HEAVY CLUTCH & DMF WEAR',
-            'HIGH 2.2L DIESEL ROAD TAX',
-            'OIL-PUMP CHAIN WEAR RISK',
-            'NARROW BOOT OPENING (4-DOOR SEDAN)'
+            'High 420 Nm wears clutch, DMF, and oil-pump chain',
+            'Heavier nose makes front end less agile in corners',
+            'Narrow 4-door sedan boot opening and 11.4m turn',
+            'Firm ride on Titanium S 18–19" sport wheels',
+            'High 2.2L diesel road tax and Euro 4/5 LEZ limits'
           ],
           de: [
-            'HOHER KUPPLUNGS- & ZMS-VERSCHLEISS',
-            'HOHE 2.2L DIESEL-STEUER',
-            'ÖLPUMPENKETTEN-RISIKO (VIEL KM)',
-            'SCHMALE LADELUKE (4-TÜRER-LIMO)'
+            'Hohe 420 Nm belasten Kupplung, ZMS und Ölpumpenkette',
+            'Schwerere Front lenkt in Kurven etwas träger ein',
+            'Schmale Limo-Ladeluke und großer 11,4-m-Wendekreis',
+            'Straffes Abrollen mit 18–19"-Titanium-S-Rädern',
+            'Hohe 2,2-L-Dieselsteuer und Euro-4/5-Zonenlimits'
           ],
           ru: [
-            'БЫСТРЫЙ ИЗНОС СЦЕПЛЕНИЯ И ZMS',
-            'ВЫСОКИЙ НАЛОГ НА 2.2 ДИЗЕЛЬ',
-            'РИСК ИЗНОСА ЦЕПИ МАСЛОНАСОСА',
-            'УЗКИЙ ПРОЁМ (ТОЛЬКО У СЕДАНА)'
+            'Момент 420 Н·м ускоряет износ сцепления, маховика и цепи насоса',
+            'Тяжёлый передок чуть менее охотно заходит в повороты',
+            'Узкий проём 4-дверного седана и разворот 11,4 м',
+            'Жёстковатый ход на 18–19" дисках версии Titanium S',
+            'Высокий налог за 2.2 дизель и ограничения Евро-4/5'
           ]
         },
         pillarScores: {

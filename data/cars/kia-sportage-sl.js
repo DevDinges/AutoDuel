@@ -1573,48 +1573,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'NO TURBO OR DIESEL FILTER',
-            'CHAIN-DRIVEN ENGINE + 6-SPEED',
-            '5-STAR EURO NCAP SAFETY',
-            'SPACIOUS FLAT-FLOOR REAR CABIN',
-            'LOW 1.6L TAX & INSURANCE',
-            'CLEAN FACELIFT CABIN LAYOUT'
+            'Simple chain-driven 1.6L without turbo or DPF',
+            'Light FWD handling with crisp 6-speed manual',
+            '465–564 L boot and flat-floor rear bench',
+            '5-star Euro NCAP and clean facelift layout',
+            'Low 1.6L tax and zero AWD maintenance'
           ],
           de: [
-            'KEIN TURBOLADER ODER DPF',
-            'STEUERKETTE + 6-GANG-SCHALTUNG',
-            '5-STERNE-EURO-NCAP-SICHERHEIT',
-            'GERÄUMIGER FOND OHNE TUNNEL',
-            'GÜNSTIGE STEUER & VERSICHERUNG',
-            'KLARE FACELIFT-BEDIENUNG'
+            'Schlichter 1.6L Kettenmotor ohne Turbo oder DPF',
+            'Leichtes Frontantriebs-Handling mit 6-Gang-Schaltgetriebe',
+            '465–564-L-Kofferraum und ebener Fondboden',
+            '5 Sterne Euro NCAP und klare Facelift-Bedienung',
+            'Niedrige 1.6L Steuer & Versicherung ohne Allradkosten'
           ],
           ru: [
-            'НЕТ ТУРБИНЫ И САЖЕВОГО ФИЛЬТРА',
-            'ЦЕПНОЙ МОТОР И 6-СТ. МКПП',
-            '5 ЗВЁЗД БЕЗОПАСНОСТИ EURO NCAP',
-            'ПРОСТОРНЫЙ ЗАДНИЙ РЯД БЕЗ ТОННЕЛЯ',
-            'НИЗКИЙ НАЛОГ И СТРАХОВКА',
-            'УДОБНЫЙ РЕСТАЙЛИНГОВЫЙ САЛОН'
+            'Простой цепной 1.6L без турбины и DPF',
+            'Лёгкий передний привод с чёткой 6-МКПП',
+            'Багажник 465–564 л и ровный пол сзади',
+            '5 звёзд Euro NCAP и эргономика рестайлинга',
+            'Низкий налог на 1.6 л и нет трат на 4WD'
           ]
         },
         notableNegatives: {
           en: [
-            'MODEST HIGHWAY OVERTAKING (165 NM)',
-            'THICK REAR PILLARS HURT VIEW',
-            'FIRM BOUNCY RIDE ON 18" WHEELS',
-            'NO AUTOMATIC OR AWD OPTION'
+            'Exhaust catalyst health check needed past 120,000 km',
+            'Modest 165 Nm torque and no automatic option',
+            '1,200 kg towing cap limits heavy trailers',
+            'Thick rear pillars and firm 18" ride',
+            '7.2–8.0 L/100km combined petrol consumption'
           ],
           de: [
-            'MÄSSIGER DURCHZUG AM BERG (165 NM)',
-            'BREITE C-SÄULE VERSPERRT SICHT',
-            'STRAFFES FAHRWERK AUF 18-ZOLL',
-            'WEDER AUTOMATIK NOCH ALLRAD'
+            'Katalysator-Zustand ab 120.000 km genau prüfen',
+            'Mäßige 165 Nm Durchzug und keine Automatik',
+            'Nur 1.200 kg Anhängelast für leichte Anhänger',
+            'Breite C-Säulen und straffe 18-Zoll-Federung',
+            'Realer Benzinverbrauch von 7,2–8,0 L/100 km'
           ],
           ru: [
-            'СКРОМНАЯ ТЯГА НА ТРАССЕ (165 Н·М)',
-            'ТОЛСТЫЕ СТОЙКИ МЕШАЮТ ОБЗОРУ',
-            'ЖЁСТКИЙ ХОД НА 18-ДЮЙМОВЫХ ДИСКАХ',
-            'НЕТ ВЕРСИЙ С АКПП ИЛИ 4WD'
+            'Проверка катализатора обязательна после 120 000 км',
+            'Скромная тяга 165 Н·м и нет версии с АКПП',
+            'Буксировка ограничена 1 200 кг для прицепа',
+            'Широкие задние стойки и жёсткий ход на 18"',
+            'Реальный расход бензина 7,2–8,0 л/100 км'
           ]
         },
         pillarScores: {
@@ -2066,45 +2066,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'OPTIONAL SMOOTH 6-SPEED AUTO',
-            'AVAILABLE AWD TRACTION LOCK',
-            'PORT INJECTION KEEPS VALVES CLEAN',
-            '1,900 KG BRAKED TOWING (MT)',
-            'SPACIOUS FLAT-FLOOR CABIN'
+            'Port injection keeps intake valves carbon-free',
+            'Optional smooth 6-speed auto and AWD lock',
+            '1,900 kg braked towing and 465–564 L boot',
+            '5-star Euro NCAP and flat-floor rear cabin',
+            'Lower pre-facelift buy-in price than 2.0 GDI'
           ],
           de: [
-            'MIT SANFTER 6-STUFEN-AUTOMATIK',
-            'WAHLWEISE MIT ALLRAD-SPERRE',
-            'SAUGROHR HÄLT VENTILE SAUBER',
-            '1.900 KG ANHÄNGELAST (SCHALTER)',
-            'GERÄUMIGER FOND OHNE TUNNEL'
+            'Saugrohreinspritzung hält Einlassventile sauber',
+            'Optional mit sanfter 6-Stufen-Automatik und Allrad-Sperre',
+            '1.900 kg Anhängelast (Schalter) und 465–564-L-Kofferraum',
+            '5 Sterne Euro NCAP und ebener Fondboden',
+            'Günstigerer Einstiegspreis als das 2.0-GDI-Facelift'
           ],
           ru: [
-            'ДОСТУПЕН С КЛАССИЧЕСКОЙ 6-АКПП',
-            'ПОЛНЫЙ ПРИВОД С БЛОКИРОВКОЙ',
-            'КЛАПАНЫ БЕЗ ПРЯМОВПРЫСКОВОГО НАГАРА',
-            'БУКСИРОВКА ДО 1 900 КГ (МКПП)',
-            'ПРОСТОРНЫЙ САЛОН ДЛЯ СЕМЬИ'
+            'Распределённый впрыск сохраняет клапаны чистыми',
+            'Опциональный 6-АКПП и блокировка полного привода',
+            'Буксировка до 1 900 кг и багажник 465–564 л',
+            '5 звёзд Euro NCAP и ровный пол сзади',
+            'Доступнее на вторичке, чем рестайлинг 2.0 GDI'
           ]
         },
         notableNegatives: {
           en: [
-            'KNOWN COLD PISTON-KNOCK RISK',
-            'THIRSTY 8.5–9.5 L/100KM',
-            'AWD SPLINE SHAFT CAN RUST',
-            'PRE-FACELIFT ONLY (TO 01/2014)'
+            'Known cylinder-scoring and piston-knock risk',
+            'AWD transfer-case splines rust if ungreased',
+            '6-AT drops towing from 1,900 to 1,600 kg',
+            'Thick C-pillars and hard lower-cabin plastics',
+            'Thirsty 8.1–9.8 L/100km combined petrol use'
           ],
           de: [
-            'RISIKO FÜR ZYLINDER-RIEFE/KLOPFEN',
-            'HOHER VERBRAUCH (8,5–9,5 L/100)',
-            'ALLRAD-STECKWELLE ROSTET GERN',
-            'NUR VOR-FACELIFT BIS 01/2014'
+            'Bekanntes Risiko für Zylinder-Riefen und Kolbenkipper',
+            'Allrad-Steckwelle rostet ohne regelmäßige Fettung',
+            '6-Stufen-Automatik senkt Anhängelast auf 1.600 kg',
+            'Breite C-Säulen und viel Hartplastik im Innenraum',
+            'Durstige 8,1–9,8 L/100 km Realverbrauch'
           ],
           ru: [
-            'РИСК СТУКА ПОРШНЕЙ И ЗАДИРОВ',
-            'БОЛЬШОЙ РАСХОД (8,5–9,5 Л/100 КМ)',
-            'ШЛИЦЫ РАЗДАТКИ 4WD РЖАВЕЮТ',
-            'ТОЛЬКО ДО РЕСТАЙЛИНГА (ДО 01/2014)'
+            'Известен риск задиров цилиндров и стука поршней',
+            'Шлицы раздатки AWD ржавеют без смазки',
+            '6-АКПП снижает буксировку с 1 900 до 1 600 кг',
+            'Широкие стойки и жёсткий пластик салона',
+            'Высокий расход бензина 8,1–9,8 л/100 км'
           ]
         },
         pillarScores: {
@@ -2570,45 +2573,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '2014+ FACELIFT REFINEMENT & NOISE',
-            '6-SPEED MANUAL OR SMOOTH 6-AUTO',
-            'OPTIONAL DYNAMAX AWD TRACTION',
-            '1,900 KG BRAKED TOWING (6-MT)',
-            'NO TIMING BELT REPLACEMENTS'
+            'Chain-driven 2.0 GDI with hydraulic lifters',
+            'Optional smooth 6-speed auto and Dynamax AWD',
+            '1,900 kg braked towing and 465–564 L boot',
+            'Quieter 2014+ facelift damping and cabin trim',
+            '5-star Euro NCAP and strong facelift resale'
           ],
           de: [
-            'LEISERES 2014+-FACELIFT-FAHRWERK',
-            '6-GANG ODER SANFTE 6-AUTOMATIK',
-            'OPTIONAL MIT DYNAMAX-ALLRAD',
-            '1.900 KG ANHÄNGELAST (6-GANG)',
-            'KEIN ZAHNRIEMENWECHSEL NÖTIG'
+            '2.0-GDI-Kettenmotor mit wartungsarmen Hydrostößeln',
+            'Optional mit 6-Stufen-Automatik und Dynamax-Allrad',
+            '1.900 kg Anhängelast (Schalter) und 465–564-L-Kofferraum',
+            'Ruhigere 2014+-Facelift-Dämmung und bessere Ausstattung',
+            '5 Sterne Euro NCAP und guter Facelift-Werterhalt'
           ],
           ru: [
-            'ТИШЕ И МЯГЧЕ НА ХОДУ ПОСЛЕ 2014 Г.',
-            '6-МКПП ИЛИ ПЛАВНАЯ 6-АКПП',
-            'ДОСТУПЕН ПОЛНЫЙ ПРИВОД AWD',
-            'БУКСИРОВКА 1 900 КГ (6-МКПП)',
-            'ДОЛГОВЕЧНЫЙ ЦЕПНОЙ ПРИВОД ГРМ'
+            'Цепной мотор 2.0 GDI с гидрокомпенсаторами',
+            'Опциональный 6-АКПП и полный привод Dynamax',
+            'Буксировка до 1 900 кг и багажник 465–564 л',
+            'Более тихая и мягкая подвеска после 2014 г.',
+            '5 звёзд Euro NCAP и хорошая ликвидность'
           ]
         },
         notableNegatives: {
           en: [
-            'HIGHER USED PRICE THAN 1.6 GDI',
-            'STILL USES ~8.1–9.0 L/100KM',
-            'DIRECT-INJECTION NEEDS GOOD FUEL',
-            'CHECK AWD SPLINES ON 4WD CARS'
+            'AWD transfer splines rust without periodic grease',
+            '205 Nm naturally aspirated pull lacks low-end punch',
+            '6-AT cuts braked towing to 1,600 kg',
+            'Thick angled C-pillars limit rear corner view',
+            '7.7–9.3 L/100 km thirst and higher buy-in'
           ],
           de: [
-            'TEURER ALS 1.6 GDI & VOR-FACELIFT',
-            'VERBRAUCHT REAL 8,1–9,0 L/100KM',
-            'DIREKTEINSPRITZER MAG KEINE KURZSTRECKE',
-            'BEI ALLRAD STECKWELLE PRÜFEN'
+            'Allrad-Steckwelle rostet ohne regelmäßige Fettung',
+            '205 Nm Saugmotor fehlt spürbarer Antritt untenrum',
+            '6-Stufen-Automatik begrenzt Anhängelast auf 1.600 kg',
+            'Breite C-Säulen erschweren Blick nach schräg hinten',
+            '7,7–9,3 L/100 km Verbrauch und höherer Kaufpreis'
           ],
           ru: [
-            'ДОРОЖЕ НА ВТОРИЧКЕ, ЧЕМ 1.6 GDI',
-            'РЕАЛЬНЫЙ РАСХОД 8,1–9,0 Л/100 КМ',
-            'ПРЯМОЙ ВПРЫСК НЕ ЛЮБИТ ПРОГРЕВЫ',
-            'НУЖНА ПРОФИЛАКТИКА ШЛИЦОВ 4WD'
+            'Шлицы раздатки AWD требуют регулярной смазки',
+            'Атмосферные 205 Н·м слабоваты на низких оборотах',
+            'С 6-АКПП буксировка падает до 1 600 кг',
+            'Широкие задние стойки закрывают обзор назад',
+            'Расход 7,7–9,3 л/100 км и высокая цена'
           ]
         },
         pillarScores: {
@@ -3044,45 +3050,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'FRUGAL 5.8 L/100KM DIESEL BURN',
-            '260 NM PUNCH FROM 1,250 RPM',
-            'ROBUST CHAIN-DRIVEN TIMING',
-            'NO HEAVY AWD DRIVETRAIN BILLS',
-            'STRONG USED MARKET RESALE'
+            'Robust chain-driven 1.7 CRDi without AWD bills',
+            '260 Nm low-end torque from 1,250 rpm',
+            '465–564 L boot and flat-floor rear bench',
+            '5-star Euro NCAP and refined facelift cabin',
+            'Frugal 5.4–6.2 L/100 km and strong resale'
           ],
           de: [
-            'SPARSAMER 5,8-L-DIESELVERBRAUCH',
-            '260 NM KRAFT AB 1.250 U/MIN',
-            'LANGLEBIGE STEUERKETTE',
-            'KEINE TEUREN ALLRAD-REPARATUREN',
-            'HOHER WIEDERVERKAUFSWERT'
+            'Robuster 1.7-CRDi-Kettenmotor ohne Allrad-Folgekosten',
+            'Kräftige 260 Nm Durchzug schon ab 1.250 U/min',
+            '465–564-L-Kofferraum und ebener Fondboden',
+            '5 Sterne Euro NCAP und ruhiger Facelift-Innenraum',
+            'Sparsame 5,4–6,2 L/100 km und starker Werterhalt'
           ],
           ru: [
-            'ЭКОНОМИЧНЫЙ РАСХОД 5,8 Л/100 КМ',
-            'ТЯГА 260 Н·М УЖЕ С 1 250 ОБ/МИН',
-            'НАДЁЖНЫЙ ЦЕПНОЙ ПРИВОД ГРМ',
-            'НЕТ ЗАТРАТ НА ПОЛНЫЙ ПРИВОД',
-            'ОТЛИЧНАЯ ЛИКВИДНОСТЬ НА РЫНКЕ'
+            'Надёжный цепной 1.7 CRDi без затрат на 4WD',
+            'Уверенная тяга 260 Н·м уже с 1 250 об/мин',
+            'Багажник 465–564 л и ровный пол сзади',
+            '5 звёзд Euro NCAP и удобный салон',
+            'Экономичный расход 5,4–6,2 л/100 км и ликвидность'
           ]
         },
         notableNegatives: {
           en: [
-            'LEISURELY 12.3S TO 100 KM/H',
-            'EARLY CLUTCH SEAL WEEPING',
-            'TANK MESH CLOGS IN DEEP WINTER',
-            'NO AUTOMATIC OR AWD OPTION'
+            'In-tank fuel mesh clogs in deep winter',
+            'Leisurely 12.3 s sprint and manual-only FWD',
+            '1,200 kg towing cap limits heavier trailers',
+            'Thick rear pillars and firm 18" ride',
+            'DPF dislikes short urban trips and Euro 5'
           ],
           de: [
-            'GEMÜTLICHE 12,3S AUF 100 KM/H',
-            'FRÜHE KUPPLUNGSDICHTUNG PRÜFEN',
-            'TANKSIEB IM WINTER ANFÄLLIG',
-            'WEDER AUTOMATIK NOCH ALLRAD'
+            'Kraftstoff-Tanksieb verstopft bei starkem Winterfrost',
+            'Gemächliche 12,3 s Sprintzeit ohne Automatik/Allrad',
+            'Nur 1.200 kg Anhängelast für leichte Anhänger',
+            'Breite C-Säulen und straffe 18-Zoll-Federung',
+            'DPF verträgt keine Kurzstrecken und Euro-5-Limit'
           ],
           ru: [
-            'СПОКОЙНЫЙ РАЗГОН 12,3 С ДО 100',
-            'ПРОВЕРЯТЬ САЛЬНИК СЦЕПЛЕНИЯ',
-            'СЕТКА БАКА ЗАБИВАЕТСЯ В МОРОЗ',
-            'ТОЛЬКО С МЕХАНИКОЙ И ПЕРЕДНИМ ПРИВОДОМ'
+            'Сетка топливного бака забивается в сильный мороз',
+            'Спокойный разгон 12,3 с, только МКПП и FWD',
+            'Буксировка ограничена 1 200 кг для прицепа',
+            'Широкие задние стойки и жёсткий ход на 18"',
+            'Сажевый фильтр DPF и нормы Euro 5'
           ]
         },
         pillarScores: {
@@ -3569,45 +3578,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            'HEAVY-DUTY 2.0L CHAIN ENGINE',
-            '373 NM TORQUE ON 6-SPEED AUTO',
-            '2,000 KG BRAKED TOWING (6-MT)',
-            'CAPABLE DYNAMAX AWD LOCK',
-            'RELAXED 6.6 L/100KM CRUISING'
+            'Heavy-duty R-series chain 2.0L turbodiesel',
+            '320–373 Nm torque with smooth 6-AT and AWD',
+            '2,000 kg braked towing and 465–564 L boot',
+            '5-star Euro NCAP and relaxed highway cruising',
+            'Balanced 6.2–7.6 L/100 km diesel economy'
           ],
           de: [
-            'SEHR STANDFESTER 2.0-KETTENMOTOR',
-            '373 NM BEI 6-STUFEN-AUTOMATIK',
-            '2.000 KG ANHÄNGELAST (6-GANG)',
-            'GUTER DYNAMAX-ALLRAD MIT SPERRE',
-            'SPARSAME 6,6 L/100KM AUF REISEN'
+            'Sehr standfester R-Serie 2.0L Ketten-Turbodiesel',
+            '320–373 Nm Durchzug mit sanfter 6-AT und Allrad',
+            '2.000 kg Anhängelast (6-Gang) und 465–564-L-Kofferraum',
+            '5 Sterne Euro NCAP und ruhiges Langstrecken-Fahren',
+            'Ausgewogene 6,2–7,6 L/100 km Dieselverbrauch'
           ],
           ru: [
-            'ОЧЕНЬ КРЕПКИЙ ЦЕПНОЙ ДИЗЕЛЬ 2.0',
-            'ТЯГА 373 Н·М В ВЕРСИИ С 6-АКПП',
-            'БУКСИРОВКА ДО 2 000 КГ (6-МКПП)',
-            'НАДЁЖНЫЙ ПОЛНЫЙ ПРИВОД DYNAMAX',
-            'УМЕРЕННЫЙ РАСХОД 6,6 Л/100 КМ'
+            'Выносливый цепной турбодизель 2.0L серии R',
+            'Тяга 320–373 Н·м с 6-АКПП и полным приводом',
+            'Буксировка до 2 000 кг и багажник 465–564 л',
+            '5 звёзд Euro NCAP и комфорт на трассе',
+            'Сбалансированный расход 6,2–7,6 л/100 км'
           ]
         },
         notableNegatives: {
           en: [
-            'AWD SPLINES RUST IF UNGREASED',
-            'CRANK PULLEY RUBBER AGES OUT',
-            'HIGHER 2.0L DIESEL ROAD TAX',
-            'DPF DISLIKES SHORT CITY RUNS'
+            'AWD splines rust and crank pulley ages out',
+            '10.8–11.3 s sprint feels steady rather than brisk',
+            '6-AT drops braked towing to 1,600 kg',
+            'Thick C-pillars limit rear visibility',
+            'DPF dislikes short trips and higher 2.0L tax'
           ],
           de: [
-            'ALLRAD-STECKWELLE ROSTET GERN',
-            'RIEMENSCHEIBEN-GUMMI ALTERT',
-            'HÖHERE 2.0L-DIESEL-KFZ-STEUER',
-            'DPF MAG KEINE KURZSTRECKEN'
+            'Allrad-Steckwelle rostet und Riemenscheibe altert',
+            '10,8–11,3 s Sprint wirkt eher gelassen als spritzig',
+            '6-Stufen-Automatik senkt Anhängelast auf 1.600 kg',
+            'Breite C-Säulen schränken Sicht nach hinten ein',
+            'DPF mag keine Kurzstrecke und höhere 2.0L Steuer & Versicherung'
           ],
           ru: [
-            'ШЛИЦЫ 4WD РЖАВЕЮТ БЕЗ СМАЗКИ',
-            'СТАРЕЕТ РЕЗИНОВЫЙ ШКИВ КОЛЕНВАЛА',
-            'ВЫШЕ НАЛОГ И ТО ЗА 2,0 ДИЗЕЛЬ',
-            'ФИЛЬТР DPF НЕ ЛЮБИТ ПРОБКИ'
+            'Шлицы 4WD ржавеют и стареет шкив коленвала',
+            'Разгон 10,8–11,3 с скорее плавный, чем быстрый',
+            '6-АКПП снижает буксировку до 1 600 кг',
+            'Широкие задние стойки ухудшают обзор',
+            'DPF не любит пробки и выше налог на 2.0 л'
           ]
         },
         pillarScores: {
@@ -4084,45 +4096,48 @@ registerAutoDuelVehicle({
         },
         remarkablePositives: {
           en: [
-            '392 NM TORQUE • 9.8S 0–100 KM/H',
-            'STANDARD DYNAMAX AWD SYSTEM',
-            'TOP EXECUTIVE EQUIPMENT LEVELS',
-            '2,000 KG BRAKED TOWING (6-MT)',
-            'PROVEN CHAIN-DRIVEN R BLOCK'
+            'Proven R-series chain 2.0L high-output diesel',
+            '383–392 Nm punch, 9.8 s sprint, standard AWD',
+            '2,000 kg braked towing and 465–564 L boot',
+            'Top executive trims with heated seats and camera',
+            '6.4–7.9 L/100 km economy for a 184 HP AWD'
           ],
           de: [
-            '392 NM SCHUB • 9,8S AUF 100 KM/H',
-            'DYNAMAX-ALLRAD SERIENMÄSSIG',
-            'MEIST MIT VOLLER TOP-AUSSTATTUNG',
-            '2.000 KG ANHÄNGELAST (6-GANG)',
-            'SOLIDER R-KETTENMOTOR'
+            'Solider R-Serie 2.0L Hochleistungs-Ketten-Diesel',
+            '383–392 Nm Schub, 9,8 s Sprint und Serien-Allrad',
+            '2.000 kg Anhängelast (6-Gang) und 465–564-L-Kofferraum',
+            'Top-Ausstattung mit Sitzheizung und Rückfahrkamera',
+            'Faire 6,4–7,9 L/100 km für 184 PS mit Allrad'
           ],
           ru: [
-            'ТЯГА 392 Н·М • 9,8 С ДО 100 КМ/Ч',
-            'ПОЛНЫЙ ПРИВОД DYNAMAX В БАЗЕ',
-            'БОГАТОЕ ТОПОВОЕ ОСНАЩЕНИЕ',
-            'БУКСИРОВКА ДО 2 000 КГ (6-МКПП)',
-            'НАДЁЖНЫЙ ЦЕПНОЙ БЛОК СЕРИИ R'
+            'Крепкий цепной топ-дизель 2.0L серии R',
+            'Тяга 383–392 Н·м, разгон 9,8 с и базовый AWD',
+            'Буксировка до 2 000 кг и багажник 465–564 л',
+            'Богатые топ-версии с подогревами и камерой',
+            'Расход 6,4–7,9 л/100 км для 184 л.с. с 4WD'
           ]
         },
         notableNegatives: {
           en: [
-            '392 NM TESTS AWD SPLINES HARD',
-            'HIGHER 184 HP TAX & INSURANCE',
-            'CRANK PULLEY & HOSES AGE SOONER',
-            'REAL 7.1–7.8 L/100KM DIESEL USE'
+            '392 Nm stresses AWD splines and crank pulley',
+            'Firm 18" ride and noticeable SUV body roll',
+            '6-AT limits braked towing to 1,600 kg',
+            'Thick C-pillars and Euro 5 city limits',
+            'Highest 184 HP diesel tax and buy-in'
           ],
           de: [
-            '392 NM FORDERN ALLRAD-WELLE STARK',
-            'HÖHERE 184-PS-STEUER & VERSICHERUNG',
-            'RIEMENSCHEIBE & SCHLÄUCHE PRÜFEN',
-            'VERBRAUCH REAL 7,1–7,8 L/100KM'
+            '392 Nm belasten Allrad-Steckwelle und Riemenscheibe',
+            'Straffe 18-Zoll-Federung und spürbare Seitenneigung',
+            '6-Stufen-Automatik senkt Anhängelast auf 1.600 kg',
+            'Breite C-Säulen und Euro-5-Umweltzonen-Limit',
+            'Höchste 184-PS-Steuer & Versicherung sowie Kaufpreis'
           ],
           ru: [
-            'ВЫСОКИЙ КРУТЯЩИЙ МОМЕНТ ГРУЗИТ 4WD',
-            'ДОРОЖЕ НАЛОГ И СТРАХОВКА 184 Л.С.',
-            'ШКИВ И ПАТРУБКИ СТАРЕЮТ БЫСТРЕЕ',
-            'РАСХОД 7,1–7,8 Л/100 КМ'
+            'Момент 392 Н·м сильно нагружает шлицы 4WD и шкив',
+            'Жёсткий ход на 18" дисках и крены в поворотах',
+            '6-АКПП снижает буксировку до 1 600 кг',
+            'Широкие задние стойки и ограничения Euro 5',
+            'Максимальные налоги на 184 л.с. и цена покупки'
           ]
         },
         pillarScores: {
