@@ -23,11 +23,11 @@
   <meta name="twitter:description" content="Gebrauchtwagen, Motoren &amp; Getriebe im Direktduell — 5 Kategorien, 19 Bewertungen, Schwachstellen &amp; Reparaturkosten." />
   <meta name="twitter:image" content="https://autoduel.de/og-preview.jpg" />
   <link rel="stylesheet" href="css/tokens-base.css?v=20261203v3" />
-  <link rel="stylesheet" href="css/home-catalog.css?v=20261203v9" />
+  <link rel="stylesheet" href="css/home-catalog.css?v=20261204v1" />
   <link rel="stylesheet" href="css/duel-arena.css?v=20261127v19" />
   <link rel="stylesheet" href="css/modals-popovers.css?v=20261203v1" />
   <link rel="stylesheet" href="css/vehicle-indepth.css?v=20261127v19" />
-  <link rel="stylesheet" href="css/top10-ranking.css?v=20261203v2" />
+  <link rel="stylesheet" href="css/top10-ranking.css?v=20261204v1" />
 </head>
 <body class="is-home-view">
   <!-- Armored Split-Door Intro Overlay (Plays on initial load/refresh) -->
@@ -282,12 +282,12 @@
                   href="https://github.com/DevDinges/AutoDuel"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Early Access Version 1.5 — GitHub Repository"
+                  aria-label="Early Access Version 1.5.3 — GitHub Repository"
                 >
                   <span class="home-kicker-dot" aria-hidden="true"></span>
                   <span class="home-kicker-label">EARLY ACCESS</span>
                   <span class="home-kicker-sep" aria-hidden="true">·</span>
-                  <span class="home-kicker-version">V1.5</span>
+                  <span class="home-kicker-version">V1.5.3</span>
                   <span class="home-kicker-arrow" aria-hidden="true">↗</span>
                 </a>
                 <div class="home-version-tooltip" id="home-version-tooltip" role="tooltip">
@@ -699,7 +699,18 @@
 
   <!-- First-Visit 3-Step Showroom Spotlight Tutorial -->
   <div class="showroom-tour-overlay" id="showroom-tour-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="showroom-tour-title">
+    <svg class="showroom-tour-dual-backdrop" id="showroom-tour-dual-backdrop" aria-hidden="true">
+      <defs>
+        <mask id="tour-dual-mask">
+          <rect x="0" y="0" width="100%" height="100%" fill="white"></rect>
+          <rect id="tour-mask-cut-1" rx="10" ry="10" fill="black"></rect>
+          <rect id="tour-mask-cut-2" rx="10" ry="10" fill="black"></rect>
+        </mask>
+      </defs>
+      <rect x="0" y="0" width="100%" height="100%" fill="rgba(6, 10, 16, 0.78)" mask="url(#tour-dual-mask)"></rect>
+    </svg>
     <div class="showroom-tour-spotlight" id="showroom-tour-spotlight"></div>
+    <div class="showroom-tour-spotlight-secondary" id="showroom-tour-spotlight-secondary" aria-hidden="true"></div>
     <div class="showroom-tour-arrow" id="showroom-tour-arrow" aria-hidden="true">▼</div>
     <div class="showroom-tour-card" id="showroom-tour-card">
       <div class="showroom-tour-card-top">
@@ -720,12 +731,12 @@
 
   <script src="data/manifest.js?v=20261203v1"></script>
   <script src="data/enthusiast-manifest.js?v=20261202v1"></script>
-  <script src="js/i18n-schema.js?v=20261203v3"></script>
-  <script src="js/state-and-scoring.js?v=20261203v1"></script>
-  <script src="js/home-catalog.js?v=20261203v3"></script>
+  <script src="js/i18n-schema.js?v=20261204v3"></script>
+  <script src="js/state-and-scoring.js?v=20261204v1"></script>
+  <script src="js/home-catalog.js?v=20261204v3"></script>
   <script src="js/duel-arena.js?v=20261127v19"></script>
   <script src="js/vehicle-indepth.js?v=20261127v19"></script>
-  <script src="js/top10-ranking.js?v=20261203v1"></script>
-  <script src="js/app.js?v=20261203v2"></script>
+  <script src="js/top10-ranking.js?v=20261204v1"></script>
+  <script src="js/app.js?v=20261204v1"></script>
 </body>
 </html>

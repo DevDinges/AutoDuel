@@ -987,6 +987,8 @@ function renderTop10Ranking() {
     tabsEl.addEventListener('scroll', syncRankingBoardsArrows, { passive: true });
     syncRankingBoardsArrows();
   }
+
+  if (typeof maybeStartPageTour === 'function') maybeStartPageTour('ranking');
 }
 
 function syncRankingBoardsArrows() {

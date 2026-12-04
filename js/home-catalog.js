@@ -200,6 +200,9 @@ function renderHomeLanding() {
       </div>
     `;
     const trackEl = marqueeEl.querySelector('.home-marquee-track');
+    if (trackEl) {
+      trackEl.style.animationDuration = `${Math.max(22, Math.round(cars.length * 2.6))}s`;
+    }
     const imgs = Array.from(marqueeEl.querySelectorAll('.home-marquee-thumb'));
     let settledCount = 0;
     const targetInitial = Math.min(5, cars.length);
@@ -232,10 +235,10 @@ function renderHomeLanding() {
   const orderedCars = [...CAR_ROSTER].sort(
     (a, b) => (a.popularity ?? a.gridOrder ?? Number(a.number)) - (b.popularity ?? b.gridOrder ?? Number(b.number))
   );
-  const splitIdx = Math.floor(orderedCars.length / 2);
-  const offsetCars = orderedCars.slice(splitIdx).concat(orderedCars.slice(0, splitIdx));
-  populateMarqueeWing(document.getElementById('home-marquee-left'), orderedCars, false);
-  populateMarqueeWing(document.getElementById('home-marquee-right'), offsetCars, true);
+  const leftCars = orderedCars.filter((_, idx) => idx % 2 === 0);
+  const rightCars = orderedCars.filter((_, idx) => idx % 2 === 1);
+  populateMarqueeWing(document.getElementById('home-marquee-left'), leftCars, false);
+  populateMarqueeWing(document.getElementById('home-marquee-right'), rightCars, true);
 }
 
 // Update Static HUD Text for Current Language
@@ -533,6 +536,18 @@ function renderSearchHelpPopover() {
 
 const ENGINE_BRAND_STRIP_RE = /\b(?:bmw|volvo|psa|renault|mercedes(?:-benz)?|audi|toyota|honda|ford|peugeot|citro[eë]n|mazda|kia|hyundai|vw|volkswagen|skoda|škoda|seat|opel|vauxhall|nissan|subaru|suzuki|fiat|alfa(?:\s+romeo)?|porsche|lexus|mini|mitsubishi|chrysler|chevrolet|jaguar|land\s+rover|saab|dacia)\b/gi;
 
+function escapeSearchRegex(str) {
+  return String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function matchesSearchWordStart(hay, tok) {
+  const escaped = escapeSearchRegex(tok);
+  if (/^\d+\.\d+$/.test(tok)) {
+    return new RegExp(`(?:^|[^a-z0-9.])${escaped}(?![0-9])`, 'i').test(hay);
+  }
+  return new RegExp(`(?:^|[^a-z0-9])${escaped}`, 'i').test(hay);
+}
+
 function matchesCatalogQuery(item, rawQuery) {
   const normalized = String(rawQuery || '')
     .trim()
@@ -557,34 +572,35 @@ function matchesCatalogQuery(item, rawQuery) {
   const years = String(baseCar.yearMake || '').match(/\d{4}/g) || [];
   const startY = years.length ? Number(years[0]) : 0;
   const endY = years.length > 1 ? Number(years[years.length - 1]) : startY;
-  const engineHps = (baseCar.engines || []).map((e) => getEngineHp(e)).filter((n) => n > 0);
 
   const typeLabel = getCarTypeLabel(getCarType(baseCar));
-  const engineHay = (baseCar.engines || [])
-    .map((e) => {
-      const cat = getEngineCategory(e);
-      const subEn = e.engineSubLabel && e.engineSubLabel.en
-        ? e.engineSubLabel.en.replace(ENGINE_BRAND_STRIP_RE, ' ')
-        : '';
-      const subCur = e.engineSubLabel && e.engineSubLabel[currentLang]
-        ? e.engineSubLabel[currentLang].replace(ENGINE_BRAND_STRIP_RE, ' ')
-        : '';
-      const gbSearch = Array.isArray(e.gearboxes) && baseCar.sharedGearboxes
-        ? e.gearboxes
-            .map((g) => {
-              const sg = baseCar.sharedGearboxes[g.id] || {};
-              const lbl = g.label || sg.label;
-              const slbl = g.shortLabel || sg.shortLabel;
-              const subl = g.subLabel || sg.subLabel;
-              const pickTxt = (v) => (!v ? '' : typeof v === 'string' ? v : `${v.en || ''} ${v[currentLang] || ''}`);
-              return `${g.category || sg.category || ''} ${g.id || ''} ${pickTxt(lbl)} ${pickTxt(slbl)} ${pickTxt(subl)}`;
-            })
-            .join(' ')
-        : (e.gearboxSearch || '');
-      return `${e.engineBadge || ''} ${e.fullName || ''} ${e.fuelType || ''} ${fuelLabels[cat] || ''} ${e.drivetrain || ''} ${subEn} ${subCur} ${gbSearch}`;
-    })
-    .join(' ');
-  const hay = `${baseCar.fullName} ${getSmashGridLabel(baseCar)} ${baseCar.yearMake} ${baseCar.drivetrain} ${baseCar.carType} ${typeLabel} ${engineHay}`.toLowerCase();
+  const carHay = `${baseCar.fullName} ${getSmashGridLabel(baseCar)} ${baseCar.yearMake} ${baseCar.drivetrain} ${baseCar.carType} ${typeLabel}`.toLowerCase();
+
+  const engineEntries = (baseCar.engines || []).map((e) => {
+    const cat = getEngineCategory(e);
+    const subEn = e.engineSubLabel && e.engineSubLabel.en
+      ? e.engineSubLabel.en.replace(ENGINE_BRAND_STRIP_RE, ' ')
+      : '';
+    const subCur = e.engineSubLabel && e.engineSubLabel[currentLang]
+      ? e.engineSubLabel[currentLang].replace(ENGINE_BRAND_STRIP_RE, ' ')
+      : '';
+    const gbSearch = Array.isArray(e.gearboxes) && baseCar.sharedGearboxes
+      ? e.gearboxes
+          .map((g) => {
+            const sg = baseCar.sharedGearboxes[g.id] || {};
+            const lbl = g.label || sg.label;
+            const slbl = g.shortLabel || sg.shortLabel;
+            const subl = g.subLabel || sg.subLabel;
+            const pickTxt = (v) => (!v ? '' : typeof v === 'string' ? v : `${v.en || ''} ${v[currentLang] || ''}`);
+            return `${g.category || sg.category || ''} ${g.id || ''} ${pickTxt(lbl)} ${pickTxt(slbl)} ${pickTxt(subl)}`;
+          })
+          .join(' ')
+      : (e.gearboxSearch || '');
+    return {
+      hp: getEngineHp(e),
+      hay: `${e.engineBadge || ''} ${e.fullName || ''} ${e.fuelType || ''} ${fuelLabels[cat] || ''} ${e.drivetrain || ''} ${subEn} ${subCur} ${gbSearch}`.toLowerCase()
+    };
+  });
 
   const testCmp = (actual, op, val) => {
     if (op === '>') return actual > val;
@@ -595,8 +611,9 @@ function matchesCatalogQuery(item, rawQuery) {
   };
 
   const tierMap = { а: 'a', в: 'b', с: 'c' };
+  const engineMatchers = [];
 
-  return tokens.every((tok) => {
+  const carTokensOk = tokens.every((tok) => {
     const powerMatch = tok.match(/^(>=|<=|>|<)?(\d{2,4})(?:-(\d{2,4}))?(\+)?(?:hp|ps|л\.с\.|лс)$/);
     if (powerMatch) {
       const [, op, v1Str, v2Str, plus] = powerMatch;
@@ -605,10 +622,15 @@ function matchesCatalogQuery(item, rawQuery) {
         const v2 = Number(v2Str);
         const lo = Math.min(v1, v2);
         const hi = Math.max(v1, v2);
-        return engineHps.some((hp) => hp >= lo && hp <= hi);
+        engineMatchers.push((eng) => eng.hp > 0 && eng.hp >= lo && eng.hp <= hi);
+        return true;
       }
-      if (plus) return engineHps.some((hp) => hp >= v1);
-      return engineHps.some((hp) => testCmp(hp, op || '=', v1));
+      if (plus) {
+        engineMatchers.push((eng) => eng.hp > 0 && eng.hp >= v1);
+        return true;
+      }
+      engineMatchers.push((eng) => eng.hp > 0 && testCmp(eng.hp, op || '=', v1));
+      return true;
     }
 
     const yearRangeMatch = tok.match(/^(19\d{2}|20\d{2})-(19\d{2}|20\d{2})$/);
@@ -624,7 +646,7 @@ function matchesCatalogQuery(item, rawQuery) {
     const yearSingleMatch = tok.match(/^(19\d{2}|20\d{2})$/);
     if (yearSingleMatch) {
       const y = Number(yearSingleMatch[1]);
-      return (startY && startY <= y && y <= endY) || hay.includes(tok);
+      return (startY && startY <= y && y <= endY) || matchesSearchWordStart(carHay, tok);
     }
 
     const yearCmpMatch = tok.match(/^(>=|<=|>|<)(19\d{2}|20\d{2})$/);
@@ -646,18 +668,20 @@ function matchesCatalogQuery(item, rawQuery) {
         return medianUsedNum >= lo && medianUsedNum <= hi;
       }
       if (op) return testCmp(medianUsedNum, op, v1);
-      return Math.abs(medianUsedNum - v1) <= 500 || hay.includes(tok);
+      return Math.abs(medianUsedNum - v1) <= 500 || matchesSearchWordStart(carHay, tok);
     }
 
     const barePowerMatch = tok.match(/^(>=|<=|>|<)(\d{2,3})$|^(\d{2,3})\+$/);
     if (barePowerMatch) {
       if (barePowerMatch[3]) {
         const v = Number(barePowerMatch[3]);
-        return engineHps.some((hp) => hp >= v);
+        engineMatchers.push((eng) => eng.hp > 0 && eng.hp >= v);
+        return true;
       }
       const op = barePowerMatch[1];
       const v = Number(barePowerMatch[2]);
-      return engineHps.some((hp) => testCmp(hp, op, v));
+      engineMatchers.push((eng) => eng.hp > 0 && testCmp(eng.hp, op, v));
+      return true;
     }
 
     const tierMatch = tok.match(/^(s\+|s|a|b|c|d|f|а|в|с)-(?:class|klasse|класс)$/);
@@ -667,15 +691,26 @@ function matchesCatalogQuery(item, rawQuery) {
     }
 
     if (/^(automatic|auto|automatik|автомат|акпп)$/.test(tok)) {
-      return /(e-?cvt|\bcvt\b|\bdsg\b|s-?tronic|\bdct\b|powershift|multidrive|[4-9]g-?tronic|\b[4-9]-?at\b|automatik|automatic|акпп|вариатор)/i.test(engineHay);
+      engineMatchers.push((eng) => /(e-?cvt|\bcvt\b|\bdsg\b|s-?tronic|\bdct\b|powershift|multidrive|[4-9]g-?tronic|\b[4-9]-?at\b|automatik|automatic|акпп|вариатор)/i.test(eng.hay));
+      return true;
     }
 
     if (/^(manual|schalter|schaltgetriebe|механика|мкпп)$/.test(tok)) {
-      return /(\b[5-6]-?mt\b|manual|schaltgetriebe|schalter|мкпп)/i.test(engineHay);
+      engineMatchers.push((eng) => /(\b[5-6]-?mt\b|manual|schaltgetriebe|schalter|мкпп)/i.test(eng.hay));
+      return true;
     }
 
-    return hay.includes(tok);
+    if (matchesSearchWordStart(carHay, tok)) {
+      return true;
+    }
+
+    engineMatchers.push((eng) => matchesSearchWordStart(eng.hay, tok));
+    return true;
   });
+
+  if (!carTokensOk) return false;
+  if (!engineMatchers.length) return true;
+  return engineEntries.some((eng) => engineMatchers.every((fn) => fn(eng)));
 }
 
 function initCatalogControls() {
@@ -1067,42 +1102,132 @@ function renderSmashPicker() {
   maybeStartShowroomTour();
 }
 
-const SHOWROOM_TOUR_DONE_KEY = 'autoduel_showroom_tour_done';
-let showroomTourStep = 0;
+const PAGE_TOUR_DONE_KEYS = {
+  showroom: 'autoduel_showroom_tour_done',
+  ranking: 'autoduel_ranking_tour_done',
+  duel: 'autoduel_duel_tour_done'
+};
+const TOUR_HELP_HINT_SEEN_KEY = 'autoduel_tour_help_hint_seen';
+
+let activeTourPage = null;
+let activeTourStep = 0;
+let activeTourIncludeHelp = false;
 let showroomTourActive = false;
 let showroomTourWired = false;
 let showroomTourTimer = null;
 
-function getShowroomTourSteps() {
-  const ui = t();
-  const cards = Array.from(document.querySelectorAll('#smash-car-grid .smash-car-tile'));
-  const firstCard = cards[0] || null;
-  const secondCard = cards[1] || firstCard;
-  const firstInspect = firstCard ? firstCard.querySelector('.catalog-inspect-pill') : null;
+function getActiveTourPage() {
+  if (isHomeView || isVehicleView) return null;
+  if (isRankingView) return 'ranking';
+  const bothSelected = Boolean(selectedLeftId && selectedRightId);
+  if (!bothSelected || smashPickerForceOpen) return 'showroom';
+  return 'duel';
+}
 
-  return [
-    {
-      el: firstCard,
-      title: ui.tourStep1Title || 'Select a Car',
-      body: ui.tourStep1Body || 'Click any vehicle card to lock in your first contender (C1).'
-    },
-    {
-      el: secondCard,
-      title: ui.tourStep2Title || 'Select a Contender',
-      body: ui.tourStep2Body || 'Select a Contender. The duel will begin shortly.'
-    },
-    {
-      el: firstInspect || firstCard,
-      title: ui.tourStep3Title || 'Open In-Depth View',
-      body: ui.tourStep3Body || 'You can also open the in-depth view here.'
+function getPageTourSteps(page = activeTourPage, includeHelp = activeTourIncludeHelp) {
+  const ui = t();
+  let steps = [];
+
+  if (page === 'showroom') {
+    const cards = Array.from(document.querySelectorAll('#smash-car-grid .smash-car-tile'));
+    const firstCard = cards[0] || null;
+    const secondCard = cards[1] || firstCard;
+    const firstInspect = firstCard ? firstCard.querySelector('.catalog-inspect-pill') : null;
+    if (!firstCard || cards.length < 2) return [];
+    steps = [
+      {
+        el: firstCard,
+        title: ui.tourStep1Title || 'Select a Car',
+        body: ui.tourStep1Body || 'Click any vehicle card to lock in your first contender (C1).'
+      },
+      {
+        el: secondCard,
+        title: ui.tourStep2Title || 'Select a Contender',
+        body: ui.tourStep2Body || 'Select a Contender. The duel will begin shortly.'
+      },
+      {
+        el: firstInspect || firstCard,
+        title: ui.tourStep3Title || 'Open In-Depth View',
+        body: ui.tourStep3Body || 'You can also open the in-depth view here.'
+      }
+    ];
+  } else if (page === 'ranking') {
+    const boardsBar = document.querySelector('#ranking-stage .ranking-boards-bar');
+    const filtersBar = document.querySelector('#ranking-stage .ranking-filters-bar');
+    const weightsBtn = document.getElementById('ranking-weights-cta-btn');
+    const firstEntry =
+      document.querySelector('#ranking-stage .ranking-podium-card') ||
+      document.querySelector('#ranking-stage .ranking-list-row');
+    if (!boardsBar || !firstEntry) return [];
+    steps = [
+      {
+        el: boardsBar,
+        title: ui.tourRankingStep1Title || 'Ranking Boards & Budget',
+        body: ui.tourRankingStep1Body || ''
+      },
+      {
+        el: filtersBar || boardsBar,
+        title: ui.tourRankingStep2Title || 'Filter Results',
+        body: ui.tourRankingStep2Body || ''
+      },
+      {
+        el: weightsBtn || boardsBar,
+        extraEl: weightsBtn ? document.querySelector('#ranking-stage .ranking-overall-btn') : null,
+        title: ui.tourRankingStep3Title || 'Priority Weights & Overall Score',
+        body: ui.tourRankingStep3Body || ''
+      },
+      {
+        el: firstEntry,
+        title: ui.tourRankingStep4Title || 'Inspect or Launch a Duel',
+        body: ui.tourRankingStep4Body || ''
+      }
+    ];
+  } else if (page === 'duel') {
+    const leftControls = document.querySelector('#viewport-left .viewport-caption');
+    const pillarBlock =
+      document.querySelector('#stats-center .fused-pillar-cluster') ||
+      document.querySelector('#stats-center .fused-stats-list');
+    const priceTrigger =
+      document.querySelector('#stats-center .price-info-trigger') ||
+      document.querySelector('#stats-center .price-info-anchor');
+    if (!leftControls || !pillarBlock || !priceTrigger) return [];
+    steps = [
+      {
+        el: leftControls,
+        title: ui.tourDuelStep1Title || 'Engines, Gearboxes & Swap',
+        body: ui.tourDuelStep1Body || ''
+      },
+      {
+        el: pillarBlock,
+        title: ui.tourDuelStep2Title || 'Score Pillars & Dossiers',
+        body: ui.tourDuelStep2Body || ''
+      },
+      {
+        el: priceTrigger,
+        title: ui.tourDuelStep3Title || 'Market & Depreciation',
+        body: ui.tourDuelStep3Body || ''
+      }
+    ];
+  }
+
+  if (includeHelp && steps.length) {
+    const helpBtn = document.getElementById('tour-help-btn');
+    if (helpBtn) {
+      steps.push({
+        el: helpBtn,
+        title: ui.tourHelpStepTitle || 'Reopen Tutorial Anytime',
+        body: ui.tourHelpStepBody || ''
+      });
     }
-  ];
+  }
+
+  return steps;
 }
 
 function positionShowroomTour() {
   if (!showroomTourActive) return;
-  const steps = getShowroomTourSteps();
-  const current = steps[showroomTourStep];
+  const steps = getPageTourSteps();
+  const current = steps[activeTourStep];
   const overlay = document.getElementById('showroom-tour-overlay');
   const spotlight = document.getElementById('showroom-tour-spotlight');
   const arrow = document.getElementById('showroom-tour-arrow');
@@ -1120,6 +1245,35 @@ function positionShowroomTour() {
   spotlight.style.top = `${Math.round(spotTop)}px`;
   spotlight.style.width = `${Math.round(spotWidth)}px`;
   spotlight.style.height = `${Math.round(spotHeight)}px`;
+
+  const extraEl = current.extraEl || null;
+  const secondarySpot = document.getElementById('showroom-tour-spotlight-secondary');
+  const maskCut1 = document.getElementById('tour-mask-cut-1');
+  const maskCut2 = document.getElementById('tour-mask-cut-2');
+  if (extraEl && secondarySpot && maskCut1 && maskCut2) {
+    const extraRect = extraEl.getBoundingClientRect();
+    const extraLeft = Math.max(8, extraRect.left - pad);
+    const extraTop = Math.max(8, extraRect.top - pad);
+    const extraWidth = Math.min(window.innerWidth - 16, extraRect.width + pad * 2);
+    const extraHeight = Math.min(window.innerHeight - 16, extraRect.height + pad * 2);
+    overlay.classList.add('has-secondary');
+    secondarySpot.style.left = `${Math.round(extraLeft)}px`;
+    secondarySpot.style.top = `${Math.round(extraTop)}px`;
+    secondarySpot.style.width = `${Math.round(extraWidth)}px`;
+    secondarySpot.style.height = `${Math.round(extraHeight)}px`;
+
+    maskCut1.setAttribute('x', String(Math.round(spotLeft)));
+    maskCut1.setAttribute('y', String(Math.round(spotTop)));
+    maskCut1.setAttribute('width', String(Math.round(spotWidth)));
+    maskCut1.setAttribute('height', String(Math.round(spotHeight)));
+
+    maskCut2.setAttribute('x', String(Math.round(extraLeft)));
+    maskCut2.setAttribute('y', String(Math.round(extraTop)));
+    maskCut2.setAttribute('width', String(Math.round(extraWidth)));
+    maskCut2.setAttribute('height', String(Math.round(extraHeight)));
+  } else {
+    overlay.classList.remove('has-secondary');
+  }
 
   const cardRect = card.getBoundingClientRect();
   const cardW = cardRect.width || 310;
@@ -1143,8 +1297,8 @@ function positionShowroomTour() {
 
 function renderShowroomTourStep() {
   const ui = t();
-  const steps = getShowroomTourSteps();
-  const stepObj = steps[showroomTourStep];
+  const steps = getPageTourSteps();
+  const stepObj = steps[activeTourStep];
   if (!stepObj || !stepObj.el) {
     closeShowroomTour(false);
     return;
@@ -1161,16 +1315,18 @@ function renderShowroomTourStep() {
   const dotsEl = document.getElementById('showroom-tour-dots');
 
   if (stepLabel) {
-    stepLabel.textContent = (ui.tourStepLabel || 'STEP {n} OF 3').replace('{n}', String(showroomTourStep + 1));
+    stepLabel.textContent = (ui.tourStepLabel || 'STEP {n} OF {total}')
+      .replace('{n}', String(activeTourStep + 1))
+      .replace('{total}', String(steps.length));
   }
   if (titleEl) titleEl.textContent = stepObj.title;
   if (bodyEl) bodyEl.textContent = stepObj.body;
   if (backBtn) {
     backBtn.textContent = ui.tourBackBtn || '← Back';
-    backBtn.hidden = showroomTourStep === 0;
+    backBtn.hidden = activeTourStep === 0;
   }
   if (nextBtn) {
-    nextBtn.textContent = showroomTourStep >= steps.length - 1 ? (ui.tourDoneBtn || 'Got it') : (ui.tourNextBtn || 'Next →');
+    nextBtn.textContent = activeTourStep >= steps.length - 1 ? (ui.tourDoneBtn || 'Got it') : (ui.tourNextBtn || 'Next →');
   }
   if (closeBtn) {
     const skipTxt = ui.tourSkipTitle || 'Skip tutorial';
@@ -1179,7 +1335,7 @@ function renderShowroomTourStep() {
   }
   if (dotsEl) {
     dotsEl.innerHTML = steps
-      .map((_, i) => `<span class="showroom-tour-dot ${i === showroomTourStep ? 'active' : ''}"></span>`)
+      .map((_, i) => `<span class="showroom-tour-dot ${i === activeTourStep ? 'active' : ''}"></span>`)
       .join('');
   }
 
@@ -1188,15 +1344,21 @@ function renderShowroomTourStep() {
 
 function closeShowroomTour(markDone = true) {
   clearTimeout(showroomTourTimer);
+  const finishedPage = activeTourPage;
+  const hadHelpStep = activeTourIncludeHelp;
   showroomTourActive = false;
+  activeTourPage = null;
+  activeTourIncludeHelp = false;
   const overlay = document.getElementById('showroom-tour-overlay');
   if (overlay) {
-    overlay.classList.remove('is-open');
+    overlay.classList.remove('is-open', 'has-secondary');
     overlay.setAttribute('aria-hidden', 'true');
   }
   if (markDone) {
     try {
-      localStorage.setItem(SHOWROOM_TOUR_DONE_KEY, '1');
+      const doneKey = PAGE_TOUR_DONE_KEYS[finishedPage];
+      if (doneKey) localStorage.setItem(doneKey, '1');
+      if (hadHelpStep) localStorage.setItem(TOUR_HELP_HINT_SEEN_KEY, '1');
     } catch {}
   }
 }
@@ -1204,15 +1366,15 @@ function closeShowroomTour(markDone = true) {
 function syncTourHelpButton() {
   const btn = document.getElementById('tour-help-btn');
   const ui = t();
-  const bothSelected = Boolean(selectedLeftId && selectedRightId);
-  const inShowroom = !isHomeView && !isRankingView && !isVehicleView && (!bothSelected || smashPickerForceOpen);
-  if (!inShowroom && showroomTourActive) {
+  const page = getActiveTourPage();
+  const hasTour = Boolean(page);
+  if (showroomTourActive && activeTourPage !== page) {
     closeShowroomTour(false);
   }
   if (!btn) return;
-  btn.disabled = !inShowroom;
-  btn.setAttribute('aria-disabled', String(!inShowroom));
-  const tip = inShowroom ? (ui.tourHelpOpen || 'Replay page tutorial') : (ui.tourHelpComingSoon || 'Tutorial coming soon for this view');
+  btn.disabled = !hasTour;
+  btn.setAttribute('aria-disabled', String(!hasTour));
+  const tip = hasTour ? (ui.tourHelpOpen || 'Replay page tutorial') : (ui.tourHelpComingSoon || 'Tutorial coming soon for this view');
   btn.title = tip;
   btn.setAttribute('aria-label', tip);
 }
@@ -1225,10 +1387,11 @@ function wireShowroomTourEvents(overlay) {
   const nextBtn = document.getElementById('showroom-tour-next');
 
   const advanceStep = () => {
-    if (showroomTourStep >= 2) {
+    const steps = getPageTourSteps();
+    if (activeTourStep >= steps.length - 1) {
       closeShowroomTour(true);
     } else {
-      showroomTourStep += 1;
+      activeTourStep += 1;
       renderShowroomTourStep();
     }
   };
@@ -1242,8 +1405,8 @@ function wireShowroomTourEvents(overlay) {
   if (backBtn) {
     backBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (showroomTourStep > 0) {
-        showroomTourStep -= 1;
+      if (activeTourStep > 0) {
+        activeTourStep -= 1;
         renderShowroomTourStep();
       }
     });
@@ -1274,17 +1437,25 @@ function wireShowroomTourEvents(overlay) {
   });
 }
 
-function openShowroomTour(force = false) {
-  if (isHomeView || isRankingView || isVehicleView) return;
-  if (selectedLeftId && selectedRightId && !smashPickerForceOpen) return;
+function openPageTour(page, force = false) {
+  const currentPage = getActiveTourPage();
+  if (!page || currentPage !== page) return;
+  const doneKey = PAGE_TOUR_DONE_KEYS[page];
+  if (!doneKey) return;
+
   if (!force) {
     try {
-      if (localStorage.getItem(SHOWROOM_TOUR_DONE_KEY) === '1') return;
+      if (localStorage.getItem(doneKey) === '1') return;
     } catch {}
   }
 
-  const cards = document.querySelectorAll('#smash-car-grid .smash-car-tile');
-  if (cards.length < 2) return;
+  let includeHelp = false;
+  try {
+    includeHelp = localStorage.getItem(TOUR_HELP_HINT_SEEN_KEY) !== '1';
+  } catch {}
+
+  const steps = getPageTourSteps(page, includeHelp);
+  if (!steps.length) return;
 
   const overlay = document.getElementById('showroom-tour-overlay');
   if (!overlay) return;
@@ -1292,36 +1463,54 @@ function openShowroomTour(force = false) {
   wireShowroomTourEvents(overlay);
 
   clearTimeout(showroomTourTimer);
-  showroomTourStep = 0;
+  activeTourPage = page;
+  activeTourStep = 0;
+  activeTourIncludeHelp = includeHelp;
   showroomTourActive = true;
   overlay.classList.add('is-open');
   overlay.setAttribute('aria-hidden', 'false');
   renderShowroomTourStep();
 }
 
-function maybeStartShowroomTour() {
-  if (isHomeView || isRankingView || isVehicleView) return;
-  if (selectedLeftId && selectedRightId && !smashPickerForceOpen) return;
+function maybeStartPageTour(page) {
+  const currentPage = getActiveTourPage();
+  if (!page || currentPage !== page) return;
+  const doneKey = PAGE_TOUR_DONE_KEYS[page];
+  if (!doneKey) return;
+
   try {
-    if (localStorage.getItem(SHOWROOM_TOUR_DONE_KEY) === '1') return;
+    if (localStorage.getItem(doneKey) === '1') return;
   } catch {}
 
-  const cards = document.querySelectorAll('#smash-car-grid .smash-car-tile');
-  if (cards.length < 2) return;
+  let includeHelp = false;
+  try {
+    includeHelp = localStorage.getItem(TOUR_HELP_HINT_SEEN_KEY) !== '1';
+  } catch {}
+
+  const steps = getPageTourSteps(page, includeHelp);
+  if (!steps.length) return;
 
   const overlay = document.getElementById('showroom-tour-overlay');
   if (!overlay) return;
 
   wireShowroomTourEvents(overlay);
 
-  if (showroomTourActive) {
+  if (showroomTourActive && activeTourPage === page) {
     renderShowroomTourStep();
     return;
   }
 
   clearTimeout(showroomTourTimer);
   showroomTourTimer = setTimeout(() => {
-    openShowroomTour(false);
+    openPageTour(page, false);
   }, 440);
+}
+
+function openShowroomTour(force = false) {
+  openPageTour('showroom', force);
+}
+
+function maybeStartShowroomTour() {
+  maybeStartPageTour('showroom');
 }
 

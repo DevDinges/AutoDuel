@@ -576,6 +576,8 @@ function updateArena() {
   smashAlignmentTimer = setTimeout(() => {
     syncCarViewportAlignment();
   }, 430);
+
+  if (typeof maybeStartPageTour === 'function') maybeStartPageTour('duel');
 }
 
 // Initialize Interactive Engine Selector Menus on Both Sides
@@ -1263,7 +1265,11 @@ function initAutoDuel() {
   if (tourHelpBtn) {
     tourHelpBtn.addEventListener('click', () => {
       if (tourHelpBtn.disabled) return;
-      if (typeof openShowroomTour === 'function') openShowroomTour(true);
+      if (typeof openPageTour === 'function' && typeof getActiveTourPage === 'function') {
+        openPageTour(getActiveTourPage(), true);
+      } else if (typeof openShowroomTour === 'function') {
+        openShowroomTour(true);
+      }
     });
   }
 

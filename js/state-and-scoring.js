@@ -917,9 +917,13 @@ function getPriceBreakdownMetrics(car, ui) {
 
   const resaleScore = (car.subStats && car.subStats.depreciationResale && Number(car.subStats.depreciationResale.score)) || 7.0;
   let outlook = ui.outlookSteady;
-  if (depPctNum >= 68) {
+  if (depPctNum >= 68 || (ageYears >= 14 && used <= 7500)) {
     outlook = ui.outlookFloor;
-  } else if (resaleScore >= 8.2 && retainedPctNum >= 45) {
+  } else if (ageYears <= 3) {
+    outlook = resaleScore >= 8.0 ? (ui.outlookEarlyStrong || ui.outlookSteady) : (ui.outlookEarlySteep || ui.outlookSteady);
+  } else if (ageYears <= 6) {
+    outlook = resaleScore >= 8.2 ? (ui.outlookMidStrong || ui.outlookSteady) : (ui.outlookMidSteady || ui.outlookSteady);
+  } else if (resaleScore >= 8.2 || (resaleScore >= 7.8 && retainedPctNum >= 45)) {
     outlook = ui.outlookStrong;
   }
 
