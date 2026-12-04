@@ -353,7 +353,7 @@ registerAutoDuelVehicle({
         fuelType: 'petrol',
         hp: 131,
         drivetrain: 'RWD',
-        engineBadge: '1.5L Petrol • 131 HP',
+        engineBadge: '1.5L SKYACTIV-G • 131 HP',
         engineSubLabel: {
           en: '1.5L SKYACTIV-G (08/2015–07/2018) • 6-MT • 150 Nm',
           de: '1.5L Sauger SKYACTIV-G (08/2015–07/2018) • 6-Gang • 150 Nm',
@@ -561,7 +561,7 @@ registerAutoDuelVehicle({
         fuelType: 'petrol',
         hp: 132,
         drivetrain: 'RWD',
-        engineBadge: '1.5L Petrol • 132 HP',
+        engineBadge: '1.5L SKYACTIV-G • 132 HP',
         engineSubLabel: {
           en: '1.5L SKYACTIV-G (08/2018–Present) • 6-MT • 152 Nm',
           de: '1.5L Sauger SKYACTIV-G (08/2018–Heute) • 6-Gang • 152 Nm',
@@ -782,7 +782,7 @@ registerAutoDuelVehicle({
         fuelType: 'petrol',
         hp: 160,
         drivetrain: 'RWD',
-        engineBadge: '2.0L Petrol • 160 HP',
+        engineBadge: '2.0L SKYACTIV-G • 160 HP',
         engineSubLabel: {
           en: '2.0L SKYACTIV-G (08/2015–07/2018) • 6-MT / 6-AT • 200 Nm',
           de: '2.0L Sauger SKYACTIV-G (08/2015–07/2018) • 6-Gang / 6-AT • 200 Nm',
@@ -1006,7 +1006,7 @@ registerAutoDuelVehicle({
         fuelType: 'petrol',
         hp: 184,
         drivetrain: 'RWD',
-        engineBadge: '2.0L Petrol • 184 HP',
+        engineBadge: '2.0L SKYACTIV-G • 184 HP',
         engineSubLabel: {
           en: '2.0L SKYACTIV-G (08/2018–06/2024) • 6-MT / 6-AT • 205 Nm',
           de: '2.0L Sauger SKYACTIV-G (08/2018–06/2024) • 6-Gang / 6-AT • 205 Nm',

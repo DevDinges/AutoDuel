@@ -1151,7 +1151,7 @@ registerAutoDuelVehicle({
         hp: 142,
         shortTitle: 'CIVIC 1.8 i-VTEC',
         fullName: '2014 Honda Civic 1.8 i-VTEC',
-        engineBadge: '1.8L i-VTEC NA • 142 HP',
+        engineBadge: '1.8L i-VTEC • 142 HP',
         engineSubLabel: {
           en: 'R18Z4 Naturally Aspirated Petrol • 6-MT • 174 Nm',
           de: 'R18Z4 Saugbenziner • 6-Gang-Schaltgetriebe • 174 Nm',
@@ -1646,7 +1646,7 @@ registerAutoDuelVehicle({
         hp: 100,
         shortTitle: 'CIVIC 1.4 i-VTEC',
         fullName: '2014 Honda Civic 1.4 i-VTEC',
-        engineBadge: '1.4L i-VTEC NA • 100 HP',
+        engineBadge: '1.4L i-VTEC • 100 HP',
         engineSubLabel: {
           en: 'L13Z4 Naturally Aspirated Petrol • 6-MT • 127 Nm',
           de: 'L13Z4 Saugbenziner • 6-Gang-Schaltgetriebe • 127 Nm',

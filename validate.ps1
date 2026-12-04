@@ -1359,6 +1359,18 @@ try {
   if ($msrpOutliers.Count -gt 0) { Add-Fail "originalMsrp.en must parse to a single Euro figure (5,000-300,000): $($msrpOutliers -join '; ')" }
   else { Add-Pass "All originalMsrp values parse cleanly within €5k-€300k" }
 
+  $badgeLeaks = @()
+  foreach ($bf in (@(Get-ChildItem -LiteralPath ./data/cars -Filter '*.js' -File) + @(Get-ChildItem -LiteralPath ./data/enthusiast-cars -Filter '*.js' -File))) {
+    $btxt = [IO.File]::ReadAllText($bf.FullName)
+    foreach ($bm in [regex]::Matches($btxt, "engineBadge:\s*'([^']*)'")) {
+      if ($bm.Groups[1].Value -match '\b(Petrol|Gasoline|NA)\b') {
+        $badgeLeaks += "$($bf.Name) ('$($bm.Groups[1].Value)')"
+      }
+    }
+  }
+  if ($badgeLeaks.Count -gt 0) { Add-Fail "engineBadge must use OEM designations without Petrol/Gasoline/NA: $($badgeLeaks -join '; ')" }
+  else { Add-Pass "Zero Petrol/Gasoline/NA leaks in engineBadge" }
+
   # 7b. Enthusiast-Car Showdown Roster & Schema Integrity
   $reqEnthKeys = @(
     'accelerationSpeed', 'throttlePowerband', 'gearboxEngagement', 'exhaustSoundCharacter',

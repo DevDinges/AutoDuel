@@ -1162,7 +1162,7 @@ registerAutoDuelVehicle({
         hp: 90,
         shortTitle: 'JAZZ 1.2 i-VTEC',
         fullName: '2011 Honda Jazz 1.2 i-VTEC',
-        engineBadge: '1.2L i-VTEC NA • 90 HP',
+        engineBadge: '1.2L i-VTEC • 90 HP',
         engineSubLabel: {
           en: 'L12B1 Chain NA (11/2008–09/2015) • 5-MT • 114 Nm',
           de: 'L12B1 Ketten-Saugmotor (11/2008–09/2015) • 5-Gang • 114 Nm',
@@ -1661,7 +1661,7 @@ registerAutoDuelVehicle({
         hp: 99,
         shortTitle: 'JAZZ 1.3 i-VTEC',
         fullName: '2011 Honda Jazz 1.3 i-VTEC',
-        engineBadge: '1.3L i-VTEC NA • 99 HP',
+        engineBadge: '1.3L i-VTEC • 99 HP',
         engineSubLabel: {
           en: 'L13Z1 Chain NA (11/2008–09/2015) • 5-MT / Opt. CVT • 127 Nm',
           de: 'L13Z1 Ketten-Saugmotor (11/2008–09/2015) • 5-Gang / Opt. CVT • 127 Nm',

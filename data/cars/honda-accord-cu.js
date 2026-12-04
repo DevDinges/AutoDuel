@@ -1043,7 +1043,7 @@ registerAutoDuelVehicle({
         hp: 156,
         shortTitle: 'ACCORD 2.0 i-VTEC',
         fullName: '2011 Honda Accord 2.0 i-VTEC',
-        engineBadge: '2.0L i-VTEC NA • 156 HP',
+        engineBadge: '2.0L i-VTEC • 156 HP',
         engineSubLabel: {
           en: 'R20A3 SOHC Chain NA (2008–2015) • 6-MT / Opt. 5-AT • 192 Nm',
           de: 'R20A3 SOHC-Ketten-Saugmotor (2008–2015) • 6-Gang / Opt. 5-AT • 192 Nm',
@@ -1548,7 +1548,7 @@ registerAutoDuelVehicle({
         hp: 201,
         shortTitle: 'ACCORD 2.4 i-VTEC',
         fullName: '2011 Honda Accord 2.4 i-VTEC',
-        engineBadge: '2.4L i-VTEC NA • 201 HP',
+        engineBadge: '2.4L i-VTEC • 201 HP',
         engineSubLabel: {
           en: 'K24Z3 DOHC Chain NA (2008–2015) • 6-MT / Opt. 5-AT • 234 Nm',
           de: 'K24Z3 DOHC-Ketten-Saugmotor (2008–2015) • 6-Gang / Opt. 5-AT • 234 Nm',

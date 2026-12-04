@@ -243,7 +243,7 @@ registerAutoDuelVehicle({
         fuelType: 'petrol',
         hp: 125,
         drivetrain: 'FWD',
-        engineBadge: '1.6L Petrol • 125 HP',
+        engineBadge: '1.6L VVT-i • 125 HP',
         engineSubLabel: {
           en: '1.6L Naturally Aspirated (05/2015–08/2020) • 6-MT • 155 Nm',
           de: '1.6L Sauger (05/2015–08/2020) • 6-Gang • 155 Nm',

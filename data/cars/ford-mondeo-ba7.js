@@ -2263,7 +2263,7 @@ registerAutoDuelVehicle({
         hp: 120,
         shortTitle: 'MONDEO 1.6 Ti-VCT',
         fullName: '2012 Ford Mondeo 1.6 Ti-VCT',
-        engineBadge: '1.6L Ti-VCT NA • 120 HP',
+        engineBadge: '1.6L Ti-VCT • 120 HP',
         engineSubLabel: {
           en: 'KGBA 1.6L Naturally Aspirated • 5-MT • 160 Nm',
           de: 'KGBA 1.6L Saugbenziner • 5-Gang • 160 Nm',
@@ -2738,7 +2738,7 @@ registerAutoDuelVehicle({
         hp: 145,
         shortTitle: 'MONDEO 2.0 DURATEC',
         fullName: '2012 Ford Mondeo 2.0',
-        engineBadge: '2.0L Duratec NA • 145 HP',
+        engineBadge: '2.0L Duratec • 145 HP',
         engineSubLabel: {
           en: 'AOBA 2.0L Naturally Aspirated • 5-MT • 185 Nm',
           de: 'AOBA 2.0L Saugbenziner • 5-Gang • 185 Nm',
@@ -4176,7 +4176,7 @@ registerAutoDuelVehicle({
         hp: 161,
         shortTitle: 'MONDEO 2.3 AUTO',
         fullName: '2012 Ford Mondeo 2.3',
-        engineBadge: '2.3L Duratec NA • 161 HP',
+        engineBadge: '2.3L Duratec • 161 HP',
         engineSubLabel: {
           en: 'SEBA 2.3L NA (03/2007–04/2010) • 6-Speed Aisin Auto • 208 Nm',
           de: 'SEBA 2.3L Saugmotor (03/2007–04/2010) • 6-Gang Aisin-Automatik • 208 Nm',
