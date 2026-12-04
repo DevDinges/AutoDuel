@@ -42,6 +42,21 @@ Confirm or clarify these inputs before writing files if anything is missing or a
 
 ---
 
+## Step 2.5 — Parallel Image Handoff: Google Flow Tutorial & 5 Standalone Prompts
+
+Whenever `/add-car` is invoked and raw images for `<id>` are **not** already staged in `assets/raw/`:
+
+1. **Before authoring any vehicle files**, output a concise **Google Flow Quick Tutorial** + **5 standalone copy-paste prompts** tailored to the requested vehicle (exact trim/facelift, OEM factory color, roof/body configuration, white EU license plate, modern concrete-and-glass AutoDuel showroom aesthetic, 16:9 widescreen, **front facing RIGHT** on Shots 1, 3, and 4, zero reference chaining).
+2. Instruct the user to save the 5 outputs into `assets/raw/` with exact filenames:
+   - `assets/raw/<id>.png` *(Shot 1 — Front-Side 3/4 facing right)*
+   - `assets/raw/<id>-front.png` *(Shot 2 — Straight-On Front)*
+   - `assets/raw/<id>-side.png` *(Shot 3 — Pure Side Profile facing right)*
+   - `assets/raw/<id>-side-rear.png` *(Shot 4 — Rear-Side 3/4 facing right)*
+   - `assets/raw/<id>-rear.png` *(Shot 5 — Straight-On Rear)*
+3. **Immediately proceed in parallel** to author `data/cars/<id>.js` (and `data/enthusiast-cars/<id>.js` if requested), run `calibrate-scores.ps1 -Apply` and `build-manifest.ps1`, and pause before `process-assets.ps1 -CarId <id>` + final `validate.ps1` until the user confirms the 5 images are saved in `assets/raw/`.
+
+---
+
 ## Step 3 — Process 5 Showroom WebPs + Thumbnail
 
 Generate standardized `1376×768` WebP renders (`q=0.88`) and the `600px` card thumbnail (`q=0.82`) with zero manual renaming:

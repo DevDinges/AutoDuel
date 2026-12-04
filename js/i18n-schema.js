@@ -3460,7 +3460,8 @@ const VEHICLE_TABS_I18N = {
       hatchback: 'vs. Compact Petrol Class Avg.',
       'hot-hatch': 'vs. Hot-Hatch Class Avg.',
       sedan: 'vs. Mid-Size / Exec Class Avg.',
-      suv: 'vs. Compact SUV Class Avg.'
+      suv: 'vs. Compact SUV Class Avg.',
+      roadster: 'vs. Roadster Class Avg.'
     },
     costsClassAvgLabel: 'Class baseline',
     costsRatingsTitle: 'Running Costs Sub-Ratings',
@@ -3568,7 +3569,8 @@ const VEHICLE_TABS_I18N = {
       hatchback: 'vs. Kompaktklasse-Benziner-Schnitt',
       'hot-hatch': 'vs. Kompaktsportler-Schnitt',
       sedan: 'vs. Mittelklasse-Schnitt',
-      suv: 'vs. Kompakt-SUV-Klassenschnitt'
+      suv: 'vs. Kompakt-SUV-Klassenschnitt',
+      roadster: 'vs. Roadster-Klassenschnitt'
     },
     costsClassAvgLabel: 'Klassen-Richtwert',
     costsRatingsTitle: 'Unterhaltskosten im Detail',
@@ -3676,7 +3678,8 @@ const VEHICLE_TABS_I18N = {
       hatchback: 'vs. средний бензин C-класса',
       'hot-hatch': 'vs. средний хот-хэтч',
       sedan: 'vs. средний D-класс',
-      suv: 'vs. средний компакт-кроссовер'
+      suv: 'vs. средний компакт-кроссовер',
+      roadster: 'vs. средний родстер'
     },
     costsClassAvgLabel: 'База класса',
     costsRatingsTitle: 'Оценки стоимости владения',
@@ -3737,6 +3740,6 @@ const SHARED_BUYER_FIT_CARDS = {
 };
 
 
-const CAR_TYPE_ORDER = ['subcompact', 'hatchback', 'hot-hatch', 'sedan', 'suv'];
+const CAR_TYPE_ORDER = ['subcompact', 'hatchback', 'hot-hatch', 'sedan', 'suv', 'roadster'];
 const ENTHUSIAST_CAR_TYPE_ORDER = ['hot-hatch', 'roadster', 'coupe', 'sports-sedan'];
 

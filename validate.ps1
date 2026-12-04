@@ -358,7 +358,7 @@ public static class JsInDepthValidator {
         }
 
         string carType = roster.ContainsKey("carType") ? Unquote(roster["carType"]) : "";
-        var allowedTypes = new HashSet<string>(new[] { "subcompact", "hatchback", "hot-hatch", "sedan", "suv" });
+        var allowedTypes = new HashSet<string>(new[] { "subcompact", "hatchback", "hot-hatch", "sedan", "suv", "roadster" });
         if (!allowedTypes.Contains(carType)) errs.Add(cid + ": invalid carType '" + carType + "'");
 
         string drive = roster.ContainsKey("drivetrain") ? Unquote(roster["drivetrain"]) : "";

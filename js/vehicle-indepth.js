@@ -1391,7 +1391,8 @@ function buildVehicleTabCostsHtml(car, vt) {
     hatchback:  { fuelL100: 7.0, tax: 120, ins: 600, service: 320 },
     'hot-hatch':{ fuelL100: 8.8, tax: 210, ins: 880, service: 520 },
     sedan:      { fuelL100: 7.8, tax: 175, ins: 690, service: 390 },
-    suv:        { fuelL100: 8.4, tax: 195, ins: 680, service: 380 }
+    suv:        { fuelL100: 8.4, tax: 195, ins: 680, service: 380 },
+    roadster:   { fuelL100: 7.4, tax: 155, ins: 720, service: 380 }
   };
   const segKey = getCarType(car);
   const segBase = SEGMENT_COST_BASELINES[segKey] || SEGMENT_COST_BASELINES.hatchback;
