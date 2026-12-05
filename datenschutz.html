@@ -98,7 +98,7 @@
           Für rein funktionale Zwecke speichert die Anwendung kleine Konfigurationswerte ausschließlich lokal in Ihrem eigenen Browser. Diese Daten werden nicht an einen eigenen Server übertragen:
         </p>
         <ul>
-          <li><span class="legal-code">localStorage</span>: gewählte Anzeigesprache (EN / DE / RU) sowie zwischengespeicherte Metadaten des letzten GitHub-Commits (DEV-Banner).</li>
+          <li><span class="legal-code">localStorage</span>: gewählte Anzeigesprache (EN / DE / RU), Tutorial-Fortschritt, lokale Zeitstempel zur Begrenzung von Fahrzeugvorschlägen (max. 3/Stunde) sowie zwischengespeicherte Metadaten des letzten GitHub-Commits (DEV-Banner).</li>
           <li><span class="legal-code">sessionStorage</span>: Status, ob das DEV-Hinweisbanner in der aktuellen Browser-Sitzung geschlossen wurde.</li>
         </ul>
         <p>
@@ -114,7 +114,20 @@
       </section>
 
       <section class="legal-section">
-        <h2>8. Ihre Rechte als betroffene Person</h2>
+        <h2>8. Fahrzeugvorschläge (Car-Request-Formular)</h2>
+        <p>
+          Über die Schaltfläche <em>„Auto vorschlagen“</em> können Sie unverbindlich Fahrzeugmodelle für <strong>autoduel.de</strong> vorschlagen (Marke, Modell, Baujahr, optional Baureihe/Code, gewünschte OEM-Farbe und eine kurze Nachricht ohne personenbezogene Daten).
+        </p>
+        <p>
+          Die Übermittlung erfolgt über einen <strong>Cloudflare Worker</strong> (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA; Übermittlung auf Grundlage des EU-US Data Privacy Framework bzw. von Standardvertragsklauseln) ohne Einsatz von Cookies. Zum Schutz vor Spam und Missbrauch (Begrenzung auf maximal 3 Anfragen pro Stunde) wird Ihre IP-Adresse ausschließlich flüchtig im Arbeitsspeicher mit einem täglich wechselnden Salt kryptographisch gehasht (<span class="legal-code">SHA-256</span>) und für maximal 60 Minuten gespeichert — eine Speicherung Ihrer Klartext-IP-Adresse findet nicht statt.
+        </p>
+        <p>
+          Geprüfte Vorschläge werden automatisiert als internes Ticket in ein <strong>privates Repository auf GitHub</strong> (Anbieter siehe Abschnitt 3) übertragen und nach Umsetzung oder Ablehnung gelöscht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Bearbeitung nutzerinitiierter Fahrzeugvorschläge sowie Spamschutz).
+        </p>
+      </section>
+
+      <section class="legal-section">
+        <h2>9. Ihre Rechte als betroffene Person</h2>
         <p>Sie haben mir gegenüber hinsichtlich der Sie betreffenden personenbezogenen Daten folgende Rechte nach der DSGVO:</p>
         <ul>
           <li>Recht auf Auskunft (Art. 15 DSGVO)</li>

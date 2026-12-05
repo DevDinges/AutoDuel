@@ -120,6 +120,23 @@
       </div>
 
       <div class="topbar-right">
+        <!-- Car Request Trigger -->
+        <button
+          type="button"
+          class="hud-pill-btn car-request-hud-btn"
+          id="car-request-open-btn"
+          aria-haspopup="dialog"
+          aria-controls="car-request-modal"
+          title="Request a Car"
+        >
+          <svg class="hud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          <span id="car-request-btn-label">Request Car</span>
+        </button>
+
         <!-- Priority Equalizer Trigger & Popover -->
         <div class="weight-menu-wrapper" id="weight-menu-wrapper">
           <button
@@ -287,7 +304,7 @@
                   <span class="home-kicker-dot" aria-hidden="true"></span>
                   <span class="home-kicker-label">EARLY ACCESS</span>
                   <span class="home-kicker-sep" aria-hidden="true">·</span>
-                  <span class="home-kicker-version">V1.5.3</span>
+                  <span class="home-kicker-version">V1.6</span>
                   <span class="home-kicker-arrow" aria-hidden="true">↗</span>
                 </a>
                 <div class="home-version-tooltip" id="home-version-tooltip" role="tooltip">
@@ -694,6 +711,69 @@
         <button type="button" class="engine-picker-close-btn" id="engine-picker-close-btn" aria-label="Close">✕</button>
       </div>
       <div class="engine-picker-list" id="engine-picker-list"></div>
+    </div>
+  </div>
+
+  <!-- Car Request Modal -->
+  <div class="car-request-modal" id="car-request-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="car-request-title">
+    <div class="car-request-backdrop" id="car-request-backdrop"></div>
+    <div class="car-request-dialog">
+      <div class="car-request-header">
+        <div>
+          <span class="car-request-kicker" id="car-request-kicker">COMMUNITY GARAGE</span>
+          <h2 class="car-request-title" id="car-request-title">Request a Vehicle</h2>
+        </div>
+        <button type="button" class="car-request-close-btn" id="car-request-close-btn" aria-label="Close">✕</button>
+      </div>
+      <form class="car-request-form" id="car-request-form" novalidate>
+        <div class="car-request-required-box">
+          <span class="car-request-group-kicker" id="car-req-required-kicker">REQUIRED</span>
+          <div class="car-request-grid car-request-grid-3">
+            <label class="car-request-field">
+              <span class="car-request-label"><span id="car-req-label-brand">Brand</span> <em class="car-req-star" aria-hidden="true">*</em></span>
+              <input type="text" id="car-req-brand" name="brand" maxlength="60" required autocomplete="off" placeholder="e.g. Audi" />
+            </label>
+            <label class="car-request-field">
+              <span class="car-request-label"><span id="car-req-label-model">Car Model</span> <em class="car-req-star" aria-hidden="true">*</em></span>
+              <input type="text" id="car-req-model" name="model" maxlength="80" required autocomplete="off" placeholder="e.g. A6" />
+            </label>
+            <label class="car-request-field">
+              <span class="car-request-label"><span id="car-req-label-year">Model Year(s)</span> <em class="car-req-star" aria-hidden="true">*</em></span>
+              <input type="text" id="car-req-year" name="year" maxlength="30" required autocomplete="off" placeholder="2012 / 2012–2016" />
+            </label>
+          </div>
+        </div>
+        <div class="car-request-divider" aria-hidden="true"></div>
+        <div class="car-request-grid">
+          <label class="car-request-field">
+            <span class="car-request-label"><span id="car-req-label-code">Chassis / Code</span> <span class="car-req-opt" id="car-req-opt-code">(optional)</span></span>
+            <input type="text" id="car-req-code" name="code" maxlength="40" autocomplete="off" placeholder="e.g. C8 / W204" />
+          </label>
+          <label class="car-request-field">
+            <span class="car-request-label"><span id="car-req-label-color">Favourite OEM Color</span> <span class="car-req-opt" id="car-req-opt-color">(optional)</span></span>
+            <input type="text" id="car-req-color" name="oemColor" maxlength="60" autocomplete="off" placeholder="e.g. Pearl White, Nardo Grey" />
+          </label>
+        </div>
+        <label class="car-request-field">
+          <span class="car-request-label-row">
+            <span class="car-request-label"><span id="car-req-label-message">Personal Message</span> <span class="car-req-opt" id="car-req-opt-message">(optional)</span></span>
+            <span class="car-request-counter" id="car-req-counter">0 / 500</span>
+          </span>
+          <textarea id="car-req-message" name="message" rows="3" maxlength="500" placeholder="Website feedback, bugs, errors, or anything else on your mind..."></textarea>
+        </label>
+        <div class="car-request-hp" aria-hidden="true">
+          <label>Website <input type="text" id="car-req-website" name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+        <p class="car-request-privacy" id="car-req-privacy">
+          <span id="car-req-privacy-text">Please do not enter personal data. Requests are processed via Cloudflare &amp; GitHub (max. 3/hour).</span>
+          <a href="datenschutz.html" target="_blank" rel="noopener noreferrer" id="car-req-privacy-link">Privacy Policy</a>
+        </p>
+        <div class="car-request-status" id="car-req-status" role="status" aria-live="polite" hidden></div>
+        <div class="car-request-actions">
+          <button type="button" class="car-request-cancel-btn" id="car-req-cancel-btn">Cancel</button>
+          <button type="submit" class="car-request-submit-btn" id="car-req-submit-btn">Send Request</button>
+        </div>
+      </form>
     </div>
   </div>
 

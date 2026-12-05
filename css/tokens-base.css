@@ -807,6 +807,7 @@ body {
 }
 
 body.is-home-view .topbar-left,
+body.is-home-view #car-request-open-btn,
 body.is-home-view #weight-menu-wrapper,
 body.is-home-view #class-menu-wrapper {
   opacity: 0;

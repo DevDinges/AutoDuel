@@ -381,20 +381,22 @@ function renderVehicleView() {
         ${buildForzaIndexBlock(idx, false)}
       </div>
 
-      <div class="vehicle-engine-block">
-        <div class="engine-config-header">
-          <span class="engine-config-title">${ui.engineLabel}</span>
-          <span class="engine-config-count">${formatEngineCount((baseCar.engines || []).length)}</span>
+      <div class="vehicle-powertrain-group" id="vehicle-powertrain-group">
+        <div class="vehicle-engine-block">
+          <div class="engine-config-header">
+            <span class="engine-config-title">${ui.engineLabel}</span>
+            <span class="engine-config-count">${formatEngineCount((baseCar.engines || []).length)}</span>
+          </div>
+          ${buildVehicleEngineDropdownHtml(baseCar, car.selectedEngineId)}
         </div>
-        ${buildVehicleEngineDropdownHtml(baseCar, car.selectedEngineId)}
-      </div>
 
-      <div class="vehicle-engine-block vehicle-gearbox-block">
-        <div class="engine-config-header">
-          <span class="engine-config-title">${ui.gearboxLabel}</span>
-          <span class="engine-config-count">${formatGearboxCount((car.availableGearboxes || []).length)}</span>
+        <div class="vehicle-engine-block vehicle-gearbox-block">
+          <div class="engine-config-header">
+            <span class="engine-config-title">${ui.gearboxLabel}</span>
+            <span class="engine-config-count">${formatGearboxCount((car.availableGearboxes || []).length)}</span>
+          </div>
+          ${buildVehicleGearboxDropdownHtml(baseCar, car, car.selectedGearboxId)}
         </div>
-        ${buildVehicleGearboxDropdownHtml(baseCar, car, car.selectedGearboxId)}
       </div>
 
       <div class="vehicle-paint-block">
@@ -582,6 +584,7 @@ function renderVehicleView() {
   }
 
   renderVehicleInDepthTabs(car);
+  if (typeof maybeStartPageTour === 'function') maybeStartPageTour('vehicle');
 }
 
 function buildVehiclePipBar(score, { variant = 'lime', compact = false } = {}) {
@@ -1769,13 +1772,13 @@ function renderVehicleInDepthTabs(car) {
 
   const tabDefs = [
     { id: 'overview', label: vt.tabs.overview },
-    { id: 'ratings', label: vt.tabs.ratings },
-    { id: 'specs', label: vt.tabs.specs },
     ...(isEnthusiastMode() ? [{ id: 'tuning', label: vt.tabs.tuning }] : []),
     { id: 'trims', label: vt.tabs.trims },
     { id: 'reliability', label: vt.tabs.reliability },
     { id: 'costs', label: vt.tabs.costs },
-    { id: 'market', label: vt.tabs.market }
+    { id: 'market', label: vt.tabs.market },
+    { id: 'ratings', label: vt.tabs.ratings },
+    { id: 'specs', label: vt.tabs.specs }
   ];
 
   tabsBar.hidden = false;

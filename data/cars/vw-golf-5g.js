@@ -2259,7 +2259,7 @@ registerAutoDuelVehicle({
                   { tier: 'yellow', km: '45,000–90,000 km / 3–6 yrs', action: 'Spark/glow plugs, brake fluid & intake inspection', cost: '€210–€320', ifIgnored: 'Misfires or sluggish cold starts', damageCost: '€600–€1,100' },
                   { tier: 'orange', km: '90,000–135,000 km / 6–9 yrs', action: 'Water pump / thermostat housing & coolant flush', cost: '€480–€780', ifIgnored: 'Coolant loss & head-gasket overheat', damageCost: '€1,800–€3,200' },
                   { tier: 'orange', km: '135,000–180,000 km / 9–12 yrs', action: 'Clutch / DSG service & front wishbone bushes', cost: '€650–€1,250', ifIgnored: 'Driveline judder or uneven tyre wear', damageCost: '€1,400+' },
-                  { tier: 'orange', km: '180,000–215,000 km / 11–14 yrs', action: 'Timing belt kit + tensioner & rear dampers', cost: '€620–€950', ifIgnored: 'Timing belt failure', damageCost: '€3,000–€4,800' },
+                  { tier: 'orange', km: '180,000–215,000 km / 11–14 yrs', action: 'Timing chain stretch inspection & rear dampers', cost: '€620–€950', ifIgnored: 'Chain rattle or timing skip', damageCost: '€3,000–€4,800' },
                   { tier: 'red', km: '215,000–250,000+ km / 13–16 yrs', action: 'Turbocharger / intake carbon clean & emissions check', cost: '€750–€1,450', ifIgnored: 'Boost loss or failed MOT emissions', damageCost: '€2,200–€3,800' }
                 ]
               },
@@ -2277,7 +2277,7 @@ registerAutoDuelVehicle({
                   { tier: 'yellow', km: '45.000–90.000 km / 3–6 J.', action: 'Zünd-/Glühkerzen & Bremsflüssigkeit erneuern', cost: '210–320 €', ifIgnored: 'Zündaussetzer oder zäher Kaltstart', damageCost: '600–1.100 €' },
                   { tier: 'orange', km: '90.000–135.000 km / 6–9 J.', action: 'Wasserpumpe / Thermostatgehäuse & Kühlmittel', cost: '480–780 €', ifIgnored: 'Kühlmittelverlust & Überhitzung', damageCost: '1.800–3.200 €' },
                   { tier: 'orange', km: '135.000–180.000 km / 9–12 J.', action: 'Kupplung / DSG-Service & Querlenkerbuchsen', cost: '650–1.250 €', ifIgnored: 'Rupfen oder Sägezahn-Verschleiß', damageCost: '1.400 €+' },
-                  { tier: 'orange', km: '180.000–215.000 km / 11–14 J.', action: 'Zahnriemen-Satz inkl. Spannrolle & Stoßdämpfer', cost: '620–950 €', ifIgnored: 'Zahnriemenriss / Motorschaden', damageCost: '3.000–4.800 €' },
+                  { tier: 'orange', km: '180.000–215.000 km / 11–14 J.', action: 'Steuerkette prüfen & Stoßdämpfer hinten', cost: '620–950 €', ifIgnored: 'Kettenrasseln / Steuerzeiten-Sprung', damageCost: '3.000–4.800 €' },
                   { tier: 'red', km: '215.000–250.000+ km / 13–16 J.', action: 'Turbolader / Ansaugtrakt-Reinigung & Abgasanlage', cost: '750–1.450 €', ifIgnored: 'Ladedruckverlust oder AU-Mangel', damageCost: '2.200–3.800 €' }
                 ]
               },
@@ -2295,7 +2295,7 @@ registerAutoDuelVehicle({
                   { tier: 'yellow', km: '45–90 тыс. км / 3–6 лет', action: 'Свечи и замена тормозной жидкости', cost: '€210–320', ifIgnored: 'Пропуски зажигания или трудный пуск', damageCost: '€600–1 100' },
                   { tier: 'orange', km: '90–135 тыс. км / 6–9 лет', action: 'Замена помпы / термостата и антифриза', cost: '€480–780', ifIgnored: 'Утечка антифриза и перегрев', damageCost: '€1 800–3 200' },
                   { tier: 'orange', km: '135–180 тыс. км / 9–12 лет', action: 'Сцепление / сервис DSG и сайлентблоки рычагов', cost: '€650–1 250', ifIgnored: 'Рывки трансмиссии и износ шин', damageCost: '€1 400+' },
-                  { tier: 'orange', km: '180–215 тыс. км / 11–14 лет', action: 'Комплект ГРМ и задние амортизаторы', cost: '€620–950', ifIgnored: 'Обрыв ремня ГРМ', damageCost: '€3 000–4 800' },
+                  { tier: 'orange', km: '180–215 тыс. км / 11–14 лет', action: 'Проверка цепи ГРМ и задние амортизаторы', cost: '€620–950', ifIgnored: 'Шум или перескок цепи ГРМ', damageCost: '€3 000–4 800' },
                   { tier: 'red', km: '215–250+ тыс. км / 13–16 лет', action: 'Ревизия турбины, чистка впуска и экологии', cost: '€750–1 450', ifIgnored: 'Потеря тяги или провал ТО', damageCost: '€2 200–3 800' }
                 ]
               }

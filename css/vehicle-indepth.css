@@ -276,6 +276,12 @@ html[data-theme="light"] .vehicle-telemetry-rail {
   border-top-color: var(--p1-accent);
 }
 
+.vehicle-powertrain-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 .vehicle-rail-watermark-clip {
   position: absolute;
   inset: 0;

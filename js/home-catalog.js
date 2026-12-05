@@ -1105,7 +1105,8 @@ function renderSmashPicker() {
 const PAGE_TOUR_DONE_KEYS = {
   showroom: 'autoduel_showroom_tour_done',
   ranking: 'autoduel_ranking_tour_done',
-  duel: 'autoduel_duel_tour_done'
+  duel: 'autoduel_duel_tour_done',
+  vehicle: 'autoduel_vehicle_tour_done'
 };
 const TOUR_HELP_HINT_SEEN_KEY = 'autoduel_tour_help_hint_seen';
 
@@ -1117,7 +1118,8 @@ let showroomTourWired = false;
 let showroomTourTimer = null;
 
 function getActiveTourPage() {
-  if (isHomeView || isVehicleView) return null;
+  if (isHomeView) return null;
+  if (isVehicleView) return 'vehicle';
   if (isRankingView) return 'ranking';
   const bothSelected = Boolean(selectedLeftId && selectedRightId);
   if (!bothSelected || smashPickerForceOpen) return 'showroom';
@@ -1208,6 +1210,39 @@ function getPageTourSteps(page = activeTourPage, includeHelp = activeTourInclude
         body: ui.tourDuelStep3Body || ''
       }
     ];
+  } else if (page === 'vehicle') {
+    const turntableCard = document.querySelector('#vehicle-hero .vehicle-turntable-card');
+    const powertrainGroup =
+      document.getElementById('vehicle-powertrain-group') ||
+      document.querySelector('#vehicle-hero .vehicle-engine-block');
+    const ctaStack = document.querySelector('#vehicle-hero .vehicle-rail-cta-stack');
+    const tabsBar = document.getElementById('vehicle-tabs-bar');
+    const tabsTarget = tabsBar && !tabsBar.hidden ? tabsBar : null;
+    if (!turntableCard || !powertrainGroup || !ctaStack) return [];
+    steps = [
+      {
+        el: turntableCard,
+        title: ui.tourVehicleStep1Title || '360° Turntable & Angles',
+        body: ui.tourVehicleStep1Body || ''
+      },
+      {
+        el: powertrainGroup,
+        title: ui.tourVehicleStep2Title || 'Engine & Gearbox Configuration',
+        body: ui.tourVehicleStep2Body || ''
+      },
+      {
+        el: ctaStack,
+        title: ui.tourVehicleStep3Title || 'Launch Duel or Compare Engines',
+        body: ui.tourVehicleStep3Body || ''
+      }
+    ];
+    if (tabsTarget) {
+      steps.push({
+        el: tabsTarget,
+        title: ui.tourVehicleStep4Title || 'In-Depth Tabs',
+        body: ui.tourVehicleStep4Body || ''
+      });
+    }
   }
 
   if (includeHelp && steps.length) {

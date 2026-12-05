@@ -195,6 +195,7 @@ function applyStaticTranslations() {
 
   if (typeof renderWeightEqualizer === 'function') renderWeightEqualizer();
   if (typeof syncTourHelpButton === 'function') syncTourHelpButton();
+  applyCarRequestTranslations(ui);
   renderHomeLanding();
 }
 
@@ -1166,6 +1167,7 @@ function closeAllMenusAndModals(skipHistory = false) {
   closeCarLightbox(skipHistory);
   closeStatDossier(skipHistory);
   closeEnginePickerModal(skipHistory);
+  closeCarRequestModal(skipHistory);
   closeSearchHelpPopover();
   hideCompareHint();
   document.querySelectorAll('.price-info-anchor.is-open').forEach((el) => el.classList.remove('is-open'));
@@ -1459,12 +1461,14 @@ function initAutoDuel() {
       }
     }
     const engPickerModal = document.getElementById('engine-picker-modal');
+    const carReqModal = document.getElementById('car-request-modal');
     const isInput = e.target && /^(INPUT|TEXTAREA|SELECT)$/i.test(e.target.tagName);
     if (
       isVehicleView &&
       !isInput &&
       (!dossierModal || !dossierModal.classList.contains('open')) &&
-      (!engPickerModal || !engPickerModal.classList.contains('open'))
+      (!engPickerModal || !engPickerModal.classList.contains('open')) &&
+      (!carReqModal || !carReqModal.classList.contains('open'))
     ) {
       if (e.key === 'ArrowLeft') {
         e.preventDefault();
@@ -1487,6 +1491,7 @@ function initAutoDuel() {
 
   initSpecHoverTooltip();
   initHomeDevBanner();
+  initCarRequestModal();
   try {
     const modeParam = new URLSearchParams(window.location.search).get('mode');
     if (modeParam === 'enthusiast') {
@@ -1498,6 +1503,227 @@ function initAutoDuel() {
     }
   } catch {}
   updateArena();
+}
+
+// ============================================================================
+// CAR REQUEST MODAL (DSGVO-Clean, Rate-Limited -> Cloudflare Worker)
+// ============================================================================
+// Paste your deployed Cloudflare Worker URL here after following worker/README.md:
+const CAR_REQUEST_ENDPOINT = 'https://autoduel-car-request.dev-danieldinges.workers.dev/';
+const CAR_REQUEST_RATE_KEY = 'autoduel_car_request_timestamps';
+const CAR_REQUEST_MAX_PER_HOUR = 3;
+const CAR_REQUEST_MIN_FILL_MS = 2500;
+
+let carRequestOpenedAt = 0;
+
+function applyCarRequestTranslations(ui) {
+  const btn = document.getElementById('car-request-open-btn');
+  const btnLbl = document.getElementById('car-request-btn-label');
+  if (btn) btn.title = ui.carRequestBtnTitle;
+  if (btnLbl) btnLbl.textContent = ui.carRequestBtn;
+
+  const setText = (id, val) => {
+    const el = document.getElementById(id);
+    if (el && val != null) el.textContent = val;
+  };
+  const setPh = (id, val) => {
+    const el = document.getElementById(id);
+    if (el && val != null) el.placeholder = val;
+  };
+
+  setText('car-request-kicker', ui.carRequestKicker);
+  setText('car-request-title', ui.carRequestTitle);
+  setText('car-req-required-kicker', ui.carRequestRequiredGroup);
+  setText('car-req-label-brand', ui.carRequestBrand);
+  setText('car-req-label-model', ui.carRequestModel);
+  setText('car-req-label-year', ui.carRequestYear);
+  setText('car-req-label-code', ui.carRequestCode);
+  setText('car-req-label-color', ui.carRequestColor);
+  setText('car-req-label-message', ui.carRequestMessage);
+  setText('car-req-opt-code', ui.carRequestOptional);
+  setText('car-req-opt-color', ui.carRequestOptional);
+  setText('car-req-opt-message', ui.carRequestOptional);
+  setText('car-req-privacy-text', ui.carRequestPrivacyText);
+  setText('car-req-privacy-link', ui.carRequestPrivacyLink);
+  setText('car-req-cancel-btn', ui.carRequestCancel);
+
+  const submitBtn = document.getElementById('car-req-submit-btn');
+  if (submitBtn && !submitBtn.disabled) {
+    submitBtn.textContent = ui.carRequestSubmit;
+  }
+
+  setPh('car-req-brand', ui.carRequestBrandPh);
+  setPh('car-req-model', ui.carRequestModelPh);
+  setPh('car-req-year', ui.carRequestYearPh);
+  setPh('car-req-code', ui.carRequestCodePh);
+  setPh('car-req-color', ui.carRequestColorPh);
+  setPh('car-req-message', ui.carRequestMessagePh);
+}
+
+function getRecentCarRequestTimestamps() {
+  const cutoff = Date.now() - 3600 * 1000;
+  try {
+    const raw = localStorage.getItem(CAR_REQUEST_RATE_KEY);
+    const arr = raw ? JSON.parse(raw) : [];
+    return Array.isArray(arr) ? arr.filter((ts) => typeof ts === 'number' && ts > cutoff) : [];
+  } catch {
+    return [];
+  }
+}
+
+function recordCarRequestTimestamp() {
+  const recent = getRecentCarRequestTimestamps();
+  recent.push(Date.now());
+  try {
+    localStorage.setItem(CAR_REQUEST_RATE_KEY, JSON.stringify(recent));
+  } catch {}
+}
+
+function setCarRequestStatus(type, msg) {
+  const box = document.getElementById('car-req-status');
+  if (!box) return;
+  if (!msg) {
+    box.hidden = true;
+    box.textContent = '';
+    box.className = 'car-request-status';
+    return;
+  }
+  box.hidden = false;
+  box.textContent = msg;
+  box.className = `car-request-status ${type === 'success' ? 'is-success' : 'is-error'}`;
+}
+
+function openCarRequestModal() {
+  closeAllMenusAndModals(true);
+  const modal = document.getElementById('car-request-modal');
+  if (!modal) return;
+  carRequestOpenedAt = Date.now();
+  setCarRequestStatus(null, '');
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  pushModalHistory('car-request');
+  const brandInput = document.getElementById('car-req-brand');
+  if (brandInput) setTimeout(() => brandInput.focus(), 40);
+}
+
+function closeCarRequestModal(skipHistory = false) {
+  const modal = document.getElementById('car-request-modal');
+  if (!modal) return;
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  popModalHistory('car-request', skipHistory);
+}
+
+function initCarRequestModal() {
+  const openBtn = document.getElementById('car-request-open-btn');
+  const closeBtn = document.getElementById('car-request-close-btn');
+  const backdrop = document.getElementById('car-request-backdrop');
+  const cancelBtn = document.getElementById('car-req-cancel-btn');
+  const form = document.getElementById('car-request-form');
+  const msgInput = document.getElementById('car-req-message');
+  const counterEl = document.getElementById('car-req-counter');
+
+  if (openBtn) openBtn.addEventListener('click', () => openCarRequestModal());
+  if (closeBtn) closeBtn.addEventListener('click', () => closeCarRequestModal());
+  if (backdrop) backdrop.addEventListener('click', () => closeCarRequestModal());
+  if (cancelBtn) cancelBtn.addEventListener('click', () => closeCarRequestModal());
+
+  if (msgInput && counterEl) {
+    const syncCounter = () => {
+      counterEl.textContent = `${msgInput.value.length} / 500`;
+    };
+    msgInput.addEventListener('input', syncCounter);
+    syncCounter();
+  }
+
+  if (form) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const ui = t();
+      setCarRequestStatus(null, '');
+
+      const brand = (document.getElementById('car-req-brand')?.value || '').trim();
+      const model = (document.getElementById('car-req-model')?.value || '').trim();
+      const year = (document.getElementById('car-req-year')?.value || '').trim();
+      const code = (document.getElementById('car-req-code')?.value || '').trim();
+      const oemColor = (document.getElementById('car-req-color')?.value || '').trim();
+      const message = (document.getElementById('car-req-message')?.value || '').trim();
+      const website = (document.getElementById('car-req-website')?.value || '').trim();
+
+      if (website) {
+        form.reset();
+        if (counterEl) counterEl.textContent = '0 / 500';
+        setCarRequestStatus('success', ui.carRequestSuccess);
+        return;
+      }
+
+      if (!brand || !model || !year) {
+        setCarRequestStatus('error', ui.carRequestErrRequired);
+        return;
+      }
+
+      const elapsedMs = Date.now() - carRequestOpenedAt;
+      if (elapsedMs < CAR_REQUEST_MIN_FILL_MS) {
+        setCarRequestStatus('error', ui.carRequestErrTooFast);
+        return;
+      }
+
+      if (getRecentCarRequestTimestamps().length >= CAR_REQUEST_MAX_PER_HOUR) {
+        setCarRequestStatus('error', ui.carRequestErrRateLimit);
+        return;
+      }
+
+      if (!CAR_REQUEST_ENDPOINT) {
+        setCarRequestStatus('error', ui.carRequestErrNotConfigured);
+        return;
+      }
+
+      const submitBtn = document.getElementById('car-req-submit-btn');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = ui.carRequestSending;
+      }
+
+      try {
+        const res = await fetch(CAR_REQUEST_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            brand,
+            model,
+            year,
+            code,
+            oemColor,
+            message,
+            website,
+            lang: currentLang,
+            elapsedMs
+          })
+        });
+
+        if (res.status === 429) {
+          setCarRequestStatus('error', ui.carRequestErrRateLimit);
+          return;
+        }
+        if (!res.ok) {
+          setCarRequestStatus('error', ui.carRequestErrNetwork);
+          return;
+        }
+
+        recordCarRequestTimestamp();
+        form.reset();
+        if (counterEl) counterEl.textContent = '0 / 500';
+        setCarRequestStatus('success', ui.carRequestSuccess);
+      } catch {
+        setCarRequestStatus('error', ui.carRequestErrNetwork);
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = t().carRequestSubmit;
+        }
+      }
+    });
+  }
 }
 
 document.addEventListener('DOMContentLoaded', initAutoDuel);

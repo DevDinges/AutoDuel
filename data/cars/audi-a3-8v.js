@@ -4340,7 +4340,7 @@ registerAutoDuelVehicle({
               ru: ['Gen3 без масложора 8P', 'Проверить корпус помпы']
             },
             specBreakdown: {
-              engineName: { specs: [{ k: 'engineCode', v: 'CJSA / CJSB (EA888 Gen3) · 1,798 cc' }, { k: 'architecture', v: { en: 'Inline-4 Cast-Iron · Dual Port+Direct Injection (Chain)', de: 'Reihenvierzylinder Grauguss · Dual-Einspritzung (Kette)', ru: 'Рядный 4-цил. чугун · Комбинированный впрыск (Цепь)' } }], note: { en: 'Huge leap over the 8P 1.8 TFSI: EA888 Gen3 fixed the oil-ring and chain disasters, and dual injection keeps intake valves clean.', de: 'Riesensprung gegenüber dem 8P: Der EA888 Gen3 löst Ölverbrauchs- und Kettenprobleme und hält Ventile per Dual-Einspritzung sauber.', ru: 'Огромный шаг вперёд после 8P: EA888 Gen3 избавился от масложора и проблем цепи, а двойной впрыск чистит клапаны.' } },
+              engineName: { specs: [{ k: 'engineCode', v: 'CJSA (EA888 Gen3) · 1,798 cc' }, { k: 'architecture', v: { en: 'Inline-4 Cast-Iron · Dual Port+Direct Injection (Chain)', de: 'Reihenvierzylinder Grauguss · Dual-Einspritzung (Kette)', ru: 'Рядный 4-цил. чугун · Комбинированный впрыск (Цепь)' } }], note: { en: 'Huge leap over the 8P 1.8 TFSI: EA888 Gen3 fixed the oil-ring and chain disasters, and dual injection keeps intake valves clean.', de: 'Riesensprung gegenüber dem 8P: Der EA888 Gen3 löst Ölverbrauchs- und Kettenprobleme und hält Ventile per Dual-Einspritzung sauber.', ru: 'Огромный шаг вперёд после 8P: EA888 Gen3 избавился от масложора и проблем цепи, а двойной впрыск чистит клапаны.' } },
               forcedInduction: '@turboPetrol', injection: '@directInjPetrol', timingDrive: '@timingDynamic'
             },
             dossier: {
