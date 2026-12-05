@@ -1014,9 +1014,11 @@ function syncRankingBoardsArrows() {
 }
 
 function setRankingWeightsSpotlight(active) {
+  const isActive = Boolean(active);
   const btn = document.getElementById('weight-menu-toggle-btn');
-  if (!btn) return;
-  btn.classList.toggle('is-weights-spotlight', Boolean(active));
+  if (btn) btn.classList.toggle('is-weights-spotlight', isActive);
+  const ctaBtn = document.getElementById('ranking-weights-cta-btn');
+  if (ctaBtn) ctaBtn.classList.toggle('is-weights-spotlight', isActive);
 }
 
 function bindTop10RankingEvents() {

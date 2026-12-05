@@ -59,6 +59,7 @@ Use the `GEMINI.md` Pre-Execution Gate (assumptions / questions / plan) before s
 ## Upcoming Roadmap & Homepage Modes
 - [x] **Version 1.2: Top 10 Ranking** — Interactive leaderboard with 7 boards (`Overall` with live Priority Weights, `Best Engines`, `Lowest Fuel`, `Fastest 0–100`, `Biggest Boot`, `Best Towing`, `Best Under €10k`), Podium Top 3 + `#4–#10` rows, body/fuel/`Best per Model` filters, In-Depth click, and `+ Duel` quick-assign.
 - [x] **Version 1.6: In-Depth Tutorial, Tab Reorder & Car Request Form** — 4-step In-Depth View spotlight tutorial, reordered 7-tab bar, German „Auto tauschen“ tutorial fix, and DSGVO-compliant Car Request modal + Cloudflare Worker.
+- [x] **Version 1.6.1: Showroom Fuel Dots, Multi-Car Request & UI Polish** — Fuel-type indicator dots with hover tooltips on showroom cards, C2 orange showroom hover, 5px Forza-lime filter scrollbar, brand-prefixed `Peugeot 308 GTi` / `Honda Civic Type-R` / `VW Golf VII GTI / R` labels, Top 10 center `GEWICHTUNG` spotlight sync, German equalizer copy updates, and scrollable up-to-3-car Request a Vehicle modal with OEM tooltip.
 - [ ] **Version 1.3: Car Suggestion** — Interactive personality / psychology test with 1–5 priority sliders (e.g., *"How important is reliability for you?"*) and cascading branching questions (e.g., *"Will you be towing stuff?"* → *"Yes, a lot"* / *"Maybe"* / *"No"* → *"How much and how heavy of stuff will you tow?"*) to match users to their ideal car within minutes.
 - [ ] **Version 2.0 (Major Update): Smartphone / Mobile Optimization** — Full mobile-first layout, responsive navigation, and touch ergonomics pass across Homepage, Showroom, Vehicle In-Depth, Compare Arena, and Top 10 Ranking.
 - [ ] **Homepage Split Vehicle Stages:** Rework the Homepage box to split into separate vehicle stages — one for used cars, one for new cars, and one for enthusiasts (per new box).
@@ -68,4 +69,4 @@ Use the `GEMINI.md` Pre-Execution Gate (assumptions / questions / plan) before s
 ---
 
 ## Status
-- **V1.6 Ready:** `21` everyday cars (`173` engines) + `3` enthusiast cars, passing `./validate.ps1` with exit `0` and `0` warnings.
+- **V1.6.1 Ready:** `21` everyday cars (`173` engines) + `3` enthusiast cars, passing `./validate.ps1` with exit `0` and `0` warnings.

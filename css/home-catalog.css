@@ -1292,22 +1292,48 @@ html[data-theme="light"] .search-help-chip:hover {
   overflow-x: auto;
   overflow-y: hidden;
   scroll-behavior: smooth;
-  scrollbar-width: thin;
-  scrollbar-color: var(--topbar-border-strong) transparent;
-  padding-bottom: 2px;
+  scrollbar-width: auto;
+  scrollbar-color: auto;
+  padding-bottom: 5px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .catalog-filter-pills {
+    scrollbar-width: thin;
+    scrollbar-color: var(--forza-lime) transparent;
+  }
 }
 
 .catalog-filter-pills::-webkit-scrollbar {
-  height: 4px;
+  height: 5px;
+}
+
+.catalog-filter-pills::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 .catalog-filter-pills::-webkit-scrollbar-track {
-  background: transparent;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+}
+
+html[data-theme="light"] .catalog-filter-pills::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.1);
 }
 
 .catalog-filter-pills::-webkit-scrollbar-thumb {
-  background: var(--topbar-border-strong);
+  background: var(--forza-lime);
   border-radius: 999px;
+}
+
+html[data-theme="light"] .catalog-filter-pills::-webkit-scrollbar-thumb {
+  background: var(--topbar-lime-brand);
+}
+
+.catalog-filter-pills::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.12);
 }
 
 .filter-pill-btn {
@@ -1512,6 +1538,11 @@ html[data-theme="light"] .search-help-chip:hover {
   z-index: 2;
   border-color: var(--topbar-c1);
   box-shadow: 0 12px 28px rgba(0, 180, 255, 0.16);
+}
+
+#smash-car-grid.target-p2 .smash-car-tile:hover {
+  border-color: var(--p2-accent);
+  box-shadow: 0 12px 28px rgba(255, 140, 0, 0.2);
 }
 
 .smash-car-tile.selected-p1 {
@@ -1893,6 +1924,51 @@ html[data-theme="light"] .forza-index-block .fib-score {
   letter-spacing: 0.02em;
   line-height: 1.05;
   color: var(--text-main);
+}
+
+.catalog-card-fuel-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: 3px;
+  background: rgba(11, 14, 19, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.38);
+}
+
+.catalog-fuel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+
+.catalog-fuel-dot:hover {
+  transform: scale(1.22);
+  filter: brightness(1.15);
+}
+
+.catalog-fuel-dot.fuel-petrol {
+  background: #f97316;
+  box-shadow: 0 0 6px rgba(249, 115, 22, 0.55);
+}
+
+.catalog-fuel-dot.fuel-diesel {
+  background: #22c55e;
+  box-shadow: 0 0 6px rgba(34, 197, 94, 0.55);
+}
+
+.catalog-fuel-dot.fuel-hybrid {
+  background: #2dd4bf;
+  box-shadow: 0 0 6px rgba(45, 212, 191, 0.55);
 }
 
 .catalog-card-meta {

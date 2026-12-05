@@ -1513,8 +1513,136 @@ const CAR_REQUEST_ENDPOINT = 'https://autoduel-car-request.dev-danieldinges.work
 const CAR_REQUEST_RATE_KEY = 'autoduel_car_request_timestamps';
 const CAR_REQUEST_MAX_PER_HOUR = 3;
 const CAR_REQUEST_MIN_FILL_MS = 2500;
+const CAR_REQUEST_MAX_VEHICLES = 3;
 
 let carRequestOpenedAt = 0;
+
+function syncCarRequestExtraUI() {
+  const scrollWrap = document.getElementById('car-req-vehicles-scroll');
+  const list = document.getElementById('car-req-extra-list');
+  const addBtn = document.getElementById('car-req-add-btn');
+  const countEl = document.getElementById('car-req-add-count');
+  const v1Title = document.getElementById('car-req-vehicle1-title');
+  const ui = t();
+  if (v1Title) {
+    v1Title.textContent = `${ui.carRequestVehicleLabel || 'VEHICLE'} #1`;
+  }
+  const cards = list ? Array.from(list.querySelectorAll('.car-request-extra-card')) : [];
+  cards.forEach((card, idx) => {
+    const slot = idx + 2;
+    card.dataset.vehicleSlot = String(slot);
+    const titleEl = card.querySelector('.car-request-extra-title');
+    if (titleEl) {
+      titleEl.textContent = `${ui.carRequestVehicleLabel || 'VEHICLE'} #${slot}`;
+    }
+  });
+  if (scrollWrap) {
+    scrollWrap.classList.toggle('has-extra', cards.length > 0);
+  }
+  const total = 1 + cards.length;
+  if (countEl) countEl.textContent = `${total} / ${CAR_REQUEST_MAX_VEHICLES}`;
+  if (addBtn) {
+    const atMax = total >= CAR_REQUEST_MAX_VEHICLES;
+    addBtn.hidden = atMax;
+    addBtn.disabled = atMax;
+  }
+}
+
+function createCarRequestExtraCard(ui) {
+  const card = document.createElement('div');
+  card.className = 'car-request-extra-card';
+  card.innerHTML = `
+    <div class="car-request-extra-header">
+      <span class="car-request-extra-title"></span>
+      <button type="button" class="car-request-remove-btn" data-req-role="remove"></button>
+    </div>
+    <div class="car-request-required-box">
+      <span class="car-request-group-kicker" data-req-role="requiredKicker"></span>
+      <div class="car-request-grid car-request-grid-3">
+        <label class="car-request-field">
+          <span class="car-request-label"><span data-req-role="labelBrand"></span> <em class="car-req-star" aria-hidden="true">*</em></span>
+          <input type="text" data-req-field="brand" maxlength="60" required autocomplete="off" />
+        </label>
+        <label class="car-request-field">
+          <span class="car-request-label"><span data-req-role="labelModel"></span> <em class="car-req-star" aria-hidden="true">*</em></span>
+          <input type="text" data-req-field="model" maxlength="80" required autocomplete="off" />
+        </label>
+        <label class="car-request-field">
+          <span class="car-request-label"><span data-req-role="labelYear"></span> <em class="car-req-star" aria-hidden="true">*</em></span>
+          <input type="text" data-req-field="year" maxlength="30" required autocomplete="off" />
+        </label>
+      </div>
+    </div>
+    <div class="car-request-grid">
+      <label class="car-request-field">
+        <span class="car-request-label"><span data-req-role="labelCode"></span> <span class="car-req-opt" data-req-role="optCode"></span></span>
+        <input type="text" data-req-field="code" maxlength="40" autocomplete="off" />
+      </label>
+      <label class="car-request-field">
+        <span class="car-request-label"><span data-req-role="labelColor"></span> <span class="car-req-opt" data-req-role="optColor"></span></span>
+        <input type="text" data-req-field="oemColor" maxlength="60" autocomplete="off" />
+      </label>
+    </div>
+  `;
+  applyCarRequestExtraCardTranslations(card, ui);
+  const removeBtn = card.querySelector('[data-req-role="remove"]');
+  if (removeBtn) {
+    removeBtn.addEventListener('click', () => {
+      card.remove();
+      syncCarRequestExtraUI();
+    });
+  }
+  return card;
+}
+
+function applyCarRequestColorLabel(el, ui) {
+  if (!el) return;
+  const label = ui.carRequestColor || 'Favourite OEM Color';
+  const tip = ui.carRequestOemTip || '';
+  if (!tip) {
+    el.textContent = label;
+    return;
+  }
+  const escapedTip = tip
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;');
+  const match = label.match(/(OEM|заводской)/i);
+  if (!match) {
+    el.textContent = label;
+    return;
+  }
+  const idx = match.index;
+  const token = match[0];
+  const before = label.slice(0, idx).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const after = label.slice(idx + token.length).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  el.innerHTML = `${before}<span class="car-req-oem-hint" tabindex="0" data-tip="${escapedTip}" aria-label="${escapedTip}">${token}</span>${after}`;
+}
+
+function applyCarRequestExtraCardTranslations(card, ui) {
+  const setRoleText = (role, val) => {
+    const el = card.querySelector(`[data-req-role="${role}"]`);
+    if (el && val != null) el.textContent = val;
+  };
+  const setFieldPh = (field, val) => {
+    const el = card.querySelector(`[data-req-field="${field}"]`);
+    if (el && val != null) el.placeholder = val;
+  };
+  setRoleText('remove', ui.carRequestRemoveCar || 'Remove');
+  setRoleText('requiredKicker', ui.carRequestRequiredGroup);
+  setRoleText('labelBrand', ui.carRequestBrand);
+  setRoleText('labelModel', ui.carRequestModel);
+  setRoleText('labelYear', ui.carRequestYear);
+  setRoleText('labelCode', ui.carRequestCode);
+  applyCarRequestColorLabel(card.querySelector('[data-req-role="labelColor"]'), ui);
+  setRoleText('optCode', ui.carRequestOptional);
+  setRoleText('optColor', ui.carRequestOptional);
+  setFieldPh('brand', ui.carRequestBrandPh);
+  setFieldPh('model', ui.carRequestModelPh);
+  setFieldPh('year', ui.carRequestYearPh);
+  setFieldPh('code', ui.carRequestCodePh);
+  setFieldPh('oemColor', ui.carRequestColorPh);
+}
 
 function applyCarRequestTranslations(ui) {
   const btn = document.getElementById('car-request-open-btn');
@@ -1538,7 +1666,7 @@ function applyCarRequestTranslations(ui) {
   setText('car-req-label-model', ui.carRequestModel);
   setText('car-req-label-year', ui.carRequestYear);
   setText('car-req-label-code', ui.carRequestCode);
-  setText('car-req-label-color', ui.carRequestColor);
+  applyCarRequestColorLabel(document.getElementById('car-req-label-color'), ui);
   setText('car-req-label-message', ui.carRequestMessage);
   setText('car-req-opt-code', ui.carRequestOptional);
   setText('car-req-opt-color', ui.carRequestOptional);
@@ -1558,6 +1686,15 @@ function applyCarRequestTranslations(ui) {
   setPh('car-req-code', ui.carRequestCodePh);
   setPh('car-req-color', ui.carRequestColorPh);
   setPh('car-req-message', ui.carRequestMessagePh);
+  setText('car-req-add-btn', ui.carRequestAddCar || '+ Add Another Car');
+
+  const extraList = document.getElementById('car-req-extra-list');
+  if (extraList) {
+    extraList.querySelectorAll('.car-request-extra-card').forEach((card) => {
+      applyCarRequestExtraCardTranslations(card, ui);
+    });
+  }
+  syncCarRequestExtraUI();
 }
 
 function getRecentCarRequestTimestamps() {
@@ -1622,11 +1759,30 @@ function initCarRequestModal() {
   const form = document.getElementById('car-request-form');
   const msgInput = document.getElementById('car-req-message');
   const counterEl = document.getElementById('car-req-counter');
+  const addBtn = document.getElementById('car-req-add-btn');
+  const extraList = document.getElementById('car-req-extra-list');
 
   if (openBtn) openBtn.addEventListener('click', () => openCarRequestModal());
   if (closeBtn) closeBtn.addEventListener('click', () => closeCarRequestModal());
   if (backdrop) backdrop.addEventListener('click', () => closeCarRequestModal());
   if (cancelBtn) cancelBtn.addEventListener('click', () => closeCarRequestModal());
+
+  if (addBtn && extraList) {
+    addBtn.addEventListener('click', () => {
+      const currentCount = 1 + extraList.querySelectorAll('.car-request-extra-card').length;
+      if (currentCount >= CAR_REQUEST_MAX_VEHICLES) return;
+      const card = createCarRequestExtraCard(t());
+      extraList.appendChild(card);
+      syncCarRequestExtraUI();
+      const scrollWrap = document.getElementById('car-req-vehicles-scroll');
+      if (scrollWrap) {
+        scrollWrap.scrollTo({ top: scrollWrap.scrollHeight, behavior: 'smooth' });
+      }
+      const brandInput = card.querySelector('[data-req-field="brand"]');
+      if (brandInput) brandInput.focus();
+    });
+  }
+  syncCarRequestExtraUI();
 
   if (msgInput && counterEl) {
     const syncCounter = () => {
@@ -1650,8 +1806,20 @@ function initCarRequestModal() {
       const message = (document.getElementById('car-req-message')?.value || '').trim();
       const website = (document.getElementById('car-req-website')?.value || '').trim();
 
+      const extraVehicles = extraList
+        ? Array.from(extraList.querySelectorAll('.car-request-extra-card')).map((card) => ({
+            brand: (card.querySelector('[data-req-field="brand"]')?.value || '').trim(),
+            model: (card.querySelector('[data-req-field="model"]')?.value || '').trim(),
+            year: (card.querySelector('[data-req-field="year"]')?.value || '').trim(),
+            code: (card.querySelector('[data-req-field="code"]')?.value || '').trim(),
+            oemColor: (card.querySelector('[data-req-field="oemColor"]')?.value || '').trim()
+          }))
+        : [];
+
       if (website) {
         form.reset();
+        if (extraList) extraList.innerHTML = '';
+        syncCarRequestExtraUI();
         if (counterEl) counterEl.textContent = '0 / 500';
         setCarRequestStatus('success', ui.carRequestSuccess);
         return;
@@ -1661,6 +1829,24 @@ function initCarRequestModal() {
         setCarRequestStatus('error', ui.carRequestErrRequired);
         return;
       }
+
+      if (extraVehicles.some((v) => !v.brand || !v.model || !v.year)) {
+        setCarRequestStatus('error', ui.carRequestErrExtraRequired || ui.carRequestErrRequired);
+        return;
+      }
+
+      const packedMessage = extraVehicles.length
+        ? (
+            extraVehicles
+              .map((v, idx) => {
+                let line = `[+Car ${idx + 2}] ${v.brand} ${v.model} (${v.year})`;
+                if (v.code) line += ` | Code: ${v.code}`;
+                if (v.oemColor) line += ` | Color: ${v.oemColor}`;
+                return line;
+              })
+              .join('\n') + (message ? `\n\n${message}` : '')
+          ).slice(0, 500)
+        : message;
 
       const elapsedMs = Date.now() - carRequestOpenedAt;
       if (elapsedMs < CAR_REQUEST_MIN_FILL_MS) {
@@ -1694,7 +1880,7 @@ function initCarRequestModal() {
             year,
             code,
             oemColor,
-            message,
+            message: packedMessage,
             website,
             lang: currentLang,
             elapsedMs
@@ -1712,6 +1898,8 @@ function initCarRequestModal() {
 
         recordCarRequestTimestamp();
         form.reset();
+        if (extraList) extraList.innerHTML = '';
+        syncCarRequestExtraUI();
         if (counterEl) counterEl.textContent = '0 / 500';
         setCarRequestStatus('success', ui.carRequestSuccess);
       } catch {

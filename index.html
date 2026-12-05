@@ -23,11 +23,11 @@
   <meta name="twitter:description" content="Gebrauchtwagen, Motoren &amp; Getriebe im Direktduell — 5 Kategorien, 19 Bewertungen, Schwachstellen &amp; Reparaturkosten." />
   <meta name="twitter:image" content="https://autoduel.de/og-preview.jpg" />
   <link rel="stylesheet" href="css/tokens-base.css?v=20261203v3" />
-  <link rel="stylesheet" href="css/home-catalog.css?v=20261204v1" />
+  <link rel="stylesheet" href="css/home-catalog.css?v=20261205v1" />
   <link rel="stylesheet" href="css/duel-arena.css?v=20261127v19" />
-  <link rel="stylesheet" href="css/modals-popovers.css?v=20261203v1" />
+  <link rel="stylesheet" href="css/modals-popovers.css?v=20261205v1" />
   <link rel="stylesheet" href="css/vehicle-indepth.css?v=20261127v19" />
-  <link rel="stylesheet" href="css/top10-ranking.css?v=20261204v1" />
+  <link rel="stylesheet" href="css/top10-ranking.css?v=20261205v1" />
 </head>
 <body class="is-home-view">
   <!-- Armored Split-Door Intro Overlay (Plays on initial load/refresh) -->
@@ -304,7 +304,7 @@
                   <span class="home-kicker-dot" aria-hidden="true"></span>
                   <span class="home-kicker-label">EARLY ACCESS</span>
                   <span class="home-kicker-sep" aria-hidden="true">·</span>
-                  <span class="home-kicker-version">V1.6</span>
+                  <span class="home-kicker-version">V1.6.1</span>
                   <span class="home-kicker-arrow" aria-hidden="true">↗</span>
                 </a>
                 <div class="home-version-tooltip" id="home-version-tooltip" role="tooltip">
@@ -726,33 +726,44 @@
         <button type="button" class="car-request-close-btn" id="car-request-close-btn" aria-label="Close">✕</button>
       </div>
       <form class="car-request-form" id="car-request-form" novalidate>
-        <div class="car-request-required-box">
-          <span class="car-request-group-kicker" id="car-req-required-kicker">REQUIRED</span>
-          <div class="car-request-grid car-request-grid-3">
-            <label class="car-request-field">
-              <span class="car-request-label"><span id="car-req-label-brand">Brand</span> <em class="car-req-star" aria-hidden="true">*</em></span>
-              <input type="text" id="car-req-brand" name="brand" maxlength="60" required autocomplete="off" placeholder="e.g. Audi" />
-            </label>
-            <label class="car-request-field">
-              <span class="car-request-label"><span id="car-req-label-model">Car Model</span> <em class="car-req-star" aria-hidden="true">*</em></span>
-              <input type="text" id="car-req-model" name="model" maxlength="80" required autocomplete="off" placeholder="e.g. A6" />
-            </label>
-            <label class="car-request-field">
-              <span class="car-request-label"><span id="car-req-label-year">Model Year(s)</span> <em class="car-req-star" aria-hidden="true">*</em></span>
-              <input type="text" id="car-req-year" name="year" maxlength="30" required autocomplete="off" placeholder="2012 / 2012–2016" />
-            </label>
+        <div class="car-request-vehicles-scroll" id="car-req-vehicles-scroll">
+          <div class="car-request-extra-card is-vehicle-1">
+            <div class="car-request-extra-header">
+              <span class="car-request-extra-title" id="car-req-vehicle1-title">VEHICLE #1</span>
+            </div>
+            <div class="car-request-required-box">
+              <span class="car-request-group-kicker" id="car-req-required-kicker">REQUIRED</span>
+              <div class="car-request-grid car-request-grid-3">
+                <label class="car-request-field">
+                  <span class="car-request-label"><span id="car-req-label-brand">Brand</span> <em class="car-req-star" aria-hidden="true">*</em></span>
+                  <input type="text" id="car-req-brand" name="brand" maxlength="60" required autocomplete="off" placeholder="e.g. Audi" />
+                </label>
+                <label class="car-request-field">
+                  <span class="car-request-label"><span id="car-req-label-model">Car Model</span> <em class="car-req-star" aria-hidden="true">*</em></span>
+                  <input type="text" id="car-req-model" name="model" maxlength="80" required autocomplete="off" placeholder="e.g. A6" />
+                </label>
+                <label class="car-request-field">
+                  <span class="car-request-label"><span id="car-req-label-year">Model Year(s)</span> <em class="car-req-star" aria-hidden="true">*</em></span>
+                  <input type="text" id="car-req-year" name="year" maxlength="30" required autocomplete="off" placeholder="2012 / 2012–2016" />
+                </label>
+              </div>
+            </div>
+            <div class="car-request-grid">
+              <label class="car-request-field">
+                <span class="car-request-label"><span id="car-req-label-code">Chassis / Code</span> <span class="car-req-opt" id="car-req-opt-code">(optional)</span></span>
+                <input type="text" id="car-req-code" name="code" maxlength="40" autocomplete="off" placeholder="e.g. C8 / W204" />
+              </label>
+              <label class="car-request-field">
+                <span class="car-request-label"><span id="car-req-label-color">Favourite OEM Color</span> <span class="car-req-opt" id="car-req-opt-color">(optional)</span></span>
+                <input type="text" id="car-req-color" name="oemColor" maxlength="60" autocomplete="off" placeholder="e.g. Pearl White, Nardo Grey" />
+              </label>
+            </div>
           </div>
+          <div class="car-request-extra-list" id="car-req-extra-list"></div>
         </div>
-        <div class="car-request-divider" aria-hidden="true"></div>
-        <div class="car-request-grid">
-          <label class="car-request-field">
-            <span class="car-request-label"><span id="car-req-label-code">Chassis / Code</span> <span class="car-req-opt" id="car-req-opt-code">(optional)</span></span>
-            <input type="text" id="car-req-code" name="code" maxlength="40" autocomplete="off" placeholder="e.g. C8 / W204" />
-          </label>
-          <label class="car-request-field">
-            <span class="car-request-label"><span id="car-req-label-color">Favourite OEM Color</span> <span class="car-req-opt" id="car-req-opt-color">(optional)</span></span>
-            <input type="text" id="car-req-color" name="oemColor" maxlength="60" autocomplete="off" placeholder="e.g. Pearl White, Nardo Grey" />
-          </label>
+        <div class="car-request-add-row" id="car-req-add-row">
+          <button type="button" class="car-request-add-btn" id="car-req-add-btn">+ Add Another Car</button>
+          <span class="car-request-add-count" id="car-req-add-count">1 / 3</span>
         </div>
         <label class="car-request-field">
           <span class="car-request-label-row">
@@ -809,14 +820,14 @@
     </div>
   </div>
 
-  <script src="data/manifest.js?v=20261203v1"></script>
+  <script src="data/manifest.js?v=20261205v1"></script>
   <script src="data/enthusiast-manifest.js?v=20261202v1"></script>
-  <script src="js/i18n-schema.js?v=20261204v3"></script>
+  <script src="js/i18n-schema.js?v=20261205v1"></script>
   <script src="js/state-and-scoring.js?v=20261204v1"></script>
-  <script src="js/home-catalog.js?v=20261204v3"></script>
+  <script src="js/home-catalog.js?v=20261205v1"></script>
   <script src="js/duel-arena.js?v=20261127v19"></script>
   <script src="js/vehicle-indepth.js?v=20261127v19"></script>
-  <script src="js/top10-ranking.js?v=20261204v1"></script>
-  <script src="js/app.js?v=20261204v1"></script>
+  <script src="js/top10-ranking.js?v=20261205v1"></script>
+  <script src="js/app.js?v=20261205v1"></script>
 </body>
 </html>

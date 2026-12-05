@@ -137,11 +137,22 @@ html[data-theme="light"] #nav-ranking-btn.active {
   filter: brightness(1.18);
 }
 
-#weight-menu-toggle-btn.is-weights-spotlight {
+#weight-menu-toggle-btn.is-weights-spotlight,
+#ranking-weights-cta-btn.is-weights-spotlight {
   border-color: var(--forza-lime);
   color: var(--forza-lime);
   box-shadow: 0 0 0 3px rgba(163, 214, 0, 0.28), 0 0 18px rgba(163, 214, 0, 0.55);
   animation: weightsSpotlightPulse 0.9s ease-in-out infinite;
+}
+
+#ranking-weights-cta-btn.is-weights-spotlight {
+  background: color-mix(in srgb, var(--topbar-lime) 18%, var(--control-bg));
+  transform: translateY(-1px);
+}
+
+#ranking-weights-cta-btn.is-weights-spotlight .stage-weights-cta-title,
+#ranking-weights-cta-btn.is-weights-spotlight .stage-weights-cta-icon {
+  color: var(--topbar-lime-brand);
 }
 
 @keyframes weightsSpotlightPulse {

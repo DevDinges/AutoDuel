@@ -849,6 +849,7 @@ function renderSmashPicker() {
   if (activeRosterTarget !== 'p1' && activeRosterTarget !== 'p2') {
     activeRosterTarget = 'p1';
   }
+  gridEl.classList.toggle('target-p2', activeRosterTarget === 'p2');
 
   const bothSelected = Boolean(selectedLeftId && selectedRightId);
   if (titleEl) titleEl.textContent = ui.smashTitle;
@@ -1005,6 +1006,23 @@ function renderSmashPicker() {
         : formatEuroAmount(usedPriceRange.min || medianUsedNum);
     const powerRange = getCarPowerRange(baseCar);
     const engineCountStr = formatEngineCount((baseCar.engines || []).length);
+    const fuelOrder = ['petrol', 'diesel', 'hybrid'];
+    const fuelLabels = {
+      petrol: ui.rankingFuelPetrol || ui.engineCategoryPetrol || 'Petrol',
+      diesel: ui.rankingFuelDiesel || ui.engineCategoryDiesel || 'Diesel',
+      hybrid: ui.rankingFuelHybrid || ui.engineCategoryHybrid || 'Hybrid'
+    };
+    const availableFuels = fuelOrder.filter((ft) =>
+      (baseCar.engines || []).some((e) => (e.fuelType || 'petrol') === ft)
+    );
+    const fuelDotsHtml = availableFuels.length
+      ? `<div class="catalog-card-fuel-dots">${availableFuels
+          .map((ft) => {
+            const lbl = fuelLabels[ft] || ft;
+            return `<span class="catalog-fuel-dot fuel-${ft}" title="${escapeHtmlAttr(lbl)}" aria-label="${escapeHtmlAttr(lbl)}"></span>`;
+          })
+          .join('')}</div>`
+      : '';
 
     return `
       <div role="button" tabindex="0" class="smash-car-tile ${stateClass}" data-smash-car-id="${baseCar.id}">
@@ -1016,6 +1034,7 @@ function renderSmashPicker() {
           </div>
           ${(isP1 || isP2) ? `<div class="smash-car-badges">${isP1 ? '<span class="mini-p-badge p1-badge">C1</span>' : ''}${isP2 ? '<span class="mini-p-badge p2-badge">C2</span>' : ''}</div>` : ''}
           ${clearTarget ? `<button type="button" class="smash-tile-clear" data-clear-slot="${clearTarget}" title="${ui.smashClearSlot}" aria-label="${ui.smashClearSlot}">✕</button>` : ''}
+          ${fuelDotsHtml}
           <button type="button" class="catalog-inspect-pill" data-inspect-car="${baseCar.id}" aria-label="${escapeHtmlAttr(`${ui.inspectCardBtn}: ${getSmashGridLabel(baseCar)}`)}"><span aria-hidden="true">⤢</span> ${ui.inspectCardBtn}</button>
         </div>
         <div class="catalog-card-body">
